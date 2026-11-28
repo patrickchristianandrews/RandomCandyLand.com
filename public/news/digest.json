@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T05:02:12Z",
+  "updatedAt": "2026-11-28T13:59:16.472Z",
   "articles": [
+    {
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "source": "Reuters",
+      "category": "Politics",
+      "published": "2026-11-28",
+      "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+      "summary": "Taiwan’s governing Democratic Progressive Party increased its local representation to at least nine cities and counties, compared with five in 2022, while the opposition retained Taipei. The two parties each secured three of the six largest cities. Campaigns centered on municipal concerns despite pressure from Beijing. The results precede national elections in 2028."
+    },
+    {
+      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections",
+      "source": "Associated Press",
+      "category": "Politics",
+      "published": "2026-11-28",
+      "url": "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
+      "summary": "Puma Shen conceded the Taipei mayoral contest to incumbent Chiang Wan-an after preliminary returns showed Chiang ahead. AP describes Shen’s municipal proposals and the sanctions imposed on him by Beijing. The report also notes that voters considered a separate nuclear energy referendum, whose supporters cited growing electricity demand from artificial intelligence."
+    },
+    {
+      "title": "What are Taiwan's 'nine-in-one' elections and why should we care?",
+      "source": "ABC News (Australia)",
+      "category": "Politics",
+      "published": "2026-11-28",
+      "url": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
+      "summary": "ABC explains the nine simultaneous types of local elections in Taiwan, covering more than 11,000 positions. Nearly 19.6 million people were eligible to participate. The pre-results report describes campaigns centered on housing, transportation and employment, alongside concerns about interference from China. It places the contests in the context of the opposition’s strong performance in 2022."
+    },
     {
       "title": "Hackers breach US Air Force flagship Cloud One computing platform",
       "source": "Reuters",
