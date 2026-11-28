@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-11-28T06:00:29Z",
+  "updatedAt": "2026-11-28T13:59:16.472Z",
   "groups": [
+    {
+      "id": "taiwan-local-elections-2026-11-28",
+      "title": "Taiwan local elections: governing party gains while opposition retains Taipei",
+      "category": "Politics",
+      "articleUrls": [
+        "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+        "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
+        "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
+        "https://apnews.com/article/taiwan-local-elections-dpp-kmt-china-cbfaf36781893dc1a7830b702889f829"
+      ],
+      "analysis": {
+        "summary": "Taiwan’s November 28 local elections brought gains for the governing Democratic Progressive Party, although the opposition Kuomintang retained the capital. Reporting before and after voting shows that municipal services and economic concerns were central to the campaigns despite pressure from Beijing. The results provide information about local party strength, but do not establish how voters will choose national leaders in 2028.",
+        "sharedFacts": "The elections covered local government across 22 cities and counties; domestic issues were prominent, and Beijing closely watched the contest.",
+        "differences": "Reuters emphasizes island-wide gains; AP’s results report concentrates on the Taipei concession and the separate energy referendum. ABC explains the electoral structure and earlier results; AP’s preview discusses local policy and disinformation concerns.",
+        "unresolved": "Final certified totals and the implications for national party nominations remain to be established.",
+        "contextToWatch": "Official final results, local administrations’ policy priorities and subsequent national candidate selection.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+          "emphasis": "Island-wide results",
+          "adds": "Reports gains in localities and the Taichung result."
+        },
+        {
+          "source": "Associated Press",
+          "articleUrl": "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
+          "emphasis": "Taipei contest and referendum",
+          "adds": "Documents the concession and preliminary count."
+        },
+        {
+          "source": "ABC News (Australia)",
+          "articleUrl": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
+          "emphasis": "Electoral structure and historical context",
+          "adds": "Explains the nine ballot types and electorate size."
+        },
+        {
+          "source": "Associated Press",
+          "articleUrl": "https://apnews.com/article/taiwan-local-elections-dpp-kmt-china-cbfaf36781893dc1a7830b702889f829",
+          "emphasis": "Pre-election local issues and interference concerns",
+          "adds": "Describes municipal policy debates and warnings about disinformation."
+        }
+      ]
+    },
     {
       "id": "us-black-friday-shopping-2026-11-27",
       "title": "US Black Friday shopping amid higher living costs",
