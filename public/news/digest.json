@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-29T13:02:35Z",
+  "updatedAt": "2026-11-29T15:56:32.889Z",
   "articles": [
+    {
+      "title": "China responds to Taiwan local elections with new call for reunification",
+      "source": "Reuters",
+      "category": "Politics",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+      "summary": "Beijing reiterated its territorial claims after Taiwan’s local elections, in which the governing Democratic Progressive Party expanded its local representation but did not win Taipei. China’s Taiwan Affairs Office said it would continue opposing independence and outside intervention. Taiwan’s government rejects Beijing’s sovereignty claim. The statement illustrates the continuing cross-strait dispute following a vote focused on local government."
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "source": "Reuters",
+      "category": "Technology",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "summary": "Samsung demonstrated a humanoid prototype to its leadership and intends to present it at January’s consumer electronics exhibition in Las Vegas, according to a person familiar with the project. The demonstration highlighted movement and object handling. Samsung established a dedicated robotics division in July, seeking opportunities beyond its established electronics businesses. Commercial availability remains uncertain."
+    },
+    {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "source": "Reuters",
+      "category": "Business",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "summary": "People familiar with OPEC+ negotiations said producers were expected to maintain their production targets through March 2027. Disruption to Gulf exports and disagreements over members’ production capabilities complicate the talks. Iraq and Kazakhstan challenged capacity estimates prepared for the group. The anticipated decision was not yet final in the report, and actual production may differ from targets."
+    },
+    {
+      "title": "Saudi-led coalition official outlines conditions for Yemen peace",
+      "source": "Reuters",
+      "category": "World",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+      "summary": "Saudi-led coalition spokesperson Turki al-Maliki told Reuters that accepting a United Nations-supported peace proposal could bring Yemen’s conflict to an end. He said the coalition would maintain pressure on the Houthis and protect Aden. His remarks describe the coalition’s position rather than an agreed settlement; whether the Houthis will accept negotiations on those terms remains uncertain."
+    },
     {
       "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
       "source": "Al Jazeera",
