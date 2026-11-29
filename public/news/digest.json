@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-29T03:58:03.600Z",
+  "updatedAt": "2026-11-29T13:02:35Z",
   "articles": [
+    {
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-11-29",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+      "summary": "Ukrainian authorities reported civilian deaths and damage to residential and commercial property following renewed Russian attacks. Moscow separately reported intercepting Ukrainian drones and taking additional territory, claims not independently established in the report. The escalation continues alongside American diplomatic efforts, with Kyiv maintaining that a ceasefire would not amount to recognition of Russian territorial annexations."
+    },
     {
       "title": "Ruling party makes gains in Taiwan local elections watched by China",
       "source": "Reuters",
