@@ -1,25 +1,32 @@
 {
-  "updatedAt": "2026-11-28T13:59:16.472Z",
+  "updatedAt": "2026-11-29T15:56:41.887Z",
   "groups": [
     {
       "id": "taiwan-local-elections-2026-11-28",
       "title": "Taiwan local elections: governing party gains while opposition retains Taipei",
       "category": "Politics",
       "articleUrls": [
+        "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
         "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
         "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
         "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
         "https://apnews.com/article/taiwan-local-elections-dpp-kmt-china-cbfaf36781893dc1a7830b702889f829"
       ],
       "analysis": {
-        "summary": "Taiwan’s November 28 local elections brought gains for the governing Democratic Progressive Party, although the opposition Kuomintang retained the capital. Reporting before and after voting shows that municipal services and economic concerns were central to the campaigns despite pressure from Beijing. The results provide information about local party strength, but do not establish how voters will choose national leaders in 2028.",
+        "summary": "Taiwan’s November 28 local elections expanded the governing Democratic Progressive Party’s local representation, while the opposition retained Taipei. Reports describe municipal issues as central to campaigning. Beijing responded the following day by reiterating its claim to Taiwan, which Taiwan’s government rejects. The local results provide evidence of party strength in municipalities but do not establish the outcome of the 2028 national election.",
         "sharedFacts": "The elections covered local government across 22 cities and counties; domestic issues were prominent, and Beijing closely watched the contest.",
-        "differences": "Reuters emphasizes island-wide gains; AP’s results report concentrates on the Taipei concession and the separate energy referendum. ABC explains the electoral structure and earlier results; AP’s preview discusses local policy and disinformation concerns.",
+        "differences": "Reuters emphasizes island-wide gains; AP’s results report concentrates on the Taipei concession and the separate energy referendum. ABC explains the electoral structure and earlier results; AP’s preview discusses local policy and disinformation concerns. Reuters’ subsequent report focuses on Beijing’s official response and continuing sovereignty dispute.",
         "unresolved": "Final certified totals and the implications for national party nominations remain to be established.",
-        "contextToWatch": "Official final results, local administrations’ policy priorities and subsequent national candidate selection.",
+        "contextToWatch": "Official final results, local administrations’ policy priorities and subsequent national candidate selection. Watch subsequent official cross-strait statements.",
         "confidence": "High"
       },
       "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+          "emphasis": "Beijing’s official reaction to the election",
+          "adds": "Reports the Taiwan Affairs Office statement reiterating its territorial position after the results."
+        },
         {
           "source": "Reuters",
           "articleUrl": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
