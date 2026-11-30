@@ -113,6 +113,7 @@ details.card summary{font-weight:700;cursor:pointer}
 <button type="button" data-wave-view="sequencer" aria-pressed="true">Sequencer</button>
 <button type="button" data-wave-view="sound" aria-pressed="false">Sound Lab</button>
 <button type="button" data-wave-view="mixer" aria-pressed="false">Mixer</button>
+<button type="button" data-wave-view="weather" aria-pressed="false">Weather Room</button>
 </nav>
 <section id="wave-sound" class="card" hidden aria-labelledby="sound-heading">
 <h2 id="sound-heading">Sound Lab</h2>
@@ -120,7 +121,7 @@ details.card summary{font-weight:700;cursor:pointer}
 <div id="sound-controls" class="sound-controls"></div>
 </section>
 <section id="wave-mixer" class="card" hidden aria-labelledby="mixer-heading">
-<h2 id="mixer-heading">Mixer</h2><div id="mixer-controls" class="sound-controls"></div>
+<h2 id="mixer-heading">Mixer</h2><label class="info">Master volume <input type="range" id="wave-master" min="0" max="100" value="100"><output id="wave-master-value">100%</output></label><div id="mixer-controls" class="sound-controls"></div>
 </section>
 <section id="wave-sequencer" class="card sequencer" aria-labelledby="seq-heading">
 <h2 id="seq-heading">Animal sequencer</h2>
@@ -131,11 +132,22 @@ details.card summary{font-weight:700;cursor:pointer}
 <label class="info">Tempo <input id="seq-tempo" type="number" value="108" min="45" max="200" step="1"> BPM</label>
 <label class="info">New step <select id="seq-note"><option value="0">Root / Kick</option><option value="2">Third / Snare</option><option value="4">Fifth / Hi-hat</option><option value="7">Octave / Full beat</option></select></label>
 <button type="button" id="seq-clear">Clear section</button>
+<label class="info">Solo <select id="seq-solo" aria-label="Isolate an instrument"><option value="-1">Full mix</option></select></label>
+<label class="info">Loop steps <select id="seq-length"><option>4</option><option>8</option><option selected>16</option></select></label>
 </div>
 <div class="seq-scroll" tabindex="0" aria-label="Scrollable step grid"><table id="seq-grid" class="seq-grid" aria-label="Eight tracks by sixteen steps"></table></div>
 </section>
 
 
+<section id="wave-weather" class="card" hidden aria-labelledby="weather-heading">
+<h2 id="weather-heading">Tidbit's Weather Room</h2>
+<div class="bar"><label>Characters <select id="weather-cast"><option value="0">Tidbit</option><option value="1">Bear</option><option value="2">Monkey</option><option value="3">All three</option></select></label>
+<label>Storm <select id="weather-storm"><option value="0">Off</option><option value="1">Light rain</option><option value="2">Heavier rain</option><option value="3">Rain + thunder</option><option value="4">Thunder + lightning</option><option value="5">Heavy storm</option></select></label>
+<label>Music mix <input id="weather-mix" type="range" min="0" max="100" value="100"><output id="weather-mix-value">100%</output></label>
+<button type="button" id="weather-play">Play / stop music</button></div>
+<canvas id="weather-canvas" width="640" height="300" aria-label="Weather Room with full-body dancing dog, bear and monkey" style="width:100%;height:auto;aspect-ratio:640/300;cursor:default;border-radius:18px;background:#312331"></canvas>
+<p class="info">Choose the original dog Tidbit, the bear, the monkey, or all three. Storm intensity changes density and thunder frequency; the music remains in front. Uses the browser sequencer's instruments and pattern. This is a browser adaptation, not the complete FM-1 emulator.</p>
+</section>
 <details class="card">
 <summary>About Liquid Wave</summary>
 <p>A free browser toy that writes a short song every time: drums, bass, chords, lead, pad, arpeggio and extras. Each character plays one channel. Sounds are simple FM synthesis made in your browser, with no samples and nothing uploaded.</p>
@@ -144,11 +156,11 @@ details.card summary{font-weight:700;cursor:pointer}
 <h2 id="wifi-heading">Advanced Liquid Wave — Wi-Fi + Internet Radio</h2>
 <p><strong>Updated experimental build — Seven HOME screens:</strong> The three-part software safety audit and device compiler checks passed. Physical hardware testing remains unverified; installing may replace saved settings, so back up your FM-1 first. <a href="https://github.com/patrickchristianandrews/foma/actions/runs/45942866610">Safety audit</a>.</p>
 <p><strong>New experimental FM-1 firmware:</strong> native 2.4 GHz Wi-Fi, on-device network setup, MP3 internet radio, Radio Garden station search for 14 cities, one saved favorite, independent radio volume and the existing Liquid Wave synthesizer and song generator. This is a separate edition; Bluetooth, AAC and Frodhes are excluded to fit the device. Includes native Open-Meteo weather retrieval and local time, saved-network auto-connect, reduced synth and radio gain, a larger original Tidbit sprite and above-water singing animations. Includes the guided Loop Builder, reactive Ocean Visualizer, enlarged stage characters, playable Tidbit, Fahrenheit and AM/PM time, drum gain and boot animation fixes, and separate SEL/FX, ENV, LFO and EDIT menus. Live air quality is not yet included.</p>
-<div class="card warn" style="margin:14px 0"><h3>Advanced Liquid Wave — Neon Tides</h3><p>Separate seven-screen experimental edition with a cinematic ambient synthesizer, eight alien music-learning missions with 45 challenges, sequential one-key guidance, four backing tracks, earned abductions with success messages, and free play (SAVE toggles learning; ENV starts Quest) plus pastel Home typography, higher animal jumps, four Weather Room performance knobs, and five progressive rainstorm stages with quieter rain, stronger thunder, synchronized lightning cracks and punchier kick drums. Includes glitch world transitions, timed note holds, independent Loop Builder instruments, radio player by default, and 100% default adjustable volume levels. Automated software tests do not establish safe operation on physical hardware. Use a spare test FM-1 only and back up your settings; physical installation and recovery remain unverified.</p><div class="bar"><a class="cta" href="/liquid-wave/neon-tides-install/?revision=bdbdac1">Check corrected Neon Tides test installer availability</a> <a class="cta" href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/liquid-wave-neon-tides-bdbdac1-test.fwsc">Download Neon Tides test firmware (.fwsc)</a> <a class="cta" href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/Advanced-Liquid-Wave-Neon-Tides-bdbdac1-test-installer.zip">Download Neon Tides test installer (.zip)</a> <a href="https://github.com/patrickchristianandrews/foma/actions/runs/46333805887">Build and regression checks</a></div><p>The existing Wi-Fi + Radio and standard installers below are preserved.</p></div>
+<div class="card warn" style="margin:14px 0"><h3>Advanced Liquid Wave — Neon Tides</h3><p>Separate seven-screen experimental edition with a cinematic ambient synthesizer, eight alien music-learning missions with 45 challenges, sequential one-key guidance, four backing tracks, earned abductions with success messages, and free play (SAVE toggles learning; ENV starts Quest) plus pastel Home typography, higher animal jumps, four Weather Room performance knobs, and five progressive rainstorm stages with quieter rain, stronger thunder, synchronized lightning cracks and punchier kick drums. Includes glitch world transitions, timed note holds, independent Loop Builder instruments, radio player by default, 100% default adjustable volume levels, instrument solo selection, a music-priority storm mixer, and EDIT to select full-body Tidbit, Bear, Monkey or all three. Automated software tests do not establish safe operation on physical hardware. Use a spare test FM-1 only and back up your settings; physical installation and recovery remain unverified.</p><div class="bar"><a class="cta" href="/liquid-wave/neon-tides-install/?revision=fe72cf7">Check corrected Neon Tides test installer availability</a> <a class="cta" href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/liquid-wave-neon-tides-fe72cf7-test.fwsc">Download Neon Tides test firmware (.fwsc)</a> <a class="cta" href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/Advanced-Liquid-Wave-Neon-Tides-fe72cf7-test-installer.zip">Download Neon Tides test installer (.zip)</a> <a href="https://github.com/patrickchristianandrews/foma/actions/runs/46339423272">Build and regression checks</a></div><p>The existing Wi-Fi + Radio and standard installers below are preserved.</p></div>
 <div class="bar"><a class="cta" href="/liquid-wave/wifi-install/">Install Wi-Fi + Radio on your FM-1 via USB</a> <a class="cta" href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/liquid-wave-wifi-ocean.fwsc">Download Wi-Fi firmware (.fwsc)</a> <a href="https://github.com/patrickchristianandrews/foma/releases/download/advanced-liquid-wave-wifi-experimental/Advanced-Liquid-Wave-WiFi-ocean-installer.zip">Installer ZIP</a> <a href="https://github.com/patrickchristianandrews/foma/actions/runs/45942853514">Verified build &amp; download details</a></div>
 <p class="info">Build passed on the FM-1 toolchain. Use Chrome or Edge on a computer, connect the FM-1 with a USB data cable, open the dedicated installer and read its recovery instructions before pressing Install. The firmware and installer are separate from the other editions.</p>
 <details><summary>Wi-Fi and radio controls</summary><p>From the fourth HOME screen, use SEL to scan, SELECT to choose a network, and SAVE to join. For a new password, turn K1 to choose lowercase, uppercase, numbers or symbols. Turn SELECT to choose the character, press SEL to add it, EDIT to delete and PLAY to join. Saved networks reconnect automatically at startup. Press ARP to switch between Wi-Fi and radio. In radio, SEL switches to city selection, EDIT retries station search, SELECT chooses a station, PLAY starts/stops, K1 adjusts volume, GLO selects a direct MP3 fallback when search is idle, SAVE stores a favorite and SEQ recalls it. In the Weather Room, SELECT chooses the city; LIVE appears after a valid weather response.</p></details>
-<details><summary>Seven HOME screens and sound controls</summary><p>HOME cycles Stage, Weather Room, Song Lab, Wi-Fi/Radio, Song Library, Loop Builder and Ocean Visualizer. In the Weather Room, ALGORITHM chooses Tidbit's instrument and the keys play her notes. Loop Builder: SELECT track, K1 tempo, K2 step, K3 note, K4 length, ARP auto-fill, SEL toggle, EDIT clear, REC undo, PLAY preview. Ocean Visualizer: K1 speed, K2 swell, SEL palette, EDIT mascots, PLAY transport. On Stage, SEL opens the FX menu; ENV, LFO and EDIT open dedicated editors.</p></details>
+<details><summary>Seven HOME screens and sound controls</summary><p>HOME cycles Stage, Weather Room, Song Lab, Wi-Fi/Radio, Song Library, Loop Builder and Ocean Visualizer. In Neon Tides, Radio opens to the player; ARP opens Wi-Fi setup. Weather Room: EDIT selects Tidbit, Bear, Monkey or all three, FX isolates instruments, SEL selects grouped arrangements, ENV changes note decay, LFO changes modulation, GLO toggles offline weather editing. ALGORITHM chooses Tidbit's instrument. F1 tempo, F2 music mix, F3 storm intensity, F4 effects. Loop Builder: SELECT track, ALGO instrument, K1 tempo, K2 step, K3 note, K4 length, ARP auto-fill, SEL toggle, EDIT clear, REC undo, PLAY preview. Alien Worlds: hold each lit note until the scan completes. Ocean Visualizer: K1 speed, K2 swell, SEL palette, EDIT mascots, PLAY transport. On Stage, SEL opens the FX menu; ENV, LFO and EDIT open dedicated editors.</p></details>
 <p><strong>Experimental:</strong> compilation and linker checks passed, but actual weather and radio connectivity, playback quality, credential persistence and available runtime heap have not been verified on a physical FM-1. Back up your device before testing. Keep the existing firmware as a recovery option. The older installers below are unchanged.</p>
 </section>
 <div class="card warn">
@@ -176,8 +188,8 @@ details.card summary{font-weight:700;cursor:pointer}
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
-var NAMES=["Beat Bear","Bass Cat","Chord Bunny","Lead Chick","Pad Cloud","Arp Alien","Extra Ghost","Tidbit"];
-var PAL=[["#c98b5a","#f3d2b0"],["#b48cf0","#ecdcff"],["#ffe27a","#fff6c9"],["#7fd0ff","#dff4ff"],["#ffb3d9","#ffe3f1"],["#8ff0a4","#d7ffe0"],["#ffd2a6","#fff0e0"],["#34343f","#4d4d5a"]];
+var NAMES=["Beat Bear","Bass Cat","Chord Bunny","Lead Chick","Pad Cloud","Arp Alien","Extra Monkey","Tidbit"];
+var PAL=[["#c98b5a","#f3d2b0"],["#b48cf0","#ecdcff"],["#ffe27a","#fff6c9"],["#7fd0ff","#dff4ff"],["#ffb3d9","#ffe3f1"],["#8ff0a4","#d7ffe0"],["#b76d42","#f9d09e"],["#34343f","#4d4d5a"]];
 var HUE=[28,265,45,200,325,135,20,330];
 var OUT="#4a2a3a",INK="#4a2a3a";
 var SC={min:[0,2,3,5,7,8,10],maj:[0,2,4,5,7,9,11]};
@@ -191,7 +203,11 @@ var soundDefaults=SND.map(function(voice){return voice?{pitch:0,ratio:voice.r,de
 var sounds=soundDefaults.map(function(voice){return {...voice}});
 var instrumentCatalog=[["Round bass", 1, 18, 12, 82, -12], ["Rubber bass", 2, 49, 11, 83, -12], ["Sub sine", 1, 0, 15, 78, -12], ["Acid bass", 3, 69, 12, 78, -12], ["Octave bass", 2, 35, 13, 75, -24], ["Reed bass", 4, 24, 13, 76, -12], ["Velvet keys", 2, 13, 14, 78, 0], ["Stage keys", 3, 34, 13, 76, 0], ["Wurlie", 1, 49, 12, 73, 0], ["Toy piano", 6, 31, 11, 72, 12], ["Clav", 5, 62, 10, 68, 0], ["Harpsichord", 7, 39, 11, 70, 0], ["Glass bell", 6, 30, 16, 65, 12], ["Tiny chime", 8, 21, 14, 62, 12], ["Gong", 5, 68, 17, 62, -12], ["Vibraphone", 3, 17, 15, 69, 0], ["Marimba", 4, 45, 10, 73, 0], ["Kalimba", 7, 22, 12, 67, 0], ["Air pad", 1, 7, 17, 65, 0], ["Cloud pad", 2, 10, 16, 67, 12], ["Halo pad", 3, 16, 17, 63, 0], ["Dark pad", 1, 26, 17, 62, -12], ["Soft strings", 2, 41, 16, 64, 0], ["Space choir", 4, 12, 16, 62, 0], ["Square lead", 3, 58, 13, 69, 0], ["Bright lead", 5, 40, 14, 70, 0], ["Flute", 1, 7, 13, 74, 12], ["Reed lead", 4, 50, 13, 70, 0], ["Hollow lead", 2, 29, 14, 72, 0], ["Chip pulse", 6, 56, 12, 65, 12], ["Bubble pluck", 2, 59, 10, 72, 0], ["Laser pluck", 7, 67, 10, 67, 12], ["Wood pluck", 3, 33, 10, 70, 0], ["Dust spark", 8, 72, 11, 60, 12], ["Alien call", 5, 57, 16, 63, 0], ["Metal hit", 7, 72, 12, 66, -12]];
 var drumCatalog=[["Pocket kit", 1, 0, 11, 85, 0], ["Deep club", 1, 5, 12, 94, -9], ["Tight electro", 1, 18, 9, 80, 7], ["Dusty breaks", 1, 11, 10, 83, -4], ["Soft clicks", 1, 0, 7, 62, 12], ["Big room", 1, 26, 13, 88, -2], ["Tin machine", 1, 40, 8, 78, 15], ["Slow thunder", 1, 8, 14, 84, -17]];
-var instrumentChoices=Array(8).fill(-1);
+var instrumentChoices=Array(8).fill(-1),seqInstruments=[],solo=-1,loopLength=16,masterPercent=100,weatherMix=100,weatherActive=false;
+function effectiveMute(track){return solo>=0?track!==solo:Boolean(S.mute[track]);}
+function applyBusLevels(){buses.forEach(function(bus,i){bus.gain.gain.value=effectiveMute(i)?0:levels[i]*(weatherActive?weatherMix/100:1)});}
+function setSolo(value){solo=Number(value);applyBusLevels();}
+function choosePatch(track,id){var patch=(track?instrumentCatalog:drumCatalog)[id];instrumentChoices[track]=id;sounds[track]=patch?{pitch:patch[5],ratio:patch[1],depth:patch[2]/16,attack:.005,decay:Math.min(2,Math.max(.05,Math.pow(2,patch[3]-11)*.052))}:{...soundDefaults[track]};if(seqInstruments[track])seqInstruments[track].value=id;}
 var levels=Array(8).fill(1),pan=Array(8).fill(0),buses=[];
 var S={bpm:108,minor:true,playing:false,pos:0,prog:[],pat:[],mute:[0,0,0,0,0,0,0,0]};
 var ac=null,master=null,noise=null,timer=null,nextT=0,playback=0,act=[0,0,0,0,0,0,0,0],look=[.5,.5,.5,.5,.5,.5,.5,.5],uiStep=0,uiSec=0;
@@ -240,7 +256,7 @@ function gen(){
  $("info").textContent="Song "+generation+" · "+$("style").value+" · "+S.bpm+" BPM";
 }
 var seqSection=$("seq-section"),seqMode=$("seq-mode"),seqTempo=$("seq-tempo"),seqGrid=$("seq-grid");
-var animals=["🐻","🐱","🐰","🐤","☁️","👽","👻",""];
+var animals=["🐻","🐱","🐰","🐤","☁️","👽","🐵",""];
 var drumHits={0:1,2:2,4:4,7:7};
 var gridButtons=[];
 function paintGrid(){
@@ -249,6 +265,7 @@ function paintGrid(){
   var value=pattern[track][step],on=value>=0;
   button.setAttribute("aria-pressed",on);
   button.textContent=on?track===0?["","K","S","KS","H","KH","SH","All"][value]:value+1:"·";
+  button.disabled=seqMode.value==="loop"&&step>=loopLength;
   button.classList.toggle("current",S.playing&&uiSec===seqSection.selectedIndex&&uiStep===step);
  })});
 }
@@ -269,7 +286,8 @@ function makeGrid(){
   label.scope="row";preview.type="button";preview.textContent=[animals[track],name].filter(Boolean).join(" ");
   preview.setAttribute("aria-label","Preview "+name);
   preview.onclick=function(){previewTrack(track,track===0?drumHits[$("seq-note").value]:Number($("seq-note").value))};
-  label.append(preview);row.append(label);
+  var patchPicker=document.createElement("select");patchPicker.setAttribute("aria-label",name+" instrument");patchPicker.style.cssText="display:block;max-width:145px;width:100%;font-size:11px;padding:4px;margin-top:3px";patchPicker.add(new Option("Original track sound",-1));(track?instrumentCatalog:drumCatalog).forEach(function(patch,i){patchPicker.add(new Option(patch[0],i))});patchPicker.value=instrumentChoices[track];seqInstruments[track]=patchPicker;patchPicker.onchange=function(){choosePatch(track,Number(patchPicker.value));if(Number($("sound-track").value)===track)soundPanel();if(!S.playing)previewTrack(track,track?0:7)};
+  label.append(preview,patchPicker);row.append(label);
   gridButtons.push(Array.from({length:16},function(_,step){
    var cell=row.insertCell(),button=document.createElement("button");
    button.type="button";button.className="seq-step";
@@ -287,11 +305,11 @@ function makeGrid(){
 }
 function sem(k){var sc=SC[S.minor?"min":"maj"];return sc[k%7]+12*Math.floor(k/7)}
 function boot(){if(ac){if(ac.state==="suspended")ac.resume();return}
- ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.45;
+ ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.45*masterPercent/100;
  var cmp=ac.createDynamicsCompressor();master.connect(cmp);cmp.connect(ac.destination);
  buses=levels.map(function(level,i){
  var gain=ac.createGain(),position=ac.createStereoPanner?.();
- gain.gain.value=level;
+ gain.gain.value=effectiveMute(i)?0:level*(weatherActive?weatherMix/100:1);
  if(position){position.pan.value=pan[i];gain.connect(position);position.connect(master)}
  else gain.connect(master);
  return {gain:gain,position:position};
@@ -306,8 +324,8 @@ function drum(b,t){if(b&1){var o=ac.createOscillator(),g=ac.createGain();var pit
  if(b&2)nz(t,sounds[0].decay*.6,"bandpass",1900,.55);if(b&4)nz(t,sounds[0].decay/6,"highpass",7500,.25)}
 function sched(){var sd=60/S.bpm/4,run=playback;
  if(nextT<ac.currentTime)nextT=ac.currentTime+.02;
- while(nextT<ac.currentTime+.15){var bars=S.pos>>4,ai=Math.floor(bars/4)%ARR.length,sec=seqMode.value==="loop"?seqSection.selectedIndex:ARR[ai],bar=bars%4,step=S.pos&15,cd=S.prog[sec][bar],t=nextT;
-  for(var c=0;c<8;c++){if(S.mute[c])continue;var v=S.pat[sec][c][step];if(v<0)continue;
+ while(nextT<ac.currentTime+.15){var bars=S.pos>>4,ai=Math.floor(bars/4)%ARR.length,sec=seqMode.value==="loop"?seqSection.selectedIndex:ARR[ai],bar=bars%4,step=seqMode.value==="loop"?S.pos%loopLength:S.pos&15,cd=S.prog[sec][bar],t=nextT;
+  for(var c=0;c<8;c++){if(effectiveMute(c))continue;var v=S.pat[sec][c][step];if(v<0)continue;
    if(c===0){drum(v,t);(function(c,t){setTimeout(function(){if(run===playback)act[c]=1},Math.max(0,(t-ac.currentTime)*1000))})(c,t)}
    else if(SND[c]){var ks=SND[c].ch?[cd+v,cd+v+2,cd+v+4]:[cd+v],base=60+S.root+12*SND[c].o;
     ks.forEach(function(k){tone(c,base+sem(k),t,sd*(c===4?12:1.5))});
@@ -341,7 +359,7 @@ function soundPanel(){
  }
 }
 function toggleMute(track){
- S.mute[track]^=1;
+ S.mute[track]^=1;applyBusLevels();
  mutes[track].textContent=S.mute[track]?"Unmute":"Mute";
  mutes[track].setAttribute("aria-pressed",Boolean(S.mute[track]));
 }
@@ -352,28 +370,31 @@ NAMES.forEach(function(name,track){
  mute.type="button";mute.textContent="Mute";mute.setAttribute("aria-pressed","false");mute.setAttribute("aria-label","Mute "+name);
  mute.onclick=function(){toggleMute(track)};mutes.push(mute);
  group.append(title,mute);
- control(group,"Volume",0,1,.05,levels[track],function(value){levels[track]=value;if(buses[track])buses[track].gain.gain.value=value});
+ control(group,"Volume",0,1,.05,levels[track],function(value){levels[track]=value;applyBusLevels()});
  control(group,"Pan",-1,1,.05,pan[track],function(value){pan[track]=value;if(buses[track]?.position)buses[track].position.pan.value=value});
  $("mixer-controls").append(group);
 });
 selectedSound.onchange=soundPanel;
 instrumentPicker.onchange=function(){
  var track=Number(selectedSound.value),id=Number(instrumentPicker.value);
- var patch=(track?instrumentCatalog:drumCatalog)[id];
- instrumentChoices[track]=id;
- sounds[track]=patch?{pitch:patch[5],ratio:patch[1],depth:patch[2]/16,attack:.005,decay:Math.min(2,Math.max(.05,Math.pow(2,patch[3]-11)*.052))}:{...soundDefaults[track]};
+ choosePatch(track,id);
  soundPanel();
  if(!S.playing)previewTrack(track,track?0:7);
 };
 $("sound-preview").onclick=function(){var track=Number(selectedSound.value);previewTrack(track,track===0?7:0)};
-$("sound-reset").onclick=function(){var track=Number(selectedSound.value);instrumentChoices[track]=-1;sounds[track]={...soundDefaults[track]};soundPanel()};
+$("sound-reset").onclick=function(){var track=Number(selectedSound.value);choosePatch(track,-1);soundPanel()};
 soundPanel();
 var views=Array.from(document.querySelectorAll("[data-wave-view]"));
 views.forEach(function(tab){tab.onclick=function(){
  views.forEach(function(button){var selected=button===tab;button.setAttribute("aria-pressed",selected);$("wave-"+button.dataset.waveView).hidden=!selected});
+ weatherActive=tab.dataset.waveView==="weather";applyBusLevels();if(!weatherActive)stopWeatherAudio();else if(ac&&Number($("weather-storm").value))startWeatherAudio();
 }});
 
 seqSection.onchange=paintGrid;
+seqMode.onchange=paintGrid;
+NAMES.forEach(function(name,i){$("seq-solo").add(new Option(name+" only",i))});$("seq-solo").onchange=function(){setSolo(this.value)};
+$("seq-length").onchange=function(){loopLength=Number(this.value);paintGrid()};
+$("wave-master").oninput=function(){masterPercent=Number(this.value);$("wave-master-value").textContent=masterPercent+"%";if(master)master.gain.value=.45*masterPercent/100};
 seqTempo.onchange=function(){S.bpm=Math.max(45,Math.min(200,Math.round(Number(seqTempo.value)||108)));seqTempo.value=S.bpm};
 $("seq-clear").onclick=function(){S.pat[seqSection.selectedIndex]=NAMES.map(mk);paintGrid()};
 $("gen").onclick=function(){if(S.playing)play();refreshSong();play()};
@@ -411,9 +432,12 @@ function body(i,x,y,r,c1,c2,m){
   cx.strokeStyle="#ffc400";cx.lineWidth=Math.max(3,r*.09);ell(x,y-r*1.12,r*.46,r*.13);cx.stroke()}
  else if(i===5){[-1,1].forEach(function(s){cx.strokeStyle=OUT;cx.lineWidth=Math.max(2,r*.06);cx.beginPath();cx.moveTo(x+s*r*.4,y-r*.8);cx.lineTo(x+s*r*.62,y-r*1.32);cx.stroke();cx.fillStyle="#ff8fd0";ell(x+s*r*.62,y-r*1.38,r*.14,r*.14);fillStroke(r)});
   cx.fillStyle=c1;ell(x,y,r*1.06,r*.92);fillStroke(r);cx.fillStyle="rgba(255,255,255,.35)";ell(x-r*.4,y-r*.55,r*.25,r*.12,-.5);cx.fill()}
- else if(i===6){cx.fillStyle=c1;cx.beginPath();cx.arc(x,y,r,Math.PI,0);cx.lineTo(x+r,y+r*.95);
-  cx.quadraticCurveTo(x+r*.75,y+r*1.3,x+r*.5,y+r*.95);cx.quadraticCurveTo(x+r*.25,y+r*.65,x,y+r*.95);cx.quadraticCurveTo(x-r*.25,y+r*1.3,x-r*.5,y+r*.95);cx.quadraticCurveTo(x-r*.75,y+r*.65,x-r,y+r*.95);cx.closePath();fillStroke(r);
-  cx.fillStyle="#ff7ab8";cx.beginPath();cx.moveTo(x-r*.42,y-r*.82);cx.lineTo(x+r*.05,y-r*1.6);cx.lineTo(x+r*.48,y-r*.78);cx.closePath();fillStroke(r);cx.fillStyle="#fff";ell(x+r*.05,y-r*1.64,r*.13,r*.13);cx.fill()}
+ else if(i===6){
+  [-1,1].forEach(function(s){cx.fillStyle=c1;ell(x+s*r*.98,y-r*.12,r*.35,r*.39);fillStroke(r);cx.fillStyle="#efb7a1";ell(x+s*r*.98,y-r*.12,r*.2,r*.25);cx.fill()});
+  cx.fillStyle=c1;ell(x,y,r,r*.96);fillStroke(r);
+  cx.fillStyle=c2;ell(x-r*.32,y-r*.19,r*.45,r*.52);cx.fill();ell(x+r*.32,y-r*.19,r*.45,r*.52);cx.fill();ell(x,y+r*.35,r*.7,r*.48);cx.fill();
+  cx.fillStyle=OUT;ell(x,y+r*.22,r*.12,r*.08);cx.fill();
+ }
  else{ /* Tidbit: black dog, tan eyebrow spots and cheeks, folded black ears, black nose */
   var tan=m?"#9a9a9a":"#d9944a",ear=m?"#6e6e6e":"#22222a";
   [-1,1].forEach(function(s){cx.fillStyle=ear;cx.beginPath();cx.moveTo(x+s*r*.45,y-r*.78);cx.quadraticCurveTo(x+s*r*1.05,y-r*1.12,x+s*r*1.22,y-r*.42);cx.quadraticCurveTo(x+s*r*1.15,y+r*.02,x+s*r*.82,y-r*.1);cx.closePath();fillStroke(r);
@@ -431,7 +455,7 @@ function eyes(i,x,y,r,m,blink,lk){var ex=r*(i===1?.44:i===5?.4:.38),ey=y+r*(i===
   if(i===7){cx.fillStyle="#150e0c";ell(px,ey+er*.05,er*.55,er*.7);cx.fill()}
   cx.fillStyle="#fff";ell(px-er*.28,ey-er*.42+(.5-lk)*er*.3,er*.38,er*.38);cx.fill();ell(px+er*.3,ey+er*.4,er*.17,er*.17);cx.fill()})}
 function mouth(i,x,y,r,a,m){var my=y+r*.4;cx.strokeStyle=OUT;cx.lineWidth=Math.max(2,r*.06);cx.lineCap="round";
- if(i===7){ /* Tidbit is always smiling with his tongue out */
+ if(i===7){ /* Tidbit is always smiling with her tongue out */
   if(m){cx.strokeStyle="#e8e0f0";cx.beginPath();cx.moveTo(x-r*.12,my+r*.08);cx.lineTo(x+r*.12,my+r*.08);cx.stroke();return}
   cx.strokeStyle="#e8e0f0";cx.lineWidth=Math.max(2,r*.05);cx.beginPath();cx.moveTo(x,y+r*.34);cx.lineTo(x,my);cx.stroke();
   var op=.07+a*.12;cx.fillStyle="#4a1626";cx.beginPath();cx.moveTo(x-r*.24,my);cx.quadraticCurveTo(x,my+r*(.1+op*2.2),x+r*.24,my);cx.quadraticCurveTo(x,my+r*.02,x-r*.24,my);cx.closePath();cx.fill();
@@ -446,7 +470,7 @@ function mouth(i,x,y,r,a,m){var my=y+r*.4;cx.strokeStyle=OUT;cx.lineWidth=Math.m
  if(i===2){cx.beginPath();cx.arc(x,my-r*.1,r*.14,.12*Math.PI,.88*Math.PI);cx.stroke();cx.fillStyle="#fff";cx.fillRect(x-r*.05,my+r*.0,r*.1,r*.1);cx.strokeRect(x-r*.05,my+r*.0,r*.1,r*.1);return}
  cx.beginPath();cx.arc(x,my-r*.12,r*(i===4?.2:.15),.12*Math.PI,.88*Math.PI);cx.stroke()}
 function label(txt,x,y,size){cx.font="bold "+size+"px Trebuchet MS";cx.textAlign="center";cx.lineJoin="round";cx.lineWidth=Math.max(3,size*.28);cx.strokeStyle="rgba(255,255,255,.92)";cx.strokeText(txt,x,y);cx.fillStyle=INK;cx.fillText(txt,x,y)}
-function face(i,x,y,r,now){var m=S.mute[i],a=m?0:act[i];var c1=m?"#a9a3ad":PAL[i][0],c2=m?"#d6d1da":PAL[i][1];
+function face(i,x,y,r,now){var m=effectiveMute(i),a=m?0:act[i];var c1=m?"#a9a3ad":PAL[i][0],c2=m?"#d6d1da":PAL[i][1];
  var rr=r*(1+a*.08),bob=Math.sin(now*2.2+i)*r*.03,yy=y-a*r*.14+bob;
  cx.save();cx.fillStyle="rgba(74,42,58,.12)";ell(x,y+r*1.12,r*(.8+a*.1),r*.16);cx.fill();
  cx.translate(x,yy);cx.scale(1+a*.07,1-a*.05);cx.translate(-x,-yy);
@@ -502,6 +526,39 @@ picker.addEventListener("keydown",function(event){
  if(event.key==="Escape"&&picker.open){picker.open=false;summary.focus()}
 });
 updateTrackPicker();
+/* Browser Weather Room: keep the original dog asset and reuse the existing
+ * synth mixer. All ambient sound is on a separate capped bus. */
+var wc=$("weather-canvas"),wx=wc.getContext("2d"),dog=new Image();dog.src="/mascots/tidbit-original.svg";
+var weatherNoise=null,weatherGain=null,stormTimer=null,stormFlash=0,stormLevel=0;
+function stopWeatherAudio(){clearInterval(stormTimer);stormTimer=null;if(weatherNoise){try{weatherNoise.stop()}catch(e){}weatherNoise.disconnect();weatherNoise=null}if(weatherGain){weatherGain.disconnect();weatherGain=null}}
+function weatherVolume(){return (S.playing&&weatherMix>0?.12:1)*masterPercent/100;}
+function weatherThunder(){if(!weatherGain||stormLevel<3)return;var t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(82,t);o.frequency.exponentialRampToValueAtTime(45,t+1.1);g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(.17,t+.12);g.gain.exponentialRampToValueAtTime(.001,t+1.7);o.connect(g);g.connect(weatherGain);o.start();o.stop(t+1.8);if(stormLevel>=4){stormFlash=performance.now()+160;var n=ac.createBufferSource(),f=ac.createBiquadFilter(),ng=ac.createGain();n.buffer=noise;f.type="highpass";f.frequency.value=1600;ng.gain.setValueAtTime(.09,t);ng.gain.exponentialRampToValueAtTime(.001,t+.09);n.connect(f);f.connect(ng);ng.connect(weatherGain);n.start();n.stop(t+.1)}}
+function startWeatherAudio(){stopWeatherAudio();stormLevel=Number($("weather-storm").value);if(!weatherActive||!stormLevel)return;boot();weatherGain=ac.createGain();weatherGain.gain.value=weatherVolume();weatherGain.connect(ac.destination);weatherNoise=ac.createBufferSource();weatherNoise.buffer=noise;weatherNoise.loop=true;var f=ac.createBiquadFilter(),rain=ac.createGain();f.type="lowpass";f.frequency.value=900+stormLevel*380;rain.gain.value=.022+stormLevel*.004;weatherNoise.connect(f);f.connect(rain);rain.connect(weatherGain);weatherNoise.start();if(stormLevel>=3)stormTimer=setInterval(weatherThunder,stormLevel===5?3800:stormLevel===4?6500:9000)}
+$("weather-cast").onchange=function(){};
+$("weather-storm").onchange=startWeatherAudio;
+$("weather-mix").oninput=function(){weatherMix=Number(this.value);$("weather-mix-value").textContent=weatherMix+"%";applyBusLevels()};
+$("weather-play").onclick=function(){play();if(Number($("weather-storm").value)&&!weatherGain)startWeatherAudio()};
+function weatherActor(i,x,y,r,phase){
+ var saved=cx;cx=wx;cx.save();var moving=S.playing,osc=moving?Math.sin(phase):0,bop=moving?Math.abs(Math.sin(phase))*r*.16:0;
+ cx.translate(x+osc*r*.10,y-bop);cx.scale(r/40,r/40);
+ if(i===7){if(dog.complete&&dog.naturalWidth){cx.rotate(osc*.055);cx.drawImage(dog,-40,-80,80,80)}}
+ else{
+ var fur=PAL[i][0],light=PAL[i][1],foot=moving?Math.sin(phase)*5:0;
+ if(i===6){cx.strokeStyle=fur;cx.lineWidth=6;cx.lineCap="round";cx.beginPath();cx.moveTo(12,-17);cx.bezierCurveTo(45,-10,43,-54+osc*7,29,-42+osc*7);cx.stroke()}
+ cx.fillStyle=fur;ell(0,-25,i===0?20:15,21);fillStroke(25);cx.fillStyle=light;ell(0,-22,11,13);cx.fill();
+ [-1,1].forEach(function(side){cx.save();cx.translate(side*14,-35);cx.rotate(side*.5+osc*(i===6?1.1:.35));cx.fillStyle=fur;ell(0,10,i===0?7:5,17);fillStroke(20);cx.restore();cx.fillStyle=fur;ell(side*11,-5+side*foot,10,6);fillStroke(20)});
+ body(i,0,-54,19,fur,light,false);eyes(i,0,-54,19,false,false,.5);mouth(i,0,-54,19,moving?.5:0,false);
+ }
+ cx.restore();cx=saved;
+}
+function weatherFrame(t){if(weatherActive){if(weatherGain)weatherGain.gain.setTargetAtTime(weatherVolume(),ac.currentTime,.08);var level=Number($("weather-storm").value),cast=Number($("weather-cast").value),phase=t/1000*S.bpm/60*Math.PI*2;
+ wx.fillStyle="#312331";wx.fillRect(0,0,640,300);wx.fillStyle=t<stormFlash?"#94acc2":"#354f71";wx.fillRect(24,18,592,207);wx.strokeStyle="#b18b98";wx.lineWidth=5;wx.strokeRect(24,18,592,207);wx.beginPath();wx.moveTo(320,20);wx.lineTo(320,225);wx.moveTo(25,120);wx.lineTo(616,120);wx.stroke();
+ wx.fillStyle="#f7dba4";wx.beginPath();wx.arc(533,54,21,0,Math.PI*2);wx.fill();wx.fillStyle="#354f71";wx.beginPath();wx.arc(542,47,20,0,Math.PI*2);wx.fill();
+ for(var j=0;j<level*28;j++){var rx=30+(j*73)%578,ry=25+(j*43+t*(.06+level*.025))%195;wx.strokeStyle="#8da8c9";wx.lineWidth=1;wx.beginPath();wx.moveTo(rx,ry);wx.lineTo(rx-4,Math.min(222,ry+5+level*2));wx.stroke()}
+ if(t<stormFlash){wx.strokeStyle="#fff4d0";wx.lineWidth=3;wx.beginPath();wx.moveTo(420,24);wx.lineTo(390,90);wx.lineTo(420,84);wx.lineTo(379,140);wx.stroke()}
+ wx.fillStyle="#72505c";wx.fillRect(0,225,640,75);var chars=cast===3?[7,0,6]:[[7,0,6][cast]];chars.forEach(function(i,k){weatherActor(i,cast===3?160+k*160:320,245,cast===3?68:95,phase+k*.8)});wx.fillStyle="#f4d2dd";wx.font="16px sans-serif";wx.fillText("TIDBIT WEATHER ROOM",20,281);
+ }requestAnimationFrame(weatherFrame)}
+requestAnimationFrame(weatherFrame);
 draw();
 })();
 </script>
