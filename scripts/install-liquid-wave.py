@@ -195,11 +195,11 @@ def publish_neon_tides():
     dest = DIST / 'liquid-wave' / 'neon-tides-install'
     tag = 'advanced-liquid-wave-wifi-experimental'
     base = RELEASES + '/download/' + tag + '/'
-    asset = 'Advanced-Liquid-Wave-Neon-Tides-56612c5-test-installer.zip'
-    revision = '56612c5f0c862dc0e0bd6b232d86dc09ca156d95'
-    run = '46081723054'
-    expected_sha = '4bb33fff58a2fb62dbbac763791fda8f593115efc1071bdccd955d59af13f398'
-    firmware_name = 'firmware-56612c5.fwsc'
+    asset = 'Advanced-Liquid-Wave-Neon-Tides-e68edfa-test-installer.zip'
+    revision = 'e68edfaec8819bce712878353587d02bad72751b'
+    run = '46328864288'
+    expected_sha = '76457ad92748c59c23670754dbf6ee6672817e683e2332ec3da224aafb31f87d'
+    firmware_name = 'firmware-e68edfa.fwsc'
     try:
         package = get(base + asset)
         with zipfile.ZipFile(io.BytesIO(package)) as z:
@@ -207,13 +207,13 @@ def publish_neon_tides():
             meta = json.loads(z.read('release.json'))
             sha = hashlib.sha256(raw).hexdigest()
             product = ''.join(chr((raw[i*48+47]-i-1)&255) for i in range(20) if raw[i*48+47]!=125)
-            published = json.loads(get(base + 'neon-tides-56612c5-test-release.json'))
+            published = json.loads(get(base + 'neon-tides-e68edfa-test-release.json'))
             if (len(raw) != 611496 or product != 'FM-1_9700' or
                 meta.get('product') != product or meta.get('revision') != revision or
                 meta.get('device_run') != run or meta.get('hardware_tested') is not False or
                 meta.get('firmware_sha256') != sha or sha != expected_sha or published != meta or
                 b'FELUCCA-LOADER-1' not in raw or
-                hashlib.sha256(get(base + 'liquid-wave-neon-tides-56612c5-test.fwsc')).hexdigest() != sha):
+                hashlib.sha256(get(base + 'liquid-wave-neon-tides-e68edfa-test.fwsc')).hexdigest() != sha):
                 raise RuntimeError('Neon Tides candidate failed identity or integrity checks')
             html = z.read('index.html').decode('utf-8')
             if ('id="go"' not in html or product not in html or sha not in html or
@@ -224,7 +224,7 @@ def publish_neon_tides():
             # Pin the actual installer fetch URL as well as its embedded checksum.
             # Old cached pages cannot silently flash this new binary, or vice versa.
             html = html.replace('"pkg": "firmware.fwsc"', '"pkg": "' + firmware_name + '"')
-            info = ('<p style="padding:12px"><strong>Neon Tides Alien Music Quest — revision ' + revision[:7] + '</strong><br>Automated native build and regression checks passed. Physical FM-1 testing of this alien edition remains unverified.<br>Firmware SHA-256: <code style="overflow-wrap:anywhere">' + sha + '</code><br><a href="' + firmware_name + '" download>Download firmware</a> · <a href="' + asset + '" download>Download matching installer ZIP</a> · <a href="https://github.com/patrickchristianandrews/foma/actions/runs/' + run + '">Build results</a></p>')
+            info = ('<p style="padding:12px"><strong>Neon Tides Storm Edition — revision ' + revision[:7] + '</strong><br>Automated native build and regression checks passed. Physical FM-1 testing of this alien edition remains unverified.<br>Firmware SHA-256: <code style="overflow-wrap:anywhere">' + sha + '</code><br><a href="' + firmware_name + '" download>Download firmware</a> · <a href="' + asset + '" download>Download matching installer ZIP</a> · <a href="https://github.com/patrickchristianandrews/foma/actions/runs/' + run + '">Build results</a></p>')
             html = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + info, html, count=1)
             shutil.rmtree(dest, ignore_errors=True)
             dest.mkdir(parents=True)
