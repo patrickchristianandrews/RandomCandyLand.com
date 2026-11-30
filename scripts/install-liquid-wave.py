@@ -195,11 +195,11 @@ def publish_neon_tides():
     dest = DIST / 'liquid-wave' / 'neon-tides-install'
     tag = 'advanced-liquid-wave-wifi-experimental'
     base = RELEASES + '/download/' + tag + '/'
-    asset = 'Advanced-Liquid-Wave-Neon-Tides-e68edfa-test-installer.zip'
-    revision = 'e68edfaec8819bce712878353587d02bad72751b'
-    run = '46328864288'
-    expected_sha = '76457ad92748c59c23670754dbf6ee6672817e683e2332ec3da224aafb31f87d'
-    firmware_name = 'firmware-e68edfa.fwsc'
+    asset = 'Advanced-Liquid-Wave-Neon-Tides-b3392bc-test-installer.zip'
+    revision = 'b3392bccbd30f131050d77b90b686853dfd33169'
+    run = '46331329489'
+    expected_sha = '4a1161740b829aedc41c31e21b3a5713a4ba62bdcd55471c5570f5f1b22c8b03'
+    firmware_name = 'firmware-b3392bc.fwsc'
     try:
         package = get(base + asset)
         with zipfile.ZipFile(io.BytesIO(package)) as z:
@@ -207,13 +207,13 @@ def publish_neon_tides():
             meta = json.loads(z.read('release.json'))
             sha = hashlib.sha256(raw).hexdigest()
             product = ''.join(chr((raw[i*48+47]-i-1)&255) for i in range(20) if raw[i*48+47]!=125)
-            published = json.loads(get(base + 'neon-tides-e68edfa-test-release.json'))
+            published = json.loads(get(base + 'neon-tides-b3392bc-test-release.json'))
             if (len(raw) != 611496 or product != 'FM-1_9700' or
                 meta.get('product') != product or meta.get('revision') != revision or
                 meta.get('device_run') != run or meta.get('hardware_tested') is not False or
                 meta.get('firmware_sha256') != sha or sha != expected_sha or published != meta or
                 b'FELUCCA-LOADER-1' not in raw or
-                hashlib.sha256(get(base + 'liquid-wave-neon-tides-e68edfa-test.fwsc')).hexdigest() != sha):
+                hashlib.sha256(get(base + 'liquid-wave-neon-tides-b3392bc-test.fwsc')).hexdigest() != sha):
                 raise RuntimeError('Neon Tides candidate failed identity or integrity checks')
             html = z.read('index.html').decode('utf-8')
             if ('id="go"' not in html or product not in html or sha not in html or
