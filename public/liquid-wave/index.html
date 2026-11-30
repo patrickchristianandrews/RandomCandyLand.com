@@ -93,6 +93,9 @@ details.card summary{font-weight:700;cursor:pointer}
 #sound-track-options{display:grid;gap:4px;margin-top:6px;padding:6px;background:#fff;border-radius:12px;border:1px solid #e0aec7}
 #sound-track-options button{text-align:left;min-height:44px}
 #sound-track-options button[aria-pressed="true"]{outline:2px solid var(--pink);outline-offset:-2px}
+#wave-weather{background:linear-gradient(135deg,#f5e9ff,#ffe6ef 50%,#ddf7f1);border:3px solid #c4a7e9}
+#weather-heading{color:#523667;text-shadow:2px 2px #ffc7de,4px 4px #b2ead8;letter-spacing:.025em}
+#weather-canvas{border:3px solid #cbb0eb;box-shadow:4px 4px 0 #f6c1db}
 </style>
 </head>
 <body>
@@ -551,12 +554,28 @@ function weatherActor(i,x,y,r,phase){
  }
  cx.restore();cx=saved;
 }
+function graffitiRoom(t){
+ var colors=["#f6bfd8","#b5ebd9","#d8c3f5","#ffe6ad","#ffd1b8"];
+ wx.save();
+ /* Pastel brickwork, spray speckles and Memphis-style scribbles. */
+ wx.fillStyle="#56456f";wx.fillRect(0,0,640,300);
+ for(var y=0;y<300;y+=25){wx.strokeStyle="#65547d";wx.lineWidth=1;wx.beginPath();wx.moveTo(0,y);wx.lineTo(640,y);wx.stroke();for(var x=(y%50?20:0);x<640;x+=40){wx.beginPath();wx.moveTo(x,y);wx.lineTo(x,y+25);wx.stroke()}}
+ for(var i=0;i<90;i++){var x=(i*97+13)%640,y=(i*53+7)%300;wx.fillStyle=colors[i%5];wx.globalAlpha=.38;wx.beginPath();wx.arc(x,y,1+i%3,0,Math.PI*2);wx.fill()}
+ wx.globalAlpha=1;wx.restore();
+}
+function graffitiMark(x,y,color,kind){
+ wx.save();wx.translate(x,y);wx.strokeStyle=color;wx.fillStyle=color;wx.lineWidth=3;wx.lineCap="round";wx.lineJoin="round";wx.beginPath();
+ if(kind===0){for(var k=0;k<10;k++){var a=k*Math.PI/5-Math.PI/2,r=k%2?5:12;wx.lineTo(Math.cos(a)*r,Math.sin(a)*r)}wx.closePath();wx.stroke()}
+ else if(kind===1){wx.moveTo(-12,5);wx.lineTo(-12,-7);wx.lineTo(-5,0);wx.lineTo(0,-10);wx.lineTo(5,0);wx.lineTo(12,-7);wx.lineTo(12,5);wx.closePath();wx.stroke()}
+ else{wx.moveTo(-13,5);wx.lineTo(-6,-5);wx.lineTo(0,5);wx.lineTo(6,-5);wx.lineTo(13,5);wx.stroke()}
+ wx.restore();
+}
 function weatherFrame(t){if(weatherActive){if(weatherGain)weatherGain.gain.setTargetAtTime(weatherVolume(),ac.currentTime,.08);var level=Number($("weather-storm").value),cast=Number($("weather-cast").value),phase=t/1000*S.bpm/60*Math.PI*2;
- wx.fillStyle="#312331";wx.fillRect(0,0,640,300);wx.fillStyle=t<stormFlash?"#94acc2":"#354f71";wx.fillRect(24,18,592,207);wx.strokeStyle="#b18b98";wx.lineWidth=5;wx.strokeRect(24,18,592,207);wx.beginPath();wx.moveTo(320,20);wx.lineTo(320,225);wx.moveTo(25,120);wx.lineTo(616,120);wx.stroke();
- wx.fillStyle="#f7dba4";wx.beginPath();wx.arc(533,54,21,0,Math.PI*2);wx.fill();wx.fillStyle="#354f71";wx.beginPath();wx.arc(542,47,20,0,Math.PI*2);wx.fill();
+ graffitiRoom(t);wx.fillStyle=t<stormFlash?"#c6d5ec":"#475478";wx.fillRect(24,18,592,207);wx.strokeStyle="#d8c3f5";wx.lineWidth=9;wx.strokeRect(24,18,592,207);wx.strokeStyle="#b5ebd9";wx.lineWidth=3;wx.strokeRect(24,18,592,207);wx.beginPath();wx.moveTo(320,20);wx.lineTo(320,225);wx.moveTo(25,120);wx.lineTo(616,120);wx.stroke();
+ wx.fillStyle="#f7dba4";wx.beginPath();wx.arc(533,54,21,0,Math.PI*2);wx.fill();wx.fillStyle="#475478";wx.beginPath();wx.arc(542,47,20,0,Math.PI*2);wx.fill();
  for(var j=0;j<level*28;j++){var rx=30+(j*73)%578,ry=25+(j*43+t*(.06+level*.025))%195;wx.strokeStyle="#8da8c9";wx.lineWidth=1;wx.beginPath();wx.moveTo(rx,ry);wx.lineTo(rx-4,Math.min(222,ry+5+level*2));wx.stroke()}
  if(t<stormFlash){wx.strokeStyle="#fff4d0";wx.lineWidth=3;wx.beginPath();wx.moveTo(420,24);wx.lineTo(390,90);wx.lineTo(420,84);wx.lineTo(379,140);wx.stroke()}
- wx.fillStyle="#72505c";wx.fillRect(0,225,640,75);var chars=cast===3?[7,0,6]:[[7,0,6][cast]];chars.forEach(function(i,k){weatherActor(i,cast===3?160+k*160:320,245,cast===3?68:95,phase+k*.8)});wx.fillStyle="#f4d2dd";wx.font="16px sans-serif";wx.fillText("TIDBIT WEATHER ROOM",20,281);
+ wx.fillStyle="#77618f";wx.fillRect(0,225,640,75);for(var k=0;k<16;k++){wx.fillStyle=k%2?"#f6bfd8":"#b5ebd9";wx.fillRect(k*40,225,22,5)}graffitiMark(48,251,"#ffe6ad",1);graffitiMark(590,253,"#f6bfd8",0);graffitiMark(48,62,"#b5ebd9",2);graffitiMark(592,80,"#d8c3f5",0);var chars=cast===3?[7,0,6]:[[7,0,6][cast]];chars.forEach(function(i,k){weatherActor(i,cast===3?160+k*160:320,245,cast===3?68:95,phase+k*.8)});wx.save();wx.textAlign="center";wx.font="900 23px Trebuchet MS, sans-serif";wx.lineJoin="round";wx.lineWidth=7;wx.strokeStyle="#463359";wx.strokeText("TIDBIT WEATHER ROOM",320,284);wx.fillStyle="#d8c3f5";wx.fillText("TIDBIT WEATHER ROOM",322,286);wx.fillStyle="#f6bfd8";wx.fillText("TIDBIT WEATHER ROOM",320,282);wx.restore();
  }requestAnimationFrame(weatherFrame)}
 requestAnimationFrame(weatherFrame);
 draw();
