@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:32:50.746Z",
+  "updatedAt": "2026-12-01T10:57:37.109Z",
   "groups": [
     {
       "id": "taiwan-local-elections-2026-11-28",
@@ -123,41 +123,6 @@
           "articleUrl": "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify",
           "emphasis": "Highlights the human toll and the unauthorized nature of the mining operation.",
           "adds": "Reports that delayed notification complicated the response after miners and residents first tried to pump out the water."
-        }
-      ]
-    },
-    {
-      "id": "bundibugyo-ebola-outbreak-congo-2026-11",
-      "title": "Congo’s Bundibugyo Ebola outbreak and the search for a vaccine",
-      "category": "Health",
-      "articleUrls": [
-        "https://apnews.com/article/congo-ebola-outbreak-violence-0a0bc05d76d3278319472178a16be14b",
-        "https://www.reuters.com/business/healthcare-pharmaceuticals/global-vaccine-group-aims-buy-15-million-doses-new-ebola-bundibugyo-shot-congo-2026-11-24/"
-      ],
-      "analysis": {
-        "summary": "The Democratic Republic of Congo is confronting a major Bundibugyo-strain Ebola outbreak while health teams face insecurity and displacement. The Associated Press reports a sharply rising case toll and disruptions to treatment operations; Reuters describes Gavi’s conditional plan to buy up to 1.5 million doses of an experimental vaccine if trials establish safety and effectiveness. The candidate is not yet a licensed solution, and the outbreak response remains constrained.",
-        "sharedFacts": "Both reports concern the Bundibugyo strain in the Democratic Republic of Congo and state that there is no approved vaccine or treatment for this strain. Both describe a response that depends on developing or securing new medical tools.",
-        "differences": "The Associated Press focuses on the immediate emergency: reported cases and deaths, violence near treatment sites, and the evacuation of health workers. Reuters focuses on a possible future intervention, describing Gavi’s plan to purchase vaccine doses only if clinical trials demonstrate safety and effectiveness.",
-        "unresolved": [
-          "Will the experimental vaccine prove safe and effective, and when could doses become available?",
-          "How much will violence, displacement and access restrictions impede surveillance, treatment and vaccination?",
-          "How complete and current are the case and fatality figures in affected areas?"
-        ],
-        "contextToWatch": "Clinical-trial results, vaccine procurement conditions and access for health workers are the key developments to follow. The planned purchase is conditional and should not be presented as an available vaccine or a confirmed end to the outbreak.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/congo-ebola-outbreak-violence-0a0bc05d76d3278319472178a16be14b",
-          "emphasis": "Reports the outbreak’s current scale and the effect of insecurity on hospitals and response teams.",
-          "adds": "Describes evacuations of trapped staff and the absence of an approved vaccine or treatment for this strain."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/global-vaccine-group-aims-buy-15-million-doses-new-ebola-bundibugyo-shot-congo-2026-11-24/",
-          "emphasis": "Focuses on the vaccine-development and procurement response rather than the immediate casualty picture.",
-          "adds": "Reports Gavi’s conditional intention to buy up to 1.5 million experimental doses if trials establish safety and efficacy."
         }
       ]
     },
@@ -557,41 +522,6 @@
       ]
     },
     {
-      "id": "bulgaria-washed-up-shipping-container-2026-11-24",
-      "title": "A container of Christmas decorations washes ashore in Bulgaria",
-      "category": "World",
-      "articleUrls": [
-        "https://www.reuters.com/world/santas-polar-bear-emerge-washed-up-container-bulgarian-beach-2026-11-24/",
-        "https://informat.ro/en/international/container-washed-ashore-in-bulgaria-carrying-christmas-decorations-from-romania-149952"
-      ],
-      "analysis": {
-        "summary": "A shipping container washed ashore near Burgas, Bulgaria, carrying life-size Christmas decorations including Santa figures and a polar bear. Reuters and Informat.ro both describe the unusual cargo and authorities' investigation, while noting a possible connection to a Greek vessel that sank after a drone strike in the Black Sea. The vessel operator has not confirmed the container's origin, so that connection remains unverified.",
-        "sharedFacts": "Both reports say Bulgarian authorities recovered a container near Burgas containing Christmas decorations and large holiday figures. Both connect the investigation to a possible maritime loss in the Black Sea, while treating the origin as uncertain.",
-        "differences": "Reuters emphasizes the possible link to the Greek cargo ship Contship Jet and places the incident in the context of Black Sea maritime-security concerns. Informat.ro adds details about the reported cargo value, Romanian ownership and the possibility that the container came from a Greek vessel struck by drones.",
-        "unresolved": [
-          "Can investigators establish the container's ship of origin and route?",
-          "Can the cargo owner and value be independently confirmed?",
-          "Was the container lost in the reported drone-related sinking, or did it come from another vessel?"
-        ],
-        "contextToWatch": "The key development is confirmation of the container's provenance by the ship operator, cargo owner or maritime investigators. Until then, the suspected link to the sunken vessel should remain described as a possibility, not a confirmed fact.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/santas-polar-bear-emerge-washed-up-container-bulgarian-beach-2026-11-24/",
-          "emphasis": "Reports the discovery and suspected connection to a Greek cargo ship that sank after a drone strike.",
-          "adds": "Connects the incident to wider Black Sea maritime-security concerns and notes that the operator could not confirm the container's origin."
-        },
-        {
-          "source": "Informat.ro",
-          "articleUrl": "https://informat.ro/en/international/container-washed-ashore-in-bulgaria-carrying-christmas-decorations-from-romania-149952",
-          "emphasis": "Adds local details about the cargo, its reported owner and the investigation near Burgas.",
-          "adds": "Reports more than 80 boxes and an estimated cargo value of about €50,000, while also treating the vessel link as unconfirmed."
-        }
-      ]
-    },
-    {
       "id": "bank-england-inflation-outlook-november-2026",
       "title": "Bank of England officials outline competing risks for UK inflation",
       "category": "Business",
@@ -654,76 +584,6 @@
           "articleUrl": "https://abcnews.com/Sports/wireStory/new-league-planning-stages-nba-announces-11b-initiative-138439506",
           "emphasis": "League planning and potential markets",
           "adds": "Identifies seven potential national markets and notes that cities have not been selected."
-        }
-      ]
-    },
-    {
-      "id": "tidal-ai-generated-music-ban-2026-11-24",
-      "title": "Tidal plans to remove wholly AI-generated music",
-      "category": "Entertainment",
-      "articleUrls": [
-        "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
-        "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
-      ],
-      "analysis": {
-        "summary": "Tidal says it will begin removing music it identifies as entirely AI-generated on December 9 while continuing to allow recordings where AI is only an assisting tool. The company says a large share of recent uploads were wholly AI-made and most received no streams. The Guardian places the policy in a wider debate about royalties, impersonation and platform rules; The Verge focuses more tightly on the implementation and distribution figures.",
-        "sharedFacts": "Both reports say the policy starts December 9, applies to tracks made entirely by AI and does not automatically exclude music where AI is used as an assistive tool. Both repeat Tidal’s estimate that 43% of tracks distributed to the service over the previous 90 days were fully AI-generated.",
-        "differences": "The Guardian gives more context on Tidal’s stated concern that synthetic uploads can divert streams and royalties from human artists, compares the policy with Bandcamp, Spotify and Apple Music, and notes the company’s impersonation takedowns. The Verge gives a more concise account of the ban and highlights Tidal’s claim that 96% of fully AI-generated tracks received no plays in the period.",
-        "unresolved": [
-          "How will Tidal determine whether a track is wholly AI-generated, and what evidence will artists need to provide?",
-          "Will artists have an appeal process for mistaken removals or disputed metadata?",
-          "How will the policy treat mixed human and AI production, voice cloning, remixes and AI-assisted mastering?"
-        ],
-        "contextToWatch": "The December 9 start date is the first practical test. Watch for Tidal’s enforcement criteria, correction and appeal process, and whether other streaming services change their own labeling or distribution rules.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
-          "emphasis": "Frames the ban as a response to the effect of synthetic uploads on artists, discovery and royalty distribution.",
-          "adds": "Compares Tidal’s stricter approach with other streaming services and reports the company’s separate action against suspected impersonation tracks."
-        },
-        {
-          "source": "The Verge",
-          "articleUrl": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-          "emphasis": "Focuses on the policy mechanics, its December start date and the distinction between wholly AI-generated and AI-assisted work.",
-          "adds": "Highlights Tidal’s reported figures for upload volume and the share of fully generated tracks receiving no plays."
-        }
-      ]
-    },
-    {
-      "id": "meta-muse-shopping-agent-rollout-2026-11-24",
-      "title": "Meta expands its Muse shopping agent, with Walmart integration",
-      "category": "Technology",
-      "articleUrls": [
-        "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
-        "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
-      ],
-      "analysis": {
-        "summary": "Meta’s Muse AI assistant is expanding as a shopping and task agent, while Walmart is adding its Black Friday offers to the service. The Guardian describes the UK rollout and the assistant’s limits on purchases and sensitive account access; TechCrunch focuses on Walmart’s retail partnership and the prospect of shoppers discovering products through conversational prompts. Together, the reports show an emerging route for retailers to reach customers through AI agents, while leaving questions about reliability and control.",
-        "sharedFacts": "Both reports concern Meta’s Muse assistant and its growing role in shopping. They describe users expressing shopping needs in natural language rather than navigating a retailer’s site in the usual way.",
-        "differences": "The Guardian focuses on the UK product launch, capabilities, safeguards and scrutiny from privacy and competition regulators, including reported testing errors. TechCrunch focuses on Walmart’s partnership to surface, compare and purchase its Black Friday deals through Muse, and contrasts that strategy with Amazon’s restrictions on third-party shopping agents.",
-        "unresolved": [
-          "How reliably will Muse identify products, prices, availability and delivery terms across retailers?",
-          "What user data is shared between Meta, connected apps and retail partners, and how can users control it?",
-          "Will Walmart purchases complete inside Muse or require a handoff, and what protections apply to errors or misleading recommendations?"
-        ],
-        "contextToWatch": "Watch the rollout beyond the UK, the actual purchase flow and whether regulators or retailers impose additional safeguards. The two reports describe related steps in Muse’s shopping expansion, not proof that the agent can autonomously complete every task.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
-          "emphasis": "Examines the UK launch, advertised capabilities, safety limits and regulatory scrutiny.",
-          "adds": "Reports that purchases and messages require user approval and notes reported testing errors involving reminders and financial information."
-        },
-        {
-          "source": "TechCrunch",
-          "articleUrl": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-          "emphasis": "Focuses on Walmart’s commercial partnership and how AI agents could change product discovery and retailer traffic.",
-          "adds": "Explains the retailer’s plan to let customers search, compare and purchase Black Friday deals through Muse and contrasts it with Amazon’s approach."
         }
       ]
     }
