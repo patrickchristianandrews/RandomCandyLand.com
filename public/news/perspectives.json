@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:56:41.887Z",
+  "updatedAt": "2026-12-01T00:29:12.710Z",
   "groups": [
     {
       "id": "taiwan-local-elections-2026-11-28",
@@ -274,6 +274,44 @@
           "articleUrl": "https://www.reuters.com/world/africa/least-21-killed-blaze-after-vehicle-overturns-egypt-health-ministry-says-2026-11-25/",
           "emphasis": "Victim identification and national road-safety figures.",
           "adds": "Victim identification and national road-safety figures."
+        }
+      ]
+    },
+    {
+      "id": "spain-general-election-campaign-2026-11-29",
+      "title": "Spain's election campaign: housing, living costs and climate",
+      "category": "Politics",
+      "articleUrls": [
+        "https://www.reuters.com/world/europe/spains-economic-gains-miss-voters-wallets-sanchez-seeks-reelection-2026-11-26/",
+        "https://www.reuters.com/world/europe/spains-election-pits-madrids-building-push-against-catalonias-rent-caps-2026-11-25/",
+        "https://www.theguardian.com/world/2026/nov/25/spain-election-climate-crisis"
+      ],
+      "analysis": {
+        "summary": "Reporting ahead of Spain’s November 29 general election describes a campaign shaped by housing affordability and uneven economic gains despite strong national growth. Competing housing proposals emphasize deregulation or rent controls, while climate preparedness receives less attention despite recent extreme weather. The reports illuminate different policy priorities in the same election campaign; they do not establish the election result or the effectiveness of proposed policies.",
+        "sharedFacts": "The reports describe the same election campaign, with economic and housing pressures prominent.",
+        "differences": "Reuters examines household economic pressures and competing housing proposals; The Guardian emphasizes the limited attention to climate risks and affected communities.",
+        "unresolved": "The election outcome and implementation or effectiveness of proposed policies are not established by these reports.",
+        "contextToWatch": "Certified election results, coalition formation and subsequent housing and climate policy decisions.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/europe/spains-economic-gains-miss-voters-wallets-sanchez-seeks-reelection-2026-11-26/",
+          "emphasis": "Economic conditions and voter concerns",
+          "adds": "Describes uneven growth and polling ahead of the vote."
+        },
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/europe/spains-election-pits-madrids-building-push-against-catalonias-rent-caps-2026-11-25/",
+          "emphasis": "Competing housing proposals",
+          "adds": "Contrasts deregulation with rent caps and notes disagreement among economists."
+        },
+        {
+          "source": "The Guardian",
+          "articleUrl": "https://www.theguardian.com/world/2026/nov/25/spain-election-climate-crisis",
+          "emphasis": "Climate policy in the campaign",
+          "adds": "Describes limited climate debate and communities recovering from fire damage."
         }
       ]
     },
@@ -554,6 +592,37 @@
           "articleUrl": "https://www.reuters.com/world/uk/boes-bailey-sees-lower-inflation-peak-if-energy-prices-stabilise-2026-11-25/",
           "emphasis": "Focuses on the overall inflation peak and Bailey's conditional outlook if energy prices remain stable.",
           "adds": "Reports Bailey's assessment of the likely rate path and market expectations for a December increase."
+        }
+      ]
+    },
+    {
+      "id": "nba-europe-arena-investment-2026-11-25",
+      "title": "NBA announces European arena investment initiative",
+      "category": "Sports",
+      "articleUrls": [
+        "https://www.reuters.com/sports/nba-plans-10-billion-push-europe-basketball-arenas-2026-11-25/",
+        "https://abcnews.com/Sports/wireStory/new-league-planning-stages-nba-announces-11b-initiative-138439506"
+      ],
+      "analysis": {
+        "summary": "The NBA announced a plan to mobilize at least €10 billion in investment for European basketball arenas and surrounding entertainment districts. The initiative accompanies preparations for a possible league with FIBA in 2027. Both reports describe investment ambitions rather than committed construction spending. The plans could reshape local sports infrastructure, but participating cities, financing arrangements and approvals remain unsettled.",
+        "sharedFacts": "The NBA announced a €10 billion arena initiative linked to preparations for a European league.",
+        "differences": "Reuters emphasizes development beyond arenas and the dependence on local approvals; Associated Press identifies potential national markets and the anticipated league timetable.",
+        "unresolved": "Which cities and investors will participate, and how much capital will actually be committed?",
+        "contextToWatch": "League formation, city selection, financing commitments and planning approvals.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/sports/nba-plans-10-billion-push-europe-basketball-arenas-2026-11-25/",
+          "emphasis": "Development scope and financing",
+          "adds": "Describes surrounding housing, shops and public spaces and the NBA-cited economic study."
+        },
+        {
+          "source": "Associated Press (via ABC News)",
+          "articleUrl": "https://abcnews.com/Sports/wireStory/new-league-planning-stages-nba-announces-11b-initiative-138439506",
+          "emphasis": "League planning and potential markets",
+          "adds": "Identifies seven potential national markets and notes that cities have not been selected."
         }
       ]
     },
