@@ -27,7 +27,7 @@ function NewsDigestPreview() {
     <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>REAL NEWS · BEYOND THE HEADLINE</div>
     <h2 id="rcl-real-news-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>News in a Nutshell</h2>
     <p style={{color:'#e2d7ef',margin:'6px 0 12px'}}>Understand the big stories in under a minute each — the facts, context and why they matter.</p>
-    <p role="status" style={{fontSize:12,color:'#d4c5e6'}}>{failed?'Refresh unavailable. ':''}{updated?((Date.now()-Date.parse(updated)>10800000?'Update delayed · ':'Last verified ')+new Date(updated).toLocaleString()):'Loading news…'}</p>
+    <p role="status" style={{fontSize:12,color:'#d4c5e6'}}>{failed?'Refresh unavailable. ':''}{updated?((Date.now()-Date.parse(updated)>97200000?'Update delayed · ':'Last verified ')+new Date(updated).toLocaleString()):'Loading news…'}</p>
     <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,250px),1fr))',gap:12}}>
       {stories.map(a=><article key={a.url} style={{padding:14,borderRadius:12,border:'1px solid #59466f',background:'#302342'}}>
         <div style={{fontSize:12,color:'#e4b9ff'}}>{a.category} · {a.source} · {a.published}</div>
@@ -309,6 +309,12 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
       </section>
 
 
+      <section id="rcl-freebies" aria-labelledby="rcl-freebies-title" style={{margin:'24px auto',padding:'20px',width:'min(100%, 1100px)',border:'1px solid #76579a',borderRadius:20,background:'#211a32',color:'#fff',boxSizing:'border-box'}}>
+        <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>FREE STUFF · SAMPLES · EXPERIENCES</div>
+        <h2 id="rcl-freebies-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>🎁 Freebie Finder</h2>
+        <p>Discover free samples, promotional gifts, subscriptions, tickets and attractions. Search by category and check the conditions before claiming.</p>
+        <a href="/freebies/" style={{display:'inline-block',marginTop:8,padding:'10px 18px',borderRadius:12,background:'#e6b6ff',color:'#29123b',fontWeight:800,textDecoration:'none'}}>Browse free stuff ↗</a>
+      </section>
       <NewsDigestPreview />
 
       <section className="rcl-home-whats-new" id="rcl-whats-new" aria-labelledby="rcl-whats-new-title">
