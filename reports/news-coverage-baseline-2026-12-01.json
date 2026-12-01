@@ -1,0 +1,2568 @@
+{
+  "auditDate": "2026-12-01",
+  "snapshotUpdatedAt": "2026-12-01T10:57:37.109Z",
+  "totalReports": 465,
+  "analyzedGroups": 16,
+  "linkedReports": 39,
+  "missingReports": 426,
+  "coveragePercent": 8.387096774193548,
+  "notes": "Repository structural audit, not live or factual verification. Missing entries are unassigned reports, not necessarily unique story events.",
+  "missing": [
+    {
+      "title": "India's BPCL to raise $8.9 billion in debt for new Andhra refinery",
+      "source": "Reuters",
+      "published": "2026-11-30",
+      "url": "https://www.reuters.com/business/energy/indias-bpcl-raise-89-billion-debt-new-andhra-refinery-2026-11-30/"
+    },
+    {
+      "title": "How Melania Trump decorated the White House for Christmas",
+      "source": "ABC News",
+      "published": "2026-11-30",
+      "url": "https://abcnews.com/GMA/Living/first-lady-melania-trump-unveils-2026-white-house-christmas-theme/story?id=138534265"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "source": "Reuters",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+    },
+    {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "source": "Reuters",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+    },
+    {
+      "title": "Saudi-led coalition official outlines conditions for Yemen peace",
+      "source": "Reuters",
+      "published": "2026-11-29",
+      "url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/"
+    },
+    {
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "source": "Al Jazeera",
+      "published": "2026-11-29",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+    },
+    {
+      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+      "source": "Reuters",
+      "published": "2026-11-27",
+      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+    },
+    {
+      "title": "Global markets rally as end of bruising month approaches",
+      "source": "Reuters",
+      "published": "2026-11-27",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/"
+    },
+    {
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+      "source": "Reuters",
+      "published": "2026-11-27",
+      "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+    },
+    {
+      "title": "Thanksgiving parade performers scramble to extend New York stays",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/macys-thanksgiving-parade-nyc-manhattan-e3a17dee62d5847e37edf5fa21ed0ec1"
+    },
+    {
+      "title": "Oxford exhibition examines possessions seized from Naga resistance leader",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/culture/2026/nov/26/oxford-pitt-rivers-museum-naga-gaidinliu"
+    },
+    {
+      "title": "The origins of cloud seeding, 80 years later",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/news/2026/nov/26/how-the-first-human-made-snowstorm-was-created"
+    },
+    {
+      "title": "Victoria opposition proposes long-term leases of Melbourne sewage facilities",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/26/liberal-nationals-victoria-election-policy-costings-revealed-sewage-land-energy"
+    },
+    {
+      "title": "Trump criticizes political opponents and federal officials in Thanksgiving message",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/us/trump-uses-thanksgiving-message-lash-out-political-foes-immigrants-federal-2026-11-26/"
+    },
+    {
+      "title": "J.P. Morgan forecasts further gains for Indian equities in 2027",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/india/jp-morgan-sees-indian-stocks-rise-further-2027-after-great-comeback-2026-2026-11-26/"
+    },
+    {
+      "title": "Spain's De Cos to take over as ECB president from Lagarde",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/europe/spains-de-cos-set-be-nominated-by-eu-leaders-new-head-ecb-2026-11-26/"
+    },
+    {
+      "title": "The surprising reason women seem better at multitasking than men",
+      "source": "ScienceDaily",
+      "published": "2026-11-26",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm"
+    },
+    {
+      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
+      "source": "ScienceDaily",
+      "published": "2026-11-26",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
+    },
+    {
+      "title": "This 345-million-year-old fossil had scientists fooled for decades",
+      "source": "ScienceDaily",
+      "published": "2026-11-26",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
+    },
+    {
+      "title": "Common supplements rival antibiotics in treating severe gum disease",
+      "source": "ScienceDaily",
+      "published": "2026-11-26",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033031.htm"
+    },
+    {
+      "title": "Loneliness is making us sick, but we may be treating it all wrong",
+      "source": "ScienceDaily",
+      "published": "2026-11-26",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055906.htm"
+    },
+    {
+      "title": "Fermented milk may have played an important role in Neolithic farmers' rituals",
+      "source": "University of Copenhagen",
+      "published": "2026-11-26",
+      "url": "https://api.via.ritzau.dk/pressemeddelelse/15298605/fermented-milk-may-have-played-an-important-role-in-neolithic-farmers-rituals?lang=en&publisherId=13561237"
+    },
+    {
+      "title": "World's fastest animal could double its livable territory by 2080 in the UK due to climate change",
+      "source": "Frontiers",
+      "published": "2026-11-26",
+      "url": "https://www.frontiersin.org/news/2026/11/26/frontiers-ecology-evolution-uk-territory-for-raptors-under-climate-change"
+    },
+    {
+      "title": "Bigger roots, more latex: One regulatory gene lifts rubber yield in dandelion",
+      "source": "Innovation Press / BrightSurf",
+      "published": "2026-11-26",
+      "url": "https://www.brightsurf.com/news/LPE4PKK8/bigger-roots-more-latex-one-regulatory-gene-lifts-rubber-yield-in-dandelion.html"
+    },
+    {
+      "title": "Stronger molecular grip optimizes anti-cancer drug release",
+      "source": "Asia Research News / Osaka Metropolitan University",
+      "published": "2026-11-26",
+      "url": "https://www.asiaresearchnews.com/content/stronger-molecular-grip-optimizes-anti-cancer-drug-release"
+    },
+    {
+      "title": "As France's problems multiply, so do its presidential hopefuls",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/frances-problems-multiply-so-do-its-presidential-hopefuls-2026-11-26/"
+    },
+    {
+      "title": "Kenyan cult leader serving 200 years for murder convicted of terrorism-related charges",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/kenyan-cult-leader-serving-200-years-murder-convicted-terrorism-related-charges-2026-11-26/"
+    },
+    {
+      "title": "Guinea-Bissau delays elections, extending military-led transition a year after coup",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"
+    },
+    {
+      "title": "Sweden's Centre leader backs right-wing prime minister, in major shift",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/swedens-centre-leader-backs-right-wing-prime-minister-major-shift-2026-11-26/"
+    },
+    {
+      "title": "Co-leader of Germany's AfD criticises planned talks with Russian envoy",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/co-leader-germanys-afd-criticises-planned-talks-with-russian-envoy-2026-11-26/"
+    },
+    {
+      "title": "Mexico urges Asian trade partners to crack down on tariff dodging",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/mexico-urges-asian-trade-partners-crack-down-tariff-dodging-2026-11-26/"
+    },
+    {
+      "title": "US chip curbs will slow Asia data-center investment, Fitch says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/"
+    },
+    {
+      "title": "China's Weimob plans own GPU cluster with Nvidia's RTX PRO 5500",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/chinas-weimob-plans-own-gpu-cluster-with-nvidias-rtx-pro-5500-2026-11-26/"
+    },
+    {
+      "title": "Trump moves to replace Texas judicial nominee opposed by Senator Cornyn",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/government/trump-moves-replace-texas-judicial-nominee-opposed-by-senator-cornyn-2026-11-26/"
+    },
+    {
+      "title": "Kremlin accuses Ukraine of trying to widen conflict zone to Mediterranean and Baltic seas",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/europe/kremlin-accuses-ukraine-trying-widen-conflict-zone-mediterranean-baltic-seas-2026-11-26/"
+    },
+    {
+      "title": "Argentina's Senate poised to suspend primaries, boosting Milei's re-election bid",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/americas/argentinas-senate-poised-suspend-primaries-boosting-mileis-re-election-bid-2026-11-26/"
+    },
+    {
+      "title": "Turkish elections to be held in 2028, ruling alliance agrees on Erdogan candidacy, vice president says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/turkish-elections-be-held-2028-ruling-alliance-agrees-erdogan-candidacy-vice-2026-11-26/"
+    },
+    {
+      "title": "Iran's supreme leader urges Guards-linked Basij volunteers to broaden social reach",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/irans-supreme-leader-urges-guards-linked-basij-volunteers-broaden-social-reach-2026-11-26/"
+    },
+    {
+      "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/government/dutch-groups-ask-court-halt-meta-smart-glasses-sales-over-privacy-concerns-2026-11-26/"
+    },
+    {
+      "title": "Polish defence ministry to sign agreement with Palantir on Friday",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/technology/polish-defence-ministry-sign-agreement-with-palantir-friday-2026-11-26/"
+    },
+    {
+      "title": "Mexico seeking talks with US on SpaceX airspace use",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/autos-transportation/mexico-seeking-talks-with-us-spacex-airspace-use-2026-11-26/"
+    },
+    {
+      "title": "Iberdrola scraps plans for €427 million green ammonia project in Portugal",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sustainability/iberdrola-scraps-plans-427-million-green-ammonia-project-portugal-2026-11-26/"
+    },
+    {
+      "title": "LATAM Brasil says initial E195-E2 route sales running above expectations",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/latam-brasil-says-initial-e195-e2-route-sales-running-above-expectations-2026-11-26/"
+    },
+    {
+      "title": "Germany's IG Metall reaches wage deal with employers",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/world-at-work/germanys-ig-metall-says-wage-deal-has-been-agreed-with-employers-2026-11-26/"
+    },
+    {
+      "title": "Brazil not ready yet for household debt-service cap, central bank official says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/americas/brazil-not-ready-yet-household-debt-service-cap-central-bank-official-says-2026-11-26/"
+    },
+    {
+      "title": "Brazil's finance minister to meet Lula on further fiscal measures",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/transactional/brazils-finance-minister-to-meet-lula-further-fiscal-measures-2026-11-26/"
+    },
+    {
+      "title": "Former IOC vice-president and trailblazer Anita DeFrantz dies at 74",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/former-ioc-vice-president-trailblazer-anita-defrantz-dies-74-2026-11-26/"
+    },
+    {
+      "title": "Germany must prepare for two more difficult years with Trump, DIW's Fratzscher says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/germany-must-prepare-two-more-difficult-years-with-trump-diws-fratzscher-says-2026-11-26/"
+    },
+    {
+      "title": "Settlers smash foundations of Palestinian family's homes in West Bank",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/settlers-smash-foundations-palestinian-familys-homes-west-bank-2026-11-26/"
+    },
+    {
+      "title": "China Railway Resources Group plans $600 million investment in Zimbabwe gold mines",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/china-railway-resources-group-plans-600-million-investment-zimbabwe-gold-mines-2026-11-26/"
+    },
+    {
+      "title": "OPEC+ likely to roll over oil output targets for Q1 as capacity disputes persist",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/"
+    },
+    {
+      "title": "UK man found guilty of attempted murder charges over mass train stabbing",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/uk/uk-man-found-guilty-attempted-murder-charges-over-mass-train-stabbing-2026-11-26/"
+    },
+    {
+      "title": "Ukraine says North Korea temporarily halted missile shipments to ally Russia",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/ukraine-says-north-korea-temporarily-halted-missile-shipments-ally-russia-2026-11-26/"
+    },
+    {
+      "title": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/technology/eu-may-vote-authorising-tesla-assisted-driving-system-dec-15-meeting-2026-11-26/"
+    },
+    {
+      "title": "Australia delays final vote on gas reservation law for LNG exporters to February",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/australia-set-pass-law-lng-exporters-reserve-more-gas-domestic-use-2026-11-26/"
+    },
+    {
+      "title": "AP fact check: False maps exaggerate fallout from Iowa lead azide detonation",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/fact-check-iowa-lead-detonation-fallout-maps-8bed026de43c6c68abf8e7230a6d4f4c"
+    },
+    {
+      "title": "Saudi refinery suspends some operations after attack",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attacked-aramcos-jazan-refinery-2026-11-26/"
+    },
+    {
+      "title": "World shares advance as Asian markets rebound and Europe rallies on easing tariff fears",
+      "source": "Associated Press / Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-26/"
+    },
+    {
+      "title": "India's top court tightens food warning labels in new setback for industry",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/india/india-tightens-food-warning-labels-proposal-new-setback-industry-2026-11-26/"
+    },
+    {
+      "title": "‘Unbelievable catch’: Motorbike passenger in Swat becomes cricket sensation",
+      "source": "AFP via Dawn",
+      "published": "2026-11-26",
+      "url": "https://www.dawn.com/news/2047199/unbelievable-catch-motorbike-passenger-in-swat-becomes-cricket-sensation"
+    },
+    {
+      "title": "1Password breached through hijacked employee GitHub account, customer names and emails stolen",
+      "source": "Help Net Security",
+      "published": "2026-11-26",
+      "url": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/"
+    },
+    {
+      "title": "After initial reluctance, Bulgaria says it's 'ready' to join €45 billion Ukraine loan",
+      "source": "Euronews",
+      "published": "2026-11-26",
+      "url": "https://www.euronews.com/2026/11/26/after-initial-reluctance-bulgaria-says-its-ready-to-join-45-billion-ukraine-loan"
+    },
+    {
+      "title": "AI agents used in five cyber attacks in Switzerland, government says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/"
+    },
+    {
+      "title": "As COP31 stalls, countries and companies rally around electrification",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sustainability/climate-energy/cop31-stalls-countries-companies-rally-around-electrification--ecmii-2026-11-26/"
+    },
+    {
+      "title": "ECB turns to crisis veteran De Cos as new strains loom",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/ecb-turns-crisis-veteran-de-cos-new-strains-loom-2026-11-26/"
+    },
+    {
+      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/france-depardieu-rape-allegations-trial-68a9679a92161ef5b77027aee3fd988a"
+    },
+    {
+      "title": "French far-right leader Bardella faces fresh antisemitism accusations in media reports",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/media-telecom/french-far-right-leader-bardella-faces-fresh-antisemitism-accusations-media-2026-11-26/"
+    },
+    {
+      "title": "Investors see rising risk of SoftBank default as pressure grows on AI bets",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/media-telecom/investors-see-rising-risk-softbank-default-pressure-grows-ai-bets-2026-11-26/"
+    },
+    {
+      "title": "Irish High Court refuses to sanction BAWAG acquisition of Permanent TSB",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/irish-high-court-refuses-sanction-bawag-acquisition-permanent-tsb-2026-11-26/"
+    },
+    {
+      "title": "Kremlin brushes off reports of 700,000 Russian war deaths",
+      "source": "AFP via Dawn",
+      "published": "2026-11-26",
+      "url": "https://www.dawn.com/news/2047136/kremlin-brushes-off-reports-of-700000-russian-war-deaths"
+    },
+    {
+      "title": "Meta battles political storm in India as Congress party sues, stages protests",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/government/meta-battles-political-storm-india-congress-party-sues-stages-protests-2026-11-26/"
+    },
+    {
+      "title": "Ministers have ‘failed to make the case’ for Heathrow third runway, MPs say",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/environment/2026/nov/26/ministers-fail-to-make-case-for-heathrow-third-runway-mps-report-says"
+    },
+    {
+      "title": "Myanmar’s leader says country will refuse to fully comply with ICJ requirements",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/min-aung-hlaing-rohingya-genocide-icj-myanmar-2722adf3c380f04c4ff627340f04d45d"
+    },
+    {
+      "title": "North Korean launderers turn to little-known crypto services to move Binance haul, say researchers",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/legal/government/north-korean-launderers-turn-little-known-crypto-services-move-binance-haul-say-2026-11-26/"
+    },
+    {
+      "title": "Norway's Fjord Defence sees military spending boom outlasting Ukraine war, CEO says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/norways-fjord-defence-sees-military-spending-boom-outlasting-ukraine-war-ceo-2026-11-26/"
+    },
+    {
+      "title": "Planet One to invest $933 million in Senegalese iron ore project",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/planet-one-invest-933-million-senegalese-iron-ore-project-2026-11-26/"
+    },
+    {
+      "title": "Thousands march across Spain against violence toward women before election",
+      "source": "Euronews",
+      "published": "2026-11-26",
+      "url": "https://www.euronews.com/2026/11/26/feminists-march-across-spain-against-violence-ahead-of-general-election"
+    },
+    {
+      "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC’s computer chip factories",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85"
+    },
+    {
+      "title": "Trump says he'd like to see Putin 'pull back' military aggression in Europe",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/europe/trump-says-hed-like-to-see-putin-pull-back-military-aggression-europe-2026-11-26/"
+    },
+    {
+      "title": "US Marlboro maker Altria explores Imperial Brands takeover in Big Tobacco mega deal",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/europe/japan-tobacco-explores-potential-deal-uks-imperial-brands-bloomberg-news-reports-2026-11-26/"
+    },
+    {
+      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-power-122f7f187eea20d4d2b659692b4c4f1e"
+    },
+    {
+      "title": "‘It’s in quite a dark place’: why UK housebuilding is struggling",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/business/2026/nov/26/why-uk-housebuilding-is-struggling"
+    },
+    {
+      "title": "(3rd LD) N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes",
+      "source": "Yonhap News Agency",
+      "published": "2026-11-26",
+      "url": "https://en.yna.co.kr/view/AEN20261126000553315"
+    },
+    {
+      "title": "A Chinese consumer advocate is stranded in South Korea as a crackdown in China targets campaigners",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/china-consumer-activist-wang-hai-south-korea-bbb712001f613da3b23edf383d390ae1"
+    },
+    {
+      "title": "AI turmoil spurs risk-off mode as China government bond yield slides to record low",
+      "source": "South China Morning Post",
+      "published": "2026-11-26",
+      "url": "https://www.scmp.com/business/china-business/article/3375721/ai-turmoil-spurs-risk-mode-china-government-bond-yield-slides-record-low"
+    },
+    {
+      "title": "Air cargo demand from AI data centres shows no sign of slowing, SATS CEO says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/air-cargo-demand-ai-data-centres-shows-no-sign-slowing-sats-ceo-says-2026-11-26/"
+    },
+    {
+      "title": "AirBaltic offers crew exit, demotion or Papua New Guinea secondment",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/airbaltic-offers-crew-exit-demotion-or-papua-new-guinea-secondment-2026-11-26/"
+    },
+    {
+      "title": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/"
+    },
+    {
+      "title": "Australia's emissions fall but not fast enough to reach 2035 climate target",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/australia-emissions-fall-short-2035-climate-target/107418552"
+    },
+    {
+      "title": "Australian court upholds rejection of proposed Hunter Valley biomass plant",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/court-rules-on-hunter-valley-biomass-generator/107423888"
+    },
+    {
+      "title": "Bangchak shuts Bangkok refinery after fire; nine workers injured",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/thailands-bangchak-shuts-all-units-bangkok-refinery-after-fire-2026-11-26/"
+    },
+    {
+      "title": "Bank of England to cut capital requirements for UK-focused lenders",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/bank-england-cut-capital-requirements-uk-focused-lenders-2026-11-26/"
+    },
+    {
+      "title": "Bank of England sees growing financial risks as AI borrowing surges",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges-2026-11-26/"
+    },
+    {
+      "title": "Bank of Japan earnings fall as interest payments on reserves climb",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/asia/bojs-net-income-shrinks-interest-payments-excess-reserves-grow-2026-11-26/"
+    },
+    {
+      "title": "Behind Alex Tuch's big night, Capitals best Flyers, end 5-game skid",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/nhl/behind-alex-tuchs-big-night-capitals-best-flyers-end-5-game-skid--flm-2026-11-26/"
+    },
+    {
+      "title": "Black Friday? No thanks, some brands say",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-no-thanks-some-brands-say-2026-11-26/"
+    },
+    {
+      "title": "Blake Corum runs for 184 yards as Rams dump Packers, extend win streak",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/nfl/blake-corum-runs-184-yards-rams-dump-packers-extend-win-streak--flm-2026-11-26/"
+    },
+    {
+      "title": "Blue groper Ziggy missing after suspected Mollymook speargun attack",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/beloved-blue-groper-ziggy-injured-by-suspected-speargun-attack/107428960"
+    },
+    {
+      "title": "BOJ's Tamura signals chance of faster-pace interest rate hikes",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/us/bojs-tamura-signals-chance-faster-pace-interest-rate-hikes-2026-11-26/"
+    },
+    {
+      "title": "Brazil's Embraer CEO says US aircraft tariff will hurt airlines",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/brazils-embraer-ceo-says-us-aircraft-tariff-will-hurt-airlines-2026-11-26/"
+    },
+    {
+      "title": "Brazil's Grupo Fictor, former bidder for Banco Master, investigated in fraud probe, source says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/brazils-grupo-fictor-former-bidder-banco-master-investigated-fraud-probe-source-2026-11-26/"
+    },
+    {
+      "title": "Brazil's Lula sounds out Bradesco chairman as finance minister, sources say",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/brazils-lula-sounds-out-bradesco-chairman-finance-minister-sources-say-2026-11-26/"
+    },
+    {
+      "title": "Britain signs £8 billion deal to upgrade submarine facilities",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/babcock-wins-record-87-billion-uk-submarine-services-contract-2026-11-26/"
+    },
+    {
+      "title": "Cameron Norrie gives Britain 1-0 lead over Germany in Davis Cup quarter-final",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/tennis/norrie-gives-britain-early-lead-over-germany-davis-cup-quarter-final-2026-11-26/"
+    },
+    {
+      "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/china-japan-south-korea-asean-launch-talks-digital-payments-across-borders-2026-11-26/"
+    },
+    {
+      "title": "China's defence ministry urges Japan to stop 'stirring up' South China Sea disputes",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/chinas-defence-ministry-urges-japan-stop-stirring-up-south-china-sea-disputes-2026-11-26/"
+    },
+    {
+      "title": "Crew member dies after diesel tanker sinks off Ibiza; Spain launches pollution plan",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-spain-launches-pollution-2026-11-26/"
+    },
+    {
+      "title": "Data centre rush drives biggest rise in Australian business investment since mining boom",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/data-centre-rush-drives-biggest-rise-australian-business-investment-since-mining-2026-11-26/"
+    },
+    {
+      "title": "Data from Chinese AI firm MiniMax accessed by unidentified parties, researcher says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/"
+    },
+    {
+      "title": "Deputy head of Polish central bank says probe of governor could damage economy",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/deputy-head-polish-central-bank-says-probe-governor-could-damage-economy-2026-11-26/"
+    },
+    {
+      "title": "Dollar rally takes a pause for Thanksgiving",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/dollar-steady-sliding-yields-temper-safe-haven-bid-2026-11-26/"
+    },
+    {
+      "title": "Dutch minister says US chip curbs bill would hurt Europe",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-2026-11-26/"
+    },
+    {
+      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/congo-ebola-outbreak-violence-0a0bc05d76d3278319472178a16be14b"
+    },
+    {
+      "title": "Emailed bomb threat against NT government ministers and public areas under investigation by NT Police",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/nt-government-threat-darwin-minister-and-public-areas/107429190"
+    },
+    {
+      "title": "Emirati curator Hoor Al Qasimi becomes first Arab woman to lead Venice Biennale art show",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/4c5329d8fb4513ac10291406054f8215"
+    },
+    {
+      "title": "Explainer: Why are Indian rice prices rising despite record stocks?",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/india/why-are-indian-rice-prices-rising-despite-record-stocks-2026-11-26/"
+    },
+    {
+      "title": "FedEx airplane overruns runway at Miami airport, disrupting Thanksgiving travel",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/miami-airport-fedex-plane-off-runway-07567f757a4cef4356dfa4fc3bf5e561"
+    },
+    {
+      "title": "FIFA confirms cyberattack that accessed limited personal and business information",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/soccer/fifa-victim-cyber-attack-files-related-world-cup-stake-selloff-unaffected-2026-11-26/"
+    },
+    {
+      "title": "German consumer sentiment edges up into December, survey finds",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/europe/german-consumer-sentiment-edges-up-into-december-survey-finds-2026-11-26/"
+    },
+    {
+      "title": "German police arrest two Iraqis over alleged Cologne synagogue attack plot",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/german-police-arrest-two-iraqis-over-alleged-cologne-synagogue-bomb-plot-2026-11-26/"
+    },
+    {
+      "title": "Gold drifts lower as Fed rate-hike fears loom",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/india/gold-steadies-after-hitting-over-1-year-low-fed-outlook-focus-2026-11-26/"
+    },
+    {
+      "title": "Government gives environmental green light to Western Downs Digital Park",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/western-downs-digital-park-federal-environmental-approval/107428970"
+    },
+    {
+      "title": "Hong Kong marks deadly fire anniversary with flowers, prayers and tears",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/hong-kong-fire-anniversary-wang-fuk-court-98fa6c7d0db5ea7089f6dce02142b509"
+    },
+    {
+      "title": "HSBC sees more than 100,000 users of its stablecoin in first month since launch",
+      "source": "South China Morning Post",
+      "published": "2026-11-26",
+      "url": "https://www.scmp.com/business/article/3375825/hsbc-sees-more-100000-users-its-stablecoin-first-month-launch"
+    },
+    {
+      "title": "India asks Netflix not to air Pakistani show, local media report",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/media-telecom/india-asks-netflix-not-air-pakistani-show-local-media-report-2026-11-26/"
+    },
+    {
+      "title": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/india-orders-tougher-surveillance-packaged-water-scrutiny-set-cover-pepsico-coca-2026-11-26/"
+    },
+    {
+      "title": "Indian farmers sell paddy stubble to biomass firms, reduce burning",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/environment/indian-farmers-sell-paddy-stubble-biomass-firms-reduce-burning-2026-11-26/"
+    },
+    {
+      "title": "Indonesian prosecutors name nickel firm and its owner as money laundering suspects",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/commodities/indonesian-prosecutors-name-nickel-firm-its-owner-money-laundering-suspects-2026-11-26/"
+    },
+    {
+      "title": "Insight: Prosecco's 'heroic' vines offer a test case in climate resilience",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sustainability/cop/proseccos-heroic-vines-offer-test-case-climate-resilience-2026-11-26/"
+    },
+    {
+      "title": "Investors turn bullish on Indian rupee as Southeast Asian currency bets sour",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/indian-rupee-bulls-return-after-18-months-rupiah-bears-tighten-grip-2026-11-26/"
+    },
+    {
+      "title": "Iran's Revolutionary Guards claim two tankers hit sea mines near Oman",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-two-oil-tankers-hit-sea-mines-near-omans-khasab-2026-11-26/"
+    },
+    {
+      "title": "Iranian activist and Oscar-nominated screenwriter Mehdi Mahmoudian arrested in Tehran",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/7ea2fb068ddaf13e4ab34501efcac74e"
+    },
+    {
+      "title": "Iraq court sentences eight French nationals to life for joining Islamic State",
+      "source": "Arab News (AFP)",
+      "published": "2026-11-26",
+      "url": "https://www.arabnews.com/middle-east/iraq-court-sentences-8-french-nationals-to-life-in-prison-for-joining-is-3014089"
+    },
+    {
+      "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-resumes-meetings-with-left-wing-faction-coalition-talks-gain-2026-11-26/"
+    },
+    {
+      "title": "Israeli strikes kill 10 in Gaza, AP reports",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/gaza-iran-israel-uae-hormuz-november-26-2026-522676f17532b878878ff7a4347d0e31"
+    },
+    {
+      "title": "Italy asks Germany to intervene over Henkel factory closure",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/world-at-work/italy-asks-germany-intervene-over-henkel-factory-closure-2026-11-26/"
+    },
+    {
+      "title": "Japan property investment hits record as global funds target Tokyo and Osaka",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/japan-property-draws-global-money-easy-gains-fade-rates-rise-2026-11-26/"
+    },
+    {
+      "title": "Judge temporarily blocks FCC from early license review of ABC",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df"
+    },
+    {
+      "title": "Kenya cult leader found guilty of new assault and cruelty charges",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4"
+    },
+    {
+      "title": "Kenya government breached constitution in building US-backed Ebola quarantine site, court says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/kenya-government-breached-constitution-building-us-backed-ebola-quarantine-site-2026-11-26/"
+    },
+    {
+      "title": "Kurtley Beale back in Wallabies gold for Ireland Test, Allan Alaalatoa to make 100th appearance",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/kurtley-beale-back-in-wallabies-gold-for-ireland-test/107429998"
+    },
+    {
+      "title": "Liberal senator Leah Blyth defects to One Nation in major blow for Angus Taylor",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/leah-blyth-liberal-one-nation-angus-taylor-/107428224"
+    },
+    {
+      "title": "London commuters braced for disruption as tube strike begins",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/26/tube-drivers-strike-will-cause-severe-disruption-to-network-on-thursday-and-friday"
+    },
+    {
+      "title": "Major League Baseball sues players’ union ahead of lockout, trying to block possible antitrust suit",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/mlb-lockout-5fd6e937eb4f3a67c0ccdb19b0fca3bf"
+    },
+    {
+      "title": "Malaysian air force facilities used to transport illicit drugs, minister says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/malaysian-air-force-facilities-used-transport-illicit-drugs-minister-says-2026-11-26/"
+    },
+    {
+      "title": "Musk pledges two SpaceX shares for every U.S. child",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/"
+    },
+    {
+      "title": "NATO intern suspected of spying to remain in jail in Belgium after appeal",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/nato-intern-suspected-spying-remain-jail-belgium-after-appeal-2026-11-26/"
+    },
+    {
+      "title": "New Danish registry breach exposes personal data of 11,000 people",
+      "source": "Euronews",
+      "published": "2026-11-26",
+      "url": "https://www.euronews.com/2026/11/26/new-danish-data-breach-hits-11000-despite-security-upgrades"
+    },
+    {
+      "title": "No. 18 USC rallies, then holds on to edge South Carolina",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/basketball/no-18-usc-rallies-then-holds-edge-south-carolina--flm-2026-11-26/"
+    },
+    {
+      "title": "Norse Atlantic suspends flights, warns of possible bankruptcy",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/aerospace-defense/airline-norse-atlantic-suspends-flights-warns-possible-bankruptcy-2026-11-26/"
+    },
+    {
+      "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
+    },
+    {
+      "title": "Nyk Lewis' late jumper lifts VCU past Washington in Maui",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/basketball/nyk-lewis-late-jumper-lifts-vcu-past-washington-maui--flm-2026-11-26/"
+    },
+    {
+      "title": "Nyrstar to halt zinc production at Dutch smelter from November 30",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/commodities/nyrstar-halt-zinc-production-dutch-plant-november-30-2026-11-26/"
+    },
+    {
+      "title": "Pakistan, Saudi Arabia and Turkey to meet on mutual defence pact",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistan-saudi-turkey-hold-mecca-alliance-meeting-islamabad-nov-27-28-sources-2026-11-26/"
+    },
+    {
+      "title": "Pakistan's first astronaut recites Iqbal poetry aboard China's Tiangong station",
+      "source": "Al Jazeera / Associated Press",
+      "published": "2026-11-26",
+      "url": "https://www.aljazeera.com/news/2026/11/26/iqbal-in-space-urdu-poets-verses-unite-india-pakistan-beyond-earth"
+    },
+    {
+      "title": "Police use tear gas to disperse fresh Bangladesh garment worker protests",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/world-at-work/police-use-tear-gas-disperse-fresh-bangladesh-garment-worker-protests-2026-11-26/"
+    },
+    {
+      "title": "Portugal aims for 2027 surplus, PM refuses to enact deficit-driving tax cuts",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/europe/portugal-aims-2027-surplus-pm-refuses-enact-deficit-driving-tax-cuts-2026-11-26/"
+    },
+    {
+      "title": "Puerto Rico's Supreme Court cancels Luma power contract, leaving transition uncertain",
+      "source": "Al Jazeera / Associated Press",
+      "published": "2026-11-26",
+      "url": "https://www.aljazeera.com/amp/news/2026/11/26/puerto-ricos-supreme-court-cancels-major-power-contract"
+    },
+    {
+      "title": "Rare-earth recycler Cyclic Materials plans German plant and wider expansion",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sustainability/land-use-biodiversity/rare-earth-recycler-cyclic-materials-expand-into-europe-asia-2026-11-26/"
+    },
+    {
+      "title": "Rebel Estudiantes takes on rich Palmeiras for South America's biggest club prize",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/6972312dcdf8a6de368b39db33912ac2"
+    },
+    {
+      "title": "Russian court arrests deputy aerospace forces commander, Kommersant reports",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/russian-court-arrests-deputy-aerospace-forces-commander-kommersant-reports-2026-11-26/"
+    },
+    {
+      "title": "Russian oil refinery in Krasnodar region on fire after drone attack",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/russian-oil-refinery-krasnodar-region-fire-after-drone-attack-2026-11-26/"
+    },
+    {
+      "title": "Rwanda raises benchmark rate to 9.5% as inflation reaches 19.5%",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/africa/rwanda-central-bank-hikes-policy-rate-by-75-basis-points-2026-11-26/"
+    },
+    {
+      "title": "Serbia schedules presidential election for December 27 after student-led movement's win",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/serbia-presidential-election-set-december-27-2026-11-26/"
+    },
+    {
+      "title": "Singapore 'very disappointed' over new tariffs, urges US to reconsider",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/asia/singapore-very-disappointed-over-new-tariffs-urges-us-reconsider-2026-11-26/"
+    },
+    {
+      "title": "Sinner to miss Australian Open after undergoing surgery on knee injury",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/sports/tennis/sinner-miss-australian-open-after-undergoing-surgery-knee-injury-2026-11-26/"
+    },
+    {
+      "title": "South Korea unification minister nominee pledges 'realistic' approach to North Korea",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-unification-minister-nominee-pledges-realistic-approach-north-korea-2026-11-26/"
+    },
+    {
+      "title": "South Korea's central bank raises rates, upgrades 2027 growth outlook",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/asia/south-koreas-central-bank-resumes-tightening-with-quarter-point-hike-2026-11-26/"
+    },
+    {
+      "title": "Standard Chartered's Zodia Custody reports breach exposing limited client data",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/stancharts-crypto-unit-zodia-custody-suffers-security-breach-client-data-exposed-2026-11-26/"
+    },
+    {
+      "title": "Stellantis says keeping production in Italy a 'daily challenge' amid rising costs",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/autos-transportation/stellantis-says-keeping-production-italy-daily-challenge-amid-rising-costs-2026-11-26/"
+    },
+    {
+      "title": "Study finds small blood-pressure association with fathers' antidepressant use before conception",
+      "source": "Euronews",
+      "published": "2026-11-26",
+      "url": "https://www.euronews.com/2026/11/26/fathers-antidepressant-use-tied-to-slight-blood-pressure-risk-in-kids-but-drugs-may-not-be"
+    },
+    {
+      "title": "Taxpayer-funded cleaners charging up to $135 per hour face aged care restrictions",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/complaints-over-aged-care-cleaner-rules/107424906"
+    },
+    {
+      "title": "Temu commits to changing some of its commercial practices in EU, Commission says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/retail-consumer/temu-commits-changing-some-its-commercial-practices-eu-commission-says-2026-11-26/"
+    },
+    {
+      "title": "Heavy rain, wind and flooding plague much of the US on Thanksgiving",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/thanksgiving-weather-storm-macys-king-tides-e8bc9bc454c933dacffe89b1139c4d3c"
+    },
+    {
+      "title": "Top official admits ‘wrong decisions’ and ‘deaths’ will result from wildfire shake-up",
+      "source": "The Washington Post",
+      "published": "2026-11-26",
+      "url": "https://www.washingtonpost.com/climate-environment/2026/11/26/top-us-official-says-wrong-decisions-deaths-expected-wildfire-shake-up/"
+    },
+    {
+      "title": "TUI chief urges Europe to cut bureaucracy, attract skilled workers and expand green energy",
+      "source": "Euronews",
+      "published": "2026-11-26",
+      "url": "https://www.euronews.com/2026/11/26/tui-boss-wants-eu-to-cut-bureaucracy-attract-talent-and-expand-green-energy"
+    },
+    {
+      "title": "Turkmenistan's Afghan gas link brings South Asia pipeline dream a little closer",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/energy/turkmenistans-afghan-gas-link-brings-south-asia-pipeline-dream-little-closer-2026-11-26/"
+    },
+    {
+      "title": "Two Italian workers killed in Iranian strike in Kuwait, source says",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/middle-east/two-italian-workers-killed-iranian-strike-kuwait-source-says-2026-11-26/"
+    },
+    {
+      "title": "UK annual net migration drops to 77,000 in year to June 2026",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/uk/uk-annual-net-migration-drops-77000-year-june-2026-2026-11-26/"
+    },
+    {
+      "title": "UK antisemitism adviser launches inquiry into alleged hostile workplace at BBC",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/media/2026/nov/26/antisemitism-adviser-to-launch-inquiry-into-hostile-work-environment-at-bbc"
+    },
+    {
+      "title": "UK has 959,000 young people not in education, employment or training",
+      "source": "Office for National Statistics",
+      "published": "2026-11-26",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026"
+    },
+    {
+      "title": "UK publishes post-Brexit food and emissions treaties amid dispute over termination clause",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/politics/2026/nov/26/treaties-andy-burnham-eu-reset-published"
+    },
+    {
+      "title": "UK regulator admits error in calculating car finance compensation payments",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/business/2026/nov/26/uk-regulator-admits-error-in-calculating-car-finance-compensation-payments"
+    },
+    {
+      "title": "UK watchdog calls for shake-up of private dentistry market amid 'catalogue of concerns'",
+      "source": "The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.theguardian.com/society/2026/nov/26/uk-watchdog-calls-for-shake-up-of-private-dentistry-market"
+    },
+    {
+      "title": "UK's Halfords raises lower end of annual profit forecast on warm weather and turnaround plan",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/uk/uks-halfords-raises-lower-end-annual-profit-forecast-warm-weather-turnaround-2026-11-26/"
+    },
+    {
+      "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia as Kyiv is hit by missiles",
+      "source": "Al Jazeera / AFP",
+      "published": "2026-11-26",
+      "url": "https://www.aljazeera.com/news/2026/11/26/ukraine-drone-attack-kills-five-in-russian-occupied-zaporizhia"
+    },
+    {
+      "title": "UN aid chief urges access to Yemen war-hit communities",
+      "source": "United Nations (via Mirage News)",
+      "published": "2026-11-26",
+      "url": "https://www.miragenews.com/un-aid-chief-urges-access-to-yemen-war-hit-1783650/"
+    },
+    {
+      "title": "UniCredit pushes for Commerzbank management shake-up with CEO Orcel as chair",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/finance/unicredit-pushes-commerzbank-management-shake-up-with-ceo-orcel-as-chair-2026-11-26/"
+    },
+    {
+      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/"
+    },
+    {
+      "title": "US officials divided over Chinese spying allegations following Jensen Huang's return",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/world/us/us-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-2026-11-26/"
+    },
+    {
+      "title": "Vietnam seeks US trade deal as tariffs threaten clothing, footwear exports",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/emerging/vietnam-says-it-is-working-with-us-complete-trade-deal-soon-possible-2026-11-26/"
+    },
+    {
+      "title": "Viettel, Singtel start building submarine cable linking Vietnam, Singapore and Thailand",
+      "source": "Reuters",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/markets/emerging/viettel-singtel-start-building-submarine-cable-linking-vietnam-singapore-2026-11-26/"
+    },
+    {
+      "title": "Weather bureau predicts hot Australian summer across the board",
+      "source": "ABC News",
+      "published": "2026-11-26",
+      "url": "https://www.abc.net.au/news/2026-11-26/weather-bureau-predicts-another-long-hot-australian-summer/107424992"
+    },
+    {
+      "title": "Wife of Japanese journalist detained in Russia pleads for his release",
+      "source": "Reuters / The Guardian",
+      "published": "2026-11-26",
+      "url": "https://www.reuters.com/business/media-telecom/wife-of-japanese-journalist-detained-russia-pleads-his-release-2026-11-26/"
+    },
+    {
+      "title": "Trump calls the pre-election GDP figures 'fake' and demands a Commerce Department investigation",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e"
+    },
+    {
+      "title": "The birds are listening: seabirds reveal hidden fishing activity at sea",
+      "source": "University of Oxford",
+      "published": "2026-11-26",
+      "url": "https://www.ox.ac.uk/news/2026-11-24-the-birds-are-listening-seabirds-reveal-hidden-fishing-activity-at-sea"
+    },
+    {
+      "title": "Dragonflies feast on other insects during autumn migrations",
+      "source": "University of Exeter",
+      "published": "2026-11-26",
+      "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/dragonflies-feast-on-other-insects-during-autumn-migrations/"
+    },
+    {
+      "title": "German vendor suspected of supplying boats for deadly Channel crossings",
+      "source": "Le Monde / BBC investigation",
+      "published": "2026-11-26",
+      "url": "https://www.lemonde.fr/en/france/article/2026/11/26/german-vendor-suspected-of-involuntary-manslaughter-for-supplying-boats-for-deadly-channel-crossings_6789466_7.html"
+    },
+    {
+      "title": "Building collapse in Karachi kills four, with 17 people still missing",
+      "source": "Associated Press",
+      "published": "2026-11-26",
+      "url": "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9"
+    },
+    {
+      "title": "Yemen's Houthis claim attack on Saudi Arabia's largest refinery",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/"
+    },
+    {
+      "title": "Astronomers may have discovered a black hole born before the first stars",
+      "source": "ScienceDaily",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm"
+    },
+    {
+      "title": "A space telescope hunting for dark matter just discovered something unexpected",
+      "source": "ScienceDaily",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm"
+    },
+    {
+      "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+      "source": "ScienceDaily",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm"
+    },
+    {
+      "title": "What is a thought made of? Why human consciousness may be beyond AI's reach",
+      "source": "ScienceDaily",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm"
+    },
+    {
+      "title": "Too much of this common nutrient could be accelerating blood vessel aging",
+      "source": "ScienceDaily",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055847.htm"
+    },
+    {
+      "title": "European Commission approves sustainability agreement between Bordeaux wine producers",
+      "source": "Agence Europe",
+      "published": "2026-11-25",
+      "url": "https://agenceurope.eu/en/bulletin/article/13990/32/european-commission-approves-sustainability-agreement-between-bordeaux-wine-producers"
+    },
+    {
+      "title": "US-led consortium agrees to acquire assets from Russian oil company Lukoil",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14"
+    },
+    {
+      "title": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/eu-antitrust-regulators-fine-3-global-fragrance-makers-5165-million-taking-part-2026-11-25/"
+    },
+    {
+      "title": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation"
+    },
+    {
+      "title": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/europe/germanys-merz-defends-aid-ukraine-says-russia-poses-growing-threat-europe-2026-11-25/"
+    },
+    {
+      "title": "2 baby meerkats make their debut at Peruvian zoo, spotlighting conservation",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/peru-meerkats-lima-zoo-conservation-ab308301c1dc0861c73557ba73a88f27"
+    },
+    {
+      "title": "2 men charged over break-in at Prince William and Princess Catherine's country home",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/prince-william-kate-home-break-police-3d46c539369cd1d397f3303dfac0bfdb"
+    },
+    {
+      "title": "53 incoming House Democrats plan to boycott Harvard orientation over graduate-worker strike",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/education/2026/nov/25/house-democrats-harvard-boycott-strike"
+    },
+    {
+      "title": "A new way to measure tides could improve local flood forecasts",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/science/2026/nov/25/new-way-of-measuring-tides-flood-forecasts-accurate"
+    },
+    {
+      "title": "African insurgents take war to the skies with off-the-shelf drones",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/african-insurgents-take-war-skies-with-off-the-shelf-drones-2026-11-25/"
+    },
+    {
+      "title": "AI metals selloff masks tight physical supply in copper, aluminium and tin",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-metals-meltdown-masks-acute-physical-squeeze-2026-11-25/"
+    },
+    {
+      "title": "Allstate outage leaves customers unable to access policies and claims before Thanksgiving",
+      "source": "TechCrunch",
+      "published": "2026-11-25",
+      "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
+    },
+    {
+      "title": "Amnesty urges war-crimes probe into Ethiopian shelling in Tigray",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/ethiopia-tigray-amnesty-war-crimes-eritrea-shelling-civilians-badme-427358084fef2eb567e38acd81c3eacd"
+    },
+    {
+      "title": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/andy-taylor-dies-duran-duran-2334d13b2b0b0196488721611036d977"
+    },
+    {
+      "title": "Anthropic's slide tests Wall Street's lofty bets on future AI profits",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/anthropics-slide-tests-wall-streets-lofty-ai-profits-2026-11-25/"
+    },
+    {
+      "title": "AP photo essay documents homelessness beneath Barcelona's prosperous landmarks",
+      "source": "Associated Press (via The Washington Post)",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/world/2026/11/25/spain-housing-homeless-election-photo-essay-rent/f0ad35da-e88e-11f1-8db0-6f1e3c389e7c_story.html"
+    },
+    {
+      "title": "AP review: Disney's animated film 'Hexed' offers a familiar coming-of-age witch story",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/hexed-movie-review-hailee-steinfeld-9ea64280c72ffcff03e4db1e0983028c"
+    },
+    {
+      "title": "Aramco, S-Oil inaugurate $7 billion petrochemicals complex in South Korea",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/energy/aramco-s-oil-inaugurate-7-billion-petrochemicals-complex-south-korea-2026-11-25/"
+    },
+    {
+      "title": "As GLP-1 use grows, patients and doctors rethink Thanksgiving dinner",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/thanksgiving-glp1-weight-loss-drugs-pharma-66848ee82ce4111237a64a7d617b6b78"
+    },
+    {
+      "title": "ASU scientists create a new way to assemble complex structures at the nanoscale",
+      "source": "Arizona State University",
+      "published": "2026-11-25",
+      "url": "https://news.asu.edu/20261125-science-and-technology-asu-scientists-create-new-way-assemble-complex-structures-nanoscale"
+    },
+    {
+      "title": "Atlantic hurricane season ends unusually quiet under strong El Niño",
+      "source": "The Washington Post",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/weather/2026/11/25/an-atlantic-hurricane-season-dulled-by-el-nio-is-over/"
+    },
+    {
+      "title": "Australia and Solomon Islands sign security treaty barring foreign military bases",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/australia-solomon-islands-china-security-treaty-6eaee893cd625ad71bd34dbe887ac73a"
+    },
+    {
+      "title": "Australia passes broad new online safety law targeting harmful platform content",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/litigation/australia-passes-law-forcing-internet-platforms-take-down-harmful-content-2026-11-25/"
+    },
+    {
+      "title": "Australia's Flight Centre probes data breach in third-party system",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-flight-centre-travel-says-customer-records-may-have-been-accessed-2026-11-25/"
+    },
+    {
+      "title": "Australia's Labor government wins Greens support for trust and private-jet tax changes",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/25/labor-greens-deal-discretionary-trust-changes-jet-fuel-subsidies-scrapped-for-private-jet-owners"
+    },
+    {
+      "title": "Australia's Northern Star taps Perseus executive de Bruin as next CFO",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/australias-northern-star-appoints-de-bruin-cfo-amid-turnaround-push-2026-11-25/"
+    },
+    {
+      "title": "Australian inflation heats up in October, core hits two-year high",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/asia-pacific/australian-inflation-heats-up-october-core-hits-two-year-high-2026-11-25/"
+    },
+    {
+      "title": "Austria's population projected to peak in mid-2040s before decline",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/europe/austria-s-population-projected-to-shrink-after-mid-2040s-as-births-decline/4137754"
+    },
+    {
+      "title": "Barrick International chief meets Mali prime minister after mining dispute",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/barrick-international-ceo-meets-mali-pm-first-visit-since-standoff-2026-11-25/"
+    },
+    {
+      "title": "BBC lodges urgent appeal against Trump's $10bn defamation lawsuit",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/bbc-trump-defamation-case-10bn-urgent-appeal"
+    },
+    {
+      "title": "Berlin landlord warns expropriation proposals could deter property investment",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/aroundtown-says-berlin-landlord-expropriation-push-risks-chilling-investment-2026-11-25/"
+    },
+    {
+      "title": "Biomimetic coacervate lubricant protects OA joints",
+      "source": "Nature Reviews Rheumatology",
+      "published": "2026-11-25",
+      "url": "https://www.nature.com/articles/s41584-026-01471-6"
+    },
+    {
+      "title": "BNP Paribas moves into higher global systemic-bank category, raising capital buffer",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/finance/bnp-paribas-moves-up-global-systemic-bank-list-capital-buffer-rises-2026-11-25/"
+    },
+    {
+      "title": "BP transfers 3,000 finance operations employees to India's Wipro",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/india/indias-wipro-uks-bp-sign-partnership-take-over-some-finance-ops-2026-11-25/"
+    },
+    {
+      "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit"
+    },
+    {
+      "title": "Brazil announces new credit rules to curb household indebtedness",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/americas/brazil-announces-new-credit-rules-curb-household-indebtedness-2026-11-25/"
+    },
+    {
+      "title": "Bulgaria intercepts migrant boat carrying 35 people, including children",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/bulgaria-intercepts-first-irregular-migrant-boat-months-2026-11-25/"
+    },
+    {
+      "title": "Cambodia hosts Chinese military for largest Golden Dragon joint exercise yet",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/cambodia-china-military-army-naval-base-45c1eb364c82c346340916e6174ea8e3"
+    },
+    {
+      "title": "Card payments edge past cash in shops; euro area consumers want both",
+      "source": "European Central Bank",
+      "published": "2026-11-25",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html"
+    },
+    {
+      "title": "Cardamom advertisement sparks legal dispute between Bollywood actor and Indian regulator",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/litigation/cardamom-ad-sparks-clash-between-bollywood-star-indias-food-regulator-2026-11-25/"
+    },
+    {
+      "title": "Carthage resident Al Gore buys his hometown Tennessee newspaper",
+      "source": "The Philadelphia Inquirer (New York Times)",
+      "published": "2026-11-25",
+      "url": "https://www.inquirer.com/business/al-gore-newspaper-carthage-courier-20261125.html"
+    },
+    {
+      "title": "Catalan separatist Carles Puigdemont says he will return to Spain in December",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/catalan-separatist-puigdemont-return-spain-december-12-2026-11-25/"
+    },
+    {
+      "title": "CD Projekt RED says GTA VI launch has not materially hurt fourth-quarter business",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/technology/cd-projekt-red-sees-no-material-fourth-quarter-hit-gta-vi-2026-11-25/"
+    },
+    {
+      "title": "CDC reports nine verified measles-related deaths in the U.S. in 2026 as tallies diverge",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-nine-measles-related-deaths-2026-2026-11-25/"
+    },
+    {
+      "title": "China misusing Interpol to target dissidents, says leading UK lawyer",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/world/2026/nov/25/china-misusing-interpol-target-dissidents-uk-lawyer"
+    },
+    {
+      "title": "China urges Netherlands to provide certainty for firms amid Nexperia dispute",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/china/china-urges-netherlands-offer-fair-predictable-business-climate-amid-nexperia-2026-11-25/"
+    },
+    {
+      "title": "China-linked battery projects could receive UK funding despite security warnings",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/business/2026/nov/25/china-battery-projects-uk-funding-security-warnings"
+    },
+    {
+      "title": "Citigroup weighs return to Venezuela after five-year absence",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/finance/citi-weighs-return-venezuela-five-years-after-exit-bloomberg-news-reports-2026-11-25/"
+    },
+    {
+      "title": "Cognizant in talks to take over parts of S&P Global's Capital IQ operations",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/technology/cognizant-talks-take-over-parts-sp-globals-capital-iq-operations-sources-say-2026-11-25/"
+    },
+    {
+      "title": "Colombian authorities rescue all hostages held at Cartagena supermarket",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/colombia-supermarket-exito-cartagena-hostages-c6b9c0ca799ff611148fc87d4b323628"
+    },
+    {
+      "title": "Container of Christmas decorations washes ashore in Bulgaria",
+      "source": "Informat.ro",
+      "published": "2026-11-25",
+      "url": "https://informat.ro/en/international/container-washed-ashore-in-bulgaria-carrying-christmas-decorations-from-romania-149952"
+    },
+    {
+      "title": "Davide Ancelotti comes of age as Lille stun former club Bayern",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sports/soccer/davide-ancelotti-comes-age-lille-stun-former-club-bayern-2026-11-25/"
+    },
+    {
+      "title": "Deere forecasts 2027 profit below estimates as farm equipment recovery remains muted",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/deere-forecasts-fiscal-2027-net-income-below-estimates-2026-11-25/"
+    },
+    {
+      "title": "Democrats clinch historic House majority of at least 259 seats",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/democrats-house-majority-election-2026-congress-07b3ccbe60db7c1d3d3f3087d8fca721"
+    },
+    {
+      "title": "Dolphins with active social lives and big friendship groups live longer, researchers find",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/environment/2026/nov/25/dolphins-with-active-social-lives-and-big-friendship-groups-live-longer"
+    },
+    {
+      "title": "Dozens of countries call on Russia to halt alleged use of riot agent in Ukraine war",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/dozens-countries-call-russia-halt-alleged-use-riot-agent-ukraine-war-2026-11-25/"
+    },
+    {
+      "title": "Drone strikes kill 19 civilians in Sudan's Blue Nile state, rights group says",
+      "source": "Reuters / Associated Press",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/drone-strikes-kill-19-civilians-southeastern-sudan-says-rights-group-2026-11-25/"
+    },
+    {
+      "title": "EasyJet annual profit plunges 89% as fuel costs surge",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/easyjet-posts-annual-profit-miss-fuel-costs-ahead-apollo-takeover-2026-11-25/"
+    },
+    {
+      "title": "Ecuador says talks with US focused on reviewing joint security operations",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/americas/ecuador-minister-says-talks-with-us-focused-reviewing-operations-country-2026-11-25/"
+    },
+    {
+      "title": "Europe plans €50 billion sovereign tech equity fund to boost quantum technology",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/china/europe-plans-50-billion-sovereign-tech-equity-fund-boost-quantum-technology-2026-11-25/"
+    },
+    {
+      "title": "Ex-England soccer player Sterling spared immediate jail sentence for dangerous driving",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/uk/ex-england-soccer-player-sterling-spared-immediate-jail-sentence-dangerous-2026-11-25/"
+    },
+    {
+      "title": "Ex-Israeli generals defend Palestinians during West Bank olive harvest",
+      "source": "PBS NewsHour",
+      "published": "2026-11-25",
+      "url": "https://www.pbs.org/video/war-in-the-holy-land-1795644204/"
+    },
+    {
+      "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c"
+    },
+    {
+      "title": "Fed policymakers at odds over causes of high inflation",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/fed-policymakers-odds-over-causes-high-inflation-2026-11-25/"
+    },
+    {
+      "title": "Federal judge permanently blocks sanctions against groups that share ICC evidence",
+      "source": "Democracy Now!",
+      "published": "2026-11-25",
+      "url": "https://www.democracynow.org/2026/11/25/headlines/court_bars_us_from_punishing_people_who_liaise_with_international_criminal_court"
+    },
+    {
+      "title": "Federal Reserve survey finds modest growth but persistent price pressures",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/"
+    },
+    {
+      "title": "Fernandes shines on Sporting return as Man United held",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sports/soccer/fernandes-shines-sporting-return-man-united-held-2026-11-25/"
+    },
+    {
+      "title": "FIA confirm Williams’ minor overspend breach in 2025 Cost Cap review",
+      "source": "Formula 1",
+      "published": "2026-11-25",
+      "url": "https://www.formula1.com/en/latest/article/fia-confirm-williams-minor-overspend-breach-in-2025-cost-cap-review.12rGorQ1pzc6aH0LX2WdLZ"
+    },
+    {
+      "title": "First generic HIV drug shipments arrive in Africa, Global Fund says",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/litigation/first-generic-hiv-drug-shipments-arrive-africa-global-fund-says-2026-11-25/"
+    },
+    {
+      "title": "First national principles to help Australians with assistance animals",
+      "source": "Australian Government Department of Health, Disability and Ageing",
+      "published": "2026-11-25",
+      "url": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/first-national-principles-to-help-australians-with-assistance-animals"
+    },
+    {
+      "title": "Former Nazi guest house 'Eagle's Nest' being renovated after blaze",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/former-nazi-guest-house-eagles-nest-being-renovated-after-blaze-2026-11-25/"
+    },
+    {
+      "title": "German economy grows just 0.1% in third quarter after downward revision",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/europe/german-economy-grows-by-01-q3-stats-office-says-2026-11-25/"
+    },
+    {
+      "title": "German police in North Rhine-Westphalia to replace Palantir with Celonis",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/europe/german-police-in-western-state-to-replace-us-based-palantir-with-domestic-software/4137826"
+    },
+    {
+      "title": "Giant lambda-shaped stellar nursery found in the Milky Way's outskirts",
+      "source": "Phys.org",
+      "published": "2026-11-25",
+      "url": "https://phys.org/news/2026-11-giant-lambda-stellar-nursery-milky.html"
+    },
+    {
+      "title": "Glee actor Jenna Ushkowitz says Cory Monteith tribute episode came too soon",
+      "source": "Variety",
+      "published": "2026-11-25",
+      "url": "https://au.variety.com/2026/tv/global/glee-jenna-ushkowitz-cory-monteith-tribute-42917/"
+    },
+    {
+      "title": "Global airports court private capital to fund upgrades, raising cost concerns",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/global-airports-court-private-capital-fund-upgrades-raising-cost-concerns-2026-11-25/"
+    },
+    {
+      "title": "Global temperatures stayed more than 2°C above preindustrial levels for six straight days",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time"
+    },
+    {
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "source": "The Verge",
+      "published": "2026-11-25",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+    },
+    {
+      "title": "Gordon Ramsay to lead BBC's Top Gear revival planned for 2028",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/europe/gordon-ramsay-named-new-host-of-bbcs-top-gear/4137860"
+    },
+    {
+      "title": "Government unveils shift towards public control of vital utilities",
+      "source": "GOV.UK",
+      "published": "2026-11-25",
+      "url": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities"
+    },
+    {
+      "title": "GSK reports twice-yearly asthma drug matched Nucala in late-stage immune-disorder study",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/gsk-says-asthma-drug-comparable-its-own-approved-treatment-rare-immune-disorder-2026-11-25/"
+    },
+    {
+      "title": "Gukesh and Sindarov draw Game 2 of world chess championship in just 20 moves",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/sport/2026/nov/25/gukesh-sindarov-world-chess-championship-2026-game-2-draw"
+    },
+    {
+      "title": "Gulf stock markets mixed as traders assess Saudi tensions and US inflation",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/gulf-bourses-mixed-after-saudi-attacks-us-inflation-data-focus-2026-11-25/"
+    },
+    {
+      "title": "Gut microbes can adapt to our ageing bodies",
+      "source": "Nature",
+      "published": "2026-11-25",
+      "url": "https://www.nature.com/articles/d41586-026-03268-9"
+    },
+    {
+      "title": "Hera spacecraft reveals crater and boulders on asteroid struck by NASA",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/science/2026/nov/25/dimorphos-asteroid-spacecraft-crash-closeup-images"
+    },
+    {
+      "title": "Holders Italy beat South Korea 2-1 in nail-biter and book Davis Cup last four spot",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sports/tennis/musetti-marks-davis-cup-return-with-win-holders-italy-lead-south-korea-2026-11-25/"
+    },
+    {
+      "title": "Hollywood stars defend Iranian director Jafar Panahi after Tehran court sentences him in absentia",
+      "source": "Democracy Now!",
+      "published": "2026-11-25",
+      "url": "https://www.democracynow.org/2026/11/25/headlines/hollywood_stars_defend_iranian_director_jafar_panahi_after_tehran_court_sentences_him_in_absentia"
+    },
+    {
+      "title": "Homeland Security secretary faces White House criticism over outage response",
+      "source": "The Washington Post",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/immigration/2026/11/25/homeland-security-secretary-faces-criticism-over-tech-breakdowns-immigration/"
+    },
+    {
+      "title": "Hong Kong wildlife groups seek tighter exotic-pet rules after millions of imports",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/environment/hong-kong-wildlife-groups-push-tighter-exotic-pet-rules-after-37-million-imports-2026-11-25/"
+    },
+    {
+      "title": "In Cincinnati, community orchards grow not just food, but connection between neighbors and nature",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/climate-orchards-community-garden-apples-0a1a3e165847d3414f7b7a8b4836f039"
+    },
+    {
+      "title": "In landmine-ravaged Myanmar, a rebel with an artificial leg vows to fight on",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/asia-pacific/landmine-ravaged-myanmar-rebel-with-an-artificial-leg-vows-fight-2026-11-25/"
+    },
+    {
+      "title": "India approves $1.2 billion incentive plan for construction equipment",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/retail-consumer/india-approves-12-billion-incentive-plan-critical-building-equipment-2026-11-25/"
+    },
+    {
+      "title": "India says U.S. deported 1,700 Indian nationals so far in 2026",
+      "source": "The Financial Express",
+      "published": "2026-11-25",
+      "url": "https://www.financialexpress.com/world-news/us-deported-1700-indians-this-year-says-mea-how-numbers-have-changed-from-2009-to-2026/4393926/"
+    },
+    {
+      "title": "India's central bank buys dollars for a fourth straight month",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/india/indias-central-bank-net-buyer-dollars-fourth-straight-month-september-data-shows-2026-11-25/"
+    },
+    {
+      "title": "Inflation remains uncomfortably high despite a retreat in gas prices as challenges mount for the Fed",
+      "source": "Associated Press / Reuters",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/consumer-spending-prices-inflation-tariffs-31fab1e32dda1ad3a29c192f620d5733"
+    },
+    {
+      "title": "International Paper names insider Nicholls CEO of DS Smith spinoff",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/international-paper-names-insider-nicholls-ceo-ds-smith-spinoff-2026-11-25/"
+    },
+    {
+      "title": "Iran says it can withstand US naval blockade as inflation pressures mount",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-it-is-prepared-withstand-us-blockade-seeks-curb-price-rises-2026-11-25/"
+    },
+    {
+      "title": "Islamic State attack kills two Syrian security personnel in Hasaka",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/islamic-state-attack-kills-two-syrian-security-personnel-hasaka-state-media-says-2026-11-25/"
+    },
+    {
+      "title": "Israeli judges recommend prosecutors drop one bribery case against Netanyahu",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/government/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu-2026-11-25/"
+    },
+    {
+      "title": "Israeli opposition advances October 7 attack probe opposed by Netanyahu",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/israeli-opposition-advances-october-7-attack-probe-opposed-by-netanyahu-2026-11-25/"
+    },
+    {
+      "title": "Israeli strike in Gaza kills Hamas security official, wife and children",
+      "source": "Al Jazeera / Associated Press",
+      "published": "2026-11-25",
+      "url": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children?traffic_source=rss"
+    },
+    {
+      "title": "Italian church report records 57 priests jailed for child sexual abuse",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/italy-has-jailed-57-priests-child-sex-abuse-2001-2021-church-report-says-2026-11-25/"
+    },
+    {
+      "title": "Italy rebukes Ukraine over attacks on Russian ships in Libya",
+      "source": "Reuters / Associated Press",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/italy-rebukes-ukraine-over-attacks-russian-ships-libya-2026-11-25/"
+    },
+    {
+      "title": "Japan's data centre boom faces growing revolt from urban residents",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sustainability/society-equity/japans-data-centre-boom-faces-growing-revolt-urban-residents-2026-11-25/"
+    },
+    {
+      "title": "Japan's key services inflation gauge hits 36-year high",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/japans-corporate-services-inflation-spikes-october-2026-11-25/"
+    },
+    {
+      "title": "Jordan court sentences man to death over attack that killed security officer",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/asia-pacific/jordan-sentences-man-death-over-attack-that-killed-officer-2026-11-25/"
+    },
+    {
+      "title": "Judge declines to issue a long-term ban on taxpayer-funded, pro-Trump ads critics called propaganda",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/dnc-trump-ads-propaganda-lawsuit-fcc1b61e8e7134c01ca3e6dec7728442"
+    },
+    {
+      "title": "Judge halts order for Georgia's Fulton County to give 2020 election records to state election board",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/georgia-fulton-county-election-records-investigation-a67aef58b79c48317bc4a7b7e5785dbc"
+    },
+    {
+      "title": "Kilmar Ábrego García hopes to return to US after Trump",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/spain-deportation-abrego-garcia-arrives-madrid-f6453face7e5c20c8750413956118e04"
+    },
+    {
+      "title": "King tides and strong waves destroy part of Pacifica pier as officials warn of coastal flooding",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/extreme-weather-california-pier-1737dc2c591033a23d478581793adb41"
+    },
+    {
+      "title": "Kiwi return to Wellington hills after 150 years in Māori-led conservation milestone",
+      "source": "Mongabay (via National Indigenous Times)",
+      "published": "2026-11-25",
+      "url": "https://nit.com.au/25-11-2026/27703/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone"
+    },
+    {
+      "title": "Kremlin rejects ex-UK PM Johnson's call for a token Western force in Ukraine as unacceptable",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/europe/kremlin-rejects-ex-uk-pm-johnsons-call-token-western-force-ukraine-unacceptable-2026-11-25/"
+    },
+    {
+      "title": "Labour remains committed to ban on conversion practices despite calls to scrap bill",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/world/2026/nov/25/labour-committed-ban-conversion-practices-despite-proposed-law-scrapped"
+    },
+    {
+      "title": "Later-born generations have better memory and lose it more slowly",
+      "source": "Nature Medicine",
+      "published": "2026-11-25",
+      "url": "https://www.nature.com/articles/s41591-026-04758-z"
+    },
+    {
+      "title": "Latest review of Met police culture finds little has changed since last one",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/25/latest-review-of-met-police-culture-finds-little-has-changed-since-last-one"
+    },
+    {
+      "title": "Lawsuits allege ICE brutalized U.S. citizens and prisoners at for-profit jail",
+      "source": "Democracy Now!",
+      "published": "2026-11-25",
+      "url": "https://www.democracynow.org/2026/11/25/headlines/lawsuits_allege_ice_brutalized_us_citizens_and_prisoners_at_for_profit_jail"
+    },
+    {
+      "title": "Lebanon prepares to reopen a second international airport in its north",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/middle-east/lebanon-opening-second-airport-reflects-political-shifts-2026-11-25/"
+    },
+    {
+      "title": "Legal aid for DAPNs and DAPOs",
+      "source": "GOV.UK",
+      "published": "2026-11-25",
+      "url": "https://www.gov.uk/government/news/legal-aid-for-dapns-and-dapos"
+    },
+    {
+      "title": "Libya publishes maritime delimitation agreement with Türkiye in official gazette",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/africa/libya-publishes-maritime-delimitation-agreement-with-turkiye-in-official-gazette/4137804"
+    },
+    {
+      "title": "LME tightens rules in response to aluminium squeeze",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/markets/commodities/lme-tightens-rules-response-aluminium-squeeze-2026-11-25/"
+    },
+    {
+      "title": "London Metal Exchange tightens aluminium trading rules after supply squeeze",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/davos/lme-tightens-rules-response-aluminium-squeeze-2026-11-25/"
+    },
+    {
+      "title": "Malawi hospitals face worst essential-medicine shortages in more than a decade",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/global-development/2026/nov/25/malawi-healthcare-hospitals-drug-shortage-medicines"
+    },
+    {
+      "title": "Malaysia studies AI wealth fund to distribute technology gains",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/asia-pacific/malaysia-considers-ai-wealth-fund-to-share-economic-gains-with-citizens/4137831"
+    },
+    {
+      "title": "Meta executives meet India's opposition amid protests over content moderation",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/technology/meta-delegation-meets-congress-new-delhi-protests-intensify-over-content-curbs-2026-11-25/"
+    },
+    {
+      "title": "Mexico announces diplomatic protest after US denies extradition of former TV host",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/mexico-sheinbaum-ines-gomez-mont-us-extradition-020d145fe0f34355a6b34cf5fe1fda5f"
+    },
+    {
+      "title": "Michigan fan ends 70-season streak of attending every home game",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/michigan-football-deaf-fan-streak-af53be2525108d8423ebdba46ccfba09"
+    },
+    {
+      "title": "Microsoft declares ‘Code Red’ after huge Outlook outage",
+      "source": "The Verge",
+      "published": "2026-11-25",
+      "url": "https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage"
+    },
+    {
+      "title": "Migrant arrivals in Spain's Canary Islands break single-day record",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/migrant-arrivals-spains-canary-islands-break-single-day-record-2026-11-25/"
+    },
+    {
+      "title": "Moldova keeps emergency energy measures in place despite opposition",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/energy/moldova-keeps-emergency-energy-measures-place-despite-opposition-2026-11-25/"
+    },
+    {
+      "title": "Nationwide Greek strike disrupts ferries, metro and some flights",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/"
+    },
+    {
+      "title": "Native American group wins partial ruling over Plymouth's National Day of Mourning protest",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/native-americans-national-day-of-mourning-thanksgiving"
+    },
+    {
+      "title": "Nearly 800 displaced from Sudan's Abu Zabad in one day, IOM says",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/africa/nearly-800-displaced-from-sudan-s-abu-zabad-in-1-day-amid-worsening-insecurity-un-refugee-agency/4137837"
+    },
+    {
+      "title": "Netanyahu's Likud challenges results at 120 Israeli polling stations",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/middle-east/netanyahu-s-likud-formally-challenges-election-results-at-120-polling-stations/4137847"
+    },
+    {
+      "title": "New Miss Universe's Puerto Rican hometown celebrates her historic win",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/puerto-rico-miss-universe-jennifer-barreto-san-sebastian-07be8adc7195eecbd5d728f727eacf56"
+    },
+    {
+      "title": "New Trump tariffs would likely increase sugar prices in the US",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/new-trump-tariffs-would-likely-increase-sugar-prices-us-2026-11-25/"
+    },
+    {
+      "title": "New York bans AI toys, including those using internet to talk to children",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
+    },
+    {
+      "title": "New York court upholds Mayor Mamdani's rent freeze",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/us/new-york-court-upholds-mayor-mamdanis-rent-freeze-2026-11-25/"
+    },
+    {
+      "title": "Nigeria seizes $227 million of methamphetamine and arrests five Mexicans",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/nigeria-seizes-more-than-200-million-meth-arrests-five-mexicans-2026-11-25/"
+    },
+    {
+      "title": "Nigeria's Tinubu vows to bring peace to insurgency-hit region",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/media-telecom/nigerias-tinubu-vows-bring-peace-insurgency-hit-region-2026-11-25/"
+    },
+    {
+      "title": "North Korea orders Swiss diplomat out and demands closure of Pyongyang office",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/north-korea-switzerland-diplomat-russia-ukraine-a39dbc92d195e69443ce66913a3dff7e"
+    },
+    {
+      "title": "Oat sales rise as shoppers seek filling foods amid GLP-1 popularity",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s"
+    },
+    {
+      "title": "Paralympian Ezra Frech becomes first Paralympian to win Dancing with the Stars",
+      "source": "NBC Sports",
+      "published": "2026-11-25",
+      "url": "https://www.nbcsports.com/paralympics/news/ezra-frech-dancing-with-the-stars"
+    },
+    {
+      "title": "Peppermint oil linked to lower blood pressure in small 20-day trial",
+      "source": "ScienceDaily (University of Lancashire)",
+      "published": "2026-11-25",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm"
+    },
+    {
+      "title": "Plane crash off the coast of Mississippi kills 6, including 2 children",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/plane-down-gulf-of-mexico-a1dfde1b2e73ef5862a4786db9644046"
+    },
+    {
+      "title": "Poland plans no-fly zone along eastern border to bolster NATO flank",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/europe/poland-plans-no-fly-zone-along-eastern-border-to-bolster-nato-flank/4137749"
+    },
+    {
+      "title": "Poland's Orlen dismisses CFO, deputy CEO, shares fall",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/energy/polands-orlen-dismisses-cfo-deputy-ceo-shares-fall-2026-11-25/"
+    },
+    {
+      "title": "Police super-complaint on the policing of image-based abuse",
+      "source": "GOV.UK",
+      "published": "2026-11-25",
+      "url": "https://www.gov.uk/government/publications/police-super-complaint-on-the-policing-of-image-based-abuse"
+    },
+    {
+      "title": "Pope creates Vatican initiative to coordinate Catholic prison ministry",
+      "source": "Associated Press (via The Washington Post)",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/world/2026/11/25/vatican-prison-ministry-inmates-francis-leo-pope/6f8a6e48-e8dc-11f1-8db0-6f1e3c389e7c_story.html"
+    },
+    {
+      "title": "Pope Leo XIV urges major changes after UN climate talks end without agreement",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/vatican-pope-environment-leo-b49de85de51e04cb2d6326e94da25e8b"
+    },
+    {
+      "title": "Preliminary report points to faulty rail weld and ground subsidence in deadly Spanish crash",
+      "source": "Euronews",
+      "published": "2026-11-25",
+      "url": "https://www.euronews.com/2026/11/25/badly-welded-rail-and-sinking-ground-likely-caused-deadly-spanish-train-crash-experts-say"
+    },
+    {
+      "title": "Private capital investment in emerging markets jumps 19% on China tech and infrastructure",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/markets/europe/private-capital-investment-emerging-markets-jumps-19-china-tech-infrastructure-2026-11-25/"
+    },
+    {
+      "title": "Proposed 2030 census changes could remove race question and add citizenship question",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/2030-census-changes"
+    },
+    {
+      "title": "Pulitzer-winning composer Caroline Shaw reflects on a career across classical and pop music",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/music/2026/nov/25/working-with-kanye-west-talk-about-intractable-egos-caroline-shaw-the-pulitzer-winning-composer-everyone-wants-to-work-with"
+    },
+    {
+      "title": "Real Madrid beats PSV 5–1 as Arsenal and Manchester City draw in Champions League",
+      "source": "Reuters (via The Star)",
+      "published": "2026-11-25",
+      "url": "https://www.thestar.com.my/sport/football/2026/11/25/soccer-arsenal-and-man-city-held-at-home-real-thump-psv-in-comeback-win"
+    },
+    {
+      "title": "Regulators implement growth-friendly securitisation reforms",
+      "source": "Bank of England",
+      "published": "2026-11-25",
+      "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms"
+    },
+    {
+      "title": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/retail-consumer/retailers-face-rising-ai-cyberattack-threat-ahead-black-friday-many-uninsured-2026-11-25/"
+    },
+    {
+      "title": "Rory Culkin discusses anxiety, fatherhood and the pressure of acting",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/25/rory-culkin-interview-anxiety-fatherhood-famous-brothers"
+    },
+    {
+      "title": "Russia extradites Chinese national wanted over alleged $2.25 billion deposit scheme",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/china/russia-sends-home-chinese-suspected-illegally-raising-23-billion-deposits-2026-11-25/"
+    },
+    {
+      "title": "Russian ballistic-missile attack injures seven in Kyiv",
+      "source": "The Kyiv Independent",
+      "published": "2026-11-25",
+      "url": "https://kyivindependent.com/russia-slams-kyiv-in-ballistic-missile-attack-hits-shopping-center/"
+    },
+    {
+      "title": "Russian government official warns of Ukrainian drone attacks on utility infrastructure this winter",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/russian-government-official-warns-ukrainian-drone-attacks-utility-infrastructure-2026-11-25/"
+    },
+    {
+      "title": "Russian strikes target Ukraine's power transmission network, leaving Odesa households without electricity",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/energy/ukraine-battles-keep-lights-odesa-russia-strikes-grid-2026-11-25/"
+    },
+    {
+      "title": "Saudi Arabia’s PIF looking to sell 25% of Newcastle through share issue",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/football/2026/nov/25/saudi-arabia-pif-newcastle-share-issue"
+    },
+    {
+      "title": "Saudi national kidnapped by suspected Islamic State militants in Niger, sources say",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/saudi-national-kidnapped-by-suspected-islamic-state-militants-niger-sources-say-2026-11-25/"
+    },
+    {
+      "title": "Schumer, Van Hollen add to tallies of supporters for majority leader",
+      "source": "The Washington Post",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/politics/2026/11/25/maine-sen-elect-troy-jackson-endorses-chris-van-hollen-senate-leader/"
+    },
+    {
+      "title": "Second US judge blocks Trump's latest birthright citizenship order",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/government/trumps-newest-order-curtailing-birthright-citizenship-is-blocked-by-second-judge-2026-11-25/"
+    },
+    {
+      "title": "Senegal parliament opposes president's decision to implement revised budget",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/senegal-parliament-adopts-resolution-opposing-presidents-decision-implement-2026-11-25/"
+    },
+    {
+      "title": "Seven-year-old held at Texas immigration center asks Trump to release her",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/louisiana-child-trump-letter-ice-custody"
+    },
+    {
+      "title": "Shein warns recovery will take time as e-commerce fees bite",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/retail-consumer/shein-europe-sales-sink-new-import-fees-bite-2026-11-25/"
+    },
+    {
+      "title": "Somalia: no famine risk among Baidoa IDPs, but millions still face acute food insecurity",
+      "source": "FSNAU / IPC",
+      "published": "2026-11-25",
+      "url": "https://fsnau.org/in-focus/nearly-46-million-people-somalia-will-likely-experience-high-levels-acute-food-insecurity"
+    },
+    {
+      "title": "South Africa's Ramaphosa wins court bid to overturn Farmgate panel report",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/south-africas-ramaphosa-wins-court-case-overturn-farmgate-panel-report-2026-11-25/"
+    },
+    {
+      "title": "South Korea to unveil EV industry support measures as Chinese competition grows",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/transactional/south-korea-unveil-ev-industry-support-measures-chinese-competition-grows-2026-11-25/"
+    },
+    {
+      "title": "South Korea unveils draft stablecoin rules, potential easing of ICO ban",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/government/south-korea-unveils-draft-stablecoin-rules-potential-easing-ico-ban-2026-11-25/"
+    },
+    {
+      "title": "Spain and Morocco compete to host the 2030 World Cup final",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sports/soccer/spain-thought-it-had-2030-world-cup-final-morocco-had-other-plans-2026-11-25/"
+    },
+    {
+      "title": "Spain's Indra targets rapid defence and space growth through 2035",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/aerospace-defense/spains-indra-aims-exceed-12-billion-revenue-by-2030-2026-11-25/"
+    },
+    {
+      "title": "SpongeBob SquarePants cast reflects on 27 years as new holiday special arrives",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/spongebob-squarepants-holiday-special-anniversary-dc3c2a0f2549a0ef79ba76cdcf530421"
+    },
+    {
+      "title": "Steelers cut Aaron Rodgers after the QB rips coach Mike McCarthy on TV following his benching",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/pittsburgh-steelers-aaron-rodgers-mike-mccarthy-fc3541d64c60a659f06a87653e96c247"
+    },
+    {
+      "title": "Study links GLP-1-associated weight loss with higher breast density and mammogram callbacks",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/breast-density-changes-with-glp-1-weight-loss-may-prompt-mammogram-call-backs-2026-11-25/"
+    },
+    {
+      "title": "Study: Climate change driving increased summer thunderstorm activity, flash flood risk in New England",
+      "source": "Brown University",
+      "published": "2026-11-25",
+      "url": "https://www.brown.edu/news/2026-11-25/summer-thunderstorms-new-england-climate"
+    },
+    {
+      "title": "Suspected militants kill at least 30 in Nigeria's Niger state, residents say",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/"
+    },
+    {
+      "title": "Sydney fire-ant colony with multiple queens prompts expanded eradication response",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/25/fire-ants-nest-colony-auburn-sydney-danger-what-you-need-to-know"
+    },
+    {
+      "title": "Taiwan comedian keeps performing under security after alleged attack plot",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sustainability/society-equity/taiwan-comedian-shoots-off-punch-lines-combat-chinas-anger-his-jokes-2026-11-25/"
+    },
+    {
+      "title": "Tardy batter bowled out without facing a ball",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/sports/cricket/tardy-batter-bowled-out-without-facing-ball-2026-11-25/"
+    },
+    {
+      "title": "Targa Resources in talks to acquire Kinetik, Bloomberg News reports",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/energy/targa-resources-talks-acquire-kinetik-bloomberg-news-reports-2026-11-25/"
+    },
+    {
+      "title": "Tata Steel's complex APL Apollo deal draws investor backlash",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/commentary/breakingviews/tata-forges-steel-takeover-with-brute-force-2026-11-25/"
+    },
+    {
+      "title": "These young Republicans have a message for their party: It’s time to ‘grow up’",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/young-republicans-trump-midterm-election-0e823c8c8beedc8f2deccc707c7bb0da"
+    },
+    {
+      "title": "Tiny Robots Deliver Treatments to the Brain",
+      "source": "Caltech",
+      "published": "2026-11-25",
+      "url": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain"
+    },
+    {
+      "title": "Todoist says breach exposed email addresses and legacy password hashes for 6% of users",
+      "source": "Todoist",
+      "published": "2026-11-25",
+      "url": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
+    },
+    {
+      "title": "Trapped on the Tarmac: 3-Hour Flight Delays Spike Under Trump",
+      "source": "The New York Times (via GV Wire)",
+      "published": "2026-11-25",
+      "url": "https://gvwire.com/2026/11/25/trapped-on-the-tarmac-3-hour-flight-delays-spike-under-trump/"
+    },
+    {
+      "title": "U.S. new home sales jump to 10-month high as builders cut prices",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/us-new-home-sales-surge-10-month-high-october-2026-11-25/"
+    },
+    {
+      "title": "UC San Diego Brain Organoids in Space Reveal New Clues to Alzheimer’s Disease",
+      "source": "UC San Diego",
+      "published": "2026-11-25",
+      "url": "https://today.ucsd.edu/story/uc-san-diego-brain-organoids-in-space-reveal-new-clues-to-alzheimers-disease"
+    },
+    {
+      "title": "UK competition watchdog weighs remedies for proposed $25 billion AkzoNobel-Axalta merger",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/legal/litigation/uk-watchdog-considers-akzonobel-axalta-remedies-proposed-25-billion-merger-2026-11-25/"
+    },
+    {
+      "title": "UK considers opening BBC iPlayer to advertising and rival broadcasters",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/media-telecom/uk-advances-plans-bbc-iplayer-expansion-allow-advertising-rival-content-sources-2026-11-25/"
+    },
+    {
+      "title": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls",
+      "source": "GOV.UK",
+      "published": "2026-11-25",
+      "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls"
+    },
+    {
+      "title": "UK embassy in Japan warns of rise in drink spiking and credit card fraud at Tokyo bars",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/world/2026/nov/25/british-embassy-tokyo-warning-tourists-drink-spiking-credit-card-fraud"
+    },
+    {
+      "title": "UK nuclear test veterans win 40-year battle for inquiry into Cold War tests",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/britain-nuclear-test-veterans-cold-war-pacific-2b54ada9198745cc2e7900222bdee8ef"
+    },
+    {
+      "title": "UK PM Burnham defends influencer engagement after criticism of Downing Street videos",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/uk/uk-pm-burnham-defends-influencer-engagement-after-criticism-downing-street-2026-11-25/"
+    },
+    {
+      "title": "UK reportedly moves military aircraft into hangars at night amid drone concerns",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/uk/uk-raf-moving-aircraft-hangars-night-over-possible-drone-threats-sky-news-2026-11-25/"
+    },
+    {
+      "title": "UK watchdog says Colman's sale could ease concerns over $65 billion Unilever deal",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-watchdog-says-colmans-sale-could-address-unilever-mccormick-deal-concerns-2026-11-25/"
+    },
+    {
+      "title": "UK watchdog warns funding uncertainty threatens defence investment plan",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/uk/funding-uncertainty-puts-uk-defence-plan-risk-spending-watchdog-says-2026-11-25/"
+    },
+    {
+      "title": "Ukraine says strike on Russian air base damaged five military aircraft",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/aerospace-defense/ukraine-says-it-struck-major-russian-air-base-damaging-five-planes-2026-11-25/"
+    },
+    {
+      "title": "Ukrainian drones attacked industrial facilities in Russia's Syzran, authorities say",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/markets/commodities/ukrainian-drones-attacked-industrial-facilities-russias-syzran-authorities-say-2026-11-25/"
+    },
+    {
+      "title": "UN sacked Palestinian staff on back of unproven Israeli allegations, tribunal rules",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/world/2026/nov/25/un-sacked-palestinian-staff-on-back-of-unproven-israel-allegations"
+    },
+    {
+      "title": "Underemployment among young U.S. college graduates reaches six-year high",
+      "source": "The Washington Post",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/business/2026/11/25/underemployment-among-those-22-27-years-old-hit-six-year-high/"
+    },
+    {
+      "title": "US famine monitor to halt reporting as funding shortfall hits staff, sources say",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/markets/us/us-famine-monitor-halt-reporting-funding-shortfall-hits-staff-sources-say-2026-11-25/"
+    },
+    {
+      "title": "US FinCEN takes some systems offline after cyber incident, official says",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/us-fincen-takes-some-systems-offline-after-cyber-incident-official-says-2026-11-25/"
+    },
+    {
+      "title": "US grocers serve up Thanksgiving deals even as turkey prices climb",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/retail-consumer/us-grocers-serve-up-thanksgiving-deals-even-turkey-prices-climb-2026-11-25/"
+    },
+    {
+      "title": "US holiday travel ramps up with long airport lines and bad weather",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/travel-thanksgiving-airports-highways-041a81e33ed10df50e89dc04705a6dcc"
+    },
+    {
+      "title": "US jobless claims fall to 189,000, pointing to a steady labour market",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-fall-more-than-expected-2026-11-25/"
+    },
+    {
+      "title": "US orders for core business equipment rise more than expected in October",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-core-capital-goods-orders-beat-expectations-october-2026-11-25/"
+    },
+    {
+      "title": "US-Mexico intelligence cooperation may ease tensions after cartel leader's capture",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/mexico-us-sheinbaum-trump-drones-el-chapo-isidro-cartel-sinaloa-3bd25b8390134f0f7911cff8e321631c"
+    },
+    {
+      "title": "US-sought activist Fergie Chambers says extradition case should not punish his political beliefs",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/fergie-chambers-us-extradition-interview"
+    },
+    {
+      "title": "Vance says Jensen Huang won't need a pardon as scrutiny of Nvidia scandal builds in Washington",
+      "source": "Associated Press / Reuters",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/a8d3d781f182317cbff28863d56add5d"
+    },
+    {
+      "title": "Wall Street recovers most early losses as pullback in AI stocks eases",
+      "source": "Associated Press",
+      "published": "2026-11-25",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-10044b4fb55d3ff20fde9ba9e9acaab1"
+    },
+    {
+      "title": "Walmart-backed PhonePe restarts IPO plans at up to $15 billion valuation",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/world/india/walmart-backed-phonepe-restarts-ipo-process-eyes-up-15-billion-valuation-market-2026-11-25/"
+    },
+    {
+      "title": "Walmart-owned Flipkart CEO Kalyan Krishnamurthy to step down",
+      "source": "Reuters",
+      "published": "2026-11-25",
+      "url": "https://www.reuters.com/business/walmart-owned-flipkarts-kalyan-krishnamurthy-steps-down-ceo-2026-11-25/"
+    },
+    {
+      "title": "WhatsApp now lets you schedule messages in group and individual chats",
+      "source": "TechCrunch",
+      "published": "2026-11-25",
+      "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/"
+    },
+    {
+      "title": "Wolf comeback divides the densely populated Netherlands",
+      "source": "Associated Press (via The Washington Post)",
+      "published": "2026-11-25",
+      "url": "https://www.washingtonpost.com/world/2026/11/25/netherlands-wolf-return-anger-debate/7156e4ec-e8b7-11f1-8db0-6f1e3c389e7c_story.html"
+    },
+    {
+      "title": "Women's Aid reports sharp rise in women killed by men in Ireland",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/society/2026/nov/25/number-of-women-killed-by-men-in-ireland-almost-doubles-in-a-year"
+    },
+    {
+      "title": "Yemen's army reports 654 operations against Houthi positions",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/middle-east/over-100-houthis-killed-or-wounded-in-654-military-operations-yemeni-army/4137870"
+    },
+    {
+      "title": "Yemenis prepare to flee as Houthis advance toward Aden",
+      "source": "The Guardian",
+      "published": "2026-11-25",
+      "url": "https://www.theguardian.com/world/2026/nov/25/yemen-houthis-advance-aden"
+    },
+    {
+      "title": "Zelenskyy says Ukraine awaits US date for next round of peace talks",
+      "source": "Anadolu Agency",
+      "published": "2026-11-25",
+      "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-waiting-for-us-to-set-date-for-new-round-of-peace-talks-with-russia/4137823"
+    }
+  ]
+}
