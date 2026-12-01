@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-01T21:42:59.133Z",
+  "updatedAt": "2026-12-01T23:56:11.284Z",
   "offers": [
+    {
+      "brand": "Macy's",
+      "category": "Promotional gifts",
+      "url": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
+      "sourceUrl": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
+      "source": "Macy's official store events",
+      "region": "Fort Lauderdale Galleria, FL; other locations not independently verified",
+      "checkedAt": "2026-12-01",
+      "status": "Upcoming — listed by provider",
+      "id": "macys-galleria-godiva-202612",
+      "title": "Free Godiva mint dark chocolate bar at Macy's",
+      "description": "Visit the Celebration Station December 26–27 for a complimentary chocolate bar.",
+      "costType": "No purchase",
+      "expiration": "2026-12-27",
+      "terms": "Official Galleria store calendar lists 10 a.m.–9 p.m. December 26–27, while supplies last. No purchase requirement stated for this specific event; confirm locally before traveling."
+    },
+    {
+      "brand": "Macy's",
+      "category": "Promotional gifts",
+      "url": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
+      "sourceUrl": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
+      "source": "Macy's official store events",
+      "region": "Fort Lauderdale Galleria, FL; other locations not independently verified",
+      "checkedAt": "2026-12-01",
+      "status": "Upcoming — listed by provider",
+      "id": "macys-galleria-red-envelope-202612",
+      "title": "Macy's $10 gift card red envelope hunt",
+      "description": "Find a hidden red envelope in the store December 5–6 for a chance to receive a $10 gift card.",
+      "costType": "Giveaway / chance",
+      "expiration": "2026-12-06",
+      "terms": "No purchase necessary. Official Galleria calendar lists 10 a.m.–9 p.m. December 5–6. Limited hidden envelopes; not guaranteed. Official rules: https://www.macys.com/magicalweekends."
+    },
     {
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
