@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-01T18:30:00Z",
+  "offers": [
+    {
+      "id": "cerave-cream",
+      "title": "CeraVe moisturizing cream sample",
+      "category": "Samples",
+      "brand": "CeraVe",
+      "description": "Request a complimentary skincare sample while supplies last.",
+      "url": "https://www.cerave.com/moisturizing-cream-sample",
+      "sourceUrl": "https://www.cerave.com/moisturizing-cream-sample-full-offer-terms",
+      "source": "CeraVe",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "While supplies last",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Request a complimentary skincare sample while supplies last."
+    },
+    {
+      "id": "every-kid",
+      "title": "Every Kid Outdoors national parks pass",
+      "category": "Attractions",
+      "brand": "National Park Service",
+      "description": "Free eligible federal recreation site admission for fourth graders and qualifying family members.",
+      "url": "https://everykidoutdoors.gov/pass.htm",
+      "sourceUrl": "https://www.nps.gov/kids/every-kid-outdoors.htm",
+      "source": "National Park Service",
+      "costType": "Eligibility required",
+      "region": "US",
+      "expiration": "2027-08-31",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Free eligible federal recreation site admission for fourth graders and qualifying family members."
+    },
+    {
+      "id": "smithsonian",
+      "title": "Free Smithsonian museum admission",
+      "category": "Attractions",
+      "brand": "Smithsonian Institution",
+      "description": "Free entry at most Smithsonian museums and the National Zoo; some require timed reservations.",
+      "url": "https://www.si.edu/visit/museums",
+      "sourceUrl": "https://www.si.edu/visit/guidelines",
+      "source": "Smithsonian Institution",
+      "costType": "No purchase",
+      "region": "Washington DC / New York",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Free entry at most Smithsonian museums and the National Zoo; some require timed reservations."
+    },
+    {
+      "id": "kanopy",
+      "title": "Free movie streaming through your library",
+      "category": "Subscriptions",
+      "brand": "Kanopy",
+      "description": "Stream films with a participating library card or university login; library limits may apply.",
+      "url": "https://www.kanopy.com/",
+      "sourceUrl": "https://www.kanopy.com/",
+      "source": "Kanopy",
+      "costType": "Eligibility required",
+      "region": "Participating libraries",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Stream films with a participating library card or university login; library limits may apply."
+    }
+  ]
+}
