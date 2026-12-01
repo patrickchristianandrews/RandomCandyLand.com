@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T20:04:15Z",
+  "updatedAt": "2026-12-01T21:00:38Z",
   "offers": [
+    {
+      "id": "bofa-museums-on-us",
+      "title": "Free museum admission for eligible cardholders",
+      "category": "Attractions",
+      "brand": "Bank of America / Merrill",
+      "description": "Free general admission at participating cultural institutions on the first full weekend of each month; next weekend December 5–6, 2026.",
+      "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+      "sourceUrl": "https://about.bankofamerica.com/en/making-an-impact/arts-and-culture",
+      "source": "Bank of America",
+      "costType": "Eligibility required",
+      "region": "US participating institutions",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Present active eligible Bank of America, Merrill or Private Bank credit/debit card and government-issued photo ID. One general admission per cardholder; guests, special exhibitions and paid extras excluded. Check individual museum procedures."
+    },
     {
       "id": "clean-seat-mini",
       "title": "Free Clean Seat Mini sample",
