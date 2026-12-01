@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:29:12.710Z",
+  "updatedAt": "2026-12-01T00:32:50.746Z",
   "groups": [
     {
       "id": "taiwan-local-elections-2026-11-28",
@@ -312,6 +312,37 @@
           "articleUrl": "https://www.theguardian.com/world/2026/nov/25/spain-election-climate-crisis",
           "emphasis": "Climate policy in the campaign",
           "adds": "Describes limited climate debate and communities recovering from fire damage."
+        }
+      ]
+    },
+    {
+      "id": "chen-jining-investigation-2026-11-25",
+      "title": "China opens investigation into Shanghai party chief Chen Jining",
+      "category": "World",
+      "articleUrls": [
+        "https://www.lemonde.fr/en/international/article/2026/11/26/shanghai-s-chinese-communist-party-secretary-chen-jining-a-rising-star-is-the-latest-victim-of-xi-s-endless-purges_6788674_4.html",
+        "https://www.reuters.com/world/china/chinas-politburo-shrinks-graft-crackdown-spreads-2026-11-25/"
+      ],
+      "analysis": {
+        "summary": "Chinese authorities opened an investigation into Shanghai Communist Party chief Chen Jining over alleged disciplinary and legal violations. Both Reuters and Le Monde place the investigation within a wider campaign affecting senior Politburo members. The allegations against Chen have not been publicly detailed. The investigation is significant because it reaches the party’s highest leadership ranks ahead of its 2027 congress.",
+        "sharedFacts": "Chen Jining is under investigation and is a senior Politburo member; authorities have not disclosed the specific allegations.",
+        "differences": "Reuters emphasizes the anti-corruption watchdog and earlier investigations of senior officials. Le Monde focuses on Chen’s political standing and uncertainty surrounding elite succession.",
+        "unresolved": "The specific allegations, evidence and eventual disciplinary outcome remain undisclosed.",
+        "contextToWatch": "Official disciplinary findings, any leadership replacement and developments ahead of the 2027 party congress.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Le Monde",
+          "articleUrl": "https://www.lemonde.fr/en/international/article/2026/11/26/shanghai-s-chinese-communist-party-secretary-chen-jining-a-rising-star-is-the-latest-victim-of-xi-s-endless-purges_6788674_4.html",
+          "emphasis": "Elite political succession",
+          "adds": "Places Chen’s investigation in the context of the Politburo formed in 2022 and the upcoming congress."
+        },
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/china/chinas-politburo-shrinks-graft-crackdown-spreads-2026-11-25/",
+          "emphasis": "Anti-corruption campaign",
+          "adds": "Identifies the watchdog investigation and earlier cases involving senior military and provincial officials."
         }
       ]
     },
