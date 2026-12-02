@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-02T18:19:19.773Z",
+  "updatedAt": "2026-12-02T18:47:39.816Z",
   "offers": [
+    {
+      "id": "rva-vmfa-faberge",
+      "title": "Explore Fabergé treasures and world art for free",
+      "category": "Unique experiences",
+      "brand": "Virginia Museum of Fine Arts",
+      "description": "See the exceptional public collection of Fabergé objects, Art Nouveau and other art from around the world.",
+      "url": "https://www.vmfa.museum/about-us",
+      "sourceUrl": "https://www.vmfa.museum/about-us",
+      "source": "Virginia Museum of Fine Arts",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "General admission is free; special exhibitions, parking and temporary gallery closures may apply.",
+      "setting": "indoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "rva-library-virginia-exhibitions",
+      "title": "Discover Virginia's history at the Library of Virginia",
+      "category": "Unique experiences",
+      "brand": "Library of Virginia",
+      "description": "Explore free public exhibitions, including historic documents and stories from Virginia's past.",
+      "url": "https://www.lva.virginia.gov/events/exhibitions",
+      "sourceUrl": "https://www.lva.virginia.gov/events/exhibitions",
+      "source": "Library of Virginia",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Check exhibition hours and dates before visiting; some programs require registration.",
+      "setting": "indoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "rva-belle-isle-walk",
+      "title": "Cross the suspended footbridge to Belle Isle",
+      "category": "Unique experiences",
+      "brand": "Friends of James River Park",
+      "description": "Walk over the James River, see rapids and explore island trails and historic ruins.",
+      "url": "https://jamesriverpark.org/explore-the-park-belle-isle/",
+      "sourceUrl": "https://jamesriverpark.org/explore-the-park-belle-isle/",
+      "source": "Friends of James River Park",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Public park; check closures and river conditions. Avoid slippery rocks, high water and storms.",
+      "setting": "outdoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "rva-canal-walk-art",
+      "title": "Discover murals along the historic Canal Walk",
+      "category": "Unique experiences",
+      "brand": "Venture Richmond",
+      "description": "Explore public street art, riverfront paths and historical markers on a self-guided walk.",
+      "url": "https://venturerichmond.com/outdoors/riverfront-canal-walk/",
+      "sourceUrl": "https://venturerichmond.com/outdoors/riverfront-canal-walk/",
+      "source": "Venture Richmond",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free self-guided walk; parking, tours and food optional and may cost extra.",
+      "setting": "outdoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "rva-potterfield-bridge",
+      "title": "Walk over the rapids on the T. Tyler Potterfield Bridge",
+      "category": "Unique experiences",
+      "brand": "Friends of James River Park",
+      "description": "Take in river and skyline views on the pedestrian bridge connecting Brown's Island and Manchester.",
+      "url": "https://jamesriverpark.org/t-tyler-potterfield-memorial-bridge/",
+      "sourceUrl": "https://jamesriverpark.org/t-tyler-potterfield-memorial-bridge/",
+      "source": "Friends of James River Park",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free public walkway. Check park closures and avoid thunderstorms.",
+      "setting": "outdoor",
+      "localSuggestion": true
+    },
     {
       "id": "schlotzskys-wednesday-bogo",
       "title": "Schlotzsky's Wednesday — buy one pizza, flatbread or calzone, get one free",
@@ -95,7 +185,11 @@
       "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free event; food truck and market purchases optional. Check organizer for changes."
+      "terms": "Free event; food truck and market purchases optional. Check organizer for changes.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "mixed"
     },
     {
       "id": "ur-lessons-carols-20261206",
@@ -111,7 +205,11 @@
       "expiration": "2026-12-06",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free concert series. Check the university's listing for service times and registration or seating restrictions."
+      "terms": "Free concert series. Check the university's listing for service times and registration or seating restrictions.",
+      "eventDates": [
+        "2026-12-06"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "magnolia-grange-christmas-20261205",
@@ -127,7 +225,11 @@
       "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "County activity listing states free admission; see organizer for hours and event details."
+      "terms": "County activity listing states free admission; see organizer for hours and event details.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "mixed"
     },
     {
       "id": "io-free-wednesday-improv-dec2026",
@@ -143,7 +245,14 @@
       "expiration": "2026-12-30",
       "checkedAt": "2026-12-02",
       "status": "Active",
-      "terms": "Free admission ticket listed; advance reservation strongly recommended. Optional cocktail package costs $18.15; not required. Age limits, parking costs and remaining ticket inventory not confirmed. No checkout testing."
+      "terms": "Free admission ticket listed; advance reservation strongly recommended. Optional cocktail package costs $18.15; not required. Age limits, parking costs and remaining ticket inventory not confirmed. No checkout testing.",
+      "eventDates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-30"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "vcu-stuflix-elf-20261205",
@@ -159,7 +268,11 @@
       "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free for all; advance seat claim strongly encouraged via official event page. Optional $12 concessions pack; parking costs and seat availability not verified."
+      "terms": "Free for all; advance seat claim strongly encouraged via official event page. Optional $12 concessions pack; parking costs and seat availability not verified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "nowhere-animated-shorts-20261212",
@@ -175,7 +288,11 @@
       "expiration": "2026-12-12",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free screening; RSVP on organizer page. Capacity and parking costs not confirmed."
+      "terms": "Free screening; RSVP on organizer page. Capacity and parking costs not confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "byrd-storytime-20261209",
@@ -191,7 +308,11 @@
       "expiration": "2026-12-09",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free public family event; no tickets needed, first 450 attendees. Parking costs not verified."
+      "terms": "Free public family event; no tickets needed, first 450 attendees. Parking costs not verified.",
+      "eventDates": [
+        "2026-12-09"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "vmhc-chocolate-demos-dec2026",
@@ -207,7 +328,14 @@
       "expiration": "2026-12-26",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free demonstration, all ages, no registration according to local event listing; optional chocolate purchases and separate museum admission may cost extra. Official museum calendar confirms dates."
+      "terms": "Free demonstration, all ages, no registration according to local event listing; optional chocolate purchases and separate museum admission may cost extra. Official museum calendar confirms dates.",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "amc-half-price-tue-wed",
@@ -223,7 +351,12 @@
       "expiration": "Ongoing",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Join free AMC Stubs Insider and attach membership number to ticket purchase. Limit 10 tickets per show date; premium surcharges, convenience fees and taxes extra; exclusions apply."
+      "terms": "Join free AMC Stubs Insider and attach membership number to ticket purchase. Limit 10 tickets per show date; premium surcharges, convenience fees and taxes extra; exclusions apply.",
+      "setting": "indoor",
+      "eventWeekdays": [
+        2,
+        3
+      ]
     },
     {
       "id": "madison-square-holiday-20261203",
@@ -239,7 +372,11 @@
       "expiration": "2026-12-03",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free public admission; registration optional for updates. Giveaways while supplies last; expect crowds. Organizer advises against strollers at tree lighting. Parking not verified."
+      "terms": "Free public admission; registration optional for updates. Giveaways while supplies last; expect crowds. Organizer advises against strollers at tree lighting. Parking not verified.",
+      "eventDates": [
+        "2026-12-03"
+      ],
+      "setting": "outdoor"
     },
     {
       "id": "bhmva-open-house-20261205",
@@ -255,7 +392,11 @@
       "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Free activities and museum entry; donations optional. Registration to meet Soul Santa is already full; other activities remain advertised. Parking not verified."
+      "terms": "Free activities and museum entry; donations optional. Registration to meet Soul Santa is already full; other activities remain advertised. Parking not verified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "bk-walmart-quarterly-free-item",
@@ -287,7 +428,11 @@
       "expiration": "2026-12-03",
       "checkedAt": "2026-12-02",
       "status": "Upcoming",
-      "terms": "Ages 18+. Reserve via organizer calendar. Suggested $5–10 donation is optional; bar purchases optional. Capacity and parking not verified."
+      "terms": "Ages 18+. Reserve via organizer calendar. Suggested $5–10 donation is optional; bar purchases optional. Capacity and parking not verified.",
+      "eventDates": [
+        "2026-12-03"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "nps-tree-light-show-20270101",
@@ -303,7 +448,11 @@
       "expiration": "2027-01-01",
       "checkedAt": "2026-12-02",
       "status": "Upcoming",
-      "terms": "Free public viewing, not the ticketed Dec 3 ceremony. NPS hours 10 a.m.–10 p.m. Sun–Thu, 10 a.m.–11 p.m. Fri–Sat EST. Security closures possible; transport and parking extra."
+      "terms": "Free public viewing, not the ticketed Dec 3 ceremony. NPS hours 10 a.m.–10 p.m. Sun–Thu, 10 a.m.–11 p.m. Fri–Sat EST. Security closures possible; transport and parking extra.",
+      "eventDates": [],
+      "setting": "outdoor",
+      "eventStart": "2026-12-07",
+      "eventEnd": "2027-01-01"
     },
     {
       "id": "gallagher-winterland-20261204",
@@ -319,7 +468,11 @@
       "expiration": "2026-12-04",
       "checkedAt": "2026-12-02",
       "status": "Upcoming",
-      "terms": "Free and open to the public. Separate market purchases, rides and parking may cost extra; giveaways not guaranteed."
+      "terms": "Free and open to the public. Separate market purchases, rides and parking may cost extra; giveaways not guaranteed.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "outdoor"
     },
     {
       "id": "dutch-bros-welcome-drink",
@@ -399,7 +552,11 @@
       "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Reserve space through the organizer's page. Open to everyone; reduced sound and lighting. Subject to seating availability."
+      "terms": "Reserve space through the organizer's page. Open to everyone; reduced sound and lighting. Subject to seating availability.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "coalition-mixer-20261210",
@@ -415,7 +572,11 @@
       "expiration": "2026-12-10",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
-      "terms": "Arrive 10 minutes early to sign up to perform. Audience admission is pay what you wish; snacks and drinks separate."
+      "terms": "Arrive 10 minutes early to sign up to perform. Audience admission is pay what you wish; snacks and drinks separate.",
+      "eventDates": [
+        "2026-12-10"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "mcdonalds-new-app-snack-wrap",
@@ -511,7 +672,11 @@
       "expiration": "2026-12-10",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "All ages, no ticket required, seating first come first served. Toy donation encouraged; food and drinks extra."
+      "terms": "All ages, no ticket required, seating first come first served. Toy donation encouraged; food and drinks extra.",
+      "eventDates": [
+        "2026-12-10"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "funnybone-tampa-mic-20261217",
@@ -527,7 +692,11 @@
       "expiration": "2026-12-17",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "Age 21+; no ticket required. Food and drinks available separately. Performer sign-up at 7 p.m."
+      "terms": "Age 21+; no ticket required. Food and drinks available separately. Performer sign-up at 7 p.m.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "irvine-improv-dec-2026-fee-only",
@@ -543,7 +712,13 @@
       "expiration": "2026-12-08",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "Promo already applied via provider claim links. Ticket fees extra, amount not verified; venue two-item food/beverage minimum applies. Availability varies; individual shows expire on their dates. Not a completely free outing."
+      "terms": "Promo already applied via provider claim links. Ticket fees extra, amount not verified; venue two-item food/beverage minimum applies. Availability varies; individual shows expire on their dates. Not a completely free outing.",
+      "eventDates": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-08"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "subway-subclub-fourth-footlong",
@@ -735,7 +910,11 @@
       "costType": "No purchase",
       "region": "US online",
       "expiration": "2026-12-12",
-      "terms": "Class registration is free. Bring your own craft supplies; materials are not included and may cost money if you do not have them. See individual project supply lists."
+      "terms": "Class registration is free. Bring your own craft supplies; materials are not included and may cost money if you do not have them. See individual project supply lists.",
+      "eventDates": [],
+      "setting": "online",
+      "eventStart": "2026-12-01",
+      "eventEnd": "2026-12-12"
     },
     {
       "id": "bofa-museums-on-us",
@@ -751,7 +930,12 @@
       "expiration": "Ongoing",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "Present active eligible Bank of America, Merrill or Private Bank credit/debit card and government-issued photo ID. One general admission per cardholder; guests, special exhibitions and paid extras excluded. Check individual museum procedures."
+      "terms": "Present active eligible Bank of America, Merrill or Private Bank credit/debit card and government-issued photo ID. One general admission per cardholder; guests, special exhibitions and paid extras excluded. Check individual museum procedures.",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "clean-seat-mini",
@@ -783,7 +967,8 @@
       "expiration": "2026-12-24",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "Reserve a free time slot; extra photo packages optional and paid. Activities vary by store."
+      "terms": "Reserve a free time slot; extra photo packages optional and paid. Activities vary by store.",
+      "setting": "indoor"
     },
     {
       "id": "petsmart-santa-2026",
@@ -799,7 +984,12 @@
       "expiration": "2026-12-13",
       "checkedAt": "2026-12-01",
       "status": "Upcoming",
-      "terms": "Upcoming event only; bring your own phone. RSVP through Treats Rewards for reminders."
+      "terms": "Upcoming event only; bring your own phone. RSVP through Treats Rewards for reminders.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "setting": "indoor"
     },
     {
       "id": "apple-charlie-brown-2026",
@@ -943,7 +1133,8 @@
       "expiration": "Ongoing",
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
-      "terms": "Free general admission except Cooper Hewitt in NYC. Some museums and the zoo require free timed passes."
+      "terms": "Free general admission except Cooper Hewitt in NYC. Some museums and the zoo require free timed passes.",
+      "setting": "mixed"
     },
     {
       "id": "kanopy",
