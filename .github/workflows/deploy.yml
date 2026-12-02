@@ -139,8 +139,23 @@ jobs:
             public/black-friday/product-photos-cache.js
           key: holiday-verified-product-photos-${{ github.run_id }}-${{ github.run_attempt }}
 
+      - name: Validate grocery catalog code
+        run: |
+          node --check scripts/refresh-amazon-grocery.mjs
+          node --check public/amazon-deal-hunter/grocery-catalog.js
+
       - name: Build the entire website
+        env:
+          KEEPA_API_KEY: ${{ secrets.KEEPA_API_KEY }}
+          KEEPA_PUBLICATION_ALLOWED: ${{ vars.KEEPA_PUBLICATION_ALLOWED }}
+          KEEPA_GROCERY_MAX_PAGES: ${{ vars.KEEPA_GROCERY_MAX_PAGES }}
         run: bun run build
+
+      - name: Validate published grocery catalog assets
+        run: |
+          test -s dist/amazon-deal-hunter/grocery-catalog.js
+          test -s dist/amazon-deal-hunter/grocery-feed.json
+          grep -q 'id="grocery-catalog"' dist/amazon-deal-hunter/index.html
 
       - name: Generate two complete fictional 101-answer Unwrapped reports from the actual browser engine
         run: |
