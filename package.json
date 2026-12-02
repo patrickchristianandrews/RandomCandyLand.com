@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
-    "build": "npm run build:holiday-feeds && vite build && node scripts/build-standalone.mjs && node scripts/check-visitor-copy.mjs && python3 scripts/install-liquid-wave.py && npm run verify:holiday-feeds",
+    "build": "npm run build:holiday-feeds && node scripts/refresh-amazon-grocery.mjs && vite build && node scripts/build-standalone.mjs && node scripts/check-visitor-copy.mjs && python3 scripts/install-liquid-wave.py && npm run verify:holiday-feeds",
     "start": "node server.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
