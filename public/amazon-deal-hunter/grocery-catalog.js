@@ -30,19 +30,30 @@ function card(p,reported=false){
 }
 function render(){
  const f=new FormData(form),query=String(f.get('q')||'').trim().toLowerCase(),min=Number(f.get('discount')),max=String(f.get('budget')),cat=f.get('category'),sort=f.get('sort');
- const match=p=>(!query||p.title.toLowerCase().includes(query))&&(!cat||classify(p.title)===cat)&&(max===''||p.price<=Number(max));
+ const fallback=root.querySelector('[data-amazon-fallback]');
+ const url=new URL('https://www.amazon.com/s');
+ url.searchParams.set('i','grocery');url.searchParams.set('rh','p_6:ATVPDKIKX0DER');
+ url.searchParams.set('pct-off',String(min)+'-');
+ const categoryKeywords={'Coffee & tea':'coffee tea','Beverages':'beverages','Snacks & candy':'snacks candy','Breakfast':'breakfast','Pantry & cooking':'pantry food','Protein & nutrition':'protein food'};
+ if(query||categoryKeywords[cat])url.searchParams.set('k',[query,categoryKeywords[cat]].filter(Boolean).join(' '));
+ if(max!==''&&Number(max)>0)url.searchParams.set('high-price',max);
+ if(sort==='price')url.searchParams.set('s','price-asc-rank');
+ if(fallback)fallback.href=url.href;
+ const match=p=>(!query||query.split(/\s+/).every(w=>p.title.toLowerCase().includes(w)))&&(!cat||classify(p.title)===cat)&&(max===''||p.price<=Number(max));
  const order=(a,b)=>sort==='price'?a.price-b.price:sort==='new'?Date.parse(b.checkedAt)-Date.parse(a.checkedAt):(b.discount??-1)-(a.discount??-1)||a.price-b.price;
  const found=products.filter(p=>fresh(p.checkedAt,12)&&match(p)&&p.discount>=min).sort(order);
  grid.replaceChildren(...found.slice(0,visible).map(p=>card(p)));
  status.textContent=sourceStatus+' · '+found.length+' matching direct-Amazon prices. Showing '+Math.min(visible,found.length)+'.';
+ if(!found.length)grid.append(create('p','No verified matching offers are available from the direct data feed. Use the Amazon search link above, or browse the publisher reports below.'));
  more.hidden=found.length<=visible;
  const other=leads.filter(p=>fresh(p.checkedAt,48)&&match(p)&&(p.discount==null?f.get('unknown')==='on':p.discount>=min)).sort(order);
  leadGrid.replaceChildren(...other.map(p=>card(p,true)));
+ if(!other.length)leadGrid.append(create('p','No current publisher reports match these filters. Try lowering the discount or clearing the product name.'));
  leadStatus.textContent=leadMessage+' · '+other.length+' matching publisher leads. Seller, stock and checkout price are not verified.';
 }
 async function load(){
  const id=++request;status.textContent='Loading grocery catalog…';
- const get=async path=>{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('Unavailable');return r.json()};
+ const get=async path=>{const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('Unavailable');return r.json()};
  const [direct,reported]=await Promise.allSettled([get('/amazon-deal-hunter/grocery-feed.json'),get('/black-friday/live-feed.json')]);
  if(id!==request)return;
  products=[];leads=[];
@@ -67,5 +78,11 @@ async function load(){
 }
 form.addEventListener('input',()=>{visible=60;render()});form.addEventListener('submit',e=>{e.preventDefault();visible=60;render()});
 more.addEventListener('click',()=>{visible+=60;render()});root.querySelector('[data-refresh]').addEventListener('click',load);
-load();setInterval(load,15*60000);
+const amazonForm=document.querySelector('#grocery-amazon-search');
+if(amazonForm)amazonForm.addEventListener('submit',event=>{
+ event.preventDefault();const u=new URL(amazonForm.action);
+ for(const [k,v] of new FormData(amazonForm))if(String(v).trim()&&!(k==='s'&&v==='relevanceblender'))u.searchParams.set(k,String(v).trim());
+ location.assign(u.href);
+});
+render();load();setInterval(load,15*60000);
 })();
