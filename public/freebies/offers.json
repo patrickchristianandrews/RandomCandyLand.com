@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-02T08:59:37Z",
+  "updatedAt": "2026-12-02T10:00:00.078Z",
   "offers": [
+    {
+      "id": "dutch-bros-welcome-drink",
+      "title": "Free Dutch Bros medium welcome drink",
+      "category": "Food",
+      "brand": "Dutch Bros",
+      "description": "Sign up for Dutch Rewards in the app to receive a free medium drink.",
+      "url": "https://www.dutchbros.com/rewards/",
+      "sourceUrl": "https://www.dutchbros.com/rewards/",
+      "source": "Dutch Bros official website",
+      "costType": "No purchase",
+      "region": "US Dutch Bros locations",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "New rewards members; check the app for reward expiration and eligible drinks. No checkout testing."
+    },
+    {
+      "id": "dutch-bros-monthly-sticker",
+      "title": "Free Dutch Bros sticker with drink purchase — first Wednesday",
+      "category": "Promotional gifts",
+      "brand": "Dutch Bros",
+      "description": "Get a sticker with each drink purchased on the first Wednesday of each month, including December 2.",
+      "url": "https://www.dutchbros.com/sticker-hub/",
+      "sourceUrl": "https://www.dutchbros.com/sticker-hub/",
+      "source": "Dutch Bros official website",
+      "costType": "Purchase required",
+      "region": "US Dutch Bros locations",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "While supplies last at shops; ordering ahead does not reserve a sticker. Drink purchase required."
+    },
     {
       "id": "dominos-half-price-20261209",
       "title": "Domino’s — 50% off menu-priced pizzas",
