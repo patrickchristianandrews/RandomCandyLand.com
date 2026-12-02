@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T13:59:40.567Z",
+  "updatedAt": "2026-12-02T14:56:21Z",
   "offers": [
+    {
+      "id": "io-free-wednesday-improv-dec2026",
+      "title": "Free Wednesday improv comedy at iO Theater — Chicago",
+      "category": "Comedy tickets",
+      "brand": "iO Theater",
+      "description": "Two Chicago improv ensembles, Dumb John and Birdlady, perform audience-inspired long-form comedy at 1501 N Kingsbury St. December 2, 9, 16 and 30 at 7:30 p.m. Central; doors 7 p.m. Select Free Admission on the ticket page.",
+      "url": "https://www.crowdwork.com/e/the-free-wednesday-show-feat-dumb-john-and-birdlady",
+      "sourceUrl": "https://ioimprov.com/shows/",
+      "source": "iO Theater / Crowdwork",
+      "costType": "No purchase",
+      "region": "Chicago, IL, USA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-02",
+      "status": "Active",
+      "terms": "Free admission ticket listed; advance reservation strongly recommended. Optional cocktail package costs $18.15; not required. Age limits, parking costs and remaining ticket inventory not confirmed. No checkout testing."
+    },
     {
       "id": "vcu-stuflix-elf-20261205",
       "title": "Free Elf screening on the Siegel Center arena videoboard",
