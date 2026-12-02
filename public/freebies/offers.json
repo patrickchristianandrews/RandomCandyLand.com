@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T02:03:43Z",
+  "updatedAt": "2026-12-02T03:56:42.575Z",
   "offers": [
+    {
+      "id": "wendys-frosty-key-tag-2027",
+      "title": "Wendy’s free Jr. Frosty with purchase through 2027 ($3 key tag)",
+      "category": "Food",
+      "brand": "Wendy’s",
+      "description": "Buy a $3 2027 Frosty Key Tag and redeem a complimentary Classic Jr. Frosty with a qualifying purchase through December 31, 2027.",
+      "url": "https://www.wendys.com/adoption/frosty-key-tags",
+      "sourceUrl": "https://www.wendys.com/new-menu-items",
+      "source": "Wendy’s",
+      "costType": "Purchase required",
+      "region": "US participating Wendy’s restaurants",
+      "expiration": "2027-12-31",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "$3 upfront for physical or digital key tag; additional purchase required each redemption. Tags on sale through January 31, 2027 or while supplies last. Physical tag: one per transaction per visit with in-restaurant purchase; digital tag: in-restaurant or mobile purchase. Classic Jr. Frosty only; excludes mix-ins, swirls and toppings. Taxes may apply."
+    },
     {
       "id": "hallmark-monthly-free-card",
       "title": "Free Hallmark greeting card every month",
