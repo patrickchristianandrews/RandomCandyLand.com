@@ -52,7 +52,7 @@ footer{border-top:1px solid #634d70;margin-top:22px;padding:12px 0;color:#beaabd
 </style>
 <h2 id="grocery-hunter-title">🛒 Amazon Grocery Deal Hunter</h2>
 <p>Discover deeply discounted groceries across Amazon's US grocery department. No product name required. Searches request the Amazon.com retail seller filter, not merely Prime or Fulfilled by Amazon.</p>
-<form action="https://www.amazon.com/s" method="get" target="_blank" rel="noopener noreferrer">
+<form id="grocery-amazon-search" action="https://www.amazon.com/s" method="get" target="_self">
 <input type="hidden" name="i" value="grocery">
 <input type="hidden" name="emi" value="ATVPDKIKX0DER">
 <input type="hidden" name="rh" value="p_6:ATVPDKIKX0DER">
@@ -60,37 +60,38 @@ footer{border-top:1px solid #634d70;margin-top:22px;padding:12px 0;color:#beaabd
 <label>Minimum advertised discount<select name="pct-off"><option value="25-">25% or more</option><option value="30-">30% or more</option><option value="40-">40% or more</option><option value="50-" selected>50% or more</option><option value="60-">60% or more</option><option value="70-">70% or more</option><option value="80-">80% or more</option><option value="90-">90% or more</option></select></label>
 <label>Maximum price ($)<input type="number" name="high-price" min="0" step=".01" placeholder="Any price"></label>
 <label>Sort by<select name="s"><option value="relevanceblender">Featured</option><option value="price-asc-rank">Lowest price</option><option value="price-desc-rank">Highest price</option><option value="date-desc-rank">Newest arrivals</option></select></label>
-<button type="submit">Find grocery discounts ↗</button>
+<button type="submit">Find grocery discounts on Amazon ↗</button>
 </form>
-<details open><summary>Explore grocery categories · 50%+ requested</summary><div class="grocery-links"><a href="https://www.amazon.com/s?i=grocery&amp;k=&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">All groceries ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=snacks&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Snacks ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=chips%20crackers&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Chips &amp; crackers ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=candy%20chocolate&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Candy &amp; chocolate ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=coffee&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Coffee ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=tea&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Tea ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=beverages&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Beverages ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=cereal%20oatmeal&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Cereal &amp; oatmeal ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=breakfast%20foods&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Breakfast foods ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=canned%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Canned food ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=soup%20broth&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Soup &amp; broth ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=pasta%20noodles&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Pasta &amp; noodles ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=rice%20grains&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Rice &amp; grains ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=beans%20lentils&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Beans &amp; lentils ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=baking%20ingredients&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Baking ingredients ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=flour%20sugar&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Flour &amp; sugar ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=cooking%20oil&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Cooking oils ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=sauces%20condiments&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Sauces &amp; condiments ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=spices%20seasoning&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Spices &amp; seasonings ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=nuts%20dried%20fruit&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Nuts &amp; dried fruit ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=protein%20bars&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Protein bars ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=jerky&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Jerky ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=nut%20butter&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Nut butters ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=international%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">International foods ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=gluten%20free%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Gluten-free foods ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=organic%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Organic foods ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=baby%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Baby food ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=shelf%20stable%20meals&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Shelf-stable meals ↗</a>
-<a href="https://www.amazon.com/s?i=grocery&amp;k=bulk%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-" target="_blank" rel="noopener noreferrer">Bulk groceries ↗</a></div></details>
+<p><a href="https://www.amazon.com/s?i=grocery&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=40-">Open Amazon grocery discounts directly (40%+ requested) ↗</a></p>
+<details open><summary>Explore grocery categories · 50%+ requested</summary><div class="grocery-links"><a href="https://www.amazon.com/s?i=grocery&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">All groceries ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=snacks&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Snacks ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=chips%20crackers&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Chips &amp; crackers ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=candy%20chocolate&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Candy &amp; chocolate ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=coffee&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Coffee ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=tea&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Tea ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=beverages&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Beverages ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=cereal%20oatmeal&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Cereal &amp; oatmeal ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=breakfast%20foods&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Breakfast foods ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=canned%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Canned food ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=soup%20broth&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Soup &amp; broth ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=pasta%20noodles&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Pasta &amp; noodles ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=rice%20grains&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Rice &amp; grains ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=beans%20lentils&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Beans &amp; lentils ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=baking%20ingredients&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Baking ingredients ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=flour%20sugar&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Flour &amp; sugar ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=cooking%20oil&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Cooking oils ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=sauces%20condiments&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Sauces &amp; condiments ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=spices%20seasoning&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Spices &amp; seasonings ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=nuts%20dried%20fruit&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Nuts &amp; dried fruit ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=protein%20bars&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Protein bars ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=jerky&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Jerky ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=nut%20butter&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Nut butters ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=international%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">International foods ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=gluten%20free%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Gluten-free foods ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=organic%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Organic foods ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=baby%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Baby food ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=shelf%20stable%20meals&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Shelf-stable meals ↗</a>
+<a href="https://www.amazon.com/s?i=grocery&amp;k=bulk%20food&amp;emi=ATVPDKIKX0DER&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=50-">Bulk groceries ↗</a></div></details>
 <p><a href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">Browse Amazon coupons ↗</a> · <a href="https://www.amazon.com/gp/goldbox" target="_blank" rel="noopener noreferrer">Today's Deals ↗</a></p>
 <p><strong>Before buying:</strong> These searches open Amazon directly; the seller and discount URL filters are experimental and Amazon may ignore them, especially in its app. Confirm “Sold by Amazon.com,” stock, and the actual discount on the listing. Coupons and Subscribe &amp; Save may have separate conditions. This is not an exhaustive or verified inventory feed, and advertised reference prices are not historical lows.</p>
 </section>
@@ -103,14 +104,15 @@ footer{border-top:1px solid #634d70;margin-top:22px;padding:12px 0;color:#beaabd
 <label>Maximum price ($)<input name="budget" type="number" min="0" step=".01" placeholder="No limit"></label>
 <label>Grocery category<select name="category"><option value="">All categories</option><option>Coffee &amp; tea</option><option>Beverages</option><option>Snacks &amp; candy</option><option>Breakfast</option><option>Pantry &amp; cooking</option><option>Protein &amp; nutrition</option><option>Other groceries</option></select></label>
 <label>Sort<select name="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="new">Most recently checked</option></select></label>
-<label style="display:flex;align-items:center"><input type="checkbox" name="unknown" style="width:18px;min-height:18px"> Include leads with unknown discounts</label>
+<label style="display:flex;align-items:center"><input type="checkbox" name="unknown" checked style="width:18px;min-height:18px"> Include leads with unknown discounts</label>
 <button type="submit">Filter grocery catalog</button><button type="button" data-refresh>Refresh results</button>
 </form>
+<p><a data-amazon-fallback href="https://www.amazon.com/s?i=grocery&amp;rh=p_6%3AATVPDKIKX0DER&amp;pct-off=40-">Search Amazon directly with these filters ↗</a> — available even if the catalog is empty.</p>
 <h3>Direct Amazon retail price drops</h3><p data-status role="status" aria-live="polite">Loading catalog…</p><div class="af-recent-grid" data-results></div><button type="button" data-more hidden>Show 60 more products</button>
 <h3>Additional Amazon grocery deal reports</h3><p data-lead-status role="status">Loading reports…</p><div class="af-recent-grid" data-leads></div>
 <p>Catalog refreshes every 15 minutes while open. Provider timestamps reflect data collection, not a guarantee of present checkout prices. Confirm the seller, shipping, coupons, stock and exact variant on Amazon. Category classifications are approximate; all tracked groceries remain in All categories.</p>
 </section>
-<script defer src="/amazon-deal-hunter/grocery-catalog.js?v=1"></script>
+<script defer src="/amazon-deal-hunter/grocery-catalog.js?v=2"></script>
 <div id="amazon-finder" data-amazon-finder data-mode="full"></div>
 <section class="explainer" aria-label="How Amazon deal search works">
 <article><h3>1. Choose your product</h3><p>Enter keywords, a brand, or a category. Select your country and department.</p></article>
