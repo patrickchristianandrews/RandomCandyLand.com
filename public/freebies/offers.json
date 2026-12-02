@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T03:56:42.575Z",
+  "updatedAt": "2026-12-02T04:57:58.971Z",
   "offers": [
+    {
+      "id": "epic-strange-antiquities-20261210",
+      "title": "Strange Antiquities PC game — free December 3–10",
+      "category": "Digital",
+      "brand": "Epic Games / Iceberg Interactive",
+      "description": "Upcoming free-to-keep Windows puzzle game, normally listed at $17.99.",
+      "url": "https://store.epicgames.com/p/strange-antiquities-e37660",
+      "sourceUrl": "https://store.epicgames.com/?lang=en-US&pubDate=20260730",
+      "source": "Epic Games Store",
+      "costType": "No purchase",
+      "region": "US and supported Epic regions",
+      "expiration": "2026-12-10",
+      "checkedAt": "2026-12-01",
+      "status": "Upcoming — listed by provider",
+      "terms": "Free claim window December 3–10 according to the official storefront. Sign in to a free Epic account and claim during the promotion; do not purchase before it begins. Exact local cutoff should be confirmed on the store. Checkout not tested."
+    },
     {
       "id": "wendys-frosty-key-tag-2027",
       "title": "Wendy’s free Jr. Frosty with purchase through 2027 ($3 key tag)",
