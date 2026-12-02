@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-02T18:47:39.816Z",
+  "updatedAt": "2026-12-02T19:04:44.581Z",
   "offers": [
+    {
+      "id": "rva-christmas-parade-20261205",
+      "title": "Free Richmond Christmas Parade — giant balloons and marching bands",
+      "category": "Unique experiences",
+      "brand": "Dominion Energy Christmas Parade",
+      "description": "December 5 at 10:15 a.m. Eastern on Broad Street. Giant helium balloons, floats, marching bands and Santa.",
+      "url": "https://www.richmondparade.org/about/viewing-information",
+      "sourceUrl": "https://venturerichmond.com/event/dominion-energy-christmas-parade/1146/",
+      "source": "Dominion Energy Christmas Parade",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free public viewing. Road closures and parking restrictions apply; parking costs not verified. Check current route before leaving.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "gallery5-krampus-kickoff-20261204",
+      "title": "Free Yuletide Monsters art and live music night",
+      "category": "Unique experiences",
+      "brand": "Gallery5",
+      "description": "December 4, 5–11 p.m. Eastern, 200 West Marshall Street. Krampus-inspired art, live music, burlesque and performances.",
+      "url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
+      "sourceUrl": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
+      "source": "Gallery5",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free entry; donations, toy donations, food and drinks optional. Age restrictions and capacity not confirmed; check organizer.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "worcester-festival-lights-20261204",
+      "title": "Free Festival of Lights — interactive lantern and performances",
+      "category": "Unique experiences",
+      "brand": "City of Worcester",
+      "description": "December 4, 4:30–9 p.m. Eastern, Worcester Common. Interactive fabric lantern installation, performances and tree lighting around 6 p.m.",
+      "url": "https://www.worcesterma.gov/announcements/city-worcester-host-festival-lights-dec-4",
+      "sourceUrl": "https://www.worcesterma.gov/announcements/city-worcester-host-festival-lights-dec-4",
+      "source": "City of Worcester",
+      "costType": "No purchase",
+      "region": "Worcester, MA",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free festival admission; food, skating or other extras may cost money. Check city for weather and parking.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "winter-garden-light-up-20261204",
+      "title": "Free Light Up Winter Garden — downtown lights and live entertainment",
+      "category": "Unique experiences",
+      "brand": "City of Winter Garden",
+      "description": "December 4, 6–9 p.m. Eastern, historic downtown and City Hall, 300 W Plant Street. Lighting ceremony at 6:15 p.m. and live entertainment.",
+      "url": "https://www.wgpd.com/910/Light-Up-Winter-Garden-2026---December-4",
+      "sourceUrl": "https://www.wgpd.com/910/Light-Up-Winter-Garden-2026---December-4",
+      "source": "City of Winter Garden",
+      "costType": "No purchase",
+      "region": "Winter Garden, FL",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free admission, rain or shine; food and optional purchases extra. Check city for road closures.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "rva-vmfa-faberge",
       "title": "Explore Fabergé treasures and world art for free",
