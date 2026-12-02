@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-02T08:02:00Z",
+  "updatedAt": "2026-12-02T08:59:37Z",
   "offers": [
+    {
+      "id": "dominos-half-price-20261209",
+      "title": "Domino’s — 50% off menu-priced pizzas",
+      "category": "Food",
+      "brand": "Domino’s",
+      "description": "Choose the half-price pizza deal on the official website or app through December 9.",
+      "url": "https://www.dominos.com/en/about-pizza/pizza-for-delivery/",
+      "sourceUrl": "https://www.dominos.com/en/about-pizza/pizza-for-delivery/",
+      "source": "Domino’s",
+      "costType": "Purchase required",
+      "region": "US participating stores",
+      "expiration": "2026-12-09",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Select carryout or delivery and Add deal. Discount applies to pizza portion only; prices, participation and delivery charges vary. Taxes, tips and other charges may apply. No public code or checkout test verified."
+    },
+    {
+      "id": "itch-elevator-hitch-free",
+      "title": "Elevator Hitch — free Windows and Mac game",
+      "category": "Digital games",
+      "brand": "racheldrawsthis",
+      "description": "Download the surreal horror escape-room visual novel at no cost; optional developer donation.",
+      "url": "https://racheldrawsthis.itch.io/elevator-hitch/purchase",
+      "sourceUrl": "https://racheldrawsthis.itch.io/elevator-hitch/purchase",
+      "source": "Developer on itch.io",
+      "costType": "No purchase",
+      "region": "Online",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Select No thanks, just take me to the downloads. Optional payment is not required. Windows or macOS. Horror content."
+    },
     {
       "id": "bridge9-sensory-improv-20261205",
       "title": "Free sensory-friendly improv comedy show — December 5",
