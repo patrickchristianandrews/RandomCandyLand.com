@@ -94,6 +94,23 @@ footer{border-top:1px solid #634d70;margin-top:22px;padding:12px 0;color:#beaabd
 <p><a href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">Browse Amazon coupons ↗</a> · <a href="https://www.amazon.com/gp/goldbox" target="_blank" rel="noopener noreferrer">Today's Deals ↗</a></p>
 <p><strong>Before buying:</strong> These searches open Amazon directly; the seller and discount URL filters are experimental and Amazon may ignore them, especially in its app. Confirm “Sold by Amazon.com,” stock, and the actual discount on the listing. Coupons and Subscribe &amp; Save may have separate conditions. This is not an exhaustive or verified inventory feed, and advertised reference prices are not historical lows.</p>
 </section>
+<section class="grocery-hunter" id="grocery-catalog" aria-labelledby="grocery-catalog-title">
+<h2 id="grocery-catalog-title">All indexed grocery price drops</h2>
+<p>Direct Amazon retail prices are compared with their tracked 31-day average, not inflated list prices. Recent publisher reports are shown separately because their seller and coupon terms may be unverified.</p>
+<form>
+<label>Find product or brand<input name="q" type="search" placeholder="All grocery products"></label>
+<label>Minimum discount<select name="discount"><option value="25">25%+</option><option value="30">30%+</option><option value="40" selected>40%+</option><option value="50">50%+</option><option value="60">60%+</option><option value="70">70%+</option><option value="80">80%+</option><option value="90">90%+</option></select></label>
+<label>Maximum price ($)<input name="budget" type="number" min="0" step=".01" placeholder="No limit"></label>
+<label>Grocery category<select name="category"><option value="">All categories</option><option>Coffee &amp; tea</option><option>Beverages</option><option>Snacks &amp; candy</option><option>Breakfast</option><option>Pantry &amp; cooking</option><option>Protein &amp; nutrition</option><option>Other groceries</option></select></label>
+<label>Sort<select name="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="new">Most recently checked</option></select></label>
+<label style="display:flex;align-items:center"><input type="checkbox" name="unknown" style="width:18px;min-height:18px"> Include leads with unknown discounts</label>
+<button type="submit">Filter grocery catalog</button><button type="button" data-refresh>Refresh results</button>
+</form>
+<h3>Direct Amazon retail price drops</h3><p data-status role="status" aria-live="polite">Loading catalog…</p><div class="af-recent-grid" data-results></div><button type="button" data-more hidden>Show 60 more products</button>
+<h3>Additional Amazon grocery deal reports</h3><p data-lead-status role="status">Loading reports…</p><div class="af-recent-grid" data-leads></div>
+<p>Catalog refreshes every 15 minutes while open. Provider timestamps reflect data collection, not a guarantee of present checkout prices. Confirm the seller, shipping, coupons, stock and exact variant on Amazon. Category classifications are approximate; all tracked groceries remain in All categories.</p>
+</section>
+<script defer src="/amazon-deal-hunter/grocery-catalog.js?v=1"></script>
 <div id="amazon-finder" data-amazon-finder data-mode="full"></div>
 <section class="explainer" aria-label="How Amazon deal search works">
 <article><h3>1. Choose your product</h3><p>Enter keywords, a brand, or a category. Select your country and department.</p></article>
