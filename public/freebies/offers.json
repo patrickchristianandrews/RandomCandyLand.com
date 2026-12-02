@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:01:06.123Z",
+  "updatedAt": "2026-12-02T05:59:06Z",
   "offers": [
     {
       "id": "7now-711treat-20261231",
@@ -400,22 +400,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Samples cost $0; official sample terms quote approximately $4 shipping for orders not over $35. General shipping page quotes a $40 threshold; confirm final checkout cost."
-    },
-    {
-      "id": "bahama-sno-20261201",
-      "title": "Free shaved ice up to 12 oz",
-      "category": "Food",
-      "brand": "Bahama Buck's",
-      "description": "One complimentary Sno at participating shops on December 1.",
-      "url": "https://bahamabucks.com/locations",
-      "sourceUrl": "https://bahamabucks.com/bahama-bucks-celebrates-20-years-of-free-sno-day/",
-      "source": "Bahama Buck's",
-      "costType": "No purchase",
-      "region": "US participating locations",
-      "expiration": "2026-12-01",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "One per guest, in store; confirm participating shop and hours. Optional extras may cost money."
     },
     {
       "id": "christmas-plus-advent-2026",
