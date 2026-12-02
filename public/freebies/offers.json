@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T00:55:17Z",
+  "updatedAt": "2026-12-02T02:03:43Z",
   "offers": [
+    {
+      "id": "hallmark-monthly-free-card",
+      "title": "Free Hallmark greeting card every month",
+      "category": "Promotional gifts",
+      "brand": "Hallmark",
+      "description": "Free Crown Rewards members receive a monthly coupon for one eligible Just Because greeting card.",
+      "url": "https://www.hallmark.com/crown-rewards/",
+      "sourceUrl": "https://www.hallmark.com/crown-rewards/",
+      "source": "Hallmark",
+      "costType": "No purchase",
+      "region": "US participating Hallmark Gold Crown stores and eligible online orders",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Join Crown Rewards free and check your email or account for your personal monthly coupon. Redeem once at a participating store or online if eligible. Individual coupon deadlines apply. Taxes and online shipping may apply; use in-store redemption to avoid shipping. No paid membership required. Personal codes cannot be redistributed."
+    },
     {
       "id": "epic-bread-fred-20261203",
       "title": "Bread and Fred PC game free to keep",
