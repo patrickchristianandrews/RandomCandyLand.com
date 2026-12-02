@@ -310,10 +310,10 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
 
 
       <section id="rcl-freebies" aria-labelledby="rcl-freebies-title" style={{margin:'24px auto',padding:'20px',width:'min(100%, 1100px)',border:'1px solid #76579a',borderRadius:20,background:'#211a32',color:'#fff',boxSizing:'border-box'}}>
-        <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>FREE STUFF · SAMPLES · EXPERIENCES</div>
-        <h2 id="rcl-freebies-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>🎁 Freebie Finder</h2>
-        <p>Discover free samples, promotional gifts, subscriptions, tickets and attractions. Search by category and check the conditions before claiming.</p>
-        <a href="/freebies/" style={{display:'inline-block',marginTop:8,padding:'10px 18px',borderRadius:12,background:'#e6b6ff',color:'#29123b',fontWeight:800,textDecoration:'none'}}>Browse free stuff ↗</a>
+        <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>FREE THINGS · MEMORABLE EVENTS · REAL DEALS</div>
+        <h2 id="rcl-freebies-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>🎁 Freebie Finder: Things &amp; Events</h2>
+        <p>Discover free things, unique experiences, worthwhile events, tickets, promo codes and high-value deals. Search by category and check the conditions before claiming.</p>
+        <a href="/freebies/" style={{display:'inline-block',marginTop:8,padding:'10px 18px',borderRadius:12,background:'#e6b6ff',color:'#29123b',fontWeight:800,textDecoration:'none'}}>Explore things &amp; events ↗</a>
       </section>
       <NewsDigestPreview />
 
