@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-01T23:56:11.284Z",
+  "updatedAt": "2026-12-02T00:55:17Z",
   "offers": [
+    {
+      "id": "epic-bread-fred-20261203",
+      "title": "Bread and Fred PC game free to keep",
+      "category": "Digital",
+      "brand": "Epic Games / Atari",
+      "description": "Claim the co-op platform game free during the weekly Epic giveaway.",
+      "url": "https://store.epicgames.com/",
+      "sourceUrl": "https://store.epicgames.com/",
+      "source": "Epic Games Store",
+      "costType": "No purchase",
+      "region": "US and supported Epic regions",
+      "expiration": "2026-12-03",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Sign in to a free Epic account, select Bread and Fred under Free Games and claim before December 3 at 11 a.m. Eastern. No subscription required. Checkout not tested."
+    },
+    {
+      "id": "bww-thursday-boneless-bogo",
+      "title": "Buffalo Wild Wings Thursday buy one get one free boneless wings",
+      "category": "Food",
+      "brand": "Buffalo Wild Wings",
+      "description": "Buy a regular-price boneless wing order and get an equal or lesser value order free on Thursdays; 50% savings on two equal-price orders before fees.",
+      "url": "https://www.buffalowildwings.com/bogo-days/",
+      "sourceUrl": "https://www.buffalowildwings.com/bogo-days/",
+      "source": "Buffalo Wild Wings",
+      "costType": "Purchase required",
+      "region": "US participating locations",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-01",
+      "status": "Listed by provider",
+      "terms": "Thursday only for a limited time; limit one, size exclusions apply. Dine-in or direct BWW web/app takeout or delivery; third-party delivery excluded. Cannot combine with other offers. Taxes and fees apply. Checkout not tested."
+    },
     {
       "brand": "Macy's",
       "category": "Promotional gifts",
