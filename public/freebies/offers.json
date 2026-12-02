@@ -1,6 +1,85 @@
 {
-  "updatedAt": "2026-12-02T19:09:11.593Z",
+  "updatedAt": "2026-12-02T19:59:26.454Z",
   "offers": [
+    {
+      "id": "dc-wharf-boat-parade-20261205",
+      "title": "Free Wharf holiday boat parade and fireworks",
+      "category": "Unique experiences",
+      "brand": "The Wharf",
+      "description": "December 5, 5–8 p.m. ET at District Pier: over 60 decorated boats, live music, ornament crafts and fireworks.",
+      "url": "https://www.wharfdc.com/boatparade/",
+      "sourceUrl": "https://www.wharfdc.com/boatparade/",
+      "source": "The Wharf",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free public event. Optional purchases, transportation and parking may cost extra; check weather and organizer updates.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "dc-nmwa-community-20261206",
+      "title": "Free art museum day, makers’ market and studio activities",
+      "category": "Unique experiences",
+      "brand": "National Museum of Women in the Arts",
+      "description": "December 6, 10 a.m.–5 p.m. ET. Explore exhibitions, make art from 10–4 and join collection tours at 11 a.m. or 2 p.m.",
+      "url": "https://nmwa.org/whats-on/calendar/free-community-day-2026-12-06/",
+      "sourceUrl": "https://nmwa.org/whats-on/calendar/free-community-day-2026-12-06/",
+      "source": "National Museum of Women in the Arts",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-06",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free admission; registration recommended. Children 12 and younger need an adult for studio activities. Market and café purchases optional.",
+      "eventDates": [
+        "2026-12-06"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-francis-land-holidays-20261205",
+      "title": "Free historic holiday crafts at Francis Land House",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums",
+      "description": "December 5 starting 10 a.m. ET at 3131 Virginia Beach Blvd. Make pop-up cards and pomanders; storytimes at 10:30 and 11:30 a.m.",
+      "url": "https://culture.virginiabeach.gov/2149",
+      "sourceUrl": "https://culture.virginiabeach.gov/2149",
+      "source": "Virginia Beach History Museums",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free family community day; supplies limited. Advance registration encouraged; walkups welcome. End time not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "boston-gardner-bright-lights-20261203",
+      "title": "Free museum night: lantern making and courtyard music",
+      "category": "Unique experiences",
+      "brand": "Isabella Stewart Gardner Museum",
+      "description": "December 3, 5–9 p.m. ET. Embossed-metal lantern crafts from 5–8 p.m. and live courtyard performances at 6 and 7 p.m.",
+      "url": "https://www.gardnermuseum.org/calendar/bright-lights-winters-night",
+      "sourceUrl": "https://www.gardnermuseum.org/calendar/bright-lights-winters-night",
+      "source": "Isabella Stewart Gardner Museum",
+      "costType": "No purchase",
+      "region": "Boston, MA",
+      "expiration": "2026-12-03",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free Thursday Night; tickets released December 1. Check reservation availability; no checkout or ticket availability testing performed.",
+      "eventDates": [
+        "2026-12-03"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-nga-art",
       "title": "Explore the National Gallery of Art",
