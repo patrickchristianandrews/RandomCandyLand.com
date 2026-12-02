@@ -30,7 +30,7 @@ function eventDates(o,base=today()){
 }
 function selectedDates(){const base=today(),d=q('eventDate').value;if(dateMode==='today')return [base];if(dateMode==='tomorrow')return [addDays(base,1)];if(dateMode==='weekend'){const wd=weekDay(base),sat=wd===0?addDays(base,-1):addDays(base,(6-wd+7)%7);return [sat,addDays(sat,1)].filter(x=>x>=base)}return d?[d]:null}
 function relevantDates(o){const days=eventDates(o),sel=selectedDates();return sel?days.filter(d=>sel.includes(d)):days}
-function forecastType(p){const s=String(p.shortForecast||'').toLowerCase(),raw=p.probabilityOfPrecipitation?.value,pop=typeof raw==='number'?raw:null;if(/rain|shower|drizzle|thunderstorm/.test(s))return 'rain';if(/snow|sleet|ice|freezing|fog|hail/.test(s))return 'other';if(pop!==null&&pop>=50)return 'other';if(/\b(?:sunny|clear)\b/.test(s)&&!/mostly cloudy/.test(s))return 'sun';return s?'other':'unknown'}
+function forecastType(p){const s=String(p.shortForecast||'').toLowerCase(),raw=p.probabilityOfPrecipitation?.value,pop=typeof raw==='number'?raw:null;if(/snow|sleet|ice|freezing|fog|hail/.test(s))return 'other';if(/rain|shower|drizzle|thunderstorm/.test(s))return 'rain';if(pop!==null&&pop>=50)return 'other';if(/\b(?:sunny|clear)\b/.test(s)&&!/mostly cloudy/.test(s))return 'sun';return s?'other':'unknown'}
 function forecastFor(o,d){const k=townOf(o);return k?forecastCache.get(k)?.days?.[d]||null:null}
 function weatherMatch(o){const mode=q('weather').value;if(!mode)return true;if(!isEvent(o))return false;const days=relevantDates(o);if(!days.length)return false;return days.some(d=>(forecastFor(o,d)?.type||'unknown')===mode)}
 function settingMatch(o){const s=q('setting').value;return !s||o.setting===s}
