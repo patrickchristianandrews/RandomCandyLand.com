@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-02T12:02:03Z",
+  "updatedAt": "2026-12-02T12:58:00Z",
   "offers": [
+    {
+      "id": "vmhc-chocolate-demos-dec2026",
+      "title": "Free historic chocolate-making demonstrations and tasting",
+      "category": "Unique experiences",
+      "brand": "Virginia Museum of History & Culture",
+      "description": "Watch chocolate prepared with reproduction 18th-century tools and sample chocolate on December 5, 12, 19 or 26, 11 a.m.–2 p.m. Eastern.",
+      "url": "https://virginiahistory.org/ChocolateDemos",
+      "sourceUrl": "https://www.therichmondexperience.com/happenings",
+      "source": "Virginia Museum of History & Culture",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-26",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free demonstration, all ages, no registration according to local event listing; optional chocolate purchases and separate museum admission may cost extra. Official museum calendar confirms dates."
+    },
+    {
+      "id": "amc-half-price-tue-wed",
+      "title": "AMC — 50% off eligible movie tickets Tuesdays and Wednesdays",
+      "category": "Movie tickets",
+      "brand": "AMC Theatres",
+      "description": "Half off normal adult evening base ticket price on eligible Tuesday and Wednesday showtimes.",
+      "url": "https://www.amctheatres.com/offers",
+      "sourceUrl": "https://www.amctheatres.com/amcstubs/terms-and-conditions",
+      "source": "AMC Theatres",
+      "costType": "Purchase required",
+      "region": "US participating AMC theatres",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Join free AMC Stubs Insider and attach membership number to ticket purchase. Limit 10 tickets per show date; premium surcharges, convenience fees and taxes extra; exclusions apply."
+    },
     {
       "id": "madison-square-holiday-20261203",
       "title": "Free Madison Square Park holiday festival and tree lighting",
