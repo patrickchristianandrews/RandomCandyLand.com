@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-02T19:59:26.454Z",
+  "updatedAt": "2026-12-03T00:55:34.049Z",
   "offers": [
+    {
+      "id": "vb-seaside-cinema-dec2026",
+      "title": "Free Santa’s Seaside Cinema and holiday entertainment",
+      "brand": "Beach Events Virginia Beach",
+      "region": "Virginia Beach, VA",
+      "description": "December 12 and 19, noon–4 p.m. EST at 31st Street Park; outdoor movies start at 1:30 p.m. Holiday entertainment, Santa visits and family activities.",
+      "url": "https://beacheventsvb.com/events/category/all-events/",
+      "sourceUrl": "https://beacheventsvb.com/events/category/all-events/",
+      "source": "Beach Events Virginia Beach",
+      "terms": "Free public admission; shopping and refreshments may cost extra. Check weather, parking and organizer updates.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "setting": "outdoor",
+      "category": "Movie tickets",
+      "costType": "No purchase",
+      "expiration": "2026-12-19",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "vb-guided-mural-tour-20261212",
+      "title": "Free guided ViBe mural walking tour",
+      "brand": "ViBe Creative District / Visit Virginia Beach",
+      "region": "Virginia Beach, VA",
+      "description": "December 12, 10–11:30 a.m. EST. Meet at the LOVE sign at 18th Street and Cypress Avenue for a roughly one-mile guided public art walk.",
+      "url": "https://www.visitvirginiabeach.com/event/second-saturday-vibe-mural-tour/10187/",
+      "sourceUrl": "https://www.visitvirginiabeach.com/event/second-saturday-vibe-mural-tour/10187/",
+      "source": "ViBe Creative District / Visit Virginia Beach",
+      "terms": "No registration required; donations optional. Organizer lists free nearby parking. Children and dogs welcome.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor",
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "dc-smithsonian-holiday-jazz-20261205",
+      "title": "Free Smithsonian holiday jazz concert and Muppets display",
+      "brand": "Smithsonian National Museum of American History",
+      "region": "Washington, DC",
+      "description": "December 5: Muppets collection display 11 a.m.–noon and Smithsonian Jazz Masterworks Orchestra holiday concert 2–4:30 p.m. EST. Concert at Wallace H. Coulter Performance Plaza.",
+      "url": "https://www.si.edu/newsdesk/events/smithsonian-hosts-holiday-family-day-featuring-muppets-display-screening-muppet",
+      "sourceUrl": "https://www.si.edu/newsdesk/events/smithsonian-hosts-holiday-family-day-featuring-muppets-display-screening-muppet",
+      "source": "Smithsonian National Museum of American History",
+      "terms": "Free activities; capacity not confirmed. Separate noon movie screening is marked sold out on the museum calendar; do not rely on walk-in seating.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "indoor",
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider"
+    },
     {
       "id": "dc-wharf-boat-parade-20261205",
       "title": "Free Wharf holiday boat parade and fireworks",
