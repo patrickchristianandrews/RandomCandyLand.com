@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-03T16:00:38Z",
+  "updatedAt": "2026-12-03T17:00:00Z",
   "offers": [
+    {
+      "id": "chandler-tumbleweed-tree-2026",
+      "title": "Free Tumbleweed Tree Lighting and Parade of Lights",
+      "category": "Unique experiences",
+      "brand": "City of Chandler",
+      "description": "December 5, 2026, 4:30–9 p.m. MST at downtown Chandler, 3 S. Arizona Ave., Chandler, AZ. See the distinctive tumbleweed Christmas tree, illuminated parade, musical performances and Santa.",
+      "url": "https://www.chandleraz.gov/events/tumbleweed-tree-lighting-ceremony",
+      "sourceUrl": "https://www.chandleraz.gov/events/tumbleweed-tree-lighting-ceremony",
+      "source": "City of Chandler",
+      "costType": "No purchase",
+      "region": "Chandler, AZ",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free admission. Activities moved to the west side of Dr. AJ Chandler Park. Parking costs, capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "psl-publix-snow-20261205",
       "title": "Free Publix snow experience and Festival of Lights",
