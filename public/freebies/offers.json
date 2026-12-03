@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-03T13:58:07Z",
+  "updatedAt": "2026-12-03T16:00:38Z",
   "offers": [
+    {
+      "id": "psl-publix-snow-20261205",
+      "title": "Free Publix snow experience and Festival of Lights",
+      "category": "Unique experiences",
+      "brand": "City of Port St. Lucie",
+      "description": "December 5, 7–10 p.m. Eastern at MIDFLORIDA Event Center, 9221 SE Event Center Place. A giant snow pit, complimentary desserts and cocoa, music and giveaways; the wider festival runs 2–10 p.m. with a parade and fireworks.",
+      "url": "https://www.cityofpsl.com/News-Stories/2026/Port-St.-Lucie-selected-to-host-Publixs-Warm-Winter-Wonderland",
+      "sourceUrl": "https://www.cityofpsl.com/News-Stories/2026/Port-St.-Lucie-selected-to-host-Publixs-Warm-Winter-Wonderland",
+      "source": "City of Port St. Lucie",
+      "costType": "No purchase",
+      "region": "Port St. Lucie, FL",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free admission for all ages. Food trucks and market purchases optional; ride costs, parking and capacity not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "college-park-winter-wonderland-20261205",
+      "title": "Free Winter Wonderland with ice carving and science shows",
+      "category": "Unique experiences",
+      "brand": "City of College Park",
+      "description": "December 5, 3–7 p.m. Eastern at City Hall Plaza. Ice carving, petting zoo, live music, indoor science demonstrations and tree lighting at 6:45 p.m.",
+      "url": "https://www.collegeparkmd.gov/292/Winter-Wonderland",
+      "sourceUrl": "https://www.collegeparkmd.gov/292/Winter-Wonderland",
+      "source": "City of College Park",
+      "costType": "No purchase",
+      "region": "College Park, MD",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free community event; cocoa and cookies at 5 p.m. while supplies last. Vendor purchases optional; parking and capacity not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "mixed"
+    },
     {
       "id": "orlando-heritage-square-projection-2026",
       "title": "Free Heritage Square holiday architectural projection show",
