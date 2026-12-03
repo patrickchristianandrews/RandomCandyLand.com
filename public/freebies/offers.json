@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-03T11:56:11.972Z",
+  "updatedAt": "2026-12-03T12:56:31Z",
   "offers": [
+    {
+      "id": "corning-glass-holiday-open-house-202612",
+      "title": "Free Corning Museum of Glass holiday open house and live glassmaking",
+      "category": "Unique experiences",
+      "brand": "Corning Museum of Glass",
+      "description": "December 5–6, 9 a.m.–5 p.m. ET, Corning, NY. Watch seasonal hot-glass demonstrations, explore galleries, see a 14-foot glass ornament tree and enjoy holiday music and free cookie decorating.",
+      "url": "https://whatson.cmog.org/seasonal/holiday-open-house",
+      "sourceUrl": "https://whatson.cmog.org/seasonal/holiday-open-house",
+      "source": "Corning Museum of Glass",
+      "costType": "No purchase",
+      "region": "Corning, NY",
+      "expiration": "2026-12-06",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free museum admission and demonstrations both days. Optional crafts cost $1–$5; make-your-own-glass workshops require paid reservations. Food and shopping extra. Capacity and parking terms not confirmed.",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "norfolk-yule-log-20261205",
       "title": "Holiday Yule Log Bonfire & Marketplace",
