@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-03T20:01:33Z",
+  "updatedAt": "2026-12-03T21:04:00Z",
   "offers": [
+    {
+      "id": "dc-nutcracker-mouse-king-20261204",
+      "title": "Free Nutcracker and Mouse King art, music and dance premiere",
+      "category": "Unique experiences",
+      "brand": "11:Eleven gallery",
+      "description": "December 4, 2026, 6–8 p.m. Eastern at 1330 F Street NW, Washington, DC. Original works inspired by the darker Nutcracker fairy tale, including punk, tango, folk blues, animation and electronic music, presented alongside a photography exhibition.",
+      "url": "https://www.eventbrite.com/e/first-fridays-the-nutcracker-and-the-mouse-king-tickets-2005480142091",
+      "sourceUrl": "https://www.downtowndc.org/events/first-fridays-the-nutcracker-and-the-mouse-king/",
+      "source": "DowntownDC BID / 11:Eleven gallery",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "terms": "Free admission; limited seating; advance registration encouraged. Parking costs, age restrictions and remaining ticket inventory not confirmed.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "rockport-tropical-christmas-2026",
       "title": "Free Tropical Christmas festival — illuminated parade, LED kites and fireworks",
@@ -939,22 +959,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Join Shoney's Rewards and use the reward issued at signup. Unless otherwise specified in the reward email, it expires in 30 days. Cannot be combined with other offers; taxes, gratuity and delivery charges not covered. Confirm local acceptance."
-    },
-    {
-      "id": "epic-tiny-sticker-tale-mobile-dec2026",
-      "title": "A Tiny Sticker Tale — free mobile game (normally $3.99)",
-      "category": "Digital games",
-      "brand": "Epic Games Store",
-      "description": "100% discount on the Android version during the giveaway.",
-      "url": "https://store.epicgames.com/p/a-tiny-sticker-tale-android-7c58b7?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/a-tiny-sticker-tale-android-7c58b7?lang=en-US",
-      "source": "Epic Games Store",
-      "costType": "No purchase",
-      "region": "Supported Epic Games Store mobile regions",
-      "expiration": "2026-12-03",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Claim with an Epic account by 11 a.m. Eastern December 3. Compatible device and regional store availability required."
     },
     {
       "id": "glen-allen-holiday-illumination-20261205",
