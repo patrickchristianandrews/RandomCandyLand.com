@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-03T05:57:35Z",
+  "updatedAt": "2026-12-03T07:55:07Z",
   "offers": [
+    {
+      "id": "winter-garden-projection-show-202612",
+      "title": "Free animated holiday projection show and street performers",
+      "category": "Unique experiences",
+      "brand": "City of Winter Garden",
+      "description": "December 4, 5, 6, 11, 12, 13, 18, 19, 20, 26 and 27, 6–9 p.m. ET, City Hall, 300 W. Plant Street. A 25-minute animated light show synchronized to music repeats throughout the evening, with downtown street entertainment.",
+      "url": "https://www.wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026",
+      "sourceUrl": "https://www.wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026",
+      "source": "City of Winter Garden",
+      "costType": "No purchase",
+      "region": "Winter Garden, FL",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free outdoor admission. Optional purchases extra; parking and capacity details not specified in event listing.",
+      "eventDates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "rva-illuminates-20261204",
       "title": "RVA Illuminates skyline and tree lighting",
