@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-03T17:55:57Z",
+  "updatedAt": "2026-12-03T18:56:49Z",
   "offers": [
+    {
+      "id": "rockport-tropical-christmas-2026",
+      "title": "Free Tropical Christmas festival — illuminated parade, LED kites and fireworks",
+      "category": "Unique experiences",
+      "brand": "City of Rockport",
+      "description": "December 5, 2026, 10 a.m. to approximately 6–7 p.m. CST at Rockport Festival Grounds near Rockport Harbor, Texas; illuminated parade and LED kite display begin at 7 p.m., followed by fireworks over the harbor.",
+      "url": "https://rockporttx.gov/844/Rockport-Tropical-Christmas-Festival",
+      "sourceUrl": "https://rockporttx.gov/844/Rockport-Tropical-Christmas-Festival",
+      "source": "City of Rockport",
+      "costType": "No purchase",
+      "region": "Rockport, TX",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "terms": "Free festival admission; Rockport Beach Park offers free access starting at 5 p.m. for parade and fireworks viewing. Food and vendor purchases optional. Reservation, capacity and other parking terms not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
     {
       "checkedAt": "2026-12-03",
       "status": "Listed by provider",
