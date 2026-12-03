@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:56:49Z",
+  "updatedAt": "2026-12-03T20:01:33Z",
   "offers": [
     {
       "id": "rockport-tropical-christmas-2026",
@@ -1570,22 +1570,6 @@
       "terms": "Join Crown Rewards free and check your email or account for your personal monthly coupon. Redeem once at a participating store or online if eligible. Individual coupon deadlines apply. Taxes and online shipping may apply; use in-store redemption to avoid shipping. No paid membership required. Personal codes cannot be redistributed."
     },
     {
-      "id": "epic-bread-fred-20261203",
-      "title": "Bread and Fred PC game free to keep",
-      "category": "Digital",
-      "brand": "Epic Games / Atari",
-      "description": "Claim the co-op platform game free during the weekly Epic giveaway.",
-      "url": "https://store.epicgames.com/",
-      "sourceUrl": "https://store.epicgames.com/",
-      "source": "Epic Games Store",
-      "costType": "No purchase",
-      "region": "US and supported Epic regions",
-      "expiration": "2026-12-03",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Sign in to a free Epic account, select Bread and Fred under Free Games and claim before December 3 at 11 a.m. Eastern. No subscription required. Checkout not tested."
-    },
-    {
       "id": "bww-thursday-boneless-bogo",
       "title": "Buffalo Wild Wings Thursday buy one get one free boneless wings",
       "category": "Food",
@@ -1648,22 +1632,6 @@
       "region": "US participating Target stores",
       "expiration": "2026-12-26",
       "terms": "Clip the one-time Target Circle manufacturer coupon for a qualifying toothbrush. Use free pickup or shop in store; confirm the local price and coupon eligibility. Tax may apply; shipping is not included. No other purchase required."
-    },
-    {
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "id": "epic-firestone-bundle-dec2026",
-      "title": "Free Firestone RPG bonus bundle through Epic Games",
-      "category": "Digital",
-      "brand": "Epic Games / Firestone",
-      "description": "Claim a limited-time in-game bundle advertised as a $100 value by the provider, including a skin, gear chests and other game items.",
-      "url": "https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b?lang=en-US",
-      "source": "Epic Games Store",
-      "costType": "No purchase",
-      "region": "US and supported Epic Games Store regions",
-      "expiration": "2026-12-03",
-      "terms": "Log in to the free-to-play Firestone game through Epic Games Store by December 3 at 11 a.m. Eastern. Epic account required; optional in-game purchases are not required to claim the bundle."
     },
     {
       "checkedAt": "2026-12-01",
