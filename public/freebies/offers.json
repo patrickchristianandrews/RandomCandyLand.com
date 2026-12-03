@@ -1,6 +1,75 @@
 {
-  "updatedAt": "2026-12-03T07:55:07Z",
+  "updatedAt": "2026-12-03T11:56:11.972Z",
   "offers": [
+    {
+      "id": "norfolk-yule-log-20261205",
+      "title": "Holiday Yule Log Bonfire & Marketplace",
+      "category": "Unique experiences",
+      "brand": "Norfolk Festevents",
+      "description": "Outdoor waterfront festival at Town Point Park, Norfolk, VA, Dec 5 noon–8 p.m. ET; ice carving 2–4 p.m., bonfire 4–8 p.m., live music and Santa visits.",
+      "url": "https://festevents.org/events/2026/holiday-yule-log-bonfire",
+      "sourceUrl": "https://festevents.org/events/2026/holiday-yule-log-bonfire",
+      "source": "Norfolk Festevents",
+      "costType": "No purchase",
+      "region": "Norfolk, VA",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free public admission and Santa visits; market purchases optional. Other activity prices and parking fees not confirmed; schedule subject to change.",
+      "setting": "outdoor",
+      "eventDates": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "sf-lets-glow-202612",
+      "title": "Let's Glow SF projection arts festival",
+      "category": "Unique experiences",
+      "brand": "Downtown SF Partnership",
+      "description": "Animated architectural projections by 19 international artists and studios in downtown San Francisco, CA. Dec 4 opening celebration 6–7 p.m. PT, projections 7–10 p.m.; Dec 5–13 projections 5:30–10 p.m. PT.",
+      "url": "https://downtownsf.org/things-to-do/lets-glow-sf",
+      "sourceUrl": "https://downtownsf.org/things-to-do/lets-glow-sf",
+      "source": "Downtown SF Partnership",
+      "costType": "No purchase",
+      "region": "San Francisco, CA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free family-friendly festival; free RSVP offered for opening celebration outside Ferry Building. Parking and transport costs not confirmed.",
+      "setting": "outdoor",
+      "eventDates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ]
+    },
+    {
+      "id": "sarasota-light-night-20261204",
+      "title": "Fresh Fridays: Light Up the Night",
+      "category": "Unique experiences",
+      "brand": "City of Sarasota",
+      "description": "Free outdoor tree lighting and live music at Selby Five Points Park, 1 Central Ave, Sarasota, FL, Dec 4, 7–10 p.m. ET.",
+      "url": "https://www.sarasotafl.gov/Events-directory/Fresh-Fridays-Light-Up-the-Night",
+      "sourceUrl": "https://www.sarasotafl.gov/Events-directory/Fresh-Fridays-Light-Up-the-Night",
+      "source": "City of Sarasota",
+      "costType": "No purchase",
+      "region": "Sarasota, FL",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free and open to all ages; vendor food and drinks optional purchases; parking costs not confirmed.",
+      "setting": "outdoor",
+      "eventDates": [
+        "2026-12-04"
+      ]
+    },
     {
       "id": "winter-garden-projection-show-202612",
       "title": "Free animated holiday projection show and street performers",
