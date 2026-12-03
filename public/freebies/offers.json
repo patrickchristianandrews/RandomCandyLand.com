@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-03T17:00:00Z",
+  "updatedAt": "2026-12-03T17:55:57Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "vb-snowglobe-spectacular-2026",
+      "title": "Free Snowglobe Spectacular at Town Center",
+      "category": "Unique experiences",
+      "brand": "Town Center of Virginia Beach",
+      "description": "Fountain Plaza, Virginia Beach: December 4, 5, 11, 12, 18–23, 5–8 p.m. Eastern. Life-size snow globes, giant ornaments, Santa selfies and live dancers and musicians.",
+      "url": "https://www.towncentervb.com/snowglobe-spectacular-2026-2/",
+      "sourceUrl": "https://www.towncentervb.com/snowglobe-spectacular-2026-2/",
+      "source": "Town Center of Virginia Beach",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-23",
+      "terms": "Free public admission and garage parking; self-guided outdoor display, rain or shine. Capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "gog-overclocked-dec2026",
+      "title": "Free PC game: Overclocked: A History of Violence",
+      "category": "Digital games",
+      "brand": "GOG",
+      "description": "Claim a free copy of the psychological thriller via GOG's official giveaway announcement and follow its claim link.",
+      "url": "https://www.gog.com/en/news/gog_black_friday_claim_your_free_copy_of_overclocked_a_history_of_violence",
+      "sourceUrl": "https://www.gog.com/en/news/gog_black_friday_claim_your_free_copy_of_overclocked_a_history_of_violence",
+      "source": "GOG",
+      "region": "Nationwide",
+      "expiration": "Not specified",
+      "terms": "Official giveaway announced; sign in if prompted. Exact end time not confirmed by official announcement. No checkout testing."
+    },
     {
       "id": "chandler-tumbleweed-tree-2026",
       "title": "Free Tumbleweed Tree Lighting and Parade of Lights",
