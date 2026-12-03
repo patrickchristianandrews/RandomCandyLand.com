@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:59:09.777Z",
+  "updatedAt": "2026-12-03T05:57:35Z",
   "offers": [
     {
       "id": "rva-illuminates-20261204",
@@ -1369,22 +1369,6 @@
       "costType": "Giveaway / chance",
       "expiration": "2026-12-06",
       "terms": "No purchase necessary. Official Galleria calendar lists 10 a.m.–9 p.m. December 5–6. Limited hidden envelopes; not guaranteed. Official rules: https://www.macys.com/magicalweekends."
-    },
-    {
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "id": "walgreens-hotchoco-8x10-20261202",
-      "title": "Free Walgreens 8×10 photo print — code HOTCHOCO",
-      "category": "Promotional gifts",
-      "brand": "Walgreens",
-      "description": "One 8×10 single-image photo enlargement, normally $4.49, free with code HOTCHOCO and free store pickup.",
-      "url": "https://photo.walgreens.com/store/prints",
-      "sourceUrl": "https://photo.walgreens.com/store/deals?tab=Photo+Nav+%7C+Deals",
-      "source": "Walgreens Photo",
-      "costType": "No purchase",
-      "region": "US participating Walgreens stores",
-      "expiration": "2026-12-02",
-      "terms": "Sign in to a free photo account, add one 8×10 print, enter HOTCHOCO online or in the mobile app, and choose free same-day pickup if available. One per household/account. Ends 11:59 p.m. Central December 2. Shipping and applicable taxes are not covered."
     },
     {
       "checkedAt": "2026-12-01",
