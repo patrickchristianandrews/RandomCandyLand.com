@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-03T12:56:31Z",
+  "updatedAt": "2026-12-03T13:58:07Z",
   "offers": [
+    {
+      "id": "orlando-heritage-square-projection-2026",
+      "title": "Free Heritage Square holiday architectural projection show",
+      "category": "Unique experiences",
+      "brand": "City of Orlando",
+      "description": "New holiday projection on the Orange County Regional History Center in downtown Orlando, nightly December 4 through January 4, 5:30–10 p.m. Eastern. Ten-minute shows repeat every 15 minutes.",
+      "url": "https://www.orlando.gov/Events/Holidays-in-Heritage-Square-2026-Projection",
+      "sourceUrl": "https://www.orlando.gov/Events/Holidays-in-Heritage-Square-2026-Projection",
+      "source": "City of Orlando",
+      "costType": "No purchase",
+      "region": "Orlando, FL",
+      "expiration": "2027-01-04",
+      "checkedAt": "2026-12-03",
+      "status": "Listed by provider",
+      "terms": "Free viewing of the building projection; parking costs and reservation requirements not specified by organizer.",
+      "eventStart": "2026-12-04",
+      "eventEnd": "2027-01-04",
+      "setting": "outdoor"
+    },
     {
       "id": "corning-glass-holiday-open-house-202612",
       "title": "Free Corning Museum of Glass holiday open house and live glassmaking",
