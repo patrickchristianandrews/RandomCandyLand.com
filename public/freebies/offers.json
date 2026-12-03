@@ -1,6 +1,106 @@
 {
-  "updatedAt": "2026-12-03T00:55:34.049Z",
+  "updatedAt": "2026-12-03T01:59:09.777Z",
   "offers": [
+    {
+      "id": "rva-illuminates-20261204",
+      "title": "RVA Illuminates skyline and tree lighting",
+      "category": "Unique experiences",
+      "brand": "Venture Richmond",
+      "region": "Richmond, VA",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "outdoor",
+      "description": "December 4, 5 p.m. ET at Kanawha Plaza, 8th and Canal. DJ music and city skyline lighting countdown at 5:58 p.m.",
+      "url": "https://venturerichmond.com/event/rva-illuminates/1173/",
+      "sourceUrl": "https://venturerichmond.com/event/rva-illuminates/1173/",
+      "source": "Venture Richmond",
+      "costType": "No purchase",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free public event. Road closures begin at 2 p.m.; parking restrictions apply."
+    },
+    {
+      "id": "rva-boat-lights-20261212",
+      "title": "Richmond Boat Parade of Lights",
+      "category": "Unique experiences",
+      "brand": "Venture Richmond",
+      "region": "Richmond, VA",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor",
+      "description": "December 12, 5–7 p.m. ET. Illuminated boats on the James River; public viewing between Rocketts Landing and Osbourne Landing.",
+      "url": "https://venturerichmond.com/event/richmond-boat-parade-of-lights/1221/",
+      "sourceUrl": "https://venturerichmond.com/event/richmond-boat-parade-of-lights/1221/",
+      "source": "Venture Richmond",
+      "costType": "No purchase",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free public viewing; check weather, access and parking."
+    },
+    {
+      "id": "rva-vmhc-first-friday-20261204",
+      "title": "Free First Friday at Virginia Museum of History & Culture",
+      "category": "Unique experiences",
+      "brand": "Virginia Museum of History & Culture",
+      "region": "Richmond, VA",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "indoor",
+      "description": "December 4, 5–8 p.m. ET. Free museum admission and family activities.",
+      "url": "https://secure.virginiahistory.org/overview/5382",
+      "sourceUrl": "https://secure.virginiahistory.org/overview/5382",
+      "source": "Virginia Museum of History & Culture",
+      "costType": "No purchase",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Admission free; café purchases optional. Check venue availability."
+    },
+    {
+      "id": "az-casa-grande-electric-parade-20261205",
+      "title": "Electric Light Parade and Glow Before the Show",
+      "category": "Unique experiences",
+      "brand": "City of Casa Grande",
+      "region": "Casa Grande, AZ",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor",
+      "description": "December 5, 2–5 p.m. MST at Peart Park; illuminated parade begins at 5:45 p.m.",
+      "url": "https://www.casagrandeaz.gov/267/Electric-Light-Parade",
+      "sourceUrl": "https://www.casagrandeaz.gov/267/Electric-Light-Parade",
+      "source": "City of Casa Grande",
+      "costType": "No purchase",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free admission; Santa photo line closes at 4:30 p.m. Optional vendor purchases."
+    },
+    {
+      "id": "ca-pasadena-holidayfest-20261205",
+      "title": "Holidayfest on South Lake Avenue",
+      "category": "Unique experiences",
+      "brand": "Visit Pasadena",
+      "region": "Pasadena, CA",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "mixed",
+      "description": "December 5, noon–6 p.m. PT at the Shops on Lake Avenue. Live music, artisan market and Santa activities.",
+      "url": "https://www.visitpasadena.com/events/annual-events/holidayfest/",
+      "sourceUrl": "https://www.visitpasadena.com/events/annual-events/holidayfest/",
+      "source": "Visit Pasadena",
+      "costType": "No purchase",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-02",
+      "status": "Listed by provider",
+      "terms": "Free event; shopping and food optional. Check individual activity availability."
+    },
     {
       "id": "vb-seaside-cinema-dec2026",
       "title": "Free Santa’s Seaside Cinema and holiday entertainment",
