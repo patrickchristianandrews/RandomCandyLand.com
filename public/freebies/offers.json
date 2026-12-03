@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-03T21:04:00Z",
+  "updatedAt": "2026-12-03T21:57:54.235Z",
   "offers": [
+    {
+      "id": "rva-church-hill-candlelight-20261204",
+      "title": "Free Church Hill Candlelight Walk with bagpipes and caroling",
+      "category": "Unique experiences",
+      "brand": "Church Hill Association",
+      "description": "December 4, 2026, 7:30 p.m. Eastern, starting at Jefferson Park in Richmond and reaching Libby Hill Park around 8 p.m. Walk historic streets with the Greater Richmond Pipes & Drums, followed by caroling and live music. Optional church services at 6:45 and 7 p.m.",
+      "url": "https://www.churchhill.org/holiday",
+      "sourceUrl": "https://www.churchhill.org/holiday",
+      "source": "Church Hill Association",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "terms": "Free public walk, family-friendly. Bring a candle or collect a battery-operated candle at the park. Food and beverages optional; separate Sunday house tour is paid. Parking and capacity not specified.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "rva-vmfa-reveille-ringers-20261204",
+      "title": "Free holiday handbell concerts at VMFA",
+      "category": "Unique experiences",
+      "brand": "Virginia Museum of Fine Arts",
+      "description": "December 4, 2026, 6 and 7 p.m. Eastern, two 30-minute holiday handbell performances in the Cochrane Atrium, 200 N Arthur Ashe Boulevard, Richmond.",
+      "url": "https://www.eventbrite.com/e/christmas-music-with-the-reveille-ringers-at-vmfa-tickets-2005168283313",
+      "sourceUrl": "https://reservations.vmfa.museum/state/Info.aspx?EventID=128",
+      "source": "VMFA / Reveille United Methodist Church",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "terms": "Free performances for all ages; optional refreshments and paid museum extras. Parking costs and capacity not confirmed.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-nutcracker-mouse-king-20261204",
       "title": "Free Nutcracker and Mouse King art, music and dance premiere",
