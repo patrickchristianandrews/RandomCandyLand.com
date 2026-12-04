@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-04T07:02:38.388Z",
+  "updatedAt": "2026-12-04T11:03:04.000Z",
   "offers": [
+    {
+      "id": "va-capitol-tree-mansion-2026-12-04",
+      "title": "Free Capitol Christmas tree lighting and Executive Mansion open house",
+      "category": "Unique experiences",
+      "brand": "Governor of Virginia",
+      "description": "Friday December 4: choir at 5 p.m., tree lighting at 5:15 p.m. on the Virginia State Capitol steps, and decorated Executive Mansion open house 5:30–7 p.m. Eastern, Richmond, VA.",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130339-en.html",
+      "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130339-en.html",
+      "source": "Governor of Virginia official announcement",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-04",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "terms": "Free and open to the public; no advance registration required. Parking costs and capacity not specified.",
+      "eventDates": [
+        "2026-12-04"
+      ],
+      "setting": "mixed"
+    },
     {
       "id": "denver-parade-lights-2026",
       "title": "Free 9NEWS Parade of Lights",
