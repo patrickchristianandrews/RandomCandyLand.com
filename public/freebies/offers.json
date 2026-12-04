@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:03:32Z",
+  "updatedAt": "2026-12-04T05:58:53Z",
   "offers": [
     {
       "category": "Unique experiences",
@@ -1283,26 +1283,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Paid Walmart+ membership and Royal Perks account required. Activate in Offers before ordering; condiments do not qualify. No third-party delivery, stacking or substitutions; taxes and delivery fees extra. No checkout testing."
-    },
-    {
-      "id": "gallery5-winter-witch-20261203",
-      "title": "Free winter witch live-model drawing workshop — Dec 3",
-      "category": "Unique experiences",
-      "brand": "Gallery5",
-      "description": "Draw a costumed Alpine folklore character with supplies provided. December 3, 7–10 p.m. EST, programming at 7:15 p.m.",
-      "url": "https://gallery5arts.org/calendar",
-      "sourceUrl": "https://gallery5arts.org/calendar",
-      "source": "Gallery5",
-      "costType": "No purchase",
-      "region": "Richmond, VA — 200 W Marshall St",
-      "expiration": "2026-12-03",
-      "checkedAt": "2026-12-02",
-      "status": "Upcoming",
-      "terms": "Ages 18+. Reserve via organizer calendar. Suggested $5–10 donation is optional; bar purchases optional. Capacity and parking not verified.",
-      "eventDates": [
-        "2026-12-03"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "nps-tree-light-show-20270101",
