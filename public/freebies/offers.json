@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-04T05:58:53Z",
+  "updatedAt": "2026-12-04T07:02:38.388Z",
   "offers": [
+    {
+      "id": "denver-parade-lights-2026",
+      "title": "Free 9NEWS Parade of Lights",
+      "category": "Unique experiences",
+      "brand": "Downtown Denver Partnership",
+      "description": "December 5 at 6 p.m. Mountain time, downtown Denver, starting near 14th and Bannock. Illuminated floats, giant balloons and marching bands.",
+      "url": "https://www.downtowndenver.com/parade-of-lights",
+      "sourceUrl": "https://www.downtowndenver.com/parade-of-lights",
+      "source": "Downtown Denver Partnership",
+      "costType": "No purchase",
+      "region": "Denver, CO",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "terms": "Free street viewing; optional paid grandstand/VIP seats. Parking costs and end time not confirmed.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "danbury-light-lights-2026",
+      "title": "Free Light the Lights winter festival",
+      "category": "Unique experiences",
+      "brand": "CityCenter Danbury",
+      "description": "December 5, 4–7 p.m. Eastern, CityCenter Green, 1 Ives Street. A 40-foot tree lighting, fire truck parade, live entertainment and complimentary hot chocolate and soup.",
+      "url": "https://citycenterdanbury.com/event/2026-light-the-lights-winter-festival/",
+      "sourceUrl": "https://citycenterdanbury.com/event/2026-light-the-lights-winter-festival/",
+      "source": "CityCenter Danbury",
+      "costType": "No purchase",
+      "region": "Danbury, CT",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "terms": "Free admission for everyone; vendor purchases optional. Parking and capacity not specified.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
     {
       "category": "Unique experiences",
       "costType": "No purchase",
