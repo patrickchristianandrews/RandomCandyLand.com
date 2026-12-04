@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-04T13:59:25.000Z",
+  "updatedAt": "2026-12-04T16:56:35.000Z",
   "offers": [
+    {
+      "id": "psl-festival-lights-20261205",
+      "title": "Free Festival of Lights: parade, Elton John tribute and fireworks",
+      "category": "Unique experiences",
+      "brand": "City of Port St. Lucie",
+      "description": "December 5, 2026, 2–10 p.m. Eastern at MIDFLORIDA Event Center, 9221 SE Event Center Place, Port St. Lucie. Parade at 6 p.m., tree lighting at 7 p.m., tribute concert at 7:30 p.m. and fireworks at 9 p.m.",
+      "url": "https://www.midfloridaeventcenter.com/Events/Festival-of-Lights",
+      "sourceUrl": "https://www.midfloridaeventcenter.com/Events/Festival-of-Lights",
+      "source": "MIDFLORIDA Event Center",
+      "costType": "No purchase",
+      "region": "Port St. Lucie, FL",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "terms": "Organizer confirms free admission. Food, merchandise and carnival rides may cost extra. Toy donation encouraged, not stated as required. Registration, age limits, capacity and parking price not specified. Parking garage closes temporarily before parade and fireworks; schedule subject to change.",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "dc-deck-alleys-202612",
       "title": "Free Deck the Alleys holiday installations and live music",
