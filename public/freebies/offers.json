@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-04T00:01:39.790Z",
+  "updatedAt": "2026-12-04T02:03:32Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "setting": "outdoor",
+      "id": "round-rock-light-up-lake-202612",
+      "title": "Free Light Up the Lake: floating lights and fireworks",
+      "brand": "City of Round Rock",
+      "description": "December 4 and 5, 6–10 p.m. CST at Old Settlers Park. Giant illuminated balloons over Bright Lake, recurring light shows, live music and fireworks at 9:30 p.m. each night.",
+      "url": "https://www.roundrocktexas.gov/event/lightupthelake/",
+      "sourceUrl": "https://www.roundrocktexas.gov/news/round-rocks-light-up-the-lake-event-know-before-you-go-2/",
+      "source": "City of Round Rock",
+      "region": "Round Rock, TX",
+      "expiration": "2026-12-05",
+      "eventDates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "terms": "Free public admission. Food and vendor purchases optional; walking paths include grass. Parking map on city site; parking fees, capacity and reservation requirements not specified."
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "setting": "outdoor",
+      "id": "norfolk-ocean-view-tree-20261206",
+      "title": "Free Ocean View holiday tree lighting and family festival",
+      "brand": "Norfolk Festevents",
+      "description": "December 6, 3–6 p.m. EST at Ocean View Beach Park, 100 W Ocean View Ave. Petting zoo, train rides, crafts, swing music and tree lighting at 5:15 p.m.",
+      "url": "https://www.visitnorfolk.com/event/ocean-view-holiday-tree-lighting/",
+      "sourceUrl": "https://www.norfolk.gov/m/newsflash/home/detail/10333",
+      "source": "City of Norfolk and VisitNorfolk",
+      "region": "Norfolk, VA",
+      "expiration": "2026-12-06",
+      "eventDates": [
+        "2026-12-06"
+      ],
+      "terms": "Free admission; Santa visits 3:30–5 p.m. Food and shopping optional. Parking fees, capacity and registration requirements not specified; programming subject to change."
+    },
     {
       "category": "Unique experiences",
       "costType": "No purchase",
@@ -583,26 +624,6 @@
       "eventDates": [
         "2026-12-05"
       ]
-    },
-    {
-      "id": "boston-gardner-bright-lights-20261203",
-      "title": "Free museum night: lantern making and courtyard music",
-      "category": "Unique experiences",
-      "brand": "Isabella Stewart Gardner Museum",
-      "description": "December 3, 5–9 p.m. ET. Embossed-metal lantern crafts from 5–8 p.m. and live courtyard performances at 6 and 7 p.m.",
-      "url": "https://www.gardnermuseum.org/calendar/bright-lights-winters-night",
-      "sourceUrl": "https://www.gardnermuseum.org/calendar/bright-lights-winters-night",
-      "source": "Isabella Stewart Gardner Museum",
-      "costType": "No purchase",
-      "region": "Boston, MA",
-      "expiration": "2026-12-03",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free Thursday Night; tickets released December 1. Check reservation availability; no checkout or ticket availability testing performed.",
-      "eventDates": [
-        "2026-12-03"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "dc-nga-art",
@@ -1226,26 +1247,6 @@
         2,
         3
       ]
-    },
-    {
-      "id": "madison-square-holiday-20261203",
-      "title": "Free Madison Square Park holiday festival and tree lighting",
-      "category": "Unique experiences",
-      "brand": "Madison Square Park Conservancy",
-      "description": "December 3, noon–5:30 p.m. EST; live music, complimentary treats and a 40-foot tree lighting at 5 p.m. at the site of NYC's first public tree lighting.",
-      "url": "https://madisonsquarepark.org/community/calendar/event/madison-square-park-holiday-tree-lighting/",
-      "sourceUrl": "https://madisonsquarepark.org/community/calendar/event/madison-square-park-holiday-tree-lighting/",
-      "source": "Madison Square Park Conservancy",
-      "costType": "No purchase",
-      "region": "New York, NY — Madison Square Park",
-      "expiration": "2026-12-03",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public admission; registration optional for updates. Giveaways while supplies last; expect crowds. Organizer advises against strollers at tree lighting. Parking not verified.",
-      "eventDates": [
-        "2026-12-03"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "bhmva-open-house-20261205",
