@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-03T21:57:54.235Z",
+  "updatedAt": "2026-12-04T00:01:39.790Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "id": "rva-krampus-holidaze-20261205",
+      "title": "Free Krampusnacht Holidaze Market",
+      "brand": "Gallery5",
+      "description": "December 5, 11 am–4 pm Eastern, Gallery5, 200 W Marshall St, Richmond. Spooky Yuletide handmade art and gifts from local artists.",
+      "url": "https://calendar.richmondcultureworks.org/events/rva-krampusnacht-holidaze-market/",
+      "sourceUrl": "https://calendar.richmondcultureworks.org/events/rva-krampusnacht-holidaze-market/",
+      "source": "Gallery5 via Richmond CultureWorks",
+      "region": "Richmond, VA",
+      "terms": "Free admission, all ages. Optional purchases and requested new unwrapped toy donations; parking and capacity not specified.",
+      "setting": "mixed"
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-03",
+      "status": "active",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "id": "dc-hirshhorn-guided-20261205",
+      "title": "Free Hirshhorn contemporary art guided tour",
+      "brand": "Smithsonian Hirshhorn",
+      "description": "December 5, 11:30 am–12:30 pm Eastern. Meet in the Hirshhorn lobby for a guided discussion of modern and contemporary art.",
+      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-05/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-05/",
+      "source": "Smithsonian Hirshhorn",
+      "region": "Washington, DC",
+      "terms": "Free; no registration required. Groups of 10 or more should request a group experience. Parking and capacity not specified.",
+      "setting": "indoor"
+    },
     {
       "id": "rva-church-hill-candlelight-20261204",
       "title": "Free Church Hill Candlelight Walk with bagpipes and caroling",
