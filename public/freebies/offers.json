@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-04T19:57:03.485Z",
+  "updatedAt": "2026-12-04T22:03:21.920Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "costType": "No purchase",
+      "id": "rva-philharmonic-holiday-pops-20261207",
+      "title": "Free Richmond Philharmonic Holiday Pops concert",
+      "category": "Unique experiences",
+      "brand": "Richmond Philharmonic",
+      "source": "Richmond Philharmonic",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-07",
+      "eventDates": [
+        "2026-12-07"
+      ],
+      "setting": "indoor",
+      "description": "December 7, 7–8:30 p.m. Eastern at James Center Atrium, 100 South 12th Street. Live orchestra performs seasonal classics.",
+      "url": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
+      "sourceUrl": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
+      "terms": "General admission free. Paid reserved tables include refreshments and parking validation; general admission parking costs and capacity not specified. See organizer for attendance details."
+    },
+    {
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "costType": "No purchase",
+      "id": "dc-native-art-market-202612",
+      "title": "Free Smithsonian Native Art Market",
+      "category": "Unique experiences",
+      "brand": "Smithsonian",
+      "source": "National Museum of the American Indian",
+      "region": "Washington, DC",
+      "expiration": "2026-12-06",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "setting": "indoor",
+      "description": "December 5 and 6, 10 a.m.–5 p.m. Eastern at National Museum of the American Indian, Fourth Street and Independence Avenue SW. Meet acclaimed Indigenous artists and browse jewelry, pottery, sculpture and other works.",
+      "url": "https://americanindian.si.edu/native-art-market/",
+      "sourceUrl": "https://americanindian.si.edu/native-art-market/",
+      "terms": "Museum admission is free without tickets (https://americanindian.si.edu/visit/dc). Artwork and food optional paid extras. No museum parking; metered street parking and commercial garages available. Event capacity not specified."
+    },
+    {
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "costType": "No purchase",
+      "brand": "Natural Grocers",
+      "source": "Natural Grocers",
+      "region": "US",
+      "url": "https://www.naturalgrocers.com/holly-deals",
+      "sourceUrl": "https://www.naturalgrocers.com/holly-deals",
+      "id": "natural-grocers-holiday-bag-20261205",
+      "title": "Free Natural Grocers holiday gift bag",
+      "category": "Promotional gifts",
+      "expiration": "2026-12-05",
+      "description": "December 5: first 200 visitors at participating stores receive a holiday bag; 20 random bags contain gift cards worth up to $50.",
+      "terms": "No purchase or payment required. One bag per person, first come first served, no rainchecks. Employees and household members excluded. Gift card is chance-based, not guaranteed. Check local store hours."
+    },
+    {
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "costType": "No purchase",
+      "brand": "Natural Grocers",
+      "source": "Natural Grocers",
+      "region": "US",
+      "url": "https://www.naturalgrocers.com/holly-deals",
+      "sourceUrl": "https://www.naturalgrocers.com/holly-deals",
+      "id": "natural-grocers-holiday-samples-20261219",
+      "title": "Free holiday treats and popcorn at Natural Grocers",
+      "category": "Samples",
+      "expiration": "2026-12-19",
+      "description": "December 19, noon–2 p.m. local time: sample holiday sweets and freshly popped popcorn at participating stores.",
+      "terms": "While supplies last; in-store sampling. No purchase stated."
+    },
     {
       "category": "Unique experiences",
       "brand": "City of Alexandria",
