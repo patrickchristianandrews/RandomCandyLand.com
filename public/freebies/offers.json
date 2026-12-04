@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-04T11:03:04.000Z",
+  "updatedAt": "2026-12-04T13:59:25.000Z",
   "offers": [
+    {
+      "id": "dc-deck-alleys-202612",
+      "title": "Free Deck the Alleys holiday installations and live music",
+      "category": "Unique experiences",
+      "brand": "Georgetown BID",
+      "description": "December 5 and 12, 3–6 p.m. Eastern, Oak Alley (3131 M St NW) and Sovereign Alley (1206 Wisconsin Ave NW), Washington DC. Illuminated alleys, ornament decorating, live music, DJs, stilt walkers and complimentary gingerbread cookies.",
+      "url": "https://georgetowndc.com/event/deck-the-alleys/2026-12-05/",
+      "sourceUrl": "https://georgetowndc.com/event/deck-the-alleys/2026-12-05/",
+      "source": "Georgetown BID",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "terms": "Public outdoor festivities; optional food and merchandise purchases. No registration requirement stated; parking costs and capacity not specified.",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "va-capitol-tree-mansion-2026-12-04",
       "title": "Free Capitol Christmas tree lighting and Executive Mansion open house",
