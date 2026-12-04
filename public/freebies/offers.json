@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-04T16:56:35.000Z",
+  "updatedAt": "2026-12-04T19:57:03.485Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "brand": "City of Alexandria",
+      "source": "City of Alexandria",
+      "costType": "No purchase",
+      "region": "Alexandria, VA",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor",
+      "id": "alexandria-scottish-walk-20261205",
+      "title": "Free Scottish Walk Holiday Parade — bagpipes and Scottish clans",
+      "description": "December 5, 2026, 10:30 a.m.–approximately 12:30 p.m. Eastern, Old Town Alexandria. Scottish clans in tartan, pipe and drum bands and community groups parade from Wolfe and St. Asaph streets to Pitt and Duke streets.",
+      "url": "https://www.alexandriava.gov/HolidayParades",
+      "sourceUrl": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63743",
+      "terms": "City calendar confirms free admission. Main city parade page gives 12:30 p.m. end; calendar lists noon. Road closures and parking restrictions apply; parking price, capacity and age limits not specified. Public street viewing; no registration stated."
+    },
+    {
+      "category": "Unique experiences",
+      "brand": "City of Alexandria",
+      "source": "City of Alexandria",
+      "costType": "No purchase",
+      "region": "Alexandria, VA",
+      "expiration": "2026-12-05",
+      "checkedAt": "2026-12-04",
+      "status": "active",
+      "eventDates": [
+        "2026-12-05"
+      ],
+      "setting": "outdoor",
+      "id": "alexandria-boat-parade-20261205",
+      "title": "Free Alexandria Holiday Boat Parade of Lights",
+      "description": "December 5, 2026, 2–8 p.m. Eastern dockside festivities at Waterfront Park, 1 Prince Street, Alexandria. Illuminated boats pass the Potomac waterfront beginning around 5:30 p.m.",
+      "url": "https://www.alexandriava.gov/HolidayParades",
+      "sourceUrl": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63744",
+      "terms": "City confirms free admission. Arrive before 5:30 p.m.; viewing space at City Marina and Waterfront Park is limited. Road closures and parking restrictions apply; parking price and age limits not specified. No registration stated for public viewing."
+    },
     {
       "id": "psl-festival-lights-20261205",
       "title": "Free Festival of Lights: parade, Elton John tribute and fireworks",
