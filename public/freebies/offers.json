@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-05T11:55:51Z",
+  "updatedAt": "2026-12-05T14:02:20Z",
   "offers": [
+    {
+      "id": "arbys-bogo-sandwich-20261206",
+      "title": "Arby's buy one sandwich, get one free",
+      "category": "BOGO",
+      "brand": "Arby's",
+      "description": "Loaded Rewards members can buy one eligible sandwich and get another of equal or lesser value free through December 6. Equal-priced sandwiches yield 50% savings before tax.",
+      "url": "https://www.arbys.com/",
+      "sourceUrl": "https://www.arbys.com/?locationID=6781&y_source=1_MjAyMzUyNjA4MS01NTMtbG9jYXRpb24ub3JkZXJfdXJs",
+      "source": "Arby's official promotion",
+      "costType": "Purchase required",
+      "region": "Nationwide",
+      "expiration": "2026-12-06",
+      "checkedAt": "2026-12-05",
+      "status": "Active",
+      "terms": "Sign in or join Loaded Rewards and redeem the BOGO offer at participating US locations. Limit one; excludes cheesesteak, limited-time products, modifiers and third-party delivery. Taxes and fees extra; cannot combine. No public code stated."
+    },
+    {
+      "id": "shake-shack-ourtreat-20261207",
+      "title": "Free ShackBurger with $10 purchase — OURTREAT",
+      "category": "BOGO",
+      "brand": "Shake Shack",
+      "description": "Add a single ShackBurger and at least $10 of other qualifying food or beverages; enter OURTREAT at checkout. Free burger, maximum savings $8.99; not 50% off the entire basket.",
+      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "source": "Shake Shack official promotion",
+      "costType": "Purchase required",
+      "region": "Contiguous US",
+      "expiration": "2026-12-07",
+      "checkedAt": "2026-12-05",
+      "status": "Active",
+      "terms": "Participating locations; kiosk, official app or website. One per order, while supplies last. No drive-through or third-party delivery; excludes most special venues, paid add-ons, gift cards, taxes and fees from qualifying minimum. Cannot combine."
+    },
     {
       "id": "sf-nights-of-wonder-2026",
       "title": "Free Nights of Wonder — Pyramid of Light holiday festival",
