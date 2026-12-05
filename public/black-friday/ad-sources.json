@@ -3,7 +3,7 @@
   "description": "Dated 2026 sources with expired flyers separated from current/upcoming offers. Link checks do not verify individual prices or all ad contents.",
   "ads": [
     {
-      "name": "Target Black Friday 2026 – 77-page circular (Nov 22–29)",
+      "name": "Target November 2026 – 77-page circular (Nov 22–29)",
       "url": "https://cataloguethisweek.com/us/flyer/target-black-friday-deals-from-sunday-11-22-2026-6264381/",
       "notes": "77-page Nov 22–29 retailer weekly circular from an ad publisher; confirm offers with Target",
       "type": "scan",
@@ -428,7 +428,7 @@
       "source": "Official retailer"
     },
     {
-      "name": "Michaels Black Friday 2026",
+      "name": "Michaels November 2026",
       "url": "https://www.michaels.com/lp/black-friday",
       "notes": "Official sale page. In-store Celebrate It holiday gift wrap: buy one at regular price, get one of equal or lesser value free; clearance excluded. All Yarn: buy two at regular price, get one of equal or lesser value free in stores; clearance excluded. Confirm local participation, prices and cutoff.",
       "type": "official",
