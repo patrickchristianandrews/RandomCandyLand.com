@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-05T14:02:20Z",
+  "updatedAt": "2026-12-05T19:56:16Z",
   "offers": [
+    {
+      "id": "vb-sanctuary-20261216",
+      "title": "Free Where Wonder Grows: Sanctuary immersive kinetic art",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach Public Art",
+      "description": "Mount Trashmore Park, 310 Edwin Drive, beyond Shelter 3. More than 4,000 art elements including moving flowers, birds and illuminated sculptures. October 17–December 16, during regular park hours; Fridays and Saturdays until 8 p.m. Eastern.",
+      "url": "https://vbpublicart.org/blog/sanctuary-where-wonder-grows",
+      "sourceUrl": "https://vbpublicart.org/blog/sanctuary-where-wonder-grows",
+      "source": "Virginia Beach Public Art",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-16",
+      "checkedAt": "2026-12-05",
+      "status": "Provider listing",
+      "terms": "Free admission. No reservation stated; parking costs and capacity not confirmed. Outdoor installation; check park hours.",
+      "eventStart": "2026-10-17",
+      "eventEnd": "2026-12-16",
+      "setting": "outdoor"
+    },
+    {
+      "id": "dc-anacostia-kwanzaa-20261226",
+      "title": "Free Smithsonian Kwanzaa week of music, storytelling and art",
+      "category": "Unique experiences",
+      "brand": "Anacostia Community Museum",
+      "description": "Washington DC, Anacostia Community Museum, December 26–January 1, noon–2 p.m. Eastern daily. Storytelling, dance, theater, music and hands-on art celebrate the seven principles of Kwanzaa.",
+      "url": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong",
+      "sourceUrl": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong",
+      "source": "Smithsonian official news release",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-05",
+      "status": "Provider listing",
+      "terms": "Free daily programs per official release indexed December 5; registration, capacity and parking costs not confirmed. Direct page could not be opened.",
+      "eventStart": "2026-12-26",
+      "eventEnd": "2027-01-01"
+    },
     {
       "id": "arbys-bogo-sandwich-20261206",
       "title": "Arby's buy one sandwich, get one free",
@@ -196,26 +233,6 @@
       "expiration": "2026-12-19",
       "description": "December 19, noon–2 p.m. local time: sample holiday sweets and freshly popped popcorn at participating stores.",
       "terms": "While supplies last; in-store sampling. No purchase stated."
-    },
-    {
-      "category": "Unique experiences",
-      "brand": "City of Alexandria",
-      "source": "City of Alexandria",
-      "costType": "No purchase",
-      "region": "Alexandria, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor",
-      "id": "alexandria-scottish-walk-20261205",
-      "title": "Free Scottish Walk Holiday Parade — bagpipes and Scottish clans",
-      "description": "December 5, 2026, 10:30 a.m.–approximately 12:30 p.m. Eastern, Old Town Alexandria. Scottish clans in tartan, pipe and drum bands and community groups parade from Wolfe and St. Asaph streets to Pitt and Duke streets.",
-      "url": "https://www.alexandriava.gov/HolidayParades",
-      "sourceUrl": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63743",
-      "terms": "City calendar confirms free admission. Main city parade page gives 12:30 p.m. end; calendar lists noon. Road closures and parking restrictions apply; parking price, capacity and age limits not specified. Public street viewing; no registration stated."
     },
     {
       "category": "Unique experiences",
