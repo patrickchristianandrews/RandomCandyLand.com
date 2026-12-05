@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-05T06:57:38Z",
+  "updatedAt": "2026-12-05T11:55:51Z",
   "offers": [
+    {
+      "id": "sf-nights-of-wonder-2026",
+      "title": "Free Nights of Wonder — Pyramid of Light holiday festival",
+      "category": "Unique experiences",
+      "brand": "Nights of Wonder",
+      "description": "Holiday lights beneath redwoods, live music, market and seasonal programming at Redwood Park, Transamerica Pyramid Center, San Francisco. December 10–27, Thursday–Sunday, 6–9 p.m. Pacific.",
+      "url": "https://www.nightsofwonder.com/",
+      "sourceUrl": "https://www.nightsofwonder.com/",
+      "source": "Nights of Wonder official organizer",
+      "costType": "No purchase",
+      "region": "San Francisco, CA",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-05",
+      "status": "Provider listing",
+      "terms": "Free admission; RSVP via organizer site. Market purchases extra. Separate late-night programming is 21+. Parking, capacity and RSVP availability not confirmed.",
+      "eventDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "providence-waterfire-intentional-celebration-20261205",
       "title": "Free immersive holiday experience studios at WaterFire Arts Center",
