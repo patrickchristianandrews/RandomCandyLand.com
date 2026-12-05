@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171023"><meta name="description" content="Search 2026 Black Friday and Cyber Monday retailer ad scans, holiday sale previews, weekly circulars and official sales pages. Updated with the RandomCandyLand deal-index refresh.">
-<title>2026 Holiday Ad Scans & Store Circulars | Random Candy Land</title>
+<meta name="theme-color" content="#171023"><meta name="description" content="Search 2026 Candy Cart retailer ad scans, holiday sale previews, weekly circulars and official sales pages. Updated with the RandomCandyLand deal-index refresh.">
+<title>Ad Scans & Store Circulars · Candy Cart | Random Candy Land</title>
 <link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/candyland-edition.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66LXYNEMLJ"></script><script src="/analytics.js?v=ga4-20261030-v1"></script>
 <!-- Google Tag Manager -->
@@ -45,7 +45,7 @@ header nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.75
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQRDB5KL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main>
 <header><a href="/"><img src="/icon.svg" alt="">Random Candy Land</a><nav aria-label="Holiday navigation"><a href="/black-friday/#hot-deals">Hot Deals</a><a href="/black-friday/all/#catalog">All Deals</a><a href="/black-friday/ad-scans/" aria-current="page">Ad Scans</a><a href="/black-friday/all/#gifts">Gift Finder</a><a href="/amazon-deal-hunter/">Amazon Deal Hunter</a></nav></header>
-<section class="hero"><span class="eyebrow">BLACK FRIDAY · CYBER MONDAY 2026</span><h1>📰 Holiday <em>Ad Scan Library</em></h1><p>Search retailer circulars, published ad previews, and official sale pages without crowding the deals page. Browse dated 2026 ad scans, retailer sale pages and additional ad directories. Expired flyers are in the archive filter. Each source shows its own date status; directory refreshes do not verify every ad or price.</p></section>
+<section class="hero"><span class="eyebrow">CANDY CART</span><h1>📰 Holiday <em>Ad Scan Library</em></h1><p>Search retailer circulars, published ad previews, and official sale pages without crowding the deals page. Browse dated 2026 ad scans, retailer sale pages and additional ad directories. Expired flyers are in the archive filter. Each source shows its own date status; directory refreshes do not verify every ad or price.</p></section>
 <div class="tool-row">
 <label for="search">Find a retailer or sale<input id="search" type="search" placeholder="Walmart, Costco, Kohl’s, toys…" autocomplete="off"></label>
 <label for="kind">Show<select id="kind"><option value="all">Current, upcoming &amp; undated</option><option value="expired">Expired archive</option><option value="scan">Ad scans & previews</option><option value="weekly">Weekly circulars</option><option value="official">Official store pages</option><option value="directory">Other ad directories</option></select></label>
@@ -62,16 +62,16 @@ const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const FALLBACK=[
  {name:'Ace Hardware',url:'https://blackfriday.ltd/ads/ace-hardware-black-friday-ad/',notes:'Regional ad; participating stores and validity dates vary',type:'scan'},
- {name:"Sam’s Club",url:'https://blackfriday.ltd/ads/sams-club-black-friday-ad/',notes:'Black Friday preview and November savings book; confirm dates',type:'scan'},
+ {name:"Sam’s Club",url:'https://blackfriday.ltd/ads/sams-club-black-friday-ad/',notes:'seasonal sale preview and November savings book; confirm dates',type:'scan'},
  {name:'Target Holiday Toy Catalog',url:'https://blackfriday.ltd/ads/target-holiday-kids-catalog-2026-selected-lego-preview-pages/',notes:'Selected LEGO preview pages, not the entire catalog',type:'scan'},
  {name:'Walmart',url:'https://blackfriday.ltd/ads/walmart-black-friday-ad/',notes:'Third-party early sale captures; check offer dates',type:'scan'},
  {name:'Costco',url:'https://blackfriday.ltd/ads/costco-black-friday-ad/',notes:'Holiday savings book; membership terms apply',type:'scan'},
- {name:'Home Depot',url:'https://blackfriday.ltd/ads/home-depot-black-friday-ad/',notes:'Published Black Friday ad preview; check its listed dates',type:'scan'},
+ {name:'Home Depot',url:'https://blackfriday.ltd/ads/home-depot-black-friday-ad/',notes:'Published seasonal sale ad preview; check its listed dates',type:'scan'},
  {name:"Kohl’s",url:'https://blackfriday.ltd/ads/kohls-black-friday-week-ad-2026/',notes:'2026 holiday promotional preview; check dates',type:'scan'},
  {name:"BJ’s Wholesale Club",url:'https://blackfriday.ltd/ads/bjs-black-friday-ad/',notes:'Holiday preview; membership and dates may affect prices',type:'scan'},
  {name:'Target',url:'https://www.target.com/weekly-ad',notes:'Official weekly ad, local pricing may vary',type:'official'},
- {name:'Best Buy',url:'https://www.bestbuy.com/black-friday',notes:'Official Black Friday sale listings (not an ad scan)',type:'official'},
- {name:'Walmart',url:'https://www.walmart.com/shop/deals/black-friday',notes:'Official Black Friday sale listings (not an ad scan)',type:'official'},
+ {name:'Best Buy',url:'https://www.bestbuy.com/black-friday',notes:'Official seasonal sale sale listings (not an ad scan)',type:'official'},
+ {name:'Walmart',url:'https://www.walmart.com/shop/deals/black-friday',notes:'Official seasonal sale sale listings (not an ad scan)',type:'official'},
  {name:'Amazon',url:'https://www.amazon.com/gp/goldbox',notes:'Official deal listings (not an ad scan)',type:'official'}
 ];
 const clean=x=>{try{const u=new URL(x);if(u.protocol!=='https:')return null;u.hash='';return u.href}catch{return null}};
