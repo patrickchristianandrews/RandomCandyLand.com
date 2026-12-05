@@ -284,11 +284,11 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
       <section className="candy-home-holiday" id="rcl-holiday" aria-labelledby="home-holiday-deals">
         <div className="candy-home-holiday-heading">
           <div className="candy-home-holiday-copy">
-            <span className="candy-home-holiday-kicker">BLACK FRIDAY · CYBER MONDAY 2026</span>
+            <span className="candy-home-holiday-kicker">Candy Cart</span>
             <h2 id="home-holiday-deals">🔥 4 Hot Deals</h2>
             <p>Clear item details · Tap ♡ to save your favorites · Recent deal reports</p>
           </div>
-          <a className="candy-home-holiday-link" href="/black-friday/#hot-deals">See all 24 Hot Deals ↗</a>
+          <a className="candy-home-holiday-link" href="/black-friday/#hot-deals">Shop Candy Cart ↗</a>
         </div>
         <iframe
           ref={holidayFrameRef}
@@ -320,8 +320,8 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
       <section className="rcl-home-whats-new" id="rcl-whats-new" aria-labelledby="rcl-whats-new-title">
         <h2 id="rcl-whats-new-title">What's New <span aria-hidden="true">✦</span></h2>
         <div className="rcl-update-list">
-          <a href="/black-friday/#hot-deals"><span aria-hidden="true">♥</span><strong>24 Hot Deals</strong><small>Readable deal cards and hearts for saving favorites.</small></a>
-          <a href="/black-friday/all/?view=upcoming"><span aria-hidden="true">◷</span><strong>Holiday sale previews</strong><small>Black Friday, Cyber Monday and upcoming deals.</small></a>
+          <a href="/black-friday/#hot-deals"><span aria-hidden="true">♥</span><strong>Candy Cart</strong><small>Readable deal cards and hearts for saving favorites.</small></a>
+          <a href="/black-friday/all/?view=upcoming"><span aria-hidden="true">◷</span><strong>Upcoming sale previews</strong><small>Upcoming retailer sales and current deals.</small></a>
           <a href="/bonuses/"><span aria-hidden="true">★</span><strong>Bonuses &amp; Savings</strong><small>Credit card rewards, bank bonuses, APYs and churning tips.</small></a>
           <a href="/image-studio/"><span aria-hidden="true">✎</span><strong>Make something</strong><small>Open Image Studio and explore creative tools.</small></a>
         </div>
