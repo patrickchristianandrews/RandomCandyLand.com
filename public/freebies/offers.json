@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-05T00:02:00Z",
+  "updatedAt": "2026-12-05T06:57:38Z",
   "offers": [
+    {
+      "id": "providence-waterfire-intentional-celebration-20261205",
+      "title": "Free immersive holiday experience studios at WaterFire Arts Center",
+      "category": "Unique experiences",
+      "brand": "WaterFire Providence",
+      "description": "December 5 and 6, noon–5 p.m. Eastern, WaterFire Arts Center, Providence, RI. Explore seasonal styling installations, curated gifts and interactive experience studios in the arts center's main hall.",
+      "url": "https://waterfire.org/event-directory/",
+      "sourceUrl": "https://waterfire.org/event-directory/",
+      "source": "WaterFire Providence",
+      "costType": "No purchase",
+      "region": "Providence, RI",
+      "expiration": "2026-12-06",
+      "checkedAt": "2026-12-05",
+      "status": "Provider listing",
+      "terms": "General admission free noon–5 p.m.; VIP early access and ticketed workshops are separate. Shopping optional. Capacity and parking fees not confirmed.",
+      "eventDates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-winter-family-festival-20261206",
       "title": "Free Winter Family Festival with Washington Ballet",
@@ -195,26 +216,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "va-capitol-tree-mansion-2026-12-04",
-      "title": "Free Capitol Christmas tree lighting and Executive Mansion open house",
-      "category": "Unique experiences",
-      "brand": "Governor of Virginia",
-      "description": "Friday December 4: choir at 5 p.m., tree lighting at 5:15 p.m. on the Virginia State Capitol steps, and decorated Executive Mansion open house 5:30–7 p.m. Eastern, Richmond, VA.",
-      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130339-en.html",
-      "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130339-en.html",
-      "source": "Governor of Virginia official announcement",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "terms": "Free and open to the public; no advance registration required. Parking costs and capacity not specified.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "mixed"
-    },
-    {
       "id": "denver-parade-lights-2026",
       "title": "Free 9NEWS Parade of Lights",
       "category": "Unique experiences",
@@ -333,66 +334,6 @@
       "source": "Smithsonian Hirshhorn",
       "region": "Washington, DC",
       "terms": "Free; no registration required. Groups of 10 or more should request a group experience. Parking and capacity not specified.",
-      "setting": "indoor"
-    },
-    {
-      "id": "rva-church-hill-candlelight-20261204",
-      "title": "Free Church Hill Candlelight Walk with bagpipes and caroling",
-      "category": "Unique experiences",
-      "brand": "Church Hill Association",
-      "description": "December 4, 2026, 7:30 p.m. Eastern, starting at Jefferson Park in Richmond and reaching Libby Hill Park around 8 p.m. Walk historic streets with the Greater Richmond Pipes & Drums, followed by caroling and live music. Optional church services at 6:45 and 7 p.m.",
-      "url": "https://www.churchhill.org/holiday",
-      "sourceUrl": "https://www.churchhill.org/holiday",
-      "source": "Church Hill Association",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "terms": "Free public walk, family-friendly. Bring a candle or collect a battery-operated candle at the park. Food and beverages optional; separate Sunday house tour is paid. Parking and capacity not specified.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "rva-vmfa-reveille-ringers-20261204",
-      "title": "Free holiday handbell concerts at VMFA",
-      "category": "Unique experiences",
-      "brand": "Virginia Museum of Fine Arts",
-      "description": "December 4, 2026, 6 and 7 p.m. Eastern, two 30-minute holiday handbell performances in the Cochrane Atrium, 200 N Arthur Ashe Boulevard, Richmond.",
-      "url": "https://www.eventbrite.com/e/christmas-music-with-the-reveille-ringers-at-vmfa-tickets-2005168283313",
-      "sourceUrl": "https://reservations.vmfa.museum/state/Info.aspx?EventID=128",
-      "source": "VMFA / Reveille United Methodist Church",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "terms": "Free performances for all ages; optional refreshments and paid museum extras. Parking costs and capacity not confirmed.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-nutcracker-mouse-king-20261204",
-      "title": "Free Nutcracker and Mouse King art, music and dance premiere",
-      "category": "Unique experiences",
-      "brand": "11:Eleven gallery",
-      "description": "December 4, 2026, 6–8 p.m. Eastern at 1330 F Street NW, Washington, DC. Original works inspired by the darker Nutcracker fairy tale, including punk, tango, folk blues, animation and electronic music, presented alongside a photography exhibition.",
-      "url": "https://www.eventbrite.com/e/first-fridays-the-nutcracker-and-the-mouse-king-tickets-2005480142091",
-      "sourceUrl": "https://www.downtowndc.org/events/first-fridays-the-nutcracker-and-the-mouse-king/",
-      "source": "DowntownDC BID / 11:Eleven gallery",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "terms": "Free admission; limited seating; advance registration encouraged. Parking costs, age restrictions and remaining ticket inventory not confirmed.",
-      "eventDates": [
-        "2026-12-04"
-      ],
       "setting": "indoor"
     },
     {
@@ -609,26 +550,6 @@
       ]
     },
     {
-      "id": "sarasota-light-night-20261204",
-      "title": "Fresh Fridays: Light Up the Night",
-      "category": "Unique experiences",
-      "brand": "City of Sarasota",
-      "description": "Free outdoor tree lighting and live music at Selby Five Points Park, 1 Central Ave, Sarasota, FL, Dec 4, 7–10 p.m. ET.",
-      "url": "https://www.sarasotafl.gov/Events-directory/Fresh-Fridays-Light-Up-the-Night",
-      "sourceUrl": "https://www.sarasotafl.gov/Events-directory/Fresh-Fridays-Light-Up-the-Night",
-      "source": "City of Sarasota",
-      "costType": "No purchase",
-      "region": "Sarasota, FL",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free and open to all ages; vendor food and drinks optional purchases; parking costs not confirmed.",
-      "setting": "outdoor",
-      "eventDates": [
-        "2026-12-04"
-      ]
-    },
-    {
       "id": "winter-garden-projection-show-202612",
       "title": "Free animated holiday projection show and street performers",
       "category": "Unique experiences",
@@ -659,26 +580,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "rva-illuminates-20261204",
-      "title": "RVA Illuminates skyline and tree lighting",
-      "category": "Unique experiences",
-      "brand": "Venture Richmond",
-      "region": "Richmond, VA",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "outdoor",
-      "description": "December 4, 5 p.m. ET at Kanawha Plaza, 8th and Canal. DJ music and city skyline lighting countdown at 5:58 p.m.",
-      "url": "https://venturerichmond.com/event/rva-illuminates/1173/",
-      "sourceUrl": "https://venturerichmond.com/event/rva-illuminates/1173/",
-      "source": "Venture Richmond",
-      "costType": "No purchase",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public event. Road closures begin at 2 p.m.; parking restrictions apply."
-    },
-    {
       "id": "rva-boat-lights-20261212",
       "title": "Richmond Boat Parade of Lights",
       "category": "Unique experiences",
@@ -697,26 +598,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Free public viewing; check weather, access and parking."
-    },
-    {
-      "id": "rva-vmhc-first-friday-20261204",
-      "title": "Free First Friday at Virginia Museum of History & Culture",
-      "category": "Unique experiences",
-      "brand": "Virginia Museum of History & Culture",
-      "region": "Richmond, VA",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "indoor",
-      "description": "December 4, 5–8 p.m. ET. Free museum admission and family activities.",
-      "url": "https://secure.virginiahistory.org/overview/5382",
-      "sourceUrl": "https://secure.virginiahistory.org/overview/5382",
-      "source": "Virginia Museum of History & Culture",
-      "costType": "No purchase",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Admission free; café purchases optional. Check venue availability."
     },
     {
       "id": "az-casa-grande-electric-parade-20261205",
@@ -1097,66 +978,6 @@
       "terms": "Free public viewing. Road closures and parking restrictions apply; parking costs not verified. Check current route before leaving.",
       "eventDates": [
         "2026-12-05"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "gallery5-krampus-kickoff-20261204",
-      "title": "Free Yuletide Monsters art and live music night",
-      "category": "Unique experiences",
-      "brand": "Gallery5",
-      "description": "December 4, 5–11 p.m. Eastern, 200 West Marshall Street. Krampus-inspired art, live music, burlesque and performances.",
-      "url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
-      "sourceUrl": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
-      "source": "Gallery5",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free entry; donations, toy donations, food and drinks optional. Age restrictions and capacity not confirmed; check organizer.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "worcester-festival-lights-20261204",
-      "title": "Free Festival of Lights — interactive lantern and performances",
-      "category": "Unique experiences",
-      "brand": "City of Worcester",
-      "description": "December 4, 4:30–9 p.m. Eastern, Worcester Common. Interactive fabric lantern installation, performances and tree lighting around 6 p.m.",
-      "url": "https://www.worcesterma.gov/announcements/city-worcester-host-festival-lights-dec-4",
-      "sourceUrl": "https://www.worcesterma.gov/announcements/city-worcester-host-festival-lights-dec-4",
-      "source": "City of Worcester",
-      "costType": "No purchase",
-      "region": "Worcester, MA",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free festival admission; food, skating or other extras may cost money. Check city for weather and parking.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "winter-garden-light-up-20261204",
-      "title": "Free Light Up Winter Garden — downtown lights and live entertainment",
-      "category": "Unique experiences",
-      "brand": "City of Winter Garden",
-      "description": "December 4, 6–9 p.m. Eastern, historic downtown and City Hall, 300 W Plant Street. Lighting ceremony at 6:15 p.m. and live entertainment.",
-      "url": "https://www.wgpd.com/910/Light-Up-Winter-Garden-2026---December-4",
-      "sourceUrl": "https://www.wgpd.com/910/Light-Up-Winter-Garden-2026---December-4",
-      "source": "City of Winter Garden",
-      "costType": "No purchase",
-      "region": "Winter Garden, FL",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free admission, rain or shine; food and optional purchases extra. Check city for road closures.",
-      "eventDates": [
-        "2026-12-04"
       ],
       "setting": "outdoor"
     },
@@ -1556,26 +1377,6 @@
       "setting": "outdoor",
       "eventStart": "2026-12-07",
       "eventEnd": "2027-01-01"
-    },
-    {
-      "id": "gallagher-winterland-20261204",
-      "title": "Free Winterland tree lighting and performances — Dec 4",
-      "category": "Unique experiences",
-      "brand": "Gallagher Way",
-      "description": "Holiday tree lighting with live performances and giveaways on December 4, 6–8 p.m. CST.",
-      "url": "https://www.gallagherway.com/events/winterland-tree-lighting-ceremony-2026/2026-12-04",
-      "sourceUrl": "https://www.gallagherway.com/events/winterland-tree-lighting-ceremony-2026/2026-12-04",
-      "source": "Gallagher Way",
-      "costType": "No purchase",
-      "region": "Chicago, IL — Gallagher Way",
-      "expiration": "2026-12-04",
-      "checkedAt": "2026-12-02",
-      "status": "Upcoming",
-      "terms": "Free and open to the public. Separate market purchases, rides and parking may cost extra; giveaways not guaranteed.",
-      "eventDates": [
-        "2026-12-04"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "dutch-bros-welcome-drink",
