@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-06T07:03:50Z",
+  "updatedAt": "2026-12-06T09:59:38Z",
   "offers": [
+    {
+      "id": "crystal-bridges-winter-lights-2026",
+      "title": "Free immersive Winter Lights at Crystal Bridges",
+      "category": "Unique experiences",
+      "brand": "Crystal Bridges Museum of American Art",
+      "description": "Bentonville, Arkansas: explore outdoor immersive light and sound installations at Ozark Discovery Canopy, 5–9 p.m. Central on December 10–12, 17–19, 24, 26, 31 and January 1–2. Peak viewing 7 p.m. Winter Market through December 19.",
+      "url": "https://crystalbridges.org/events/winter-lights-and-market?selectedDate=2026-12-03&visitEnd=2026-12-09&visitStart=2026-12-03",
+      "sourceUrl": "https://crystalbridges.org/events/winter-lights-and-market?selectedDate=2026-12-03&visitEnd=2026-12-09&visitStart=2026-12-03",
+      "source": "Crystal Bridges official event page",
+      "costType": "No purchase",
+      "region": "Bentonville, AR",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-06",
+      "status": "Listed by provider",
+      "terms": "Free and open to all; no tickets or reservations required. Closed Christmas Day. Food and market purchases optional. Flashing lights; steep and narrow trail sections. Parking fees and capacity not specified.",
+      "eventDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "hampton-lighted-boat-parade-20261212",
       "title": "Free Hampton Lighted Boat Parade and dockside Santa",
