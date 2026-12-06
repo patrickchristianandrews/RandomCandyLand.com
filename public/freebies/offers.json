@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-06T01:01:17Z",
+  "updatedAt": "2026-12-06T03:58:38Z",
   "offers": [
+    {
+      "id": "vb-last-night-town-20261231",
+      "title": "Free Big Boi New Year's Eve concert — Last Night on the Town",
+      "category": "Unique experiences",
+      "brand": "CBDA / IMGoing",
+      "description": "December 31, 2026, festivities from 6 p.m. Eastern through midnight at Town Center Fountain Plaza, Virginia Beach. Grammy-winning Big Boi headlines with Rocky 7; family entertainment and live music precede the countdown.",
+      "url": "https://lastnightonthetown.com/",
+      "sourceUrl": "https://www.cbda.net/events/last-night-on-the-town-2026/",
+      "source": "Central Business District Association",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-05",
+      "status": "Listed by provider",
+      "terms": "Free public main event and garage parking; optional paid VIP experience and food. Organizer calendar lists 7 p.m.–midnight, announcement states festivities start at 6 p.m. Outdoor entertainment may be canceled in bad weather. Capacity and registration requirements not specified.",
+      "eventDates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "vb-sanctuary-20261216",
       "title": "Free Where Wonder Grows: Sanctuary immersive kinetic art",
@@ -216,26 +237,6 @@
       "terms": "While supplies last; in-store sampling. No purchase stated."
     },
     {
-      "id": "psl-festival-lights-20261205",
-      "title": "Free Festival of Lights: parade, Elton John tribute and fireworks",
-      "category": "Unique experiences",
-      "brand": "City of Port St. Lucie",
-      "description": "December 5, 2026, 2–10 p.m. Eastern at MIDFLORIDA Event Center, 9221 SE Event Center Place, Port St. Lucie. Parade at 6 p.m., tree lighting at 7 p.m., tribute concert at 7:30 p.m. and fireworks at 9 p.m.",
-      "url": "https://www.midfloridaeventcenter.com/Events/Festival-of-Lights",
-      "sourceUrl": "https://www.midfloridaeventcenter.com/Events/Festival-of-Lights",
-      "source": "MIDFLORIDA Event Center",
-      "costType": "No purchase",
-      "region": "Port St. Lucie, FL",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "terms": "Organizer confirms free admission. Food, merchandise and carnival rides may cost extra. Toy donation encouraged, not stated as required. Registration, age limits, capacity and parking price not specified. Parking garage closes temporarily before parade and fireworks; schedule subject to change.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "id": "dc-deck-alleys-202612",
       "title": "Free Deck the Alleys holiday installations and live music",
       "category": "Unique experiences",
@@ -318,26 +319,6 @@
       "terms": "Free admission; Santa visits 3:30–5 p.m. Food and shopping optional. Parking fees, capacity and registration requirements not specified; programming subject to change."
     },
     {
-      "id": "rockport-tropical-christmas-2026",
-      "title": "Free Tropical Christmas festival — illuminated parade, LED kites and fireworks",
-      "category": "Unique experiences",
-      "brand": "City of Rockport",
-      "description": "December 5, 2026, 10 a.m. to approximately 6–7 p.m. CST at Rockport Festival Grounds near Rockport Harbor, Texas; illuminated parade and LED kite display begin at 7 p.m., followed by fireworks over the harbor.",
-      "url": "https://rockporttx.gov/844/Rockport-Tropical-Christmas-Festival",
-      "sourceUrl": "https://rockporttx.gov/844/Rockport-Tropical-Christmas-Festival",
-      "source": "City of Rockport",
-      "costType": "No purchase",
-      "region": "Rockport, TX",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "terms": "Free festival admission; Rockport Beach Park offers free access starting at 5 p.m. for parade and fireworks viewing. Food and vendor purchases optional. Reservation, capacity and other parking terms not specified.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "checkedAt": "2026-12-03",
       "status": "Listed by provider",
       "costType": "No purchase",
@@ -401,25 +382,6 @@
         "2026-12-05"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "psl-publix-snow-20261205",
-      "title": "Free Publix snow experience and Festival of Lights",
-      "category": "Unique experiences",
-      "brand": "City of Port St. Lucie",
-      "description": "December 5, 7–10 p.m. Eastern at MIDFLORIDA Event Center, 9221 SE Event Center Place. A giant snow pit, complimentary desserts and cocoa, music and giveaways; the wider festival runs 2–10 p.m. with a parade and fireworks.",
-      "url": "https://www.cityofpsl.com/News-Stories/2026/Port-St.-Lucie-selected-to-host-Publixs-Warm-Winter-Wonderland",
-      "sourceUrl": "https://www.cityofpsl.com/News-Stories/2026/Port-St.-Lucie-selected-to-host-Publixs-Warm-Winter-Wonderland",
-      "source": "City of Port St. Lucie",
-      "costType": "No purchase",
-      "region": "Port St. Lucie, FL",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free admission for all ages. Food trucks and market purchases optional; ride costs, parking and capacity not specified.",
-      "eventDates": [
-        "2026-12-05"
-      ]
     },
     {
       "id": "orlando-heritage-square-projection-2026",
@@ -559,26 +521,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Free admission; Santa photo line closes at 4:30 p.m. Optional vendor purchases."
-    },
-    {
-      "id": "ca-pasadena-holidayfest-20261205",
-      "title": "Holidayfest on South Lake Avenue",
-      "category": "Unique experiences",
-      "brand": "Visit Pasadena",
-      "region": "Pasadena, CA",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "mixed",
-      "description": "December 5, noon–6 p.m. PT at the Shops on Lake Avenue. Live music, artisan market and Santa activities.",
-      "url": "https://www.visitpasadena.com/events/annual-events/holidayfest/",
-      "sourceUrl": "https://www.visitpasadena.com/events/annual-events/holidayfest/",
-      "source": "Visit Pasadena",
-      "costType": "No purchase",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free event; shopping and food optional. Check individual activity availability."
     },
     {
       "id": "vb-seaside-cinema-dec2026",
