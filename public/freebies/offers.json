@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-06T13:01:28Z",
+  "updatedAt": "2026-12-06T14:00:00Z",
   "offers": [
+    {
+      "id": "stl-slam-winter-celebrations-20261212",
+      "title": "Free Winter Celebrations art and performance festival",
+      "category": "Unique experiences",
+      "brand": "Saint Louis Art Museum",
+      "description": "December 12–13, 2026, St. Louis, Missouri, at One Fine Arts Drive. Scheduled art activities run 10 a.m.–4 p.m. Central each day; performances begin at 11:30 a.m., 1 p.m., 2 p.m. and 3 p.m. Join a large communal weaving project, make winter art, and enjoy dance and music performances.",
+      "url": "https://www.slam.org/event/winter-celebrations-2026/",
+      "sourceUrl": "https://www.slam.org/event/winter-celebrations-2026/",
+      "source": "Saint Louis Art Museum",
+      "costType": "No purchase",
+      "region": "St. Louis, MO",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "Free family-friendly festival; no tickets or reservations required. Capacity and parking costs not specified on event page.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-nga-clarinet-christmas-20261212",
       "title": "Free Clarinet Christmas concert with 150 clarinetists",
