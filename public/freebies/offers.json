@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T11:56:00Z",
+  "updatedAt": "2026-12-06T13:01:28Z",
   "offers": [
+    {
+      "id": "dc-nga-clarinet-christmas-20261212",
+      "title": "Free Clarinet Christmas concert with 150 clarinetists",
+      "category": "Unique experiences",
+      "brand": "National Gallery of Art",
+      "description": "December 12, 2026, 12:30–1:30 p.m. Eastern, East Building ground-level atrium, National Gallery of Art, Washington, DC. Holiday concert and sing-along with 150 clarinetists.",
+      "url": "https://www.nga.gov/calendar/holiday-concert",
+      "sourceUrl": "https://www.nga.gov/calendar/holiday-concert",
+      "source": "National Gallery of Art",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "Free museum admission and concert; no audience registration required. Musicians wishing to participate must sign up through the organizer. Capacity and parking costs not specified; optional food and shopping extra.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-hirshhorn-guided-tour-20261212",
       "title": "Free guided contemporary art tour at the Hirshhorn",
