@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-06T14:00:00Z",
+  "updatedAt": "2026-12-06T17:02:43Z",
   "offers": [
+    {
+      "id": "dc-louvre-curator-20261212",
+      "title": "Free curator-led tour of Louvre masterpieces",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of Asian Art",
+      "description": "December 12, noon–1 p.m. Eastern, East Building galleries 23 and 24, Washington DC. Curator Simon Rettig discusses Islamic art masterpieces on loan from the Louvre, spanning the seventh through nineteenth centuries.",
+      "url": "https://asia.si.edu/whats-on/events/search/event%3A205852971/",
+      "sourceUrl": "https://asia.si.edu/whats-on/events/search/event%3A205852971/",
+      "source": "Smithsonian National Museum of Asian Art",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "Free; advance registration recommended through the official event page. Meet at gallery 23. Wheelchair accessible. Capacity, parking costs and remaining registration availability not confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "rva-ica-hand-thrown-202612",
+      "title": "Free Hand/Thrown ceramics holiday market",
+      "category": "Unique experiences",
+      "brand": "Institute for Contemporary Art at VCU",
+      "description": "December 12–13, 10 a.m.–5 p.m. Eastern, Royall Forum, 601 W Broad St, Richmond. Browse handmade ceramics by local artists in a contemporary art museum; a chef-in-residence cafe pop-up is scheduled Saturday.",
+      "url": "https://icavcu.org/events/hand-thrown-holiday-market-2026/",
+      "sourceUrl": "https://icavcu.org/events/hand-thrown-holiday-market-2026/",
+      "source": "Institute for Contemporary Art at VCU",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "Free public admission; artwork and cafe purchases optional. Registration, capacity and parking fees not specified. Only weekend dates included because venue event detail and other calendars differ on Friday.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "stl-slam-winter-celebrations-20261212",
       "title": "Free Winter Celebrations art and performance festival",
