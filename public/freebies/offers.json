@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T09:59:38Z",
+  "updatedAt": "2026-12-06T11:56:00Z",
   "offers": [
+    {
+      "id": "dc-hirshhorn-guided-tour-20261212",
+      "title": "Free guided contemporary art tour at the Hirshhorn",
+      "category": "Unique experiences",
+      "brand": "Smithsonian Hirshhorn Museum",
+      "description": "December 12, 2026, 11:30 a.m.–12:30 p.m. Eastern. Explore selected modern and contemporary artworks with a gallery guide at the Hirshhorn Museum, Independence Avenue SW and 7th Street SW, Washington, DC.",
+      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-12/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-12/",
+      "source": "Smithsonian Hirshhorn Museum",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "Free; no registration required. Meet in the museum lobby. Groups of 10 or more should request a separate group tour. Parking and capacity not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "crystal-bridges-winter-lights-2026",
       "title": "Free immersive Winter Lights at Crystal Bridges",
