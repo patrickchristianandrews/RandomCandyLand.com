@@ -384,7 +384,7 @@ html[data-embed] #hot-list .deal-share {
 <span class="ad-scan-promo-copy"><strong>2026 Holiday Ad Scans &amp; Previews</strong><small id="ad-scan-count">Browse store flyers, circulars and sale previews · refreshed as available</small></span>
 <span class="ad-scan-promo-action" aria-hidden="true">Explore ad scans ↗</span>
 </a><section class="cat-panel"><h2>Shop deals by category</h2>
-<p><a href="/black-friday/all/#community-deals">Community Deals · 100+ vote score</a></p><p>Open the full catalog to search, filter, save favorites, see upcoming offers and sort by popularity.</p><nav class="category-list" id="categories" aria-label="Deal categories"><a href="/black-friday/all/">All categories ↗</a></nav></section>
+<p><a href="/black-friday/community/">Slickdeals +100</a></p><p>Open the full catalog to search, filter, save favorites, see upcoming offers and sort by popularity.</p><nav class="category-list" id="categories" aria-label="Deal categories"><a href="/black-friday/all/">All categories ↗</a></nav></section>
 <nav class="footer-links"><a href="/bonuses/">★ Credit cards, banking bonuses &amp; savings rates ↗</a><a href="/black-friday/all/?view=upcoming">Upcoming deals & sale times ↗</a><a href="/black-friday/all/?view=popular&amp;sort=popular">Popular and editor-selected deals ↗</a><a href="/black-friday/ad-scans/">Ad scans ↗</a><a href="/black-friday/all/#gifts">Gift ideas ↗</a></nav>
 <p class="disclaimer" id="lego-godzilla-gift"><strong>LEGO collector gift · Ideas Godzilla (21375)</strong> · <a href="https://www.lego.com/en-us/product/godzilla-21375">Check LEGO for the current price and availability ↗</a>. The Logo &amp; Footprint gift-with-purchase window ended Nov. 30.</p>
 <p class="disclaimer" id="target-cyber-2026"><strong>Dec. 5–6 · Target GiftCards 10% off</strong> · Free Target Circle membership required. Applies in stores and online to up to $500 in Target GiftCards in one transaction, for up to $50 off. <a href="https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information">Target’s announcement and terms ↗</a> · Checked Dec. 2, 2026.</p>
@@ -643,7 +643,7 @@ function render(){
  $('live-hot-title').textContent=savedOnlyHot&&!document.documentElement.dataset.embed?'♥ '+hot.length+' Saved Hot Deals':'🔥 '+hot.length+' Hot Deal '+(hot.length===1?'Pick':'Picks')+' · 2026';
  const toggle=$('show-saved-hot');if(toggle){toggle.setAttribute('aria-pressed',String(savedOnlyHot));toggle.textContent=(savedOnlyHot?'♥ Showing saved (':'♡ Saved (')+saved.length+')';}
  $('hot-list').innerHTML=hot.length?hot.map(hotCard).join(''):(savedOnlyHot?'<p class="disclaimer">No saved deals are in the currently loaded catalog. Switch back to Hot Deals and heart any item.</p>':'<p class="disclaimer">No recent, already-started hot deals meet the source checks right now. <a href="/black-friday/all/">Browse the full catalog ↗</a></p>');
- $('hot-list').querySelectorAll('.hot-art img').forEach(img=>img.addEventListener('error',()=>img.remove(),{once:true}));
+
  if(document.documentElement.dataset.embed){requestAnimationFrame(reportEmbeddedHeight);return;}
  const grouped=new Map();
  for(const d of items){const cat=d.category||'Other';grouped.set(cat,(grouped.get(cat)||0)+1);}
