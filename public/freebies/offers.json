@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-06T03:58:38Z",
+  "updatedAt": "2026-12-06T05:00:40.393Z",
   "offers": [
+    {
+      "id": "steam-wows-ishizuchi-20261225",
+      "title": "Free $24.20 World of Warships Ishizuchi starter pack",
+      "category": "Digital",
+      "brand": "Steam / Wargaming",
+      "description": "Claim the starter DLC for $0 on Steam using Add to Account before December 25. Includes a premium battleship and progression bonuses.",
+      "url": "https://store.steampowered.com/app/844890",
+      "sourceUrl": "https://store.steampowered.com/app/844890",
+      "source": "Steam official storefront",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-25",
+      "checkedAt": "2026-12-06",
+      "status": "active",
+      "terms": "Steam account and free-to-play World of Warships base game required. One claim per account; no compensation for already owned ships. Store displays deadline 10 a.m.; timezone not stated in retrieved page. No checkout testing."
+    },
     {
       "id": "vb-last-night-town-20261231",
       "title": "Free Big Boi New Year's Eve concert — Last Night on the Town",
@@ -203,22 +219,6 @@
       "url": "https://americanindian.si.edu/native-art-market/",
       "sourceUrl": "https://americanindian.si.edu/native-art-market/",
       "terms": "Museum admission is free without tickets (https://americanindian.si.edu/visit/dc). Artwork and food optional paid extras. No museum parking; metered street parking and commercial garages available. Event capacity not specified."
-    },
-    {
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "costType": "No purchase",
-      "brand": "Natural Grocers",
-      "source": "Natural Grocers",
-      "region": "US",
-      "url": "https://www.naturalgrocers.com/holly-deals",
-      "sourceUrl": "https://www.naturalgrocers.com/holly-deals",
-      "id": "natural-grocers-holiday-bag-20261205",
-      "title": "Free Natural Grocers holiday gift bag",
-      "category": "Promotional gifts",
-      "expiration": "2026-12-05",
-      "description": "December 5: first 200 visitors at participating stores receive a holiday bag; 20 random bags contain gift cards worth up to $50.",
-      "terms": "No purchase or payment required. One bag per person, first come first served, no rainchecks. Employees and household members excluded. Gift card is chance-based, not guaranteed. Check local store hours."
     },
     {
       "checkedAt": "2026-12-04",
@@ -584,25 +584,6 @@
       "setting": "indoor"
     },
     {
-      "id": "vb-francis-land-holidays-20261205",
-      "title": "Free historic holiday crafts at Francis Land House",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach History Museums",
-      "description": "December 5 starting 10 a.m. ET at 3131 Virginia Beach Blvd. Make pop-up cards and pomanders; storytimes at 10:30 and 11:30 a.m.",
-      "url": "https://culture.virginiabeach.gov/2149",
-      "sourceUrl": "https://culture.virginiabeach.gov/2149",
-      "source": "Virginia Beach History Museums",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free family community day; supplies limited. Advance registration encouraged; walkups welcome. End time not specified.",
-      "eventDates": [
-        "2026-12-05"
-      ]
-    },
-    {
       "id": "dc-nga-art",
       "title": "Explore the National Gallery of Art",
       "category": "Unique experiences",
@@ -763,27 +744,6 @@
       "localSuggestion": true
     },
     {
-      "id": "vb-holiday-parade-20261205",
-      "title": "Free Holiday Parade at the Beach",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach Events",
-      "description": "December 5 at 5:30 p.m. Eastern, Atlantic Avenue from 15th to 25th Street: floats, marching bands and giant balloons.",
-      "url": "https://beacheventsvb.com/event/holiday-parade-at-the-beach-2026/",
-      "sourceUrl": "https://beacheventsvb.com/event/holiday-parade-at-the-beach-2026/",
-      "source": "Virginia Beach Events",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public viewing; check road closures, weather and parking.",
-      "setting": "outdoor",
-      "localSuggestion": false,
-      "eventDates": [
-        "2026-12-05"
-      ]
-    },
-    {
       "id": "vb-chill-hill-drone-20261212",
       "title": "Free Chill at the Hill festival and drone show",
       "category": "Unique experiences",
@@ -803,26 +763,6 @@
       "eventDates": [
         "2026-12-12"
       ]
-    },
-    {
-      "id": "rva-christmas-parade-20261205",
-      "title": "Free Richmond Christmas Parade — giant balloons and marching bands",
-      "category": "Unique experiences",
-      "brand": "Dominion Energy Christmas Parade",
-      "description": "December 5 at 10:15 a.m. Eastern on Broad Street. Giant helium balloons, floats, marching bands and Santa.",
-      "url": "https://www.richmondparade.org/about/viewing-information",
-      "sourceUrl": "https://venturerichmond.com/event/dominion-energy-christmas-parade/1146/",
-      "source": "Dominion Energy Christmas Parade",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public viewing. Road closures and parking restrictions apply; parking costs not verified. Check current route before leaving.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "rva-vmfa-faberge",
@@ -999,26 +939,6 @@
       "setting": "indoor"
     },
     {
-      "id": "magnolia-grange-christmas-20261205",
-      "title": "Free Magnolia Grange Christmas open house",
-      "category": "Unique experiences",
-      "brand": "Chesterfield Parks and Recreation",
-      "description": "Visit the historic property for the free December 5 Christmas open house.",
-      "url": "https://anc.apm.activecommunities.com/chesterfieldparksrec/activity/search/detail/26190?locale=en-US&onlineSiteId=0",
-      "sourceUrl": "https://anc.apm.activecommunities.com/chesterfieldparksrec/activity/search/detail/26190?locale=en-US&onlineSiteId=0",
-      "source": "Chesterfield Parks and Recreation",
-      "costType": "No purchase",
-      "region": "Chesterfield, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "County activity listing states free admission; see organizer for hours and event details.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "mixed"
-    },
-    {
       "id": "io-free-wednesday-improv-dec2026",
       "title": "Free Wednesday improv comedy at iO Theater — Chicago",
       "category": "Comedy tickets",
@@ -1038,26 +958,6 @@
         "2026-12-09",
         "2026-12-16",
         "2026-12-30"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "vcu-stuflix-elf-20261205",
-      "title": "Free Elf screening on the Siegel Center arena videoboard",
-      "category": "Movie tickets",
-      "brand": "VCU Athletics",
-      "description": "December 5 at 12:30 p.m. Eastern, Siegel Center, Richmond. Inaugural StuFlix screening following the Christmas parade.",
-      "url": "https://vcuathletics.com/news/2026/11/16/vcu-athletics-introduces-stuflix-movie-series-with-holiday-screening-of-elf.aspx",
-      "sourceUrl": "https://vcuathletics.com/news/2026/11/16/vcu-athletics-introduces-stuflix-movie-series-with-holiday-screening-of-elf.aspx",
-      "source": "VCU Athletics",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free for all; advance seat claim strongly encouraged via official event page. Optional $12 concessions pack; parking costs and seat availability not verified.",
-      "eventDates": [
-        "2026-12-05"
       ],
       "setting": "indoor"
     },
