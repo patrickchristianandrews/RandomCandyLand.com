@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:00:00Z",
+  "updatedAt": "2026-12-06T01:01:17Z",
   "offers": [
     {
       "id": "vb-sanctuary-20261216",
@@ -216,26 +216,6 @@
       "terms": "While supplies last; in-store sampling. No purchase stated."
     },
     {
-      "category": "Unique experiences",
-      "brand": "City of Alexandria",
-      "source": "City of Alexandria",
-      "costType": "No purchase",
-      "region": "Alexandria, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor",
-      "id": "alexandria-boat-parade-20261205",
-      "title": "Free Alexandria Holiday Boat Parade of Lights",
-      "description": "December 5, 2026, 2–8 p.m. Eastern dockside festivities at Waterfront Park, 1 Prince Street, Alexandria. Illuminated boats pass the Potomac waterfront beginning around 5:30 p.m.",
-      "url": "https://www.alexandriava.gov/HolidayParades",
-      "sourceUrl": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63744",
-      "terms": "City confirms free admission. Arrive before 5:30 p.m.; viewing space at City Marina and Waterfront Park is limited. Road closures and parking restrictions apply; parking price and age limits not specified. No registration stated for public viewing."
-    },
-    {
       "id": "psl-festival-lights-20261205",
       "title": "Free Festival of Lights: parade, Elton John tribute and fireworks",
       "category": "Unique experiences",
@@ -291,26 +271,6 @@
       "checkedAt": "2026-12-04",
       "status": "active",
       "terms": "Free street viewing; optional paid grandstand/VIP seats. Parking costs and end time not confirmed.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "danbury-light-lights-2026",
-      "title": "Free Light the Lights winter festival",
-      "category": "Unique experiences",
-      "brand": "CityCenter Danbury",
-      "description": "December 5, 4–7 p.m. Eastern, CityCenter Green, 1 Ives Street. A 40-foot tree lighting, fire truck parade, live entertainment and complimentary hot chocolate and soup.",
-      "url": "https://citycenterdanbury.com/event/2026-light-the-lights-winter-festival/",
-      "sourceUrl": "https://citycenterdanbury.com/event/2026-light-the-lights-winter-festival/",
-      "source": "CityCenter Danbury",
-      "costType": "No purchase",
-      "region": "Danbury, CT",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "terms": "Free admission for everyone; vendor purchases optional. Parking and capacity not specified.",
       "eventDates": [
         "2026-12-05"
       ],
@@ -462,26 +422,6 @@
       ]
     },
     {
-      "id": "college-park-winter-wonderland-20261205",
-      "title": "Free Winter Wonderland with ice carving and science shows",
-      "category": "Unique experiences",
-      "brand": "City of College Park",
-      "description": "December 5, 3–7 p.m. Eastern at City Hall Plaza. Ice carving, petting zoo, live music, indoor science demonstrations and tree lighting at 6:45 p.m.",
-      "url": "https://www.collegeparkmd.gov/292/Winter-Wonderland",
-      "sourceUrl": "https://www.collegeparkmd.gov/292/Winter-Wonderland",
-      "source": "City of College Park",
-      "costType": "No purchase",
-      "region": "College Park, MD",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free community event; cocoa and cookies at 5 p.m. while supplies last. Vendor purchases optional; parking and capacity not specified.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "mixed"
-    },
-    {
       "id": "orlando-heritage-square-projection-2026",
       "title": "Free Heritage Square holiday architectural projection show",
       "category": "Unique experiences",
@@ -520,26 +460,6 @@
         "2026-12-06"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "norfolk-yule-log-20261205",
-      "title": "Holiday Yule Log Bonfire & Marketplace",
-      "category": "Unique experiences",
-      "brand": "Norfolk Festevents",
-      "description": "Outdoor waterfront festival at Town Point Park, Norfolk, VA, Dec 5 noon–8 p.m. ET; ice carving 2–4 p.m., bonfire 4–8 p.m., live music and Santa visits.",
-      "url": "https://festevents.org/events/2026/holiday-yule-log-bonfire",
-      "sourceUrl": "https://festevents.org/events/2026/holiday-yule-log-bonfire",
-      "source": "Norfolk Festevents",
-      "costType": "No purchase",
-      "region": "Norfolk, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free public admission and Santa visits; market purchases optional. Other activity prices and parking fees not confirmed; schedule subject to change.",
-      "setting": "outdoor",
-      "eventDates": [
-        "2026-12-05"
-      ]
     },
     {
       "id": "sf-lets-glow-202612",
@@ -700,26 +620,6 @@
       "expiration": "2026-12-12",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider"
-    },
-    {
-      "id": "dc-wharf-boat-parade-20261205",
-      "title": "Free Wharf holiday boat parade and fireworks",
-      "category": "Unique experiences",
-      "brand": "The Wharf",
-      "description": "December 5, 5–8 p.m. ET at District Pier: over 60 decorated boats, live music, ornament crafts and fireworks.",
-      "url": "https://www.wharfdc.com/boatparade/",
-      "sourceUrl": "https://www.wharfdc.com/boatparade/",
-      "source": "The Wharf",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public event. Optional purchases, transportation and parking may cost extra; check weather and organizer updates.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "dc-nmwa-community-20261206",
@@ -1135,26 +1035,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Join Shoney's Rewards and use the reward issued at signup. Unless otherwise specified in the reward email, it expires in 30 days. Cannot be combined with other offers; taxes, gratuity and delivery charges not covered. Confirm local acceptance."
-    },
-    {
-      "id": "glen-allen-holiday-illumination-20261205",
-      "title": "Free Holiday Illumination — live music, trees and Santa",
-      "category": "Unique experiences",
-      "brand": "Cultural Arts Center at Glen Allen",
-      "description": "Free family celebration December 5, 4:30–7 p.m., with holiday music, crafts and Festival of Trees opening.",
-      "url": "https://artsglenallen.com/performances-and-special-events/shows-and-special-events",
-      "sourceUrl": "https://artsglenallen.com/performances-and-special-events/shows-and-special-events",
-      "source": "Cultural Arts Center at Glen Allen",
-      "costType": "No purchase",
-      "region": "Glen Allen, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free event; food truck and market purchases optional. Check organizer for changes.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "mixed"
     },
     {
       "id": "ur-lessons-carols-20261206",
