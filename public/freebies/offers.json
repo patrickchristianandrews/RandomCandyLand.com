@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-06T17:02:43Z",
+  "updatedAt": "2026-12-06T20:01:20Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "id": "hanover-winter-green-20261212",
+      "title": "Free Winter on the Green holiday festival",
+      "brand": "Hanover County Parks and Recreation",
+      "description": "December 12, 5–8 p.m. Eastern, Historic Hanover Courthouse Green, 7516 County Complex Road, Hanover, VA. Carriage rides, trackless train, snow zone, live music and tree lighting at 5:15 p.m.; Santa visits begin at 5:30 p.m. inside the museum.",
+      "url": "https://www.hanovercounty.gov/1626/Winter-on-the-Green",
+      "sourceUrl": "https://www.hanovercounty.gov/m/NewsFlash/Home/Detail/1187",
+      "source": "Hanover County",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "terms": "Free admission and parking; food and market purchases optional. Children must be accompanied by an adult; leashed pets welcome. Activity capacity and individual activity charges not separately confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "mixed"
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "id": "dc-hirshhorn-big-things-20261213",
+      "title": "Free Big Things for Big Rooms contemporary art tour",
+      "brand": "Hirshhorn Museum",
+      "description": "December 13, 2:30–3:30 p.m. Eastern, Hirshhorn Museum, Independence Avenue SW and 7th Street SW, Washington DC. Guided discussion of contemporary art and exhibitions.",
+      "url": "https://hirshhorn.si.edu/event/guided-tour-big-things-for-big-rooms/2026-12-13/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-big-things-for-big-rooms/2026-12-13/",
+      "source": "Smithsonian Hirshhorn Museum",
+      "region": "Washington, DC",
+      "expiration": "2026-12-13",
+      "terms": "Free; no registration required. Meet in lobby. Groups of 10 or more should request a group tour. Accessible program; parking and capacity not confirmed.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-louvre-curator-20261212",
       "title": "Free curator-led tour of Louvre masterpieces",
