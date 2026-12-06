@@ -3,6 +3,12 @@
   'use strict';
   // Verified product/model photographs. Extra sources are retries if a host blocks hotlinking.
   const exact=Object.freeze({
+    'macbook-air-m5-13': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/776b4db3-e2f4-4412-b45c-99cbef911bd6.jpg',
+    'hp-omnibook5-14-oled': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/735bb4f0-76da-470d-bc76-f5850b3d8f28.jpg',
+    'tcl-65s4cf-65in-tv': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/75c05e2f-a84e-4fbb-adaa-ca8df991acf8.jpg',
+    'shark-powerdetect-ia1121': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/2fc796fb-2a1e-4109-8c5f-0eb876b872c2.jpg',
+    'shark-powerdetect-speed-ia1121-bestbuy': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/2fc796fb-2a1e-4109-8c5f-0eb876b872c2.jpg',
+    'jbl-tune245nc-jblt245nctwsblk-bestbuy': 'https://pisces.bbystatic.com/image2/BestBuy_US/images/products/81258af8-38fa-4d9e-a4c5-8e25ea454d7b.jpg',
     'sony-wh1000xm6-black':[
       'https://i5.walmartimages.com/asr/ae4d6fb6-4d87-4090-a5c3-ca9d0c9a49bb.8129a87b67af019674cf1471be7da776.jpeg',
       'https://store.sony.co.nz/dw/image/v2/ABBC_PRD/on/demandware.static/-/Sites-sony-master-catalog/default/dwa951b43d/images/WH1000XM6B/WH1000XM6B_2.png?sh=710&sm=fit&sw=710'
