@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T20:01:20Z",
+  "updatedAt": "2026-12-06T22:04:17Z",
   "offers": [
+    {
+      "id": "bronx-museum-winter-wonderland-2026-12-12",
+      "title": "Free Winter Wonderland family art festival",
+      "category": "Unique experiences",
+      "brand": "The Bronx Museum",
+      "description": "December 12, 2026, 1–4 p.m. Eastern at 1040 Grand Concourse, Bronx, NY. Hands-on art, winter photo booth, complimentary cocoa, story readings and four gallery installations.",
+      "url": "https://bronxmuseum.org/event/winter-wonderland26/",
+      "sourceUrl": "https://bronxmuseum.org/event/winter-wonderland26/",
+      "source": "The Bronx Museum",
+      "costType": "No purchase",
+      "region": "Bronx, NY",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-06",
+      "status": "Active",
+      "terms": "All ages; free, optional RSVP, drop-ins welcome. Organized groups must register at least ten business days ahead; capacity limits apply. Parking costs not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "category": "Unique experiences",
       "costType": "No purchase",
