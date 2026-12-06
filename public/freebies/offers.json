@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T05:56:00.076Z",
+  "updatedAt": "2026-12-06T07:03:50Z",
   "offers": [
+    {
+      "id": "hampton-lighted-boat-parade-20261212",
+      "title": "Free Hampton Lighted Boat Parade and dockside Santa",
+      "category": "Unique experiences",
+      "brand": "Downtown Hampton Development Partnership",
+      "description": "December 12, 2026, 5:30–9:30 p.m. Eastern at the downtown Hampton waterfront, 710 Settlers Landing Road. Decorated boats parade 6–7:30 p.m.; awards at 8 p.m.; Santa dockside throughout.",
+      "url": "https://downtown-hampton.squarespace.com/event-calendar/lighted-boat-parade-2026",
+      "sourceUrl": "https://downtown-hampton.squarespace.com/event-calendar/lighted-boat-parade-2026",
+      "source": "Downtown Hampton Development Partnership",
+      "costType": "No purchase",
+      "region": "Hampton, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-06",
+      "status": "Listed by provider",
+      "terms": "Free and open to the public. Parking fees, capacity and reservation requirements not specified by organizer.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "steam-wows-ishizuchi-20261225",
       "title": "Free $24.20 World of Warships Ishizuchi starter pack",
@@ -258,47 +278,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "denver-parade-lights-2026",
-      "title": "Free 9NEWS Parade of Lights",
-      "category": "Unique experiences",
-      "brand": "Downtown Denver Partnership",
-      "description": "December 5 at 6 p.m. Mountain time, downtown Denver, starting near 14th and Bannock. Illuminated floats, giant balloons and marching bands.",
-      "url": "https://www.downtowndenver.com/parade-of-lights",
-      "sourceUrl": "https://www.downtowndenver.com/parade-of-lights",
-      "source": "Downtown Denver Partnership",
-      "costType": "No purchase",
-      "region": "Denver, CO",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "terms": "Free street viewing; optional paid grandstand/VIP seats. Parking costs and end time not confirmed.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "setting": "outdoor",
-      "id": "round-rock-light-up-lake-202612",
-      "title": "Free Light Up the Lake: floating lights and fireworks",
-      "brand": "City of Round Rock",
-      "description": "December 4 and 5, 6–10 p.m. CST at Old Settlers Park. Giant illuminated balloons over Bright Lake, recurring light shows, live music and fireworks at 9:30 p.m. each night.",
-      "url": "https://www.roundrocktexas.gov/event/lightupthelake/",
-      "sourceUrl": "https://www.roundrocktexas.gov/news/round-rocks-light-up-the-lake-event-know-before-you-go-2/",
-      "source": "City of Round Rock",
-      "region": "Round Rock, TX",
-      "expiration": "2026-12-05",
-      "eventDates": [
-        "2026-12-04",
-        "2026-12-05"
-      ],
-      "terms": "Free public admission. Food and vendor purchases optional; walking paths include grass. Parking map on city site; parking fees, capacity and reservation requirements not specified."
-    },
-    {
       "category": "Unique experiences",
       "costType": "No purchase",
       "checkedAt": "2026-12-03",
@@ -362,26 +341,6 @@
       "region": "Nationwide",
       "expiration": "Not specified",
       "terms": "Official giveaway announced; sign in if prompted. Exact end time not confirmed by official announcement. No checkout testing."
-    },
-    {
-      "id": "chandler-tumbleweed-tree-2026",
-      "title": "Free Tumbleweed Tree Lighting and Parade of Lights",
-      "category": "Unique experiences",
-      "brand": "City of Chandler",
-      "description": "December 5, 2026, 4:30–9 p.m. MST at downtown Chandler, 3 S. Arizona Ave., Chandler, AZ. See the distinctive tumbleweed Christmas tree, illuminated parade, musical performances and Santa.",
-      "url": "https://www.chandleraz.gov/events/tumbleweed-tree-lighting-ceremony",
-      "sourceUrl": "https://www.chandleraz.gov/events/tumbleweed-tree-lighting-ceremony",
-      "source": "City of Chandler",
-      "costType": "No purchase",
-      "region": "Chandler, AZ",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free admission. Activities moved to the west side of Dr. AJ Chandler Park. Parking costs, capacity and reservation requirements not specified.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "orlando-heritage-square-projection-2026",
@@ -501,26 +460,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Free public viewing; check weather, access and parking."
-    },
-    {
-      "id": "az-casa-grande-electric-parade-20261205",
-      "title": "Electric Light Parade and Glow Before the Show",
-      "category": "Unique experiences",
-      "brand": "City of Casa Grande",
-      "region": "Casa Grande, AZ",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "outdoor",
-      "description": "December 5, 2–5 p.m. MST at Peart Park; illuminated parade begins at 5:45 p.m.",
-      "url": "https://www.casagrandeaz.gov/267/Electric-Light-Parade",
-      "sourceUrl": "https://www.casagrandeaz.gov/267/Electric-Light-Parade",
-      "source": "City of Casa Grande",
-      "costType": "No purchase",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free admission; Santa photo line closes at 4:30 p.m. Optional vendor purchases."
     },
     {
       "id": "vb-seaside-cinema-dec2026",
