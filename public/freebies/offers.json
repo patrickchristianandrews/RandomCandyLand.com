@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:00:40.393Z",
+  "updatedAt": "2026-12-06T05:56:00.076Z",
   "offers": [
     {
       "id": "steam-wows-ishizuchi-20261225",
@@ -528,10 +528,10 @@
       "brand": "Beach Events Virginia Beach",
       "region": "Virginia Beach, VA",
       "description": "December 12 and 19, noon–4 p.m. EST at 31st Street Park; outdoor movies start at 1:30 p.m. Holiday entertainment, Santa visits and family activities.",
-      "url": "https://beacheventsvb.com/events/category/all-events/",
-      "sourceUrl": "https://beacheventsvb.com/events/category/all-events/",
+      "url": "https://beacheventsvb.com/events/category/santas-seaside-cinema/",
+      "sourceUrl": "https://beacheventsvb.com/events/category/santas-seaside-cinema/",
       "source": "Beach Events Virginia Beach",
-      "terms": "Free public admission; shopping and refreshments may cost extra. Check weather, parking and organizer updates.",
+      "terms": "Free public admission on both dates; shopping and refreshments may cost extra. Registration, capacity and parking charges not specified; check organizer updates and weather.",
       "eventDates": [
         "2026-12-12",
         "2026-12-19"
@@ -540,7 +540,7 @@
       "category": "Movie tickets",
       "costType": "No purchase",
       "expiration": "2026-12-19",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-06",
       "status": "Listed by provider"
     },
     {
