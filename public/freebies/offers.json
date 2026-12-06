@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:56:16Z",
+  "updatedAt": "2026-12-06T00:00:00Z",
   "offers": [
     {
       "id": "vb-sanctuary-20261216",
@@ -138,25 +138,6 @@
       "category": "Unique experiences",
       "source": "DowntownDC BID",
       "sourceUrl": "https://www.downtowndc.org/events/winter-family-festival/",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-04",
-      "status": "active"
-    },
-    {
-      "id": "md-glen-echo-winters-eve-20261205",
-      "title": "Winter's Eve: free live music and open art studios",
-      "brand": "Glen Echo Park",
-      "region": "Glen Echo, MD",
-      "expiration": "2026-12-05",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "description": "December 5, 3–6 p.m. Eastern at Glen Echo Park. Holiday music, children's crafts, open studios and galleries, including flute and brass performances and violin caroling.",
-      "url": "https://glenechopark.org/index.php/winterseve",
-      "terms": "Most activities are free; some may cost extra. RSVP preferred, not required. Parking fees, capacity and remaining availability not confirmed.",
-      "category": "Unique experiences",
-      "source": "Glen Echo Park",
-      "sourceUrl": "https://glenechopark.org/index.php/winterseve",
       "costType": "No purchase",
       "checkedAt": "2026-12-04",
       "status": "active"
@@ -375,46 +356,6 @@
         "2026-12-06"
       ],
       "terms": "Free admission; Santa visits 3:30–5 p.m. Food and shopping optional. Parking fees, capacity and registration requirements not specified; programming subject to change."
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "id": "rva-krampus-holidaze-20261205",
-      "title": "Free Krampusnacht Holidaze Market",
-      "brand": "Gallery5",
-      "description": "December 5, 11 am–4 pm Eastern, Gallery5, 200 W Marshall St, Richmond. Spooky Yuletide handmade art and gifts from local artists.",
-      "url": "https://calendar.richmondcultureworks.org/events/rva-krampusnacht-holidaze-market/",
-      "sourceUrl": "https://calendar.richmondcultureworks.org/events/rva-krampusnacht-holidaze-market/",
-      "source": "Gallery5 via Richmond CultureWorks",
-      "region": "Richmond, VA",
-      "terms": "Free admission, all ages. Optional purchases and requested new unwrapped toy donations; parking and capacity not specified.",
-      "setting": "mixed"
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "id": "dc-hirshhorn-guided-20261205",
-      "title": "Free Hirshhorn contemporary art guided tour",
-      "brand": "Smithsonian Hirshhorn",
-      "description": "December 5, 11:30 am–12:30 pm Eastern. Meet in the Hirshhorn lobby for a guided discussion of modern and contemporary art.",
-      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-05/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-05/",
-      "source": "Smithsonian Hirshhorn",
-      "region": "Washington, DC",
-      "terms": "Free; no registration required. Groups of 10 or more should request a group experience. Parking and capacity not specified.",
-      "setting": "indoor"
     },
     {
       "id": "rockport-tropical-christmas-2026",
@@ -757,26 +698,6 @@
       "category": "Unique experiences",
       "costType": "No purchase",
       "expiration": "2026-12-12",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider"
-    },
-    {
-      "id": "dc-smithsonian-holiday-jazz-20261205",
-      "title": "Free Smithsonian holiday jazz concert and Muppets display",
-      "brand": "Smithsonian National Museum of American History",
-      "region": "Washington, DC",
-      "description": "December 5: Muppets collection display 11 a.m.–noon and Smithsonian Jazz Masterworks Orchestra holiday concert 2–4:30 p.m. EST. Concert at Wallace H. Coulter Performance Plaza.",
-      "url": "https://www.si.edu/newsdesk/events/smithsonian-hosts-holiday-family-day-featuring-muppets-display-screening-muppet",
-      "sourceUrl": "https://www.si.edu/newsdesk/events/smithsonian-hosts-holiday-family-day-featuring-muppets-display-screening-muppet",
-      "source": "Smithsonian National Museum of American History",
-      "terms": "Free activities; capacity not confirmed. Separate noon movie screening is marked sold out on the museum calendar; do not rely on walk-in seating.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "indoor",
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "expiration": "2026-12-05",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider"
     },
@@ -1403,26 +1324,6 @@
       ]
     },
     {
-      "id": "bhmva-open-house-20261205",
-      "title": "Free Black History Museum Christmas open house",
-      "category": "Unique experiences",
-      "brand": "Black History Museum & Cultural Center of Virginia",
-      "description": "December 5, 11 a.m.–3 p.m. EST. A holiday tradition spanning over 30 years with museum admission, storytelling, crafts and carols.",
-      "url": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-5/",
-      "sourceUrl": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-5/",
-      "source": "Black History Museum & Cultural Center of Virginia",
-      "costType": "No purchase",
-      "region": "Richmond, VA — 122 West Leigh St",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free activities and museum entry; donations optional. Registration to meet Soul Santa is already full; other activities remain advertised. Parking not verified.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "bk-walmart-quarterly-free-item",
       "title": "Burger King — free menu item with purchase each quarter for Walmart+ members",
       "category": "Food",
@@ -1521,26 +1422,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Select No thanks, just take me to the downloads. Optional payment is not required. Windows or macOS. Horror content."
-    },
-    {
-      "id": "bridge9-sensory-improv-20261205",
-      "title": "Free sensory-friendly improv comedy show — December 5",
-      "category": "Comedy tickets",
-      "brand": "Bridge 9 Theater",
-      "description": "Free interactive comedy at Coalition Theater, 8 W Broad St, Richmond, 5:30–6:30 p.m.",
-      "url": "https://www.bridge9theater.com/sensoryfriendly",
-      "sourceUrl": "https://rvacomedy.com/show/sensory-friendly-improv-show-4/",
-      "source": "Bridge 9 Theater",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-05",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Reserve space through the organizer's page. Open to everyone; reduced sound and lighting. Subject to seating availability.",
-      "eventDates": [
-        "2026-12-05"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "coalition-mixer-20261210",
