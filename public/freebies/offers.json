@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-07T12:00:53.342Z",
+  "updatedAt": "2026-12-07T13:04:09.927Z",
   "offers": [
+    {
+      "id": "va-vintage-christmas-after-dark-2026",
+      "title": "Free Vintage Christmas After Dark — live band and DJ",
+      "category": "Unique experiences",
+      "brand": "VA Vintage / Aid Another",
+      "description": "December 12, 2026, 7–11 p.m. Eastern at VA Vintage, 1650 General Booth Blvd Suite 105A, Virginia Beach. Indoor vintage market with live band Commitment Issues and DJ.",
+      "url": "https://www.aidanother.com/event-details-registration/vintage-christmas-after-dark",
+      "sourceUrl": "https://vavtg.com/",
+      "source": "VA Vintage and Aid Another",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free admission confirmed by venue; family-friendly. RSVP available on organizer page; mandatory RSVP, capacity and parking fees not confirmed. Food, drinks and merchandise optional and sold separately.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "lowes-holiday-trolley-workshop-2026",
+      "title": "Free Lowe's Holiday Trolley Car kids workshop",
+      "category": "Events/Attractions",
+      "brand": "Lowe's",
+      "description": "December 12, 2026, 10 a.m.–1 p.m. local time at participating Lowe's stores. Children assemble and decorate a holiday trolley.",
+      "url": "https://www.lowes.com/events/register/holiday-trolley-car",
+      "sourceUrl": "https://www.lowes.com/events/register/holiday-trolley-car",
+      "source": "Lowe's Kids Club",
+      "costType": "Eligibility required",
+      "region": "Nationwide",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free MyLowe's Rewards account and registration required; select participating store and available slot. Intended for children with adult supervision. Local capacity and parking not verified; no purchase required.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "rva-bhmva-christmas-open-house-20261212",
       "title": "Free Black History Museum Christmas Open House",
