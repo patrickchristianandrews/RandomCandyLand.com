@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T08:01:17.120Z",
+  "updatedAt": "2026-12-07T10:01:22.000Z",
   "offers": [
+    {
+      "id": "miami-festival-light-dec13-2026",
+      "title": "Free live orchestra and immersive holiday projection mapping",
+      "category": "Unique experiences",
+      "brand": "Ocean Drive Association",
+      "description": "December 13, 2026, shows at 6 and 7:30 p.m. Eastern, Lummus Park between 14th Street and 14th Place, Miami Beach. Live orchestra, animated architectural projections and festive characters.",
+      "url": "https://www.eventbrite.com/e/ocean-drive-promenade-series-festival-of-light-tickets-2005008626776",
+      "sourceUrl": "https://www.eventbrite.com/e/ocean-drive-promenade-series-festival-of-light-tickets-2005008626776",
+      "source": "Ocean Drive Association",
+      "costType": "No purchase",
+      "region": "Miami Beach, FL",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free and open to all ages according to organizer. Bring a blanket or lawn chair. Rain location: The Betsy Hotel. Parking costs and capacity not confirmed.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "rva-valentine-winter-wander-20261213",
       "title": "Free Winter Wander — carriage rides, historic tours and holiday performances",
