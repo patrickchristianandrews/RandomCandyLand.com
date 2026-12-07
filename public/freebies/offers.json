@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T10:01:22.000Z",
+  "updatedAt": "2026-12-07T12:00:53.342Z",
   "offers": [
+    {
+      "id": "rva-bhmva-christmas-open-house-20261212",
+      "title": "Free Black History Museum Christmas Open House",
+      "category": "Unique experiences",
+      "brand": "Black History Museum & Cultural Center of Virginia",
+      "description": "December 12, 2026, 11 a.m.–3 p.m. Eastern, 122 West Leigh Street, Richmond. Free museum admission, holiday storytelling, crafts and carols. The museum's annual tradition has run for over 30 years.",
+      "url": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-12/",
+      "sourceUrl": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-12/",
+      "source": "Black History Museum & Cultural Center of Virginia",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Donations optional. Registration for meeting and photos with Soul Santa is full; do not expect a Santa photo without an existing reservation. Parking and general capacity not confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "miami-festival-light-dec13-2026",
       "title": "Free live orchestra and immersive holiday projection mapping",
