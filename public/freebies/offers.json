@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-07T13:04:09.927Z",
+  "updatedAt": "2026-12-07T14:57:18.124Z",
   "offers": [
+    {
+      "brand": "7 Brew",
+      "url": "https://7brew.com/7daysof7brew",
+      "sourceUrl": "https://7brew.com/7daysof7brew",
+      "source": "7 Brew official terms",
+      "costType": "Purchase required",
+      "region": "Nationwide",
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "id": "7brew-energy-bogo-2026-12-11",
+      "title": "7 Brew Energy buy one get one free — December 11",
+      "category": "BOGO",
+      "description": "Buy an eligible Energy drink and receive another of equal or lower price free at participating stands on December 11 during local opening hours. Equal-price pairs save 50% before tax and fees.",
+      "expiration": "2026-12-11",
+      "terms": "Order at the stand or order and collect in the app on December 11. Iced Energy and Energy Chillers qualify; Red Bull excluded. While supplies last; no stacking on qualifying items. Taxes and fees may apply."
+    },
+    {
+      "brand": "7 Brew",
+      "url": "https://7brew.com/7daysof7brew",
+      "sourceUrl": "https://7brew.com/7daysof7brew",
+      "source": "7 Brew official terms",
+      "costType": "Purchase required",
+      "region": "Nationwide",
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "id": "7brew-ornament-2026-12-07",
+      "title": "Free 7 Brew holiday ornament with two drinks",
+      "category": "Promotional merchandise",
+      "description": "Buy two medium or large drinks at participating stands December 7, 7 a.m.–7 p.m. local time, to receive a holiday ornament.",
+      "expiration": "2026-12-07",
+      "terms": "Purchase required; free reward drinks excluded. App orders must be placed and collected during the offer window. While supplies last; app ordering does not reserve the gift."
+    },
     {
       "id": "va-vintage-christmas-after-dark-2026",
       "title": "Free Vintage Christmas After Dark — live band and DJ",
