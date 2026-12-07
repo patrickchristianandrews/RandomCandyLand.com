@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T14:57:18.124Z",
+  "updatedAt": "2026-12-07T21:56:52Z",
   "offers": [
+    {
+      "id": "chesapeake-holiday-brass-2026-12-10",
+      "title": "Free Virginia Symphony Orchestra Holiday Brass concert",
+      "category": "Unique experiences",
+      "brand": "City of Chesapeake / Virginia Symphony Orchestra",
+      "description": "December 10, 2026, 7 p.m. Eastern (doors 6 p.m.), Chesapeake Conference Center, 700 Conference Center Drive, Chesapeake, VA. Live brass music spanning classical and contemporary holiday selections.",
+      "url": "https://www.cityofchesapeake.net/819/Holiday-Brass-Concert---Virginia-Symphon",
+      "sourceUrl": "https://www.cityofchesapeake.net/819/Holiday-Brass-Concert---Virginia-Symphon",
+      "source": "City of Chesapeake",
+      "costType": "No purchase",
+      "region": "Chesapeake, VA",
+      "expiration": "2026-12-10",
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "terms": "Free to the public per city organizer. Reservation requirements, capacity, parking fees and concert end time not specified by the city.",
+      "eventDates": [
+        "2026-12-10"
+      ],
+      "setting": "indoor"
+    },
     {
       "brand": "7 Brew",
       "url": "https://7brew.com/7daysof7brew",
