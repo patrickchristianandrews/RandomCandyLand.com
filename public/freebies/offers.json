@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-06T22:04:17Z",
+  "updatedAt": "2026-12-07T05:59:57.735Z",
   "offers": [
+    {
+      "id": "dc-latino-holiday-open-house-20261212",
+      "title": "Free tamale tastings, cooking demonstrations and Latino holiday festival",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of the American Latino",
+      "description": "December 12, 1–5:30 p.m. Eastern, Arts and Industries Building, 900 Jefferson Drive SW, Washington, DC. Tamale samples, cooking demonstrations, communal tamale making, music and processions in a building normally closed to visitors.",
+      "url": "https://latino.si.edu/events/holiday-open-house-parrandas-posadas-y-tamales",
+      "sourceUrl": "https://latino.si.edu/events/holiday-open-house-parrandas-posadas-y-tamales",
+      "source": "Smithsonian National Museum of the American Latino",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free; registration recommended; all ages. Capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-fleet-forces-holiday-20261217",
+      "title": "Free U.S. Fleet Forces Band holiday concert",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "December 17, 7 p.m. Eastern, 201 Market Street, Virginia Beach. Holiday classics in jazz, classical and pop styles; doors at 6 p.m.",
+      "url": "https://www.sandlercenter.org/events/detail/fleetforcesband/",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/fleetforcesband/",
+      "source": "Sandler Center",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Reserve free tickets; arrive by 6:45 p.m. or seats may be released to standby guests. Subject to capacity; parking costs and end time not specified.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-moca-gift-gallery-20261213",
+      "title": "Free Gift & Gallery holiday art market",
+      "category": "Unique experiences",
+      "brand": "Virginia Museum of Contemporary Art",
+      "description": "December 13, 10 a.m.–4 p.m. Eastern, 5811 Wesleyan Drive, Virginia Beach. Indoor market with regional artists and makers, including Boardwalk Art Show artists.",
+      "url": "https://virginiamoca.org/event/gift-gallery-a-holiday-art-market/",
+      "sourceUrl": "https://virginiamoca.org/event/gift-gallery-a-holiday-art-market/",
+      "source": "Virginia Museum of Contemporary Art",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free public market admission; no registration. Artwork purchases optional; exhibition admission and parking costs not verified.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "richmond-night-market-20261212",
+      "title": "Free Richmond Night Market with live art and music",
+      "category": "Unique experiences",
+      "brand": "Richmond Night Market",
+      "description": "December 12, 5–10 p.m. Eastern per organizer's recurring schedule, 100 N 17th Street, Richmond. Open-air gathering of independent artists and makers with live music and creative activities.",
+      "url": "https://www.richmondnightmarketva.com/event-details",
+      "sourceUrl": "https://www.richmondnightmarketva.com/event-details",
+      "source": "Richmond Night Market",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free family-friendly admission; rain or shine. Purchases optional; parking and capacity not specified. A local calendar lists a 9 p.m. finish, so confirm closing time with organizer.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "bronx-museum-winter-wonderland-2026-12-12",
       "title": "Free Winter Wonderland family art festival",
@@ -288,22 +368,6 @@
       "eventEnd": "2027-01-01"
     },
     {
-      "id": "arbys-bogo-sandwich-20261206",
-      "title": "Arby's buy one sandwich, get one free",
-      "category": "BOGO",
-      "brand": "Arby's",
-      "description": "Loaded Rewards members can buy one eligible sandwich and get another of equal or lesser value free through December 6. Equal-priced sandwiches yield 50% savings before tax.",
-      "url": "https://www.arbys.com/",
-      "sourceUrl": "https://www.arbys.com/?locationID=6781&y_source=1_MjAyMzUyNjA4MS01NTMtbG9jYXRpb24ub3JkZXJfdXJs",
-      "source": "Arby's official promotion",
-      "costType": "Purchase required",
-      "region": "Nationwide",
-      "expiration": "2026-12-06",
-      "checkedAt": "2026-12-05",
-      "status": "Active",
-      "terms": "Sign in or join Loaded Rewards and redeem the BOGO offer at participating US locations. Limit one; excludes cheesesteak, limited-time products, modifiers and third-party delivery. Taxes and fees extra; cannot combine. No public code stated."
-    },
-    {
       "id": "shake-shack-ourtreat-20261207",
       "title": "Free ShackBurger with $10 purchase — OURTREAT",
       "category": "BOGO",
@@ -351,47 +415,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "providence-waterfire-intentional-celebration-20261205",
-      "title": "Free immersive holiday experience studios at WaterFire Arts Center",
-      "category": "Unique experiences",
-      "brand": "WaterFire Providence",
-      "description": "December 5 and 6, noon–5 p.m. Eastern, WaterFire Arts Center, Providence, RI. Explore seasonal styling installations, curated gifts and interactive experience studios in the arts center's main hall.",
-      "url": "https://waterfire.org/event-directory/",
-      "sourceUrl": "https://waterfire.org/event-directory/",
-      "source": "WaterFire Providence",
-      "costType": "No purchase",
-      "region": "Providence, RI",
-      "expiration": "2026-12-06",
-      "checkedAt": "2026-12-05",
-      "status": "Provider listing",
-      "terms": "General admission free noon–5 p.m.; VIP early access and ticketed workshops are separate. Shopping optional. Capacity and parking fees not confirmed.",
-      "eventDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-winter-family-festival-20261206",
-      "title": "Free Winter Family Festival with Washington Ballet",
-      "brand": "DowntownDC BID",
-      "region": "Washington, DC",
-      "expiration": "2026-12-06",
-      "eventDates": [
-        "2026-12-06"
-      ],
-      "setting": "indoor",
-      "description": "December 6, 1–4 p.m. Eastern at Martin Luther King Jr. Memorial Library, 901 G Street NW. Washington Ballet dancers perform at 1:15 p.m., followed by Nutcracker storytime and a movement class; cookie decorating, crafts and DJ music.",
-      "url": "https://www.downtowndc.org/events/winter-family-festival/",
-      "terms": "Free family event. Register via organizer page. Capacity, parking costs and remaining registration availability not confirmed.",
-      "category": "Unique experiences",
-      "source": "DowntownDC BID",
-      "sourceUrl": "https://www.downtowndc.org/events/winter-family-festival/",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-04",
-      "status": "active"
-    },
-    {
       "checkedAt": "2026-12-04",
       "status": "active",
       "costType": "No purchase",
@@ -410,27 +433,6 @@
       "url": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
       "sourceUrl": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
       "terms": "General admission free. Paid reserved tables include refreshments and parking validation; general admission parking costs and capacity not specified. See organizer for attendance details."
-    },
-    {
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "costType": "No purchase",
-      "id": "dc-native-art-market-202612",
-      "title": "Free Smithsonian Native Art Market",
-      "category": "Unique experiences",
-      "brand": "Smithsonian",
-      "source": "National Museum of the American Indian",
-      "region": "Washington, DC",
-      "expiration": "2026-12-06",
-      "eventDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "setting": "indoor",
-      "description": "December 5 and 6, 10 a.m.–5 p.m. Eastern at National Museum of the American Indian, Fourth Street and Independence Avenue SW. Meet acclaimed Indigenous artists and browse jewelry, pottery, sculpture and other works.",
-      "url": "https://americanindian.si.edu/native-art-market/",
-      "sourceUrl": "https://americanindian.si.edu/native-art-market/",
-      "terms": "Museum admission is free without tickets (https://americanindian.si.edu/visit/dc). Artwork and food optional paid extras. No museum parking; metered street parking and commercial garages available. Event capacity not specified."
     },
     {
       "checkedAt": "2026-12-04",
@@ -468,26 +470,6 @@
         "2026-12-12"
       ],
       "setting": "outdoor"
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-03",
-      "status": "active",
-      "setting": "outdoor",
-      "id": "norfolk-ocean-view-tree-20261206",
-      "title": "Free Ocean View holiday tree lighting and family festival",
-      "brand": "Norfolk Festevents",
-      "description": "December 6, 3–6 p.m. EST at Ocean View Beach Park, 100 W Ocean View Ave. Petting zoo, train rides, crafts, swing music and tree lighting at 5:15 p.m.",
-      "url": "https://www.visitnorfolk.com/event/ocean-view-holiday-tree-lighting/",
-      "sourceUrl": "https://www.norfolk.gov/m/newsflash/home/detail/10333",
-      "source": "City of Norfolk and VisitNorfolk",
-      "region": "Norfolk, VA",
-      "expiration": "2026-12-06",
-      "eventDates": [
-        "2026-12-06"
-      ],
-      "terms": "Free admission; Santa visits 3:30–5 p.m. Food and shopping optional. Parking fees, capacity and registration requirements not specified; programming subject to change."
     },
     {
       "checkedAt": "2026-12-03",
@@ -552,27 +534,6 @@
       "eventStart": "2026-12-04",
       "eventEnd": "2027-01-04",
       "setting": "outdoor"
-    },
-    {
-      "id": "corning-glass-holiday-open-house-202612",
-      "title": "Free Corning Museum of Glass holiday open house and live glassmaking",
-      "category": "Unique experiences",
-      "brand": "Corning Museum of Glass",
-      "description": "December 5–6, 9 a.m.–5 p.m. ET, Corning, NY. Watch seasonal hot-glass demonstrations, explore galleries, see a 14-foot glass ornament tree and enjoy holiday music and free cookie decorating.",
-      "url": "https://whatson.cmog.org/seasonal/holiday-open-house",
-      "sourceUrl": "https://whatson.cmog.org/seasonal/holiday-open-house",
-      "source": "Corning Museum of Glass",
-      "costType": "No purchase",
-      "region": "Corning, NY",
-      "expiration": "2026-12-06",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free museum admission and demonstrations both days. Optional crafts cost $1–$5; make-your-own-glass workshops require paid reservations. Food and shopping extra. Capacity and parking terms not confirmed.",
-      "eventDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "sf-lets-glow-202612",
@@ -693,26 +654,6 @@
       "expiration": "2026-12-12",
       "checkedAt": "2026-12-02",
       "status": "Listed by provider"
-    },
-    {
-      "id": "dc-nmwa-community-20261206",
-      "title": "Free art museum day, makers’ market and studio activities",
-      "category": "Unique experiences",
-      "brand": "National Museum of Women in the Arts",
-      "description": "December 6, 10 a.m.–5 p.m. ET. Explore exhibitions, make art from 10–4 and join collection tours at 11 a.m. or 2 p.m.",
-      "url": "https://nmwa.org/whats-on/calendar/free-community-day-2026-12-06/",
-      "sourceUrl": "https://nmwa.org/whats-on/calendar/free-community-day-2026-12-06/",
-      "source": "National Museum of Women in the Arts",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-06",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free admission; registration recommended. Children 12 and younger need an adult for studio activities. Market and café purchases optional.",
-      "eventDates": [
-        "2026-12-06"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "dc-nga-art",
@@ -1048,26 +989,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "Join Shoney's Rewards and use the reward issued at signup. Unless otherwise specified in the reward email, it expires in 30 days. Cannot be combined with other offers; taxes, gratuity and delivery charges not covered. Confirm local acceptance."
-    },
-    {
-      "id": "ur-lessons-carols-20261206",
-      "title": "Free University of Richmond candlelight Lessons and Carols concert",
-      "category": "Events",
-      "brand": "University of Richmond",
-      "description": "Annual seasonal choral service in Cannon Memorial Chapel on December 6.",
-      "url": "https://music.richmond.edu/performance-events/free-concert-series.html",
-      "sourceUrl": "https://music.richmond.edu/performance-events/free-concert-series.html",
-      "source": "University of Richmond",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-06",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free concert series. Check the university's listing for service times and registration or seating restrictions.",
-      "eventDates": [
-        "2026-12-06"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "io-free-wednesday-improv-dec2026",
@@ -1533,22 +1454,6 @@
       "costType": "No purchase",
       "expiration": "2026-12-27",
       "terms": "Official Galleria store calendar lists 10 a.m.–9 p.m. December 26–27, while supplies last. No purchase requirement stated for this specific event; confirm locally before traveling."
-    },
-    {
-      "brand": "Macy's",
-      "category": "Promotional gifts",
-      "url": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
-      "sourceUrl": "https://www.macys.com/stores/fl/fortlauderdale/galleria-at-fort-lauderdale_761.html",
-      "source": "Macy's official store events",
-      "region": "Fort Lauderdale Galleria, FL; other locations not independently verified",
-      "checkedAt": "2026-12-01",
-      "status": "Upcoming — listed by provider",
-      "id": "macys-galleria-red-envelope-202612",
-      "title": "Macy's $10 gift card red envelope hunt",
-      "description": "Find a hidden red envelope in the store December 5–6 for a chance to receive a $10 gift card.",
-      "costType": "Giveaway / chance",
-      "expiration": "2026-12-06",
-      "terms": "No purchase necessary. Official Galleria calendar lists 10 a.m.–9 p.m. December 5–6. Limited hidden envelopes; not guaranteed. Official rules: https://www.macys.com/magicalweekends."
     },
     {
       "checkedAt": "2026-12-01",
