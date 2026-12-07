@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T05:59:57.735Z",
+  "updatedAt": "2026-12-07T08:01:17.120Z",
   "offers": [
+    {
+      "id": "rva-valentine-winter-wander-20261213",
+      "title": "Free Winter Wander — carriage rides, historic tours and holiday performances",
+      "category": "Unique experiences",
+      "brand": "The Valentine",
+      "description": "December 13, noon–4 p.m. Eastern, 1015 E. Clay Street, Richmond. Enjoy horse-drawn carriage rides, live performances, cocoa, crafts and a free trolley connecting historic sites and open houses.",
+      "url": "https://thevalentine.org/news/celebrate-the-holiday-season-with-the-valentine-at-winter-wander-2026/",
+      "sourceUrl": "https://thevalentine.org/news/celebrate-the-holiday-season-with-the-valentine-at-winter-wander-2026/",
+      "source": "The Valentine",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-07",
+      "status": "Active",
+      "terms": "Free public family-friendly event; market purchases optional. Capacity and parking costs not confirmed.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "mixed"
+    },
     {
       "id": "dc-latino-holiday-open-house-20261212",
       "title": "Free tamale tastings, cooking demonstrations and Latino holiday festival",
