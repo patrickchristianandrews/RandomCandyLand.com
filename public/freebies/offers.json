@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T21:56:52Z",
+  "updatedAt": "2026-12-08T00:57:44Z",
   "offers": [
+    {
+      "id": "baltimore-drawn-to-music-20261212",
+      "title": "Free Drawn to Music live concert and sketching",
+      "category": "Unique experiences",
+      "brand": "Enoch Pratt Free Library",
+      "description": "December 12, 2026, noon Eastern, Central Hall, Central Library, 400 Cathedral Street, Baltimore, MD. Hear Mount Vernon Mars Music House Fellows perform while artists sketch; visitors can participate with provided materials.",
+      "url": "https://calendar.prattlibrary.org/event/drawn-to-music-7658",
+      "sourceUrl": "https://calendar.prattlibrary.org/event/drawn-to-music-7658",
+      "source": "Enoch Pratt Free Library; free admission corroborated by To Do In Baltimore",
+      "costType": "No purchase",
+      "region": "Baltimore, MD",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "terms": "Organizer confirms no registration required and materials provided; adult program, all skill levels. Bring pencils only if using own supplies. Free admission corroborated at https://todoinbaltimore.com/events/drawn-to-music-2026-12-12 ; end time, capacity and parking fees not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "chesapeake-holiday-brass-2026-12-10",
       "title": "Free Virginia Symphony Orchestra Holiday Brass concert",
