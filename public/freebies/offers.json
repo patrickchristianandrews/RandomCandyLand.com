@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:57:44Z",
+  "updatedAt": "2026-12-08T05:58:25.178Z",
   "offers": [
     {
       "id": "baltimore-drawn-to-music-20261212",
@@ -56,22 +56,6 @@
       "description": "Buy an eligible Energy drink and receive another of equal or lower price free at participating stands on December 11 during local opening hours. Equal-price pairs save 50% before tax and fees.",
       "expiration": "2026-12-11",
       "terms": "Order at the stand or order and collect in the app on December 11. Iced Energy and Energy Chillers qualify; Red Bull excluded. While supplies last; no stacking on qualifying items. Taxes and fees may apply."
-    },
-    {
-      "brand": "7 Brew",
-      "url": "https://7brew.com/7daysof7brew",
-      "sourceUrl": "https://7brew.com/7daysof7brew",
-      "source": "7 Brew official terms",
-      "costType": "Purchase required",
-      "region": "Nationwide",
-      "checkedAt": "2026-12-07",
-      "status": "active",
-      "id": "7brew-ornament-2026-12-07",
-      "title": "Free 7 Brew holiday ornament with two drinks",
-      "category": "Promotional merchandise",
-      "description": "Buy two medium or large drinks at participating stands December 7, 7 a.m.–7 p.m. local time, to receive a holiday ornament.",
-      "expiration": "2026-12-07",
-      "terms": "Purchase required; free reward drinks excluded. App orders must be placed and collected during the offer window. While supplies last; app ordering does not reserve the gift."
     },
     {
       "id": "va-vintage-christmas-after-dark-2026",
@@ -540,22 +524,6 @@
       "eventEnd": "2027-01-01"
     },
     {
-      "id": "shake-shack-ourtreat-20261207",
-      "title": "Free ShackBurger with $10 purchase — OURTREAT",
-      "category": "BOGO",
-      "brand": "Shake Shack",
-      "description": "Add a single ShackBurger and at least $10 of other qualifying food or beverages; enter OURTREAT at checkout. Free burger, maximum savings $8.99; not 50% off the entire basket.",
-      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "source": "Shake Shack official promotion",
-      "costType": "Purchase required",
-      "region": "Contiguous US",
-      "expiration": "2026-12-07",
-      "checkedAt": "2026-12-05",
-      "status": "Active",
-      "terms": "Participating locations; kiosk, official app or website. One per order, while supplies last. No drive-through or third-party delivery; excludes most special venues, paid add-ons, gift cards, taxes and fees from qualifying minimum. Cannot combine."
-    },
-    {
       "id": "sf-nights-of-wonder-2026",
       "title": "Free Nights of Wonder — Pyramid of Light holiday festival",
       "category": "Unique experiences",
@@ -585,26 +553,6 @@
         "2026-12-27"
       ],
       "setting": "outdoor"
-    },
-    {
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "costType": "No purchase",
-      "id": "rva-philharmonic-holiday-pops-20261207",
-      "title": "Free Richmond Philharmonic Holiday Pops concert",
-      "category": "Unique experiences",
-      "brand": "Richmond Philharmonic",
-      "source": "Richmond Philharmonic",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-07",
-      "eventDates": [
-        "2026-12-07"
-      ],
-      "setting": "indoor",
-      "description": "December 7, 7–8:30 p.m. Eastern at James Center Atrium, 100 South 12th Street. Live orchestra performs seasonal classics.",
-      "url": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
-      "sourceUrl": "https://www.richmondphilharmonic.org/calendar/event-one-rg2bh-mx2wm-3ea3j-cnel8-zdldw",
-      "terms": "General admission free. Paid reserved tables include refreshments and parking validation; general admission parking costs and capacity not specified. See organizer for attendance details."
     },
     {
       "checkedAt": "2026-12-04",
