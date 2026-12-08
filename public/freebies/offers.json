@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T16:00:00Z",
+  "updatedAt": "2026-12-08T21:03:59Z",
   "offers": [
+    {
+      "id": "hirshhorn-sculpture-garden-tour-2026-12-11",
+      "title": "Free guided Hirshhorn Sculpture Garden tour",
+      "category": "Events/Attractions",
+      "brand": "Smithsonian Hirshhorn Museum",
+      "description": "December 11, 2026, 11:30 a.m.–12:30 p.m. Eastern. Explore modern and contemporary outdoor sculpture with a gallery guide. Meet in the museum lobby at Independence Avenue SW and 7th Street SW.",
+      "url": "https://hirshhorn.si.edu/event/guided-tour-sculpture-garden/2026-12-11/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-sculpture-garden/2026-12-11/",
+      "source": "Smithsonian Hirshhorn Museum",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-11",
+      "checkedAt": "2026-12-08",
+      "status": "active",
+      "terms": "Free; no registration required. Groups of 10 or more should request a group tour. Outdoor tour may change or be canceled for inclement weather. Parking costs and capacity not specified.",
+      "eventDates": [
+        "2026-12-11"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "denver-mile-high-drone-shows-2026",
       "title": "Free Mile High Drone Shows — 600 drones nightly",
