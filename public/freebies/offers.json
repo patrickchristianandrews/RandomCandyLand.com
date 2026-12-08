@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T11:02:36.539Z",
+  "updatedAt": "2026-12-08T14:55:30Z",
   "offers": [
+    {
+      "id": "denver-mile-high-tree-2026",
+      "title": "Free Mile High Tree immersive light and music shows",
+      "category": "Unique experiences",
+      "brand": "VISIT DENVER",
+      "description": "Step inside a 110-foot illuminated tree at Tivoli Quad, Auraria Campus, Denver, CO. Shows every 15 minutes nightly from 5–10 p.m. Mountain time through December 31; special New Year's Eve countdown at 9 p.m.",
+      "url": "https://visitdenver.com/milehighholidays/mile-high-tree/",
+      "sourceUrl": "https://visitdenver.com/milehighholidays/mile-high-tree/",
+      "source": "VISIT DENVER",
+      "costType": "No purchase",
+      "region": "Denver, CO",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-08",
+      "status": "active",
+      "terms": "Free admission for all visitors. Up to 140 guests inside the tree at once; paid campus parking available. No reservation requirement stated; check organizer for changes.",
+      "eventStart": "2026-11-21",
+      "eventEnd": "2026-12-31",
+      "setting": "outdoor"
+    },
     {
       "id": "yonkers-untermyer-illumination-202612",
       "title": "Grand Holiday Illumination — free garden light show",
