@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-08T05:58:25.178Z",
+  "updatedAt": "2026-12-08T08:01:05Z",
   "offers": [
+    {
+      "id": "rva-library-wizard-escape-20261212",
+      "title": "Free Harry Potter-inspired escape room",
+      "category": "Unique experiences",
+      "brand": "Richmond Public Library",
+      "description": "Saturday December 12, 2026, 10 a.m.–4 p.m. Eastern, Main Library Activity Room, 101 E. Franklin Street, Richmond. Solve wizard-themed puzzles to find the Deathly Hallows in a 30-minute escape room.",
+      "url": "https://rvalibrary.libcal.com/event/17397084",
+      "sourceUrl": "https://rvalibrary.libcal.com/event/17397084",
+      "source": "Richmond Public Library; free admission corroborated by Free Kids Events",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-08",
+      "status": "active",
+      "terms": "Call 804-646-4768 to reserve. Ages 10+, maximum six per session; groups may be combined. Free admission corroborated at https://www.freekidsevents.com/us/va/richmond/this-weekend/ ; remaining slots and parking fees not confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-cleveland-winter-fest-20261212",
+      "title": "Free Cleveland Park Winter Fest",
+      "category": "Events/Attractions",
+      "brand": "District Bridges",
+      "description": "December 12, 2026, noon–5 p.m. Eastern, 3400 block Connecticut Avenue NW, Washington DC. Holiday street festival with live music, local artisans, Grinch photos noon–3 p.m. and Santa 2:30–5 p.m.",
+      "url": "https://districtbridges.org/events/cleveland-park-winter-fest/",
+      "sourceUrl": "https://districtbridges.org/events/cleveland-park-winter-fest/",
+      "source": "District Bridges; free admission corroborated by What To Do DMV",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-08",
+      "status": "active",
+      "terms": "Free festival admission corroborated at https://whattododmv.com/?event=dbr_1fa6586a ; vendor purchases and some business activities may cost extra. Capacity, parking fees and reservation requirements not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "baltimore-drawn-to-music-20261212",
       "title": "Free Drawn to Music live concert and sketching",
