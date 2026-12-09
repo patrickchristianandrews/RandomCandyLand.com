@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-09T12:05:00Z",
+  "updatedAt": "2026-12-09T12:58:53Z",
   "offers": [
+    {
+      "id": "riverside-festival-of-lights-drone-show-2026",
+      "title": "Free Riverside Festival of Lights holiday drone show",
+      "category": "Unique experiences",
+      "brand": "City of Riverside",
+      "description": "Inaugural holiday drone show in downtown Riverside, California, December 11 and 12, 2026, at 6:30 and 8:30 p.m. Pacific each evening. Best viewing at Mission Inn Avenue and Main Street.",
+      "url": "https://riversideca.gov/fol/",
+      "sourceUrl": "https://riversideca.gov/fol/",
+      "source": "City of Riverside; Riverside Arts Council",
+      "costType": "No purchase",
+      "region": "Riverside, CA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free public viewing. Separate Candy Lane experience is ticketed. Food and parking may cost extra; parking rates, capacity and reservation requirements unspecified. Free admission corroborated at https://riversideca.events/community-events/festival-of-lights-drone-show/ and https://riversideartscouncil.com/events/festival-of-lights/.",
+      "eventDates": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "virginia-cliffe-carriage-house-christmas-2026",
       "title": "Free Carriage House Christmas holiday market",
