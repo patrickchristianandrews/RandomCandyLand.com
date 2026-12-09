@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-09T07:56:11Z",
+  "updatedAt": "2026-12-09T10:00:00Z",
   "offers": [
+    {
+      "id": "richmond-jazz-cafe-dec-2026",
+      "title": "Free Dominion Energy Jazz Café at VMFA",
+      "category": "Unique experiences",
+      "brand": "Richmond Jazz Society",
+      "description": "Live local jazz in the Cochrane Atrium at Virginia Museum of Fine Arts, 200 N Arthur Ashe Blvd, Richmond. December 9, 16, 23 and 30, 6–8 p.m. Eastern.",
+      "url": "https://calendar.richmondcultureworks.org/events/dominion-energy-jazz-cafe/",
+      "sourceUrl": "https://calendar.richmondcultureworks.org/events/dominion-energy-jazz-cafe/",
+      "source": "Richmond Jazz Society presenting organization listing",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free in-person admission per presenting organization. Registration, capacity and parking charges not specified; confirm schedule with venue. Museum website blocked automated access.",
+      "eventDates": [
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23",
+        "2026-12-30"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "la-holiday-celebration-20261220",
+      "title": "Free Emmy-winning L.A. County Holiday Celebration",
+      "category": "Unique experiences",
+      "brand": "The Music Center",
+      "description": "December 20, 2026 at 11 a.m. or 3 p.m. Pacific: two identical 90-minute music and dance shows at Dorothy Chandler Pavilion, 135 N Grand Ave, Los Angeles.",
+      "url": "https://www.musiccenter.org/tickets-free-events/tmc-arts/l-a-county-holiday-celebration/",
+      "sourceUrl": "https://pressroom.musiccenter.org/news-releases/comedian-actress-and-writer-cristela-alonzo-to-host-the-67th-annual-l-a-county-holiday-celebration-live-at-the-music-centers-dorothy-chandler-pavilion-and-on-pbs-socal",
+      "source": "The Music Center",
+      "costType": "No purchase",
+      "region": "Los Angeles, CA",
+      "expiration": "2026-12-20",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free tickets released Dec 8–10 at 10 a.m. Pacific, up to four per reservation; availability not tested. Standby line available, subject to capacity. Arrive before 10:45 a.m. or 2:45 p.m. to retain reserved seats. Ages 6+ recommended. Free parking at Music Center and Walt Disney Concert Hall garages.",
+      "eventDates": [
+        "2026-12-20"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-holiday-hype-20261212-19",
       "title": "Free Holiday Hype — holiday music, cocoa, crafts and Santa",
