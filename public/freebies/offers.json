@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:57:43.167Z",
+  "updatedAt": "2026-12-09T06:04:30.000Z",
   "offers": [
     {
       "id": "scheels-coralville-lego-20261211",
@@ -1653,28 +1653,6 @@
       "terms": "Age 21+; no ticket required. Food and drinks available separately. Performer sign-up at 7 p.m.",
       "eventDates": [
         "2026-12-17"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "irvine-improv-dec-2026-fee-only",
-      "title": "Irvine Improv — $0 base-price comedy tickets (fees extra)",
-      "category": "Comedy tickets",
-      "brand": "Improv",
-      "description": "Pick one of three shows: Irene Tu Dec 2, Mike Feeney Dec 3, or An Evening at the Improv Dec 8. Advertised base price reduced from $25 to $0.",
-      "url": "https://improv.com/free-irvine/",
-      "sourceUrl": "https://improv.com/free-irvine/",
-      "source": "Irvine Improv",
-      "costType": "Purchase required",
-      "region": "Irvine, CA",
-      "expiration": "2026-12-08",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Promo already applied via provider claim links. Ticket fees extra, amount not verified; venue two-item food/beverage minimum applies. Availability varies; individual shows expire on their dates. Not a completely free outing.",
-      "eventDates": [
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-08"
       ],
       "setting": "indoor"
     },
