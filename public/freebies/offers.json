@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-09T10:00:00Z",
+  "updatedAt": "2026-12-09T11:04:20Z",
   "offers": [
+    {
+      "id": "loc-holiday-celebration-2026-12-10",
+      "title": "Free Live! at the Library holiday celebration and live music",
+      "category": "Unique experiences",
+      "brand": "Library of Congress",
+      "description": "December 10, 4:30–8 p.m. Eastern, Great Hall, Thomas Jefferson Building, 10 1st Street SE. Family program, holiday tree lighting and live music in the historic Great Hall.",
+      "url": "https://www.loc.gov/item/event-419736/live-at-the-library-holiday-celebration/2026-12-10/",
+      "sourceUrl": "https://www.loc.gov/item/event-419736/live-at-the-library-holiday-celebration/2026-12-10/",
+      "source": "Library of Congress",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-10",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free ticket required; first come, first served. Use Get Tickets on the official event page. Ticket inventory, parking and cocktail prices not verified; drinks are not represented as free.",
+      "eventDates": [
+        "2026-12-10"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "richmond-jazz-cafe-dec-2026",
       "title": "Free Dominion Energy Jazz Café at VMFA",
