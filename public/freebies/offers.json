@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T21:03:59Z",
+  "updatedAt": "2026-12-09T00:01:38Z",
   "offers": [
+    {
+      "id": "rva-agecroft-yuletides-20261213",
+      "title": "Free Yuletides at Agecroft: Christmas Open House",
+      "category": "Unique experiences",
+      "brand": "Agecroft Hall & Gardens",
+      "description": "December 13, 2026, noon–5 p.m. Eastern, 4305 Sulgrave Road, Richmond. Explore holiday traditions across three centuries through costumed historical characters, music, crafts, decorated gardens and a self-guided museum visit.",
+      "url": "https://bamboo-harp-df2b.squarespace.com/events/yuletides-2026",
+      "sourceUrl": "https://www.agecrofthall.org/events",
+      "source": "Agecroft Hall & Gardens",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-08",
+      "status": "active",
+      "terms": "Free admission; no registration required. Gates open at noon; activities begin at 12:15 p.m. Optional vendor and gift shop purchases. Capacity and parking costs not specified.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "mixed"
+    },
     {
       "id": "hirshhorn-sculpture-garden-tour-2026-12-11",
       "title": "Free guided Hirshhorn Sculpture Garden tour",
