@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-09T06:04:30.000Z",
+  "updatedAt": "2026-12-09T07:56:11Z",
   "offers": [
+    {
+      "id": "dc-holiday-hype-20261212-19",
+      "title": "Free Holiday Hype — holiday music, cocoa, crafts and Santa",
+      "category": "Events/Attractions",
+      "brand": "DC Department of Parks and Recreation",
+      "description": "December 12 and 19, 2026, 1–5 p.m. Eastern, outside Martin Luther King Jr. Memorial Library, 901 G St NW, Washington, DC. Enjoy music, seasonal treats, crafts, games and Santa photos.",
+      "url": "https://www.downtowndc.org/events/holiday-hype-2026/",
+      "sourceUrl": "https://www.downtowndc.org/events/holiday-hype-2026/",
+      "source": "DowntownDC BID",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-19",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free admission, all ages welcome. Free RSVP linked on event page; capacity and parking costs not specified. Metro: Gallery Place-Chinatown.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "scheels-coralville-lego-20261211",
       "title": "Free LEGO gingerbread house build and take-home kit",
