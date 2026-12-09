@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-09T12:58:53Z",
+  "updatedAt": "2026-12-09T22:00:09Z",
   "offers": [
+    {
+      "id": "rmsc-planetarium-free-show-marathon-2026-12-12",
+      "title": "Free planetarium star and laser show marathon",
+      "category": "Unique experiences",
+      "brand": "Rochester Museum & Science Center",
+      "description": "December 12, 2026, noon through the final 9:15 p.m. Eastern show at Strasenburgh Planetarium, Rochester, NY. Astronomy presentations and music laser shows featuring Taylor Swift and Elton John music. Free in-person ticket reservations start at 11:45 a.m.",
+      "url": "https://rmsc.org/events/free-show-marathon/",
+      "sourceUrl": "https://rmsc.org/events/free-show-marathon/",
+      "source": "Rochester Museum & Science Center",
+      "costType": "No purchase",
+      "region": "Rochester, NY",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free planetarium shows only; museum admission is not included. Reserve in person at the museum welcome desk or planetarium box office. Theater capacity 140; ticket availability and parking costs not confirmed. Show starts: noon, 1, 2:15, 3:15, 4:15, 5:15, 6:45, 8 and 9:15 p.m. Eastern.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "riverside-festival-of-lights-drone-show-2026",
       "title": "Free Riverside Festival of Lights holiday drone show",
