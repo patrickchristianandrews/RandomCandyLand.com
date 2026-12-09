@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-09T11:04:20Z",
+  "updatedAt": "2026-12-09T12:05:00Z",
   "offers": [
+    {
+      "id": "virginia-cliffe-carriage-house-christmas-2026",
+      "title": "Free Carriage House Christmas holiday market",
+      "category": "Unique experiences",
+      "brand": "Virginia Cliffe Inn",
+      "description": "Daily through December 23, 11 a.m.–5 p.m. Eastern, 2900 Mountain Road, Glen Allen. Explore the historic grounds and seasonal artisan market with rotating local makers.",
+      "url": "https://vacliffeinn.com/christmas-at-the-inn/",
+      "sourceUrl": "https://vacliffeinn.com/christmas-at-the-inn/",
+      "source": "Virginia Cliffe Inn",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "No entry fee. Shopping optional; tea service and Breakfast with Santa require separately purchased tickets. Main inn interior is reserved for overnight guests. Parking and capacity not verified.",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2026-12-23",
+      "setting": "mixed"
+    },
+    {
+      "id": "vb-holly-jolly-music-fest-2026-12-10",
+      "title": "Free Holly Jolly Music Fest",
+      "category": "Events/Attractions",
+      "brand": "Virginia Beach Parks & Recreation",
+      "description": "December 10, 6–8:30 p.m. Eastern at Bow Creek Recreation Center, 3427 Club House Road. Holiday displays, local school musicians and carolers, light refreshments and activities.",
+      "url": "https://virginiabeach.gov/connect/blog/its-the-holiday-season-in-virginia-beach",
+      "sourceUrl": "https://virginiabeach.gov/connect/blog/its-the-holiday-season-in-virginia-beach",
+      "source": "City of Virginia Beach",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-10",
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "terms": "Free and open to the public; advance registration required using Bow Creek Holly Jolly Music Fest link on the city page. Registration inventory and capacity not verified.",
+      "eventDates": [
+        "2026-12-10"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "loc-holiday-celebration-2026-12-10",
       "title": "Free Live! at the Library holiday celebration and live music",
