@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-10T05:02:00Z",
+  "updatedAt": "2026-12-10T09:03:16Z",
   "offers": [
+    {
+      "id": "henrico-holiday-express-brookland-fairfield-20261210",
+      "title": "Free Henrico Holiday Express parade and Santa celebration",
+      "category": "Unique experiences",
+      "brand": "Henrico Recreation and Parks",
+      "description": "December 10, 2026, 5–8:30 p.m. Eastern. Illuminated county vehicle parade leaves Libbie Mill Library at 5 p.m. and arrives at Eastern Henrico Recreation Center, 1440 N. Laburnum Avenue, at 7:45–8 p.m. Crafts and refreshments at the center begin at 6:30 p.m.",
+      "url": "https://henrico.gov/calendar/henrico-holiday-express-26-brookland-fairfield/",
+      "sourceUrl": "https://henrico.gov/calendar/henrico-holiday-express-26-brookland-fairfield/",
+      "source": "Henrico County",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-10",
+      "checkedAt": "2026-12-10",
+      "status": "Listed by provider",
+      "terms": "Free public event; choose a viewing spot along the route or attend the recreation center celebration. Organizer lists cookies, candy canes and hot chocolate. Registration, capacity and parking costs not specified.",
+      "eventDates": [
+        "2026-12-10"
+      ]
+    },
     {
       "id": "seattle-green-lake-lights-20261212",
       "title": "Green Lake Pathway of Lights",
