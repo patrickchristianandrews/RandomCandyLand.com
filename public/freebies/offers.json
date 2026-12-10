@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T18:04:50Z",
+  "updatedAt": "2026-12-10T21:56:10Z",
   "offers": [
+    {
+      "id": "arbys-sandwich-bogo-20261213",
+      "title": "Arby's buy one sandwich, get one free",
+      "category": "BOGO",
+      "brand": "Arby's",
+      "description": "Loaded Rewards members can buy one eligible sandwich and receive a second of equal or lesser value free December 10–13. Sign in or join and redeem the offer directly with Arby's. Equal-priced sandwiches save 50% before tax and fees.",
+      "url": "https://www.arbys.com/",
+      "sourceUrl": "https://www.arbys.com/?locationID=8528&y_source=1_MjAyMzUyMzY1NS01NTMtbG9jYXRpb24ub3JkZXJfdXJs",
+      "source": "Arby's",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-10",
+      "status": "Active",
+      "terms": "Participating US locations; active rewards account required; limit one; excludes cheesesteak, limited-time products and modifiers; no third-party delivery or stacking; taxes and fees extra. No public code specified."
+    },
     {
       "id": "steam-call-of-juarez-gunslinger-20261211",
       "title": "Free $14.99 Call of Juarez: Gunslinger PC game",
