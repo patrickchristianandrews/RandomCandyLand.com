@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-09T22:00:09Z",
+  "updatedAt": "2026-12-10T05:02:00Z",
   "offers": [
+    {
+      "id": "seattle-green-lake-lights-20261212",
+      "title": "Green Lake Pathway of Lights",
+      "category": "Unique experiences",
+      "brand": "Seattle Parks and Recreation",
+      "description": "Green Lake Park, December 12, 4:30–7:30 p.m. Pacific; seasonal illuminated park walk.",
+      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "source": "Seattle Parks and Recreation",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-10",
+      "status": "Listed by provider",
+      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "seattle-westlake-skating-20261212",
+      "title": "Free Westlake Park holiday ice skating",
+      "category": "Unique experiences",
+      "brand": "Seattle Parks and Recreation",
+      "description": "Westlake Park, December 12–20, noon–6 p.m. Pacific daily; seasonal skating rink.",
+      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "source": "Seattle Parks and Recreation",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2026-12-20",
+      "checkedAt": "2026-12-10",
+      "status": "Listed by provider",
+      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
+      "eventStart": "2026-12-12",
+      "eventEnd": "2026-12-20"
+    },
+    {
+      "id": "seattle-occidental-skating-20261212",
+      "title": "Free Occidental Square skating and holiday bazaar",
+      "category": "Unique experiences",
+      "brand": "Seattle Parks and Recreation",
+      "description": "Occidental Square, December 12, noon–6 p.m. Pacific; skating and holiday market.",
+      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "source": "Seattle Parks and Recreation",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-10",
+      "status": "Listed by provider",
+      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
+      "eventDates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "seattle-polar-plunge-20270101",
+      "title": "Free Matthews Beach Polar Bear Plunge",
+      "category": "Unique experiences",
+      "brand": "Seattle Parks and Recreation",
+      "description": "Matthews Beach Park, January 1, 2027; children’s plunge 11:45 a.m., main plunge noon Pacific.",
+      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
+      "source": "Seattle Parks and Recreation",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-10",
+      "status": "Listed by provider",
+      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
+      "eventDates": [
+        "2027-01-01"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "rmsc-planetarium-free-show-marathon-2026-12-12",
       "title": "Free planetarium star and laser show marathon",
@@ -1517,26 +1594,6 @@
       "setting": "indoor"
     },
     {
-      "id": "byrd-storytime-20261209",
-      "title": "Free story time on the big screen at the historic Byrd Theatre",
-      "category": "Unique experiences",
-      "brand": "Byrd Theatre Foundation",
-      "description": "December 9, 10–11 a.m. Eastern, doors 9:30 a.m., 2908 W Cary Street. Live storytellers with illustrated book pages projected in the historic movie palace.",
-      "url": "https://the-byrd-theatre-foundation-3179.vivenushop.com/event/story-time-at-the-byrd-uv3rhi",
-      "sourceUrl": "https://the-byrd-theatre-foundation-3179.vivenushop.com/event/story-time-at-the-byrd-uv3rhi",
-      "source": "Byrd Theatre Foundation",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-09",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public family event; no tickets needed, first 450 attendees. Parking costs not verified.",
-      "eventDates": [
-        "2026-12-09"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "vmhc-chocolate-demos-dec2026",
       "title": "Free historic chocolate-making demonstrations and tasting",
       "category": "Unique experiences",
@@ -1647,22 +1704,6 @@
       "checkedAt": "2026-12-02",
       "status": "Listed by provider",
       "terms": "While supplies last at shops; ordering ahead does not reserve a sticker. Drink purchase required."
-    },
-    {
-      "id": "dominos-half-price-20261209",
-      "title": "Domino’s — 50% off menu-priced pizzas",
-      "category": "Food",
-      "brand": "Domino’s",
-      "description": "Choose the half-price pizza deal on the official website or app through December 9.",
-      "url": "https://www.dominos.com/en/about-pizza/pizza-for-delivery/",
-      "sourceUrl": "https://www.dominos.com/en/about-pizza/pizza-for-delivery/",
-      "source": "Domino’s",
-      "costType": "Purchase required",
-      "region": "US participating stores",
-      "expiration": "2026-12-09",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Select carryout or delivery and Add deal. Discount applies to pizza portion only; prices, participation and delivery charges vary. Taxes, tips and other charges may apply. No public code or checkout test verified."
     },
     {
       "id": "itch-elevator-hitch-free",
@@ -1951,27 +1992,6 @@
       "setting": "online",
       "eventStart": "2026-12-01",
       "eventEnd": "2026-12-12"
-    },
-    {
-      "id": "bofa-museums-on-us",
-      "title": "Free museum admission for eligible cardholders",
-      "category": "Attractions",
-      "brand": "Bank of America / Merrill",
-      "description": "Free general admission at participating cultural institutions on the first full weekend of each month; next weekend December 5–6, 2026.",
-      "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
-      "sourceUrl": "https://about.bankofamerica.com/en/making-an-impact/arts-and-culture",
-      "source": "Bank of America",
-      "costType": "Eligibility required",
-      "region": "US participating institutions",
-      "expiration": "Ongoing",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Present active eligible Bank of America, Merrill or Private Bank credit/debit card and government-issued photo ID. One general admission per cardholder; guests, special exhibitions and paid extras excluded. Check individual museum procedures.",
-      "eventDates": [
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "clean-seat-mini",
