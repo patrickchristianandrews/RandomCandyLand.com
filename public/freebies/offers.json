@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T09:03:16Z",
+  "updatedAt": "2026-12-10T18:04:50Z",
   "offers": [
+    {
+      "id": "steam-call-of-juarez-gunslinger-20261211",
+      "title": "Free $14.99 Call of Juarez: Gunslinger PC game",
+      "category": "Digital games",
+      "brand": "Steam / Techland",
+      "description": "100% off, free to keep. Sign in to Steam and select Add to Account before December 11 at 1 p.m. Eastern.",
+      "url": "https://store.steampowered.com/app/204450/?curator_clanid=4777282",
+      "sourceUrl": "https://store.steampowered.com/app/204450/?curator_clanid=4777282",
+      "source": "Steam official storefront",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-11",
+      "checkedAt": "2026-12-10",
+      "status": "active",
+      "terms": "Free Steam account required. Mature-rated game; store limitations apply. No code or purchase required. Deadline December 11 at 10 a.m. Pacific / 1 p.m. Eastern. Checkout not tested."
+    },
     {
       "id": "henrico-holiday-express-brookland-fairfield-20261210",
       "title": "Free Henrico Holiday Express parade and Santa celebration",
@@ -1895,22 +1911,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Join Sub Club, identify your account on qualifying purchases. Free coupon expiration shown in account; one reward per order; no third-party delivery. This is a loyalty offer, not a 50% discount."
-    },
-    {
-      "id": "epic-strange-antiquities-20261210",
-      "title": "Strange Antiquities PC game — free December 3–10",
-      "category": "Digital",
-      "brand": "Epic Games / Iceberg Interactive",
-      "description": "Upcoming free-to-keep Windows puzzle game, normally listed at $17.99.",
-      "url": "https://store.epicgames.com/p/strange-antiquities-e37660",
-      "sourceUrl": "https://store.epicgames.com/?lang=en-US&pubDate=20260730",
-      "source": "Epic Games Store",
-      "costType": "No purchase",
-      "region": "US and supported Epic regions",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-01",
-      "status": "Upcoming — listed by provider",
-      "terms": "Free claim window December 3–10 according to the official storefront. Sign in to a free Epic account and claim during the promotion; do not purchase before it begins. Exact local cutoff should be confirmed on the store. Checkout not tested."
     },
     {
       "id": "wendys-frosty-key-tag-2027",
