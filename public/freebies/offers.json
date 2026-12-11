@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:56:10Z",
+  "updatedAt": "2026-12-11T06:01:07Z",
   "offers": [
     {
       "id": "arbys-sandwich-bogo-20261213",
@@ -32,25 +32,6 @@
       "checkedAt": "2026-12-10",
       "status": "active",
       "terms": "Free Steam account required. Mature-rated game; store limitations apply. No code or purchase required. Deadline December 11 at 10 a.m. Pacific / 1 p.m. Eastern. Checkout not tested."
-    },
-    {
-      "id": "henrico-holiday-express-brookland-fairfield-20261210",
-      "title": "Free Henrico Holiday Express parade and Santa celebration",
-      "category": "Unique experiences",
-      "brand": "Henrico Recreation and Parks",
-      "description": "December 10, 2026, 5–8:30 p.m. Eastern. Illuminated county vehicle parade leaves Libbie Mill Library at 5 p.m. and arrives at Eastern Henrico Recreation Center, 1440 N. Laburnum Avenue, at 7:45–8 p.m. Crafts and refreshments at the center begin at 6:30 p.m.",
-      "url": "https://henrico.gov/calendar/henrico-holiday-express-26-brookland-fairfield/",
-      "sourceUrl": "https://henrico.gov/calendar/henrico-holiday-express-26-brookland-fairfield/",
-      "source": "Henrico County",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-10",
-      "status": "Listed by provider",
-      "terms": "Free public event; choose a viewing spot along the route or attend the recreation center celebration. Organizer lists cookies, candy canes and hot chocolate. Registration, capacity and parking costs not specified.",
-      "eventDates": [
-        "2026-12-10"
-      ]
     },
     {
       "id": "seattle-green-lake-lights-20261212",
@@ -188,46 +169,6 @@
       "eventStart": "2026-11-27",
       "eventEnd": "2026-12-23",
       "setting": "mixed"
-    },
-    {
-      "id": "vb-holly-jolly-music-fest-2026-12-10",
-      "title": "Free Holly Jolly Music Fest",
-      "category": "Events/Attractions",
-      "brand": "Virginia Beach Parks & Recreation",
-      "description": "December 10, 6–8:30 p.m. Eastern at Bow Creek Recreation Center, 3427 Club House Road. Holiday displays, local school musicians and carolers, light refreshments and activities.",
-      "url": "https://virginiabeach.gov/connect/blog/its-the-holiday-season-in-virginia-beach",
-      "sourceUrl": "https://virginiabeach.gov/connect/blog/its-the-holiday-season-in-virginia-beach",
-      "source": "City of Virginia Beach",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free and open to the public; advance registration required using Bow Creek Holly Jolly Music Fest link on the city page. Registration inventory and capacity not verified.",
-      "eventDates": [
-        "2026-12-10"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "loc-holiday-celebration-2026-12-10",
-      "title": "Free Live! at the Library holiday celebration and live music",
-      "category": "Unique experiences",
-      "brand": "Library of Congress",
-      "description": "December 10, 4:30–8 p.m. Eastern, Great Hall, Thomas Jefferson Building, 10 1st Street SE. Family program, holiday tree lighting and live music in the historic Great Hall.",
-      "url": "https://www.loc.gov/item/event-419736/live-at-the-library-holiday-celebration/2026-12-10/",
-      "sourceUrl": "https://www.loc.gov/item/event-419736/live-at-the-library-holiday-celebration/2026-12-10/",
-      "source": "Library of Congress",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free ticket required; first come, first served. Use Get Tickets on the official event page. Ticket inventory, parking and cocktail prices not verified; drinks are not represented as free.",
-      "eventDates": [
-        "2026-12-10"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "richmond-jazz-cafe-dec-2026",
@@ -509,26 +450,6 @@
       "terms": "Organizer confirms no registration required and materials provided; adult program, all skill levels. Bring pencils only if using own supplies. Free admission corroborated at https://todoinbaltimore.com/events/drawn-to-music-2026-12-12 ; end time, capacity and parking fees not specified.",
       "eventDates": [
         "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "chesapeake-holiday-brass-2026-12-10",
-      "title": "Free Virginia Symphony Orchestra Holiday Brass concert",
-      "category": "Unique experiences",
-      "brand": "City of Chesapeake / Virginia Symphony Orchestra",
-      "description": "December 10, 2026, 7 p.m. Eastern (doors 6 p.m.), Chesapeake Conference Center, 700 Conference Center Drive, Chesapeake, VA. Live brass music spanning classical and contemporary holiday selections.",
-      "url": "https://www.cityofchesapeake.net/819/Holiday-Brass-Concert---Virginia-Symphon",
-      "sourceUrl": "https://www.cityofchesapeake.net/819/Holiday-Brass-Concert---Virginia-Symphon",
-      "source": "City of Chesapeake",
-      "costType": "No purchase",
-      "region": "Chesapeake, VA",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-07",
-      "status": "active",
-      "terms": "Free to the public per city organizer. Reservation requirements, capacity, parking fees and concert end time not specified by the city.",
-      "eventDates": [
-        "2026-12-10"
       ],
       "setting": "indoor"
     },
@@ -1773,26 +1694,6 @@
       "terms": "Select No thanks, just take me to the downloads. Optional payment is not required. Windows or macOS. Horror content."
     },
     {
-      "id": "coalition-mixer-20261210",
-      "title": "Free improv mixer for participants — December 10",
-      "category": "Comedy tickets",
-      "brand": "Coalition Theater",
-      "description": "Open improv mixer at 7:30 p.m.; free if signing up to perform, pay what you wish for audience members.",
-      "url": "https://rvacomedy.com/show/community-night-improv-mixer-20/",
-      "sourceUrl": "https://rvacomedy.com/upcoming/",
-      "source": "Coalition Theater",
-      "costType": "Eligibility required",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Arrive 10 minutes early to sign up to perform. Audience admission is pay what you wish; snacks and drinks separate.",
-      "eventDates": [
-        "2026-12-10"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "mcdonalds-new-app-snack-wrap",
       "title": "McDonald's free Snack Wrap with $1+ first purchase",
       "category": "Food",
@@ -1871,26 +1772,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Join free Inner Circle rewards and play in Circle K app once daily. Not guaranteed; FAQ states 3 days to redeem offers and 5 for car washes; follow actual prize expiration."
-    },
-    {
-      "id": "funnybone-orlando-toy-drive-20261210",
-      "title": "Funny Bone — free comedy toy drive show",
-      "category": "Comedy tickets",
-      "brand": "Funny Bone",
-      "description": "Ken Plus Ten comedy toy drive on December 10 at 7:15 p.m., side stage.",
-      "url": "https://orlando.funnybone.com/event/ken-plus-ten-15th-annual-comedy-toy-drive-funny-bone-side-stage/orlando-funny-bone/",
-      "sourceUrl": "https://orlando.funnybone.com/event/ken-plus-ten-15th-annual-comedy-toy-drive-funny-bone-side-stage/orlando-funny-bone/",
-      "source": "Orlando Funny Bone",
-      "costType": "No purchase",
-      "region": "Orlando, FL",
-      "expiration": "2026-12-10",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "All ages, no ticket required, seating first come first served. Toy donation encouraged; food and drinks extra.",
-      "eventDates": [
-        "2026-12-10"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "funnybone-tampa-mic-20261217",
