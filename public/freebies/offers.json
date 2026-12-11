@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-11T06:01:07Z",
+  "updatedAt": "2026-12-11T09:00:00Z",
   "offers": [
+    {
+      "id": "epic-fall-guys-snug-sundae-20270107",
+      "title": "Free Fall Guys Snug Sundae costume",
+      "category": "Digital games",
+      "brand": "Fall Guys",
+      "description": "Ice cream themed character costume. Sign in to Epic Games Store, open the game's add-ons and select the free holiday item.",
+      "url": "https://store.epicgames.com/p/fall-guys",
+      "sourceUrl": "https://store.epicgames.com/news/epic-extras-holiday-sale-free-goodies-guide?lang=en-US",
+      "source": "Epic Games official holiday promotion and storefront",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2027-01-07",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free Epic account and free base game required to use the add-on. No promo code. Offer ends January 7 at 11 a.m. Eastern; regional store availability may vary. Optional in-game purchases; checkout not tested."
+    },
+    {
+      "id": "epic-rocket-league-yuletide-20270107",
+      "title": "Free Rocket League Yuletide Frost Boost",
+      "category": "Digital games",
+      "brand": "Rocket League",
+      "description": "Winter-themed vehicle boost cosmetic. Sign in to Epic Games Store, open the game's add-ons and select the free holiday item.",
+      "url": "https://store.epicgames.com/p/rocket-league",
+      "sourceUrl": "https://store.epicgames.com/news/epic-extras-holiday-sale-free-goodies-guide?lang=en-US",
+      "source": "Epic Games official holiday promotion and storefront",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2027-01-07",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free Epic account and free base game required to use the add-on. No promo code. Offer ends January 7 at 11 a.m. Eastern; regional store availability may vary. Optional in-game purchases; checkout not tested."
+    },
     {
       "id": "arbys-sandwich-bogo-20261213",
       "title": "Arby's buy one sandwich, get one free",
