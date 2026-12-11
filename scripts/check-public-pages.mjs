@@ -107,7 +107,7 @@ function isValidRetiredRedirect(full,markup){
  return true; // Broken retired redirects are still failures above.
 }
 // Stack Lab accepts provider credentials and private prompts in this document.
-const privateInputPages = new Set(['dist/studio/stack-lab/index.html','dist/executive-directory/index.html']);
+const privateInputPages = new Set(['dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html']);
 const analyticsId = 'GTM-TQRDB5KL';
 function verifyAnalytics(dir) {
   if (!fs.existsSync(dir)) return;

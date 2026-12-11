@@ -101,6 +101,7 @@ function installSitePresentation(dir) {
   const file=path.join(dir,entry.name);
   if(entry.isDirectory()){installSitePresentation(file);continue;}
   if(!entry.isFile()||!entry.name.toLowerCase().endsWith('.html'))continue;
+  if(path.relative(distDir,file).split(path.sep)[0]==='liquid-cast')continue; // independent iPhone app
   let html=fs.readFileSync(file,'utf8');
   const route = path.relative(distDir,file).split(path.sep)[0].replace(/\.html$/i,'');
   html=html.replace(/<html\b/i,'<html data-candyland-edition="'+route+'"');
@@ -128,3 +129,5 @@ console.log('Built current Candy Land homepage and valid /trump/ + 404 fallbacks
 publishSearchPages(distDir);
 
 await import('./check-search-pages.mjs');
+
+await import('./build-liquid-cast-ios.mjs');
