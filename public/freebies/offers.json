@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-11T20:01:49Z",
+  "updatedAt": "2026-12-12T00:56:51.611Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "id": "vb-lynnhaven-boat-parade-20261212",
+      "title": "Free Lynnhaven Inlet Christmas Boat Parade",
+      "category": "Unique experiences",
+      "brand": "Lynnhaven Inlet Holiday Boat Parade",
+      "description": "December 12, 2026, 5–6 p.m. Eastern (time per VirginiaBeach.com), Lynnhaven Inlet, Virginia Beach. Watch decorated boats from the shoreline.",
+      "url": "https://www.visitvirginiabeach.com/trip-ideas/things-to-do-in-virginia-beach-this-december/",
+      "sourceUrl": "https://www.visitvirginiabeach.com/trip-ideas/things-to-do-in-virginia-beach-this-december/",
+      "source": "Visit Virginia Beach official tourism; VirginiaBeach.com for time",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-12",
+      "terms": "Free family-friendly shoreline viewing; optional paid VIP party at Chick’s Oyster Bar. Parking, capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "id": "dc-hirshhorn-cyanotypes-20261212",
+      "title": "Free cyanotype light and shadow art workshop",
+      "category": "Unique experiences",
+      "brand": "Smithsonian Hirshhorn Museum",
+      "description": "December 12, 2026, 10 a.m.–2 p.m. Eastern, Hirshhorn Art School, lower level, Independence Avenue SW at 7th Street, Washington DC. Drop-in art making with light and photographic images.",
+      "url": "https://hirshhorn.si.edu/events/",
+      "sourceUrl": "https://hirshhorn.si.edu/events/",
+      "source": "Hirshhorn official calendar; Weekhere for free admission and drop-in details",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-12",
+      "terms": "Free drop-in session per https://weekhere.com/washington-dc/events/workshops-classes/2026-12-12/open-studio-lights-cyanotypes-corpron-hirshhorn-2026-12-12 ; individual event page inaccessible, capacity and parking fees not confirmed.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "id": "7brew-kids-drink-20261212",
+      "title": "7 Brew free kids’ drink and Santa postcard with purchase",
+      "category": "Food",
+      "brand": "7 Brew",
+      "description": "December 12 during local operating hours: receive a kids-size drink and postcard with a qualifying drink or bakery purchase.",
+      "url": "https://7brew.com/7daysof7brew",
+      "sourceUrl": "https://7brew.com/7daysof7brew",
+      "source": "7 Brew official terms",
+      "costType": "Purchase required",
+      "region": "Nationwide",
+      "expiration": "2026-12-12",
+      "terms": "Child must be present. Participating stands, while supplies last. App orders must be placed and picked up during promotion. No stacking on qualifying items; taxes or fees may apply. Basket savings vary."
+    },
+    {
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "id": "7brew-giftcard-drink-20261224",
+      "title": "7 Brew free medium drink reward per $25 gift card load",
+      "category": "Food",
+      "brand": "7 Brew",
+      "description": "Through December 24, receive one medium drink reward per $25 loaded on gift cards in a single transaction at participating stands.",
+      "url": "https://7brew.com/7daysof7brew",
+      "sourceUrl": "https://7brew.com/7daysof7brew",
+      "source": "7 Brew official terms",
+      "costType": "Purchase required",
+      "region": "Nationwide",
+      "expiration": "2026-12-24",
+      "terms": "Requires upfront gift card purchase or reload and rewards enrollment by 11:59 p.m. Central on purchase date. Identify account at purchase; reward arrives next day and expires January 31, 2027. Redeem in app or provide account phone number at stand."
+    },
     {
       "id": "dunkin-free-donut-2026-12-11",
       "title": "Dunkin’ free classic donut with beverage purchase",
