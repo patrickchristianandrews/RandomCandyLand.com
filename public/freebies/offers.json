@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-12T05:00:10Z",
+  "updatedAt": "2026-12-12T09:00:47Z",
   "offers": [
+    {
+      "id": "rva-ev-holiday-light-show-20261212",
+      "title": "Free electric vehicle holiday light and music show",
+      "category": "Unique experiences",
+      "brand": "Drive Electric RVA",
+      "description": "December 12, 7–9 p.m. ET, Libbie Mill-Midtown parking lot, 4929 Bethlehem Road, Henrico. Synchronized Tesla lights and music plus other EV-powered holiday displays and refreshments.",
+      "url": "https://driveelectricrva.org/events",
+      "sourceUrl": "https://driveelectricrva.org/events",
+      "source": "Drive Electric RVA",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "Free spectator admission; pantry donations requested. Vehicle exhibitors must register separately. Capacity and parking charges not specified. Enter via Libbie Mill West Street and Distillers Lane.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "henrico-santa-paws-20261212",
+      "title": "Free Santa Paws dog photos",
+      "category": "Events/Attractions",
+      "brand": "Henrico Recreation and Parks",
+      "description": "December 12, 10 a.m.–1 p.m. ET, Short Pump Park, 3329 Pump Road, Henrico. Bring your dog and camera or phone; event helpers take a holiday photo with Santa.",
+      "url": "https://henrico.gov/calendar/santa-paws-2026/",
+      "sourceUrl": "https://henrico.gov/calendar/santa-paws-2026/",
+      "source": "Henrico Recreation and Parks",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "Free photos; vendors and concessions optional purchases. Registration, capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "dc-youth-orchestra-winter-202612",
+      "title": "Free DC Youth Orchestra winter concerts",
+      "category": "Events/Attractions",
+      "brand": "DC Youth Orchestra Program",
+      "description": "University of the District of Columbia, Washington, DC. December 12 concerts at 1, 3 and 5:30 p.m. ET; December 13 at 1 and 4 p.m. ET. Hear youth orchestras, winds and jazz ensembles.",
+      "url": "https://dcyop.org/winter-concerts/",
+      "sourceUrl": "https://dcyop.org/winter-concerts/",
+      "source": "DC Youth Orchestra Program",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "Free and open to the public. Organizer labels performance times tentative and subject to change. Registration, capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ]
+    },
     {
       "id": "arlington-winter-artful-weekend-2026",
       "title": "Free Winter Artful Weekend — 40 local artists",
