@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-12T02:03:31.000Z",
+  "updatedAt": "2026-12-12T03:02:37.000Z",
   "offers": [
+    {
+      "id": "brookside-sumie-demo-2026-12-12",
+      "title": "Free East Asian brush painting demonstration",
+      "category": "Unique experiences",
+      "brand": "Montgomery Parks",
+      "description": "December 12, 2026, 1:30–3:30 p.m. ET at Brookside Gardens Visitor Center, 1800 Glenallan Avenue, Wheaton, MD. Meet Sumi-e artists, tour their nature-inspired exhibition and watch traditional brush painting techniques.",
+      "url": "https://montgomeryparks.org/parks-and-trails/brookside-gardens/special-events/art-in-the-garden/",
+      "sourceUrl": "https://montgomeryparks.org/parks-and-trails/brookside-gardens/special-events/art-in-the-garden/",
+      "source": "Montgomery Parks",
+      "costType": "No purchase",
+      "region": "Wheaton, MD",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free and open to all. Artist talk and tour 1:30–2:30 p.m.; demonstration 2:30–3:30 p.m. Artwork purchases optional. Registration, capacity and event-specific parking charges not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "epic-skull-bones-deluxe-2026-12-17",
+      "title": "Free Skull and Bones Deluxe Edition PC game",
+      "category": "Digital games",
+      "brand": "Epic Games Store",
+      "description": "Claim Skull and Bones Deluxe Edition for $0 on the Epic Games Store before December 17, 2026 at 11 a.m. ET.",
+      "url": "https://store.epicgames.com/free-Games",
+      "sourceUrl": "https://store.epicgames.com/free-Games",
+      "source": "Epic Games Store official free games promotion",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Sign in to an Epic account, select Skull and Bones Deluxe Edition in the free games promotion and complete the $0 claim. PC requirements and regional availability apply; checkout not tested."
+    },
     {
       "id": "md-cabin-john-ice-show-20261212",
       "title": "Free Winter Ice Show at Cabin John",
