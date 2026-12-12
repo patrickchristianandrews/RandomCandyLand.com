@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-12T03:02:37.000Z",
+  "updatedAt": "2026-12-12T03:55:23Z",
   "offers": [
+    {
+      "id": "arlington-winter-artful-weekend-2026",
+      "title": "Free Winter Artful Weekend — 40 local artists",
+      "category": "Events/Attractions",
+      "brand": "Arlington Artists Alliance",
+      "description": "December 12, 10 a.m.–6 p.m. ET and December 13, 10 a.m.–4 p.m. ET at Hendry House, Fort C.F. Smith Park, 2411 North 24th Street, Arlington, VA. Browse original artwork from 40 artists at the annual showcase.",
+      "url": "https://www.arlingtonartistsalliance.org/event-details-registration/opening-reception-member-showcase-a-l-2026%C2%A0",
+      "sourceUrl": "https://www.arlingtonartistsalliance.org/event-details-registration/opening-reception-member-showcase-a-l-2026%C2%A0",
+      "source": "Arlington Artists Alliance",
+      "costType": "No purchase",
+      "region": "Arlington, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free and open to the public. Artwork purchases optional. Organizer offers RSVP; capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-13"
+      ]
+    },
+    {
+      "id": "national-theatre-fizz-fox-dec-2026",
+      "title": "Free Fizz the Fox holiday puppet performance",
+      "category": "Unique experiences",
+      "brand": "The National Theatre Foundation",
+      "description": "December 12 and 19 at 10 a.m. ET, Helen Hayes Gallery, The National Theatre, 1321 Pennsylvania Avenue NW, Washington, DC. Interactive holiday puppet show about choosing gifts for animal friends.",
+      "url": "https://www.nationaltheatre.org/saturday-morning-live/",
+      "sourceUrl": "https://www.nationaltheatre.org/saturday-morning-live/",
+      "source": "The National Theatre Foundation",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-19",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free preregistration through organizer's Eventbrite link; walk-ins subject to space. Best for ages 3–6; all welcome. Remaining seats, end time and parking costs not verified.",
+      "eventDates": [
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "brookside-sumie-demo-2026-12-12",
       "title": "Free East Asian brush painting demonstration",
