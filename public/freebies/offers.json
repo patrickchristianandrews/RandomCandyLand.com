@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-12T00:56:51.611Z",
+  "updatedAt": "2026-12-12T02:03:31.000Z",
   "offers": [
+    {
+      "id": "md-cabin-john-ice-show-20261212",
+      "title": "Free Winter Ice Show at Cabin John",
+      "category": "Unique experiences",
+      "brand": "Montgomery Parks",
+      "description": "December 12, 6:15–9:15 p.m. ET, Cabin John Ice Rink, 10610 Westlake Drive. Watch local figure skaters perform holiday routines.",
+      "url": "https://montgomeryparks.org/events/winter-ice-show-cabin-john-ice-rink/",
+      "sourceUrl": "https://montgomeryparks.org/events/winter-ice-show-cabin-john-ice-rink/",
+      "source": "Montgomery Parks",
+      "costType": "No purchase",
+      "region": "Rockville, MD",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free spectator admission, all ages. Bring a warm jacket. Reservation, capacity and parking charges not specified. Public skating and rentals are not included.",
+      "eventDates": [
+        "2026-12-12"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "va-fairfax-blenheim-holiday-20261212",
+      "title": "Free Historic Holiday at Blenheim",
+      "category": "Unique experiences",
+      "brand": "City of Fairfax",
+      "description": "December 12, noon–3 p.m. ET, Historic Blenheim, 3610 Blenheim Blvd. Decorate cookies, make crafts and play traditional games while learning holiday history.",
+      "url": "https://www.fairfaxva.gov/Events-directory/Historic-Resources/Q4-OctNovDec-HH/A-Historic-Holiday-at-Blenheim",
+      "sourceUrl": "https://www.fairfaxva.gov/Events-directory/Historic-Resources/Q4-OctNovDec-HH/A-Historic-Holiday-at-Blenheim",
+      "source": "City of Fairfax",
+      "costType": "No purchase",
+      "region": "Fairfax, VA",
+      "expiration": "2026-12-12",
+      "checkedAt": "2026-12-11",
+      "status": "active",
+      "terms": "Free, no registration required. Family event; capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-12"
+      ]
+    },
     {
       "checkedAt": "2026-12-11",
       "status": "active",
@@ -337,26 +376,6 @@
         "2026-12-19"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "scheels-coralville-lego-20261211",
-      "title": "Free LEGO gingerbread house build and take-home kit",
-      "category": "Unique experiences",
-      "brand": "SCHEELS",
-      "description": "December 11, 2026, 5:30–7:30 p.m. Central, Iowa City SCHEELS, 1461 Coral Ridge Ave., Coralville. Children can build a seasonal gingerbread LEGO set in store, take it home and receive a build certificate.",
-      "url": "https://www.scheels.com/p/EVENTS-IC-BLOG-HOLIDAY-LEGO26",
-      "sourceUrl": "https://www.scheels.com/p/EVENTS-IC-BLOG-HOLIDAY-LEGO26",
-      "source": "SCHEELS",
-      "costType": "Eligibility required",
-      "region": "Coralville, IA",
-      "expiration": "2026-12-11",
-      "checkedAt": "2026-12-08",
-      "status": "active",
-      "terms": "Free kits for youth aged 6 and older, first come first served while supplies last. Parent or guardian must remain with child. No purchase stated. Exact kit count and parking costs not specified.",
-      "eventDates": [
-        "2026-12-11"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "rva-agecroft-yuletides-20261213",
