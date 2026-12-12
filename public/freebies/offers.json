@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:55:23Z",
+  "updatedAt": "2026-12-12T05:00:10Z",
   "offers": [
     {
       "id": "arlington-winter-artful-weekend-2026",
@@ -188,22 +188,6 @@
       "region": "Nationwide",
       "expiration": "2026-12-24",
       "terms": "Requires upfront gift card purchase or reload and rewards enrollment by 11:59 p.m. Central on purchase date. Identify account at purchase; reward arrives next day and expires January 31, 2027. Redeem in app or provide account phone number at stand."
-    },
-    {
-      "id": "dunkin-free-donut-2026-12-11",
-      "title": "Dunkin’ free classic donut with beverage purchase",
-      "category": "Food",
-      "brand": "Dunkin’",
-      "description": "Dunkin’ Rewards members receive a free donut with a qualifying beverage purchase on 2026-12-11.",
-      "url": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026/",
-      "sourceUrl": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026/",
-      "source": "Dunkin’ official newsroom",
-      "costType": "Purchase required",
-      "region": "US",
-      "expiration": "2026-12-11",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Participating US stores; one per member; classic donuts only, excludes specialty donuts and Meal Deal beverages. Add both items to same order; order ahead, scan rewards ID or pay with enrolled card. No stacking. Taxes may apply."
     },
     {
       "id": "epic-fall-guys-snug-sundae-20270107",
@@ -632,22 +616,6 @@
         "2026-12-12"
       ],
       "setting": "indoor"
-    },
-    {
-      "brand": "7 Brew",
-      "url": "https://7brew.com/7daysof7brew",
-      "sourceUrl": "https://7brew.com/7daysof7brew",
-      "source": "7 Brew official terms",
-      "costType": "Purchase required",
-      "region": "Nationwide",
-      "checkedAt": "2026-12-07",
-      "status": "active",
-      "id": "7brew-energy-bogo-2026-12-11",
-      "title": "7 Brew Energy buy one get one free — December 11",
-      "category": "BOGO",
-      "description": "Buy an eligible Energy drink and receive another of equal or lower price free at participating stands on December 11 during local opening hours. Equal-price pairs save 50% before tax and fees.",
-      "expiration": "2026-12-11",
-      "terms": "Order at the stand or order and collect in the app on December 11. Iced Energy and Energy Chillers qualify; Red Bull excluded. While supplies last; no stacking on qualifying items. Taxes and fees may apply."
     },
     {
       "id": "va-vintage-christmas-after-dark-2026",
