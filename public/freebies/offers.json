@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-12T09:00:47Z",
+  "updatedAt": "2026-12-13T00:57:12.347Z",
   "offers": [
+    {
+      "id": "rva-reveille-christmas-concert-20261213",
+      "title": "Free Reveille Christmas concert — Vivaldi Gloria and orchestra",
+      "category": "Unique experiences",
+      "brand": "Reveille United Methodist Church",
+      "description": "December 13, 3–5 p.m. ET at 4200 Cary Street Road. Reception at 3 p.m.; concert at 4 p.m. with choirs and local orchestral musicians performing Vivaldi's Gloria.",
+      "url": "https://reveilleumc.org/christmas/",
+      "sourceUrl": "https://reveilleumc.org/christmas/",
+      "source": "Reveille United Methodist Church",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "Free, all ages; capacity 350 according to organizer-submitted CultureWorks listing. Registration requirement not stated; seating availability not guaranteed. Optional donations and shopping.",
+      "eventDates": [
+        "2026-12-13"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-aslin-snow-daze-20261213",
+      "title": "Free Snow Daze holiday market",
+      "category": "Unique experiences",
+      "brand": "Aslin Beer Company",
+      "description": "December 13, noon–5 p.m. ET, 823 Virginia Beach Boulevard. Local vendors and a Grinch-themed holiday market.",
+      "url": "https://www.eventbrite.com/e/snow-daze-2026-vab-tickets-2004395685452",
+      "sourceUrl": "https://www.eventbrite.com/e/snow-daze-2026-vab-tickets-2004395685452",
+      "source": "Aslin Beer Company",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-13",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "Free admission and parking; all ages. Use organizer ticket page for availability; food, beverages and merchandise extra. Capacity not stated.",
+      "eventDates": [
+        "2026-12-13"
+      ]
+    },
     {
       "id": "rva-ev-holiday-light-show-20261212",
       "title": "Free electric vehicle holiday light and music show",
@@ -899,7 +938,7 @@
     {
       "category": "Unique experiences",
       "costType": "No purchase",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-12",
       "status": "Active",
       "id": "dc-hirshhorn-big-things-20261213",
       "title": "Free Big Things for Big Rooms contemporary art tour",
