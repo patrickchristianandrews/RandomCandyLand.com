@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-13T17:56:14.846Z",
+  "updatedAt": "2026-12-13T21:01:02Z",
   "offers": [
+    {
+      "id": "dc-hotbed-new-material-dec14-15-2026",
+      "title": "Free All New stand-up comedy at Hotbed",
+      "category": "Comedy tickets",
+      "brand": "Hotbed",
+      "description": "December 14 and 15, 2026, 8 p.m. ET, 2477 18th St NW, Washington, DC. Local stand-up comics try out fresh material.",
+      "url": "https://www.hotbedcomedydc.com/events",
+      "sourceUrl": "https://www.hotbedcomedydc.com/events",
+      "source": "Hotbed official event calendar",
+      "costType": "Eligibility required",
+      "region": "Washington, DC",
+      "expiration": "2026-12-15",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free show; age 21+ with physical ID. First-come seating, standing room after seats fill. Bar opens 7 p.m.; showroom doors about 20 minutes before show. Registration link on venue calendar; capacity, end time, parking and drink minimum not specified. Optional drinks cost extra.",
+      "eventDates": [
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-pasko-pcc-20261220",
+      "title": "Free Pasko sa PCC Filipino holiday bazaar",
+      "category": "Unique experiences",
+      "brand": "Sama-Sama LLC",
+      "description": "December 20, 2026, 11 a.m.–5 p.m. ET at Philippine Cultural Center, 4857 Baxter Road, Virginia Beach. Filipino holiday market with local vendors, festive food, Santa photos and raffles.",
+      "url": "https://www.eventbrite.com/e/pasko-sa-pcc-a-holiday-bazaar-for-everyone-tickets-2004147264418",
+      "sourceUrl": "https://www.eventbrite.com/e/pasko-sa-pcc-a-holiday-bazaar-for-everyone-tickets-2004147264418",
+      "source": "Organizer Eventbrite listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-20",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free general admission, all ages, free parking. See organizer ticket page for registration; optional paid keepsake bundle, vendor purchases and other extras may cost money. Capacity and remaining tickets not verified.",
+      "eventDates": [
+        "2026-12-20"
+      ]
+    },
     {
       "id": "vb-out-of-box-explodingsun-20270107",
       "title": "Free Exploding Sun concert — Out of the Box",
