@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-13T15:02:27Z",
+  "updatedAt": "2026-12-13T17:56:14.846Z",
   "offers": [
+    {
+      "id": "vb-out-of-box-explodingsun-20270107",
+      "title": "Free Exploding Sun concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-01-07, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Award-winning local alternative rock band mixing pop, blues and indie.",
+      "url": "https://www.sandlercenter.org/events/detail/explodingsun",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/explodingsun",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-07",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-01-07"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-anniejohnsonband-20270114",
+      "title": "Free The Annie Johnson Band concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-01-14, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Original rock and acoustic music from a longtime Hampton Roads performer.",
+      "url": "https://www.sandlercenter.org/events/detail/anniejohnsonband",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/anniejohnsonband",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-14",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-01-14"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-thosewithoutaname-20270121",
+      "title": "Free Those Without a Name concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-01-21, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Local new-wave and synth-driven alternative rock.",
+      "url": "https://www.sandlercenter.org/events/detail/thosewithoutaname",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/thosewithoutaname",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-21",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-01-21"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-thisgreatmercy-20270128",
+      "title": "Free This Great Mercy concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-01-28, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Genre-crossing ensemble spanning blues, jazz, folk and gospel.",
+      "url": "https://www.sandlercenter.org/events/detail/thisgreatmercy",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/thisgreatmercy",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-28",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-01-28"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-winedarksea-20270211",
+      "title": "Free Wine Dark Sea concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-02-11, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Local folk/Americana duo with acoustic instruments and harmonies.",
+      "url": "https://www.sandlercenter.org/events/detail/winedarksea",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/winedarksea",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-02-11",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-02-11"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-dualgravitons-20270218",
+      "title": "Free Dual Gravitons concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-02-18, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Norfolk band performing music from its fourth album.",
+      "url": "https://www.sandlercenter.org/events/detail/dualgravitons",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/dualgravitons",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-02-18",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-02-18"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-futuros-20270225",
+      "title": "Free Futuros concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-02-25, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Retro surf and garage rock trio.",
+      "url": "https://www.sandlercenter.org/events/detail/futuros",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/futuros",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-02-25",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-02-25"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "vb-out-of-box-wardspocket-20270304",
+      "title": "Free Ward's Pocket concert — Out of the Box",
+      "category": "Unique experiences",
+      "brand": "Sandler Center",
+      "description": "2027-03-04, 7 p.m. ET (doors 6 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Local ensemble that won a 2024 Veer Music Award for EP of the year.",
+      "url": "https://www.sandlercenter.org/events/detail/wardspocket",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/wardspocket",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-03-04",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free standing-room-only concert; optional paid VIP tables. Free nearby parking per venue. Reservation requirements, age limits, capacity and end time not specified.",
+      "eventDates": [
+        "2027-03-04"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-folger-games-202612",
       "title": "Free games and puzzles in Folger’s historic Reading Room",
