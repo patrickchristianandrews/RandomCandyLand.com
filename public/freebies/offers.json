@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-13T10:59:09Z",
+  "updatedAt": "2026-12-13T12:04:49Z",
   "offers": [
+    {
+      "id": "vb-messiah-singalong-20261223",
+      "title": "Free Messiah Sing-Along with Symphonicity orchestra",
+      "category": "Unique experiences",
+      "brand": "Symphonicity / Sandler Center",
+      "description": "December 23 at 8 p.m. ET (doors 7 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Join the audience chorus for Handel's Messiah alongside professional soloists.",
+      "url": "https://www.sandlercenter.org/events/detail/messiah2026",
+      "sourceUrl": "https://www.sandlercenter.org/events/detail/messiah2026",
+      "source": "Sandler Center official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free admission; no ticket required. First-come seating; optional donations. Free parking available near venue. Capacity and exact finish time not confirmed.",
+      "eventDates": [
+        "2026-12-23"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dennys-entree-bogo-20261216",
+      "title": "Denny's buy one entrée, get one free — Dec. 16",
+      "category": "BOGO",
+      "brand": "Denny's",
+      "description": "Join free Denny's Rewards, open the daily offer in your rewards wallet on December 16 and buy an eligible entrée to receive another of equal or lower price free. Two equally priced entrées save 50% before tax and tip; unequal prices save less.",
+      "url": "https://dennys.com/12-days-of-dennys",
+      "sourceUrl": "https://dennys.com/12-days-of-dennys",
+      "source": "Denny's official holiday promotion terms",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-16",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "December 16 only through 11:59 p.m. PST; participating US restaurants, dine-in or direct online orders; one redemption per rewards member. No third-party delivery, stacking, value or combo meals; other reward and discount exclusions apply. Taxes and tips extra. No public code required; not checkout-tested."
+    },
     {
       "id": "krispy-kreme-holiday-sweater-20261218",
       "title": "Free Krispy Kreme doughnut wearing a holiday sweater — Dec. 18",
