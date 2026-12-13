@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:58:57.522Z",
+  "updatedAt": "2026-12-13T06:58:04.465Z",
   "offers": [
     {
       "id": "hrc-trans-rights-bumper-sticker",
@@ -54,45 +54,6 @@
       "terms": "Free admission and parking; all ages. Use organizer ticket page for availability; food, beverages and merchandise extra. Capacity not stated.",
       "eventDates": [
         "2026-12-13"
-      ]
-    },
-    {
-      "id": "rva-ev-holiday-light-show-20261212",
-      "title": "Free electric vehicle holiday light and music show",
-      "category": "Unique experiences",
-      "brand": "Drive Electric RVA",
-      "description": "December 12, 7–9 p.m. ET, Libbie Mill-Midtown parking lot, 4929 Bethlehem Road, Henrico. Synchronized Tesla lights and music plus other EV-powered holiday displays and refreshments.",
-      "url": "https://driveelectricrva.org/events",
-      "sourceUrl": "https://driveelectricrva.org/events",
-      "source": "Drive Electric RVA",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-12",
-      "status": "active",
-      "terms": "Free spectator admission; pantry donations requested. Vehicle exhibitors must register separately. Capacity and parking charges not specified. Enter via Libbie Mill West Street and Distillers Lane.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "henrico-santa-paws-20261212",
-      "title": "Free Santa Paws dog photos",
-      "category": "Events/Attractions",
-      "brand": "Henrico Recreation and Parks",
-      "description": "December 12, 10 a.m.–1 p.m. ET, Short Pump Park, 3329 Pump Road, Henrico. Bring your dog and camera or phone; event helpers take a holiday photo with Santa.",
-      "url": "https://henrico.gov/calendar/santa-paws-2026/",
-      "sourceUrl": "https://henrico.gov/calendar/santa-paws-2026/",
-      "source": "Henrico Recreation and Parks",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-12",
-      "status": "active",
-      "terms": "Free photos; vendors and concessions optional purchases. Registration, capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-12"
       ]
     },
     {
@@ -157,26 +118,6 @@
       "setting": "indoor"
     },
     {
-      "id": "brookside-sumie-demo-2026-12-12",
-      "title": "Free East Asian brush painting demonstration",
-      "category": "Unique experiences",
-      "brand": "Montgomery Parks",
-      "description": "December 12, 2026, 1:30–3:30 p.m. ET at Brookside Gardens Visitor Center, 1800 Glenallan Avenue, Wheaton, MD. Meet Sumi-e artists, tour their nature-inspired exhibition and watch traditional brush painting techniques.",
-      "url": "https://montgomeryparks.org/parks-and-trails/brookside-gardens/special-events/art-in-the-garden/",
-      "sourceUrl": "https://montgomeryparks.org/parks-and-trails/brookside-gardens/special-events/art-in-the-garden/",
-      "source": "Montgomery Parks",
-      "costType": "No purchase",
-      "region": "Wheaton, MD",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Free and open to all. Artist talk and tour 1:30–2:30 p.m.; demonstration 2:30–3:30 p.m. Artwork purchases optional. Registration, capacity and event-specific parking charges not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "epic-skull-bones-deluxe-2026-12-17",
       "title": "Free Skull and Bones Deluxe Edition PC game",
       "category": "Digital games",
@@ -191,101 +132,6 @@
       "checkedAt": "2026-12-11",
       "status": "active",
       "terms": "Sign in to an Epic account, select Skull and Bones Deluxe Edition in the free games promotion and complete the $0 claim. PC requirements and regional availability apply; checkout not tested."
-    },
-    {
-      "id": "md-cabin-john-ice-show-20261212",
-      "title": "Free Winter Ice Show at Cabin John",
-      "category": "Unique experiences",
-      "brand": "Montgomery Parks",
-      "description": "December 12, 6:15–9:15 p.m. ET, Cabin John Ice Rink, 10610 Westlake Drive. Watch local figure skaters perform holiday routines.",
-      "url": "https://montgomeryparks.org/events/winter-ice-show-cabin-john-ice-rink/",
-      "sourceUrl": "https://montgomeryparks.org/events/winter-ice-show-cabin-john-ice-rink/",
-      "source": "Montgomery Parks",
-      "costType": "No purchase",
-      "region": "Rockville, MD",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Free spectator admission, all ages. Bring a warm jacket. Reservation, capacity and parking charges not specified. Public skating and rentals are not included.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "va-fairfax-blenheim-holiday-20261212",
-      "title": "Free Historic Holiday at Blenheim",
-      "category": "Unique experiences",
-      "brand": "City of Fairfax",
-      "description": "December 12, noon–3 p.m. ET, Historic Blenheim, 3610 Blenheim Blvd. Decorate cookies, make crafts and play traditional games while learning holiday history.",
-      "url": "https://www.fairfaxva.gov/Events-directory/Historic-Resources/Q4-OctNovDec-HH/A-Historic-Holiday-at-Blenheim",
-      "sourceUrl": "https://www.fairfaxva.gov/Events-directory/Historic-Resources/Q4-OctNovDec-HH/A-Historic-Holiday-at-Blenheim",
-      "source": "City of Fairfax",
-      "costType": "No purchase",
-      "region": "Fairfax, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Free, no registration required. Family event; capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ]
-    },
-    {
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "id": "vb-lynnhaven-boat-parade-20261212",
-      "title": "Free Lynnhaven Inlet Christmas Boat Parade",
-      "category": "Unique experiences",
-      "brand": "Lynnhaven Inlet Holiday Boat Parade",
-      "description": "December 12, 2026, 5–6 p.m. Eastern (time per VirginiaBeach.com), Lynnhaven Inlet, Virginia Beach. Watch decorated boats from the shoreline.",
-      "url": "https://www.visitvirginiabeach.com/trip-ideas/things-to-do-in-virginia-beach-this-december/",
-      "sourceUrl": "https://www.visitvirginiabeach.com/trip-ideas/things-to-do-in-virginia-beach-this-december/",
-      "source": "Visit Virginia Beach official tourism; VirginiaBeach.com for time",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-12",
-      "terms": "Free family-friendly shoreline viewing; optional paid VIP party at Chick’s Oyster Bar. Parking, capacity and reservation requirements not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "id": "dc-hirshhorn-cyanotypes-20261212",
-      "title": "Free cyanotype light and shadow art workshop",
-      "category": "Unique experiences",
-      "brand": "Smithsonian Hirshhorn Museum",
-      "description": "December 12, 2026, 10 a.m.–2 p.m. Eastern, Hirshhorn Art School, lower level, Independence Avenue SW at 7th Street, Washington DC. Drop-in art making with light and photographic images.",
-      "url": "https://hirshhorn.si.edu/events/",
-      "sourceUrl": "https://hirshhorn.si.edu/events/",
-      "source": "Hirshhorn official calendar; Weekhere for free admission and drop-in details",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "terms": "Free drop-in session per https://weekhere.com/washington-dc/events/workshops-classes/2026-12-12/open-studio-lights-cyanotypes-corpron-hirshhorn-2026-12-12 ; individual event page inaccessible, capacity and parking fees not confirmed.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "id": "7brew-kids-drink-20261212",
-      "title": "7 Brew free kids’ drink and Santa postcard with purchase",
-      "category": "Food",
-      "brand": "7 Brew",
-      "description": "December 12 during local operating hours: receive a kids-size drink and postcard with a qualifying drink or bakery purchase.",
-      "url": "https://7brew.com/7daysof7brew",
-      "sourceUrl": "https://7brew.com/7daysof7brew",
-      "source": "7 Brew official terms",
-      "costType": "Purchase required",
-      "region": "Nationwide",
-      "expiration": "2026-12-12",
-      "terms": "Child must be present. Participating stands, while supplies last. App orders must be placed and picked up during promotion. No stacking on qualifying items; taxes or fees may apply. Basket savings vary."
     },
     {
       "checkedAt": "2026-12-11",
@@ -352,26 +198,6 @@
       "terms": "Participating US locations; active rewards account required; limit one; excludes cheesesteak, limited-time products and modifiers; no third-party delivery or stacking; taxes and fees extra. No public code specified."
     },
     {
-      "id": "seattle-green-lake-lights-20261212",
-      "title": "Green Lake Pathway of Lights",
-      "category": "Unique experiences",
-      "brand": "Seattle Parks and Recreation",
-      "description": "Green Lake Park, December 12, 4:30–7:30 p.m. Pacific; seasonal illuminated park walk.",
-      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
-      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
-      "source": "Seattle Parks and Recreation",
-      "costType": "No purchase",
-      "region": "Seattle, WA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-10",
-      "status": "Listed by provider",
-      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "id": "seattle-westlake-skating-20261212",
       "title": "Free Westlake Park holiday ice skating",
       "category": "Unique experiences",
@@ -390,25 +216,6 @@
       "eventEnd": "2026-12-20"
     },
     {
-      "id": "seattle-occidental-skating-20261212",
-      "title": "Free Occidental Square skating and holiday bazaar",
-      "category": "Unique experiences",
-      "brand": "Seattle Parks and Recreation",
-      "description": "Occidental Square, December 12, noon–6 p.m. Pacific; skating and holiday market.",
-      "url": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
-      "sourceUrl": "https://parkways.seattle.gov/2026/11/17/2026-holiday-events-with-seattle-parks-and-recreation/",
-      "source": "Seattle Parks and Recreation",
-      "costType": "No purchase",
-      "region": "Seattle, WA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-10",
-      "status": "Listed by provider",
-      "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
-      "eventDates": [
-        "2026-12-12"
-      ]
-    },
-    {
       "id": "seattle-polar-plunge-20270101",
       "title": "Free Matthews Beach Polar Bear Plunge",
       "category": "Unique experiences",
@@ -425,47 +232,6 @@
       "terms": "Organizer lists free admission. Registration, capacity, equipment availability and parking costs not confirmed; optional purchases may cost extra.",
       "eventDates": [
         "2027-01-01"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "rmsc-planetarium-free-show-marathon-2026-12-12",
-      "title": "Free planetarium star and laser show marathon",
-      "category": "Unique experiences",
-      "brand": "Rochester Museum & Science Center",
-      "description": "December 12, 2026, noon through the final 9:15 p.m. Eastern show at Strasenburgh Planetarium, Rochester, NY. Astronomy presentations and music laser shows featuring Taylor Swift and Elton John music. Free in-person ticket reservations start at 11:45 a.m.",
-      "url": "https://rmsc.org/events/free-show-marathon/",
-      "sourceUrl": "https://rmsc.org/events/free-show-marathon/",
-      "source": "Rochester Museum & Science Center",
-      "costType": "No purchase",
-      "region": "Rochester, NY",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free planetarium shows only; museum admission is not included. Reserve in person at the museum welcome desk or planetarium box office. Theater capacity 140; ticket availability and parking costs not confirmed. Show starts: noon, 1, 2:15, 3:15, 4:15, 5:15, 6:45, 8 and 9:15 p.m. Eastern.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "riverside-festival-of-lights-drone-show-2026",
-      "title": "Free Riverside Festival of Lights holiday drone show",
-      "category": "Unique experiences",
-      "brand": "City of Riverside",
-      "description": "Inaugural holiday drone show in downtown Riverside, California, December 11 and 12, 2026, at 6:30 and 8:30 p.m. Pacific each evening. Best viewing at Mission Inn Avenue and Main Street.",
-      "url": "https://riversideca.gov/fol/",
-      "sourceUrl": "https://riversideca.gov/fol/",
-      "source": "City of Riverside; Riverside Arts Council",
-      "costType": "No purchase",
-      "region": "Riverside, CA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free public viewing. Separate Candy Lane experience is ticketed. Food and parking may cost extra; parking rates, capacity and reservation requirements unspecified. Free admission corroborated at https://riversideca.events/community-events/festival-of-lights-drone-show/ and https://riversideartscouncil.com/events/festival-of-lights/.",
-      "eventDates": [
-        "2026-12-11",
-        "2026-12-12"
       ],
       "setting": "outdoor"
     },
@@ -672,126 +438,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "rva-library-wizard-escape-20261212",
-      "title": "Free Harry Potter-inspired escape room",
-      "category": "Unique experiences",
-      "brand": "Richmond Public Library",
-      "description": "Saturday December 12, 2026, 10 a.m.–4 p.m. Eastern, Main Library Activity Room, 101 E. Franklin Street, Richmond. Solve wizard-themed puzzles to find the Deathly Hallows in a 30-minute escape room.",
-      "url": "https://rvalibrary.libcal.com/event/17397084",
-      "sourceUrl": "https://rvalibrary.libcal.com/event/17397084",
-      "source": "Richmond Public Library; free admission corroborated by Free Kids Events",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-08",
-      "status": "active",
-      "terms": "Call 804-646-4768 to reserve. Ages 10+, maximum six per session; groups may be combined. Free admission corroborated at https://www.freekidsevents.com/us/va/richmond/this-weekend/ ; remaining slots and parking fees not confirmed.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-cleveland-winter-fest-20261212",
-      "title": "Free Cleveland Park Winter Fest",
-      "category": "Events/Attractions",
-      "brand": "District Bridges",
-      "description": "December 12, 2026, noon–5 p.m. Eastern, 3400 block Connecticut Avenue NW, Washington DC. Holiday street festival with live music, local artisans, Grinch photos noon–3 p.m. and Santa 2:30–5 p.m.",
-      "url": "https://districtbridges.org/events/cleveland-park-winter-fest/",
-      "sourceUrl": "https://districtbridges.org/events/cleveland-park-winter-fest/",
-      "source": "District Bridges; free admission corroborated by What To Do DMV",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-08",
-      "status": "active",
-      "terms": "Free festival admission corroborated at https://whattododmv.com/?event=dbr_1fa6586a ; vendor purchases and some business activities may cost extra. Capacity, parking fees and reservation requirements not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "baltimore-drawn-to-music-20261212",
-      "title": "Free Drawn to Music live concert and sketching",
-      "category": "Unique experiences",
-      "brand": "Enoch Pratt Free Library",
-      "description": "December 12, 2026, noon Eastern, Central Hall, Central Library, 400 Cathedral Street, Baltimore, MD. Hear Mount Vernon Mars Music House Fellows perform while artists sketch; visitors can participate with provided materials.",
-      "url": "https://calendar.prattlibrary.org/event/drawn-to-music-7658",
-      "sourceUrl": "https://calendar.prattlibrary.org/event/drawn-to-music-7658",
-      "source": "Enoch Pratt Free Library; free admission corroborated by To Do In Baltimore",
-      "costType": "No purchase",
-      "region": "Baltimore, MD",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "active",
-      "terms": "Organizer confirms no registration required and materials provided; adult program, all skill levels. Bring pencils only if using own supplies. Free admission corroborated at https://todoinbaltimore.com/events/drawn-to-music-2026-12-12 ; end time, capacity and parking fees not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "va-vintage-christmas-after-dark-2026",
-      "title": "Free Vintage Christmas After Dark — live band and DJ",
-      "category": "Unique experiences",
-      "brand": "VA Vintage / Aid Another",
-      "description": "December 12, 2026, 7–11 p.m. Eastern at VA Vintage, 1650 General Booth Blvd Suite 105A, Virginia Beach. Indoor vintage market with live band Commitment Issues and DJ.",
-      "url": "https://www.aidanother.com/event-details-registration/vintage-christmas-after-dark",
-      "sourceUrl": "https://vavtg.com/",
-      "source": "VA Vintage and Aid Another",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free admission confirmed by venue; family-friendly. RSVP available on organizer page; mandatory RSVP, capacity and parking fees not confirmed. Food, drinks and merchandise optional and sold separately.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "lowes-holiday-trolley-workshop-2026",
-      "title": "Free Lowe's Holiday Trolley Car kids workshop",
-      "category": "Events/Attractions",
-      "brand": "Lowe's",
-      "description": "December 12, 2026, 10 a.m.–1 p.m. local time at participating Lowe's stores. Children assemble and decorate a holiday trolley.",
-      "url": "https://www.lowes.com/events/register/holiday-trolley-car",
-      "sourceUrl": "https://www.lowes.com/events/register/holiday-trolley-car",
-      "source": "Lowe's Kids Club",
-      "costType": "Eligibility required",
-      "region": "Nationwide",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free MyLowe's Rewards account and registration required; select participating store and available slot. Intended for children with adult supervision. Local capacity and parking not verified; no purchase required.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "rva-bhmva-christmas-open-house-20261212",
-      "title": "Free Black History Museum Christmas Open House",
-      "category": "Unique experiences",
-      "brand": "Black History Museum & Cultural Center of Virginia",
-      "description": "December 12, 2026, 11 a.m.–3 p.m. Eastern, 122 West Leigh Street, Richmond. Free museum admission, holiday storytelling, crafts and carols. The museum's annual tradition has run for over 30 years.",
-      "url": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-12/",
-      "sourceUrl": "https://blackhistorymuseum.org/museum-event/bhmva-annual-christmas-open-house-december-12/",
-      "source": "Black History Museum & Cultural Center of Virginia",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Donations optional. Registration for meeting and photos with Soul Santa is full; do not expect a Santa photo without an existing reservation. Parking and general capacity not confirmed.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "miami-festival-light-dec13-2026",
       "title": "Free live orchestra and immersive holiday projection mapping",
       "category": "Unique experiences",
@@ -830,26 +476,6 @@
         "2026-12-13"
       ],
       "setting": "mixed"
-    },
-    {
-      "id": "dc-latino-holiday-open-house-20261212",
-      "title": "Free tamale tastings, cooking demonstrations and Latino holiday festival",
-      "category": "Unique experiences",
-      "brand": "Smithsonian National Museum of the American Latino",
-      "description": "December 12, 1–5:30 p.m. Eastern, Arts and Industries Building, 900 Jefferson Drive SW, Washington, DC. Tamale samples, cooking demonstrations, communal tamale making, music and processions in a building normally closed to visitors.",
-      "url": "https://latino.si.edu/events/holiday-open-house-parrandas-posadas-y-tamales",
-      "sourceUrl": "https://latino.si.edu/events/holiday-open-house-parrandas-posadas-y-tamales",
-      "source": "Smithsonian National Museum of the American Latino",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free; registration recommended; all ages. Capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "vb-fleet-forces-holiday-20261217",
@@ -892,66 +518,6 @@
       "setting": "indoor"
     },
     {
-      "id": "richmond-night-market-20261212",
-      "title": "Free Richmond Night Market with live art and music",
-      "category": "Unique experiences",
-      "brand": "Richmond Night Market",
-      "description": "December 12, 5–10 p.m. Eastern per organizer's recurring schedule, 100 N 17th Street, Richmond. Open-air gathering of independent artists and makers with live music and creative activities.",
-      "url": "https://www.richmondnightmarketva.com/event-details",
-      "sourceUrl": "https://www.richmondnightmarketva.com/event-details",
-      "source": "Richmond Night Market",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free family-friendly admission; rain or shine. Purchases optional; parking and capacity not specified. A local calendar lists a 9 p.m. finish, so confirm closing time with organizer.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "bronx-museum-winter-wonderland-2026-12-12",
-      "title": "Free Winter Wonderland family art festival",
-      "category": "Unique experiences",
-      "brand": "The Bronx Museum",
-      "description": "December 12, 2026, 1–4 p.m. Eastern at 1040 Grand Concourse, Bronx, NY. Hands-on art, winter photo booth, complimentary cocoa, story readings and four gallery installations.",
-      "url": "https://bronxmuseum.org/event/winter-wonderland26/",
-      "sourceUrl": "https://bronxmuseum.org/event/winter-wonderland26/",
-      "source": "The Bronx Museum",
-      "costType": "No purchase",
-      "region": "Bronx, NY",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "All ages; free, optional RSVP, drop-ins welcome. Organized groups must register at least ten business days ahead; capacity limits apply. Parking costs not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "id": "hanover-winter-green-20261212",
-      "title": "Free Winter on the Green holiday festival",
-      "brand": "Hanover County Parks and Recreation",
-      "description": "December 12, 5–8 p.m. Eastern, Historic Hanover Courthouse Green, 7516 County Complex Road, Hanover, VA. Carriage rides, trackless train, snow zone, live music and tree lighting at 5:15 p.m.; Santa visits begin at 5:30 p.m. inside the museum.",
-      "url": "https://www.hanovercounty.gov/1626/Winter-on-the-Green",
-      "sourceUrl": "https://www.hanovercounty.gov/m/NewsFlash/Home/Detail/1187",
-      "source": "Hanover County",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "terms": "Free admission and parking; food and market purchases optional. Children must be accompanied by an adult; leashed pets welcome. Activity capacity and individual activity charges not separately confirmed.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "mixed"
-    },
-    {
       "category": "Unique experiences",
       "costType": "No purchase",
       "checkedAt": "2026-12-12",
@@ -968,26 +534,6 @@
       "terms": "Free; no registration required. Meet in lobby. Groups of 10 or more should request a group tour. Accessible program; parking and capacity not confirmed.",
       "eventDates": [
         "2026-12-13"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-louvre-curator-20261212",
-      "title": "Free curator-led tour of Louvre masterpieces",
-      "category": "Unique experiences",
-      "brand": "Smithsonian National Museum of Asian Art",
-      "description": "December 12, noon–1 p.m. Eastern, East Building galleries 23 and 24, Washington DC. Curator Simon Rettig discusses Islamic art masterpieces on loan from the Louvre, spanning the seventh through nineteenth centuries.",
-      "url": "https://asia.si.edu/whats-on/events/search/event%3A205852971/",
-      "sourceUrl": "https://asia.si.edu/whats-on/events/search/event%3A205852971/",
-      "source": "Smithsonian National Museum of Asian Art",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "Free; advance registration recommended through the official event page. Meet at gallery 23. Wheelchair accessible. Capacity, parking costs and remaining registration availability not confirmed.",
-      "eventDates": [
-        "2026-12-12"
       ],
       "setting": "indoor"
     },
@@ -1034,46 +580,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dc-nga-clarinet-christmas-20261212",
-      "title": "Free Clarinet Christmas concert with 150 clarinetists",
-      "category": "Unique experiences",
-      "brand": "National Gallery of Art",
-      "description": "December 12, 2026, 12:30–1:30 p.m. Eastern, East Building ground-level atrium, National Gallery of Art, Washington, DC. Holiday concert and sing-along with 150 clarinetists.",
-      "url": "https://www.nga.gov/calendar/holiday-concert",
-      "sourceUrl": "https://www.nga.gov/calendar/holiday-concert",
-      "source": "National Gallery of Art",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "Free museum admission and concert; no audience registration required. Musicians wishing to participate must sign up through the organizer. Capacity and parking costs not specified; optional food and shopping extra.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-hirshhorn-guided-tour-20261212",
-      "title": "Free guided contemporary art tour at the Hirshhorn",
-      "category": "Unique experiences",
-      "brand": "Smithsonian Hirshhorn Museum",
-      "description": "December 12, 2026, 11:30 a.m.–12:30 p.m. Eastern. Explore selected modern and contemporary artworks with a gallery guide at the Hirshhorn Museum, Independence Avenue SW and 7th Street SW, Washington, DC.",
-      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-12/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-12/",
-      "source": "Smithsonian Hirshhorn Museum",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "Free; no registration required. Meet in the museum lobby. Groups of 10 or more should request a separate group tour. Parking and capacity not specified.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "crystal-bridges-winter-lights-2026",
       "title": "Free immersive Winter Lights at Crystal Bridges",
       "category": "Unique experiences",
@@ -1100,26 +606,6 @@
         "2026-12-31",
         "2027-01-01",
         "2027-01-02"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "hampton-lighted-boat-parade-20261212",
-      "title": "Free Hampton Lighted Boat Parade and dockside Santa",
-      "category": "Unique experiences",
-      "brand": "Downtown Hampton Development Partnership",
-      "description": "December 12, 2026, 5:30–9:30 p.m. Eastern at the downtown Hampton waterfront, 710 Settlers Landing Road. Decorated boats parade 6–7:30 p.m.; awards at 8 p.m.; Santa dockside throughout.",
-      "url": "https://downtown-hampton.squarespace.com/event-calendar/lighted-boat-parade-2026",
-      "sourceUrl": "https://downtown-hampton.squarespace.com/event-calendar/lighted-boat-parade-2026",
-      "source": "Downtown Hampton Development Partnership",
-      "costType": "No purchase",
-      "region": "Hampton, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-06",
-      "status": "Listed by provider",
-      "terms": "Free and open to the public. Parking fees, capacity and reservation requirements not specified by organizer.",
-      "eventDates": [
-        "2026-12-12"
       ],
       "setting": "outdoor"
     },
@@ -1245,27 +731,6 @@
       "terms": "While supplies last; in-store sampling. No purchase stated."
     },
     {
-      "id": "dc-deck-alleys-202612",
-      "title": "Free Deck the Alleys holiday installations and live music",
-      "category": "Unique experiences",
-      "brand": "Georgetown BID",
-      "description": "December 5 and 12, 3–6 p.m. Eastern, Oak Alley (3131 M St NW) and Sovereign Alley (1206 Wisconsin Ave NW), Washington DC. Illuminated alleys, ornament decorating, live music, DJs, stilt walkers and complimentary gingerbread cookies.",
-      "url": "https://georgetowndc.com/event/deck-the-alleys/2026-12-05/",
-      "sourceUrl": "https://georgetowndc.com/event/deck-the-alleys/2026-12-05/",
-      "source": "Georgetown BID",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "terms": "Public outdoor festivities; optional food and merchandise purchases. No registration requirement stated; parking costs and capacity not specified.",
-      "eventDates": [
-        "2026-12-05",
-        "2026-12-12"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "checkedAt": "2026-12-03",
       "status": "Listed by provider",
       "costType": "No purchase",
@@ -1389,26 +854,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "rva-boat-lights-20261212",
-      "title": "Richmond Boat Parade of Lights",
-      "category": "Unique experiences",
-      "brand": "Venture Richmond",
-      "region": "Richmond, VA",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor",
-      "description": "December 12, 5–7 p.m. ET. Illuminated boats on the James River; public viewing between Rocketts Landing and Osbourne Landing.",
-      "url": "https://venturerichmond.com/event/richmond-boat-parade-of-lights/1221/",
-      "sourceUrl": "https://venturerichmond.com/event/richmond-boat-parade-of-lights/1221/",
-      "source": "Venture Richmond",
-      "costType": "No purchase",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free public viewing; check weather, access and parking."
-    },
-    {
       "id": "vb-seaside-cinema-dec2026",
       "title": "Free Santa’s Seaside Cinema and holiday entertainment",
       "brand": "Beach Events Virginia Beach",
@@ -1427,26 +872,6 @@
       "costType": "No purchase",
       "expiration": "2026-12-19",
       "checkedAt": "2026-12-06",
-      "status": "Listed by provider"
-    },
-    {
-      "id": "vb-guided-mural-tour-20261212",
-      "title": "Free guided ViBe mural walking tour",
-      "brand": "ViBe Creative District / Visit Virginia Beach",
-      "region": "Virginia Beach, VA",
-      "description": "December 12, 10–11:30 a.m. EST. Meet at the LOVE sign at 18th Street and Cypress Avenue for a roughly one-mile guided public art walk.",
-      "url": "https://www.visitvirginiabeach.com/event/second-saturday-vibe-mural-tour/10187/",
-      "sourceUrl": "https://www.visitvirginiabeach.com/event/second-saturday-vibe-mural-tour/10187/",
-      "source": "ViBe Creative District / Visit Virginia Beach",
-      "terms": "No registration required; donations optional. Organizer lists free nearby parking. Children and dogs welcome.",
-      "eventDates": [
-        "2026-12-12"
-      ],
-      "setting": "outdoor",
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-02",
       "status": "Listed by provider"
     },
     {
@@ -1608,27 +1033,6 @@
       "terms": "Free public promenade; parking and optional purchases may cost extra.",
       "setting": "outdoor",
       "localSuggestion": true
-    },
-    {
-      "id": "vb-chill-hill-drone-20261212",
-      "title": "Free Chill at the Hill festival and drone show",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach Parks & Recreation",
-      "description": "December 12, 3–8 p.m. Eastern at Mount Trashmore Park. Live music, public art and a drone show at 7:45 p.m.",
-      "url": "https://parks.virginiabeach.gov/events-information/special-events/chill-at-the-hill",
-      "sourceUrl": "https://parks.virginiabeach.gov/events-information/special-events/chill-at-the-hill",
-      "source": "Virginia Beach Parks & Recreation",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free admission and parking; food and drinks optional. Weather may affect the show.",
-      "setting": "outdoor",
-      "localSuggestion": false,
-      "eventDates": [
-        "2026-12-12"
-      ]
     },
     {
       "id": "rva-vmfa-faberge",
@@ -1804,26 +1208,6 @@
         "2026-12-09",
         "2026-12-16",
         "2026-12-30"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "nowhere-animated-shorts-20261212",
-      "title": "Free international animated shorts showcase",
-      "category": "Movie tickets",
-      "brand": "Nowhere Cinema",
-      "description": "December 12, 11 a.m. Eastern (doors 10:30 a.m.), Richmond Public Library Main Library. Curated 90-minute animation program.",
-      "url": "https://www.nowherecinema.com/event-details/animated-shorts-showcase-2026",
-      "sourceUrl": "https://www.nowherecinema.com/event-details/animated-shorts-showcase-2026",
-      "source": "Nowhere Cinema",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-12",
-      "checkedAt": "2026-12-02",
-      "status": "Listed by provider",
-      "terms": "Free screening; RSVP on organizer page. Capacity and parking costs not confirmed.",
-      "eventDates": [
-        "2026-12-12"
       ],
       "setting": "indoor"
     },
@@ -2150,26 +1534,6 @@
       "region": "US participating Target stores",
       "expiration": "2026-12-26",
       "terms": "Clip the one-time Target Circle manufacturer coupon for a qualifying toothbrush. Use free pickup or shop in store; confirm the local price and coupon eligibility. Tax may apply; shipping is not included. No other purchase required."
-    },
-    {
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "id": "michaels-winter-workshop-2026",
-      "title": "Free Michaels online kids' winter craft classes",
-      "category": "Events",
-      "brand": "Michaels",
-      "description": "Twelve holiday craft sessions from December 1–12, with on-demand access.",
-      "url": "https://www.michaels.com/winter-workshop",
-      "sourceUrl": "https://www.michaels.com/winter-workshop",
-      "source": "Michaels",
-      "costType": "No purchase",
-      "region": "US online",
-      "expiration": "2026-12-12",
-      "terms": "Class registration is free. Bring your own craft supplies; materials are not included and may cost money if you do not have them. See individual project supply lists.",
-      "eventDates": [],
-      "setting": "online",
-      "eventStart": "2026-12-01",
-      "eventEnd": "2026-12-12"
     },
     {
       "id": "clean-seat-mini",
