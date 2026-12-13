@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-13T00:57:12.347Z",
+  "updatedAt": "2026-12-13T04:58:57.522Z",
   "offers": [
+    {
+      "id": "hrc-trans-rights-bumper-sticker",
+      "title": "Free HRC trans rights bumper sticker",
+      "category": "Free samples",
+      "brand": "Human Rights Campaign",
+      "description": "Request a special-edition bumper sticker using the official mailing form. Expected delivery in four to six weeks.",
+      "url": "https://act.hrc.org/page/78651/petition/1?locale=en-US",
+      "sourceUrl": "https://act.hrc.org/page/78651/petition/1?locale=en-US",
+      "source": "Human Rights Campaign",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "terms": "No payment requested on the form. Name, email and mailing address requested; email updates apply and can be unsubscribed from. Providing a mobile number constitutes consent to calls and texts. Availability and fulfillment not tested."
+    },
     {
       "id": "rva-reveille-christmas-concert-20261213",
       "title": "Free Reveille Christmas concert — Vivaldi Gloria and orchestra",
