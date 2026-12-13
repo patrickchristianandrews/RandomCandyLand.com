@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-13T14:00:00Z",
+  "updatedAt": "2026-12-13T15:02:27Z",
   "offers": [
+    {
+      "id": "dc-folger-games-202612",
+      "title": "Free games and puzzles in Folger’s historic Reading Room",
+      "category": "Unique experiences",
+      "brand": "Folger Shakespeare Library",
+      "description": "Play board games and solve puzzles in the decorated Reading Room, normally reserved for researchers. Washington, DC; Dec 20, 22, 23, 24, 26 and 27, 11am–6pm ET except Dec 24 closes at 3pm.",
+      "url": "https://www.folger.edu/whats-on/family-games-and-puzzles-frost-fair/",
+      "sourceUrl": "https://www.folger.edu/whats-on/family-games-and-puzzles-frost-fair/",
+      "source": "Folger Shakespeare Library",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free drop-in admission, no tickets required; all ages. No food; covered drinks permitted. Optional shop purchases. Capacity and parking costs not specified.",
+      "eventDates": [
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-postal-director-tour-20261215",
       "title": "Free National Postal Museum director's highlights tour",
