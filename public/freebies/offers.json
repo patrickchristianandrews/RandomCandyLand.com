@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-13T06:58:04.465Z",
+  "updatedAt": "2026-12-13T10:59:09Z",
   "offers": [
+    {
+      "id": "krispy-kreme-holiday-sweater-20261218",
+      "title": "Free Krispy Kreme doughnut wearing a holiday sweater — Dec. 18",
+      "category": "Food",
+      "brand": "Krispy Kreme",
+      "description": "On Friday December 18, visit a participating US shop wearing a holiday sweater to receive one Original Glazed or Classic Assorted Ring doughnut free. No purchase or promo code required.",
+      "url": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
+      "sourceUrl": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
+      "source": "Krispy Kreme official press release, December 9",
+      "costType": "No purchase",
+      "region": "United States",
+      "expiration": "2026-12-18",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "December 18 only; participating US shops; wear a holiday sweater; one per guest while supplies last. No checkout testing."
+    },
     {
       "id": "hrc-trans-rights-bumper-sticker",
       "title": "Free HRC trans rights bumper sticker",
