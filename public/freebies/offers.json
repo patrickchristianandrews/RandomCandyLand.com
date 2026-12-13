@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-13T12:04:49Z",
+  "updatedAt": "2026-12-13T14:00:00Z",
   "offers": [
+    {
+      "id": "dc-postal-director-tour-20261215",
+      "title": "Free National Postal Museum director's highlights tour",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Postal Museum",
+      "description": "December 15, 11:30 a.m.–12:15 p.m. ET, National Postal Museum, Washington, DC. Explore museum highlights on a special 45-minute tour led by the director or deputy director.",
+      "url": "https://www.trumba.com/events-calendar/dc/washington/published-calendars-npm",
+      "sourceUrl": "https://www.trumba.com/events-calendar/dc/washington/published-calendars-npm",
+      "source": "National Postal Museum published events calendar",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-15",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free; meet at the information desk in the historic lobby. Wheelchair accessible. Reservation requirements, capacity and parking costs not specified.",
+      "eventDates": [
+        "2026-12-15"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "vb-messiah-singalong-20261223",
       "title": "Free Messiah Sing-Along with Symphonicity orchestra",
