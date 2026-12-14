@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-13T23:58:15.249Z",
+  "updatedAt": "2026-12-14T02:59:03.000Z",
   "offers": [
+    {
+      "id": "dc-jingle-yards-silent-disco-20261216",
+      "title": "Free Jingle Yards Silent Disco",
+      "category": "Unique experiences",
+      "brand": "The Yards",
+      "description": "December 16, 2026, 6–8 p.m. ET, The Yards Sundeck, 355 Water St SE, Washington, DC. Dance with wireless headphones among illuminated oversized candy canes at the outdoor holiday light installation.",
+      "url": "https://theyardsdc.com/events/2026/12/jingle-yards-silent-disco/",
+      "sourceUrl": "https://theyardsdc.com/events/2026/12/jingle-yards-silent-disco/",
+      "source": "The Yards official event calendar; Navy Yard DC event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-16",
+      "checkedAt": "2026-12-13",
+      "status": "Listed by provider",
+      "terms": "Free admission; advance registration required through organizer page. Capacity, remaining tickets and parking fees not confirmed. Organizer welcomes everyone.",
+      "eventDates": [
+        "2026-12-16"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "rva-artworks-winter-20270116",
       "title": "Free winter art exhibitions at Art Works",
@@ -375,85 +395,6 @@
       "terms": "No payment requested on the form. Name, email and mailing address requested; email updates apply and can be unsubscribed from. Providing a mobile number constitutes consent to calls and texts. Availability and fulfillment not tested."
     },
     {
-      "id": "rva-reveille-christmas-concert-20261213",
-      "title": "Free Reveille Christmas concert — Vivaldi Gloria and orchestra",
-      "category": "Unique experiences",
-      "brand": "Reveille United Methodist Church",
-      "description": "December 13, 3–5 p.m. ET at 4200 Cary Street Road. Reception at 3 p.m.; concert at 4 p.m. with choirs and local orchestral musicians performing Vivaldi's Gloria.",
-      "url": "https://reveilleumc.org/christmas/",
-      "sourceUrl": "https://reveilleumc.org/christmas/",
-      "source": "Reveille United Methodist Church",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-12",
-      "status": "active",
-      "terms": "Free, all ages; capacity 350 according to organizer-submitted CultureWorks listing. Registration requirement not stated; seating availability not guaranteed. Optional donations and shopping.",
-      "eventDates": [
-        "2026-12-13"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "vb-aslin-snow-daze-20261213",
-      "title": "Free Snow Daze holiday market",
-      "category": "Unique experiences",
-      "brand": "Aslin Beer Company",
-      "description": "December 13, noon–5 p.m. ET, 823 Virginia Beach Boulevard. Local vendors and a Grinch-themed holiday market.",
-      "url": "https://www.eventbrite.com/e/snow-daze-2026-vab-tickets-2004395685452",
-      "sourceUrl": "https://www.eventbrite.com/e/snow-daze-2026-vab-tickets-2004395685452",
-      "source": "Aslin Beer Company",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-12",
-      "status": "active",
-      "terms": "Free admission and parking; all ages. Use organizer ticket page for availability; food, beverages and merchandise extra. Capacity not stated.",
-      "eventDates": [
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": "dc-youth-orchestra-winter-202612",
-      "title": "Free DC Youth Orchestra winter concerts",
-      "category": "Events/Attractions",
-      "brand": "DC Youth Orchestra Program",
-      "description": "University of the District of Columbia, Washington, DC. December 12 concerts at 1, 3 and 5:30 p.m. ET; December 13 at 1 and 4 p.m. ET. Hear youth orchestras, winds and jazz ensembles.",
-      "url": "https://dcyop.org/winter-concerts/",
-      "sourceUrl": "https://dcyop.org/winter-concerts/",
-      "source": "DC Youth Orchestra Program",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-12",
-      "status": "active",
-      "terms": "Free and open to the public. Organizer labels performance times tentative and subject to change. Registration, capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": "arlington-winter-artful-weekend-2026",
-      "title": "Free Winter Artful Weekend — 40 local artists",
-      "category": "Events/Attractions",
-      "brand": "Arlington Artists Alliance",
-      "description": "December 12, 10 a.m.–6 p.m. ET and December 13, 10 a.m.–4 p.m. ET at Hendry House, Fort C.F. Smith Park, 2411 North 24th Street, Arlington, VA. Browse original artwork from 40 artists at the annual showcase.",
-      "url": "https://www.arlingtonartistsalliance.org/event-details-registration/opening-reception-member-showcase-a-l-2026%C2%A0",
-      "sourceUrl": "https://www.arlingtonartistsalliance.org/event-details-registration/opening-reception-member-showcase-a-l-2026%C2%A0",
-      "source": "Arlington Artists Alliance",
-      "costType": "No purchase",
-      "region": "Arlington, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Free and open to the public. Artwork purchases optional. Organizer offers RSVP; capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ]
-    },
-    {
       "id": "national-theatre-fizz-fox-dec-2026",
       "title": "Free Fizz the Fox holiday puppet performance",
       "category": "Unique experiences",
@@ -676,26 +617,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "rva-agecroft-yuletides-20261213",
-      "title": "Free Yuletides at Agecroft: Christmas Open House",
-      "category": "Unique experiences",
-      "brand": "Agecroft Hall & Gardens",
-      "description": "December 13, 2026, noon–5 p.m. Eastern, 4305 Sulgrave Road, Richmond. Explore holiday traditions across three centuries through costumed historical characters, music, crafts, decorated gardens and a self-guided museum visit.",
-      "url": "https://bamboo-harp-df2b.squarespace.com/events/yuletides-2026",
-      "sourceUrl": "https://www.agecrofthall.org/events",
-      "source": "Agecroft Hall & Gardens",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-08",
-      "status": "active",
-      "terms": "Free admission; no registration required. Gates open at noon; activities begin at 12:15 p.m. Optional vendor and gift shop purchases. Capacity and parking costs not specified.",
-      "eventDates": [
-        "2026-12-13"
-      ],
-      "setting": "mixed"
-    },
-    {
       "id": "denver-mile-high-drone-shows-2026",
       "title": "Free Mile High Drone Shows — 600 drones nightly",
       "category": "Unique experiences",
@@ -815,26 +736,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "rva-valentine-winter-wander-20261213",
-      "title": "Free Winter Wander — carriage rides, historic tours and holiday performances",
-      "category": "Unique experiences",
-      "brand": "The Valentine",
-      "description": "December 13, noon–4 p.m. Eastern, 1015 E. Clay Street, Richmond. Enjoy horse-drawn carriage rides, live performances, cocoa, crafts and a free trolley connecting historic sites and open houses.",
-      "url": "https://thevalentine.org/news/celebrate-the-holiday-season-with-the-valentine-at-winter-wander-2026/",
-      "sourceUrl": "https://thevalentine.org/news/celebrate-the-holiday-season-with-the-valentine-at-winter-wander-2026/",
-      "source": "The Valentine",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free public family-friendly event; market purchases optional. Capacity and parking costs not confirmed.",
-      "eventDates": [
-        "2026-12-13"
-      ],
-      "setting": "mixed"
-    },
-    {
       "id": "vb-fleet-forces-holiday-20261217",
       "title": "Free U.S. Fleet Forces Band holiday concert",
       "category": "Unique experiences",
@@ -851,88 +752,6 @@
       "terms": "Reserve free tickets; arrive by 6:45 p.m. or seats may be released to standby guests. Subject to capacity; parking costs and end time not specified.",
       "eventDates": [
         "2026-12-17"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "vb-moca-gift-gallery-20261213",
-      "title": "Free Gift & Gallery holiday art market",
-      "category": "Unique experiences",
-      "brand": "Virginia Museum of Contemporary Art",
-      "description": "December 13, 10 a.m.–4 p.m. Eastern, 5811 Wesleyan Drive, Virginia Beach. Indoor market with regional artists and makers, including Boardwalk Art Show artists.",
-      "url": "https://virginiamoca.org/event/gift-gallery-a-holiday-art-market/",
-      "sourceUrl": "https://virginiamoca.org/event/gift-gallery-a-holiday-art-market/",
-      "source": "Virginia Museum of Contemporary Art",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Free public market admission; no registration. Artwork purchases optional; exhibition admission and parking costs not verified.",
-      "eventDates": [
-        "2026-12-13"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "category": "Unique experiences",
-      "costType": "No purchase",
-      "checkedAt": "2026-12-12",
-      "status": "Active",
-      "id": "dc-hirshhorn-big-things-20261213",
-      "title": "Free Big Things for Big Rooms contemporary art tour",
-      "brand": "Hirshhorn Museum",
-      "description": "December 13, 2:30–3:30 p.m. Eastern, Hirshhorn Museum, Independence Avenue SW and 7th Street SW, Washington DC. Guided discussion of contemporary art and exhibitions.",
-      "url": "https://hirshhorn.si.edu/event/guided-tour-big-things-for-big-rooms/2026-12-13/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-big-things-for-big-rooms/2026-12-13/",
-      "source": "Smithsonian Hirshhorn Museum",
-      "region": "Washington, DC",
-      "expiration": "2026-12-13",
-      "terms": "Free; no registration required. Meet in lobby. Groups of 10 or more should request a group tour. Accessible program; parking and capacity not confirmed.",
-      "eventDates": [
-        "2026-12-13"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "rva-ica-hand-thrown-202612",
-      "title": "Free Hand/Thrown ceramics holiday market",
-      "category": "Unique experiences",
-      "brand": "Institute for Contemporary Art at VCU",
-      "description": "December 12–13, 10 a.m.–5 p.m. Eastern, Royall Forum, 601 W Broad St, Richmond. Browse handmade ceramics by local artists in a contemporary art museum; a chef-in-residence cafe pop-up is scheduled Saturday.",
-      "url": "https://icavcu.org/events/hand-thrown-holiday-market-2026/",
-      "sourceUrl": "https://icavcu.org/events/hand-thrown-holiday-market-2026/",
-      "source": "Institute for Contemporary Art at VCU",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "Free public admission; artwork and cafe purchases optional. Registration, capacity and parking fees not specified. Only weekend dates included because venue event detail and other calendars differ on Friday.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "stl-slam-winter-celebrations-20261212",
-      "title": "Free Winter Celebrations art and performance festival",
-      "category": "Unique experiences",
-      "brand": "Saint Louis Art Museum",
-      "description": "December 12–13, 2026, St. Louis, Missouri, at One Fine Arts Drive. Scheduled art activities run 10 a.m.–4 p.m. Central each day; performances begin at 11:30 a.m., 1 p.m., 2 p.m. and 3 p.m. Join a large communal weaving project, make winter art, and enjoy dance and music performances.",
-      "url": "https://www.slam.org/event/winter-celebrations-2026/",
-      "sourceUrl": "https://www.slam.org/event/winter-celebrations-2026/",
-      "source": "Saint Louis Art Museum",
-      "costType": "No purchase",
-      "region": "St. Louis, MO",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-06",
-      "status": "Active",
-      "terms": "Free family-friendly festival; no tickets or reservations required. Capacity and parking costs not specified on event page.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-13"
       ],
       "setting": "indoor"
     },
@@ -1923,27 +1742,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Reserve a free time slot; extra photo packages optional and paid. Activities vary by store.",
-      "setting": "indoor"
-    },
-    {
-      "id": "petsmart-santa-2026",
-      "title": "Free pet photos with Santa",
-      "category": "Events",
-      "brand": "PetSmart",
-      "description": "Bring your pet for a free holiday photo opportunity December 12–13, 2–5 p.m.",
-      "url": "https://www.petsmart.com/c/santa-photos",
-      "sourceUrl": "https://www.petsmart.com/learning-center/pet-care/petsmart-photos-with-santa",
-      "source": "PetSmart",
-      "costType": "No purchase",
-      "region": "US, Puerto Rico and Canada",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-01",
-      "status": "Upcoming",
-      "terms": "Upcoming event only; bring your own phone. RSVP through Treats Rewards for reminders.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
       "setting": "indoor"
     },
     {
