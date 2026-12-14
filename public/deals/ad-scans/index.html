@@ -44,7 +44,7 @@ header nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.75
 </style></head><body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQRDB5KL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main>
-<header><a href="/"><img src="/icon.svg" alt="">Random Candy Land</a><nav aria-label="Holiday navigation"><a href="/black-friday/#hot-deals">Hot Deals</a><a href="/black-friday/all/#catalog">All Deals</a><a href="/black-friday/ad-scans/" aria-current="page">Ad Scans</a><a href="/black-friday/all/#gifts">Gift Finder</a><a href="/amazon-deal-hunter/">Amazon Deal Hunter</a></nav></header>
+<header><a href="/"><img src="/icon.svg" alt="">Random Candy Land</a><nav aria-label="Holiday navigation"><a href="/deals/#hot-deals">Hot Deals</a><a href="/deals/all/#catalog">All Deals</a><a href="/deals/ad-scans/" aria-current="page">Ad Scans</a><a href="/deals/all/#gifts">Gift Finder</a><a href="/amazon-deal-hunter/">Amazon Deal Hunter</a></nav></header>
 <section class="hero"><span class="eyebrow">CANDY CART</span><h1>📰 Holiday <em>Ad Scan Library</em></h1><p>Search retailer circulars, published ad previews, and official sale pages without crowding the deals page. Browse dated 2026 ad scans, retailer sale pages and additional ad directories. Expired flyers are in the archive filter. Each source shows its own date status; directory refreshes do not verify every ad or price.</p></section>
 <div class="tool-row">
 <label for="search">Find a retailer or sale<input id="search" type="search" placeholder="Walmart, Costco, Kohl’s, toys…" autocomplete="off"></label>
@@ -56,7 +56,7 @@ header nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.75
 <div class="grid" id="scan-grid"><p>Loading the ad scan directory…</p></div>
 <p class="notice">Flyers are linked at their publishers instead of being copied here. Expired 2026 circulars are identified where known. Official retailer sale pages and external directories are separate from actual ad scans; a listed store does not prove that its 2026 printed circular has been released.</p>
 </main>
-<script src="/black-friday/ad-status.js?v=20261124"></script>
+<script src="/deals/ad-status.js?v=20261124"></script>
 <script>
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -111,8 +111,8 @@ function render(){
 }
 async function refresh(){
  const [catalog,index]=await Promise.allSettled([
-  fetch('/black-friday/ad-sources.json?v='+Date.now(),{cache:'no-store'}).then(res=>res.ok?res.json():Promise.reject(Error('Ad sources unavailable'))),
-  fetch('/black-friday/ad-scans.json?v='+Date.now(),{cache:'no-store'}).then(res=>res.ok?res.json():Promise.reject(Error('Ad index unavailable')))
+  fetch('/deals/ad-sources.json?v='+Date.now(),{cache:'no-store'}).then(res=>res.ok?res.json():Promise.reject(Error('Ad sources unavailable'))),
+  fetch('/deals/ad-scans.json?v='+Date.now(),{cache:'no-store'}).then(res=>res.ok?res.json():Promise.reject(Error('Ad index unavailable')))
  ]);
  if(catalog.status==='fulfilled')mergeAds(catalog.value.ads);
  if(index.status==='fulfilled'&&Array.isArray(index.value.ads)){

@@ -66,7 +66,7 @@ function structure(full){
  return '<section class="af-panel '+(full?'af-expanded':'af-mini')+'" aria-label="Amazon discounted product search">'+
  '<div class="af-panel-top"><div><span class="af-eyebrow">2026 DEAL DISCOVERY · AMAZON</span><h2>🛒 Amazon Deal Hunter</h2>'+
  '<p>Filter recent Amazon deal reports here by percentage off.</p></div>'+
- (!full?'<a class="af-open-full" href="/black-friday/amazon-discount-finder/">Advanced search ↗</a>':'')+'</div>'+
+ (!full?'<a class="af-open-full" href="/deals/amazon-discount-finder/">Advanced search ↗</a>':'')+'</div>'+
  '<form class="af-form" novalidate>'+
  '<label class="af-term">Product or brand (optional)<input type="search" name="term" minlength="2" maxlength="140" placeholder="e.g. Sony headphones, LEGO, Dyson" autocomplete="off"></label>'+
  '<label>Marketplace<select name="country">'+regionOptions()+'</select></label>'+
@@ -128,7 +128,7 @@ function install(node){
   }
   result.textContent='Checking recent reports…';
   try{
-   const response=await fetch('/black-friday/live-feed.json',{cache:'no-store'});
+   const response=await fetch('/deals/live-feed.json',{cache:'no-store'});
    if(!response.ok)throw Error('Feed unavailable');
    const {deals}=await response.json();
    if(!Array.isArray(deals))throw Error('Invalid feed');
@@ -210,7 +210,7 @@ async function loadRecent(){
  const root=document.querySelector('#af-recent');if(!root)return;
  const h=s=>esc(s);
  try{
-  const response=await fetch('/black-friday/live-feed.json',{cache:'no-store'});
+  const response=await fetch('/deals/live-feed.json',{cache:'no-store'});
   if(!response.ok)throw new Error('Feed unavailable');
   const body=await response.json();
   const list=(Array.isArray(body.deals)?body.deals:[]).filter(d=>d&&

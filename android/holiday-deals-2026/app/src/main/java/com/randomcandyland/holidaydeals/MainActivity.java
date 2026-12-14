@@ -57,8 +57,8 @@ import java.util.concurrent.Executors;
 
 /** Native Android companion to RandomCandyLand.com's Black Friday / Cyber Monday 2026 catalog. */
 public final class MainActivity extends Activity {
-    private static final String FEED = "https://randomcandyland.com/black-friday/live-feed.json";
-    private static final String FULL = "https://randomcandyland.com/black-friday/all/";
+    private static final String FEED = "https://randomcandyland.com/deals/live-feed.json";
+    private static final String FULL = "https://randomcandyland.com/deals/all/";
     private static final int BG = Color.rgb(22, 14, 33), PANEL = Color.rgb(42, 28, 54);
     private static final int TEXT = Color.rgb(255, 244, 251), MUTED = Color.rgb(207, 183, 215);
     private static final int PINK = Color.rgb(255, 192, 223), MINT = Color.rgb(187, 255, 217);

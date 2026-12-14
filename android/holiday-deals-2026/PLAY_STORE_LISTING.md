@@ -8,7 +8,7 @@
 
 **Category:** Shopping
 
-**Privacy policy URL:** https://randomcandyland.com/black-friday/app-privacy.html
+**Privacy policy URL:** https://randomcandyland.com/deals/app-privacy.html
 
 **Data safety draft:** The app itself does not require accounts, location, or contact access. Favorites and the latest successfully fetched feed are stored on-device. Network requests are made to RandomCandyLand.com; tapping a retailer opens that retailer in your browser. Check any server-side logs and any third-party SDKs before completing the Play Console Data Safety declaration.
 

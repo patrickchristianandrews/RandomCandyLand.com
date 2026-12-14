@@ -9,7 +9,7 @@ import {runInNewContext} from 'node:vm';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 
-const root='public/black-friday';
+const root='public/deals';
 const imageDir=path.join(root,'product-images');
 const manifestPath=path.join(root,'product-photos-cache.js');
 // Keep the work bounded, but allow new live-feed listings to be reached.
@@ -215,7 +215,7 @@ await mkdir(imageDir,{recursive:true});
 // Only accept the exact cached file previously saved for this listing, and
 // verify its image header before publishing a URL. Never trust stale manifests.
 async function validLocalPhoto(raw){
- const match=typeof raw==='string'&&raw.match(/^\/black-friday\/product-images\/([a-z0-9_-]+)\.(jpg|png|webp)$/i);
+ const match=typeof raw==='string'&&raw.match(/^\/deals\/product-images\/([a-z0-9_-]+)\.(jpg|png|webp)$/i);
  if(!match)return false;
  try{
   const bytes=await readFile(path.join(imageDir,match[1]+'.'+match[2]));
@@ -257,7 +257,7 @@ async function processDeal(deal){
   if(!image)continue;
   const filename=id+'.'+image.ext;
   await writeFile(path.join(imageDir,filename),image.bytes);
-  cached[deal.id]='/black-friday/product-images/'+filename;
+  cached[deal.id]='/deals/product-images/'+filename;
   usedSource++;
   return true;
  }
@@ -281,8 +281,8 @@ await writeFile(manifestPath,manifest);
 const version=createHash('sha256').update(manifest).digest('hex').slice(0,16);
 for(const pagePath of [path.join(root,'index.html'),path.join(root,'all/index.html')]){
  const page=await readFile(pagePath,'utf8');
- const updated=page.replace(/(\/black-friday\/product-photos-cache\.js)(?:\?[^"']*)?(?=["'])/g,'$1?v='+version);
- if(!updated.includes('/black-friday/product-photos-cache.js?v='+version))throw Error('Photo manifest script missing from '+pagePath);
+ const updated=page.replace(/(\/deals\/product-photos-cache\.js)(?:\?[^"']*)?(?=["'])/g,'$1?v='+version);
+ if(!updated.includes('/deals/product-photos-cache.js?v='+version))throw Error('Photo manifest script missing from '+pagePath);
  if(updated!==page)await writeFile(pagePath,updated);
 }
 console.log('Holiday product images:',Object.keys(cached).length,'validated local photos for',tasks.length,'eligible listings ('+reused+' reused, '+usedSource+' downloaded);',attempted,'remote requests;',discovered,'new retailer photo candidates. Missing or unverifiable product images keep the honest fallback.');

@@ -6,7 +6,7 @@ This is the **native Android** client for Random Candy Land's Black Friday & Cyb
 
 - Dedicated Android browsing tabs for **Hot / All / Upcoming / Saved**.
 - Search products and filter by category; sort by recency, price, or publisher popularity signals.
-- Source-attributed, time-labeled deals from `https://randomcandyland.com/black-friday/live-feed.json`.
+- Source-attributed, time-labeled deals from `https://randomcandyland.com/deals/live-feed.json`.
 - Separate official announced 2026 Black Friday / Cyber Monday event schedules and full web catalog links.
 - Save favorite deals locally, share a deal, and open its original source in a browser.
 - Offline cached feed with visible last-sync time; network failures don't invent a live price.

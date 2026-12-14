@@ -30,7 +30,7 @@ window.__rclUpcomingNextStart=d=>{
 window.__rclUpcomingRender=()=>{};
 async function refreshUpcomingData(){
   try{
-    const response=await fetch('/black-friday/upcoming-deals.json?refresh='+Date.now(),{cache:'no-store'});
+    const response=await fetch('/deals/upcoming-deals.json?refresh='+Date.now(),{cache:'no-store'});
     if(!response.ok)throw Error('Upcoming index unavailable');
     const payload=await response.json();
     if(!Array.isArray(payload.deals))throw Error('Invalid upcoming data');

@@ -163,21 +163,21 @@ export const pages = [
     "Enter a product or brand, choose a department and set a price or discount range. Open the results on Amazon and verify the checkout price; Amazon may ignore its discount filter."
   ],
   [
-    "/black-friday/",
+    "/deals/",
     "Candy Cart | Hot Deal Picks",
     "Browse recently reported Candy Cart deals. Compare featured offers, open the full deal catalog and find retailer ad previews.",
     "Browse reported holiday deal highlights",
     "Start with featured offers, then open the full catalog for category filters and upcoming promotions. Check the retailer's current price, seller, delivery and promotion dates before purchasing."
   ],
   [
-    "/black-friday/all/",
+    "/deals/all/",
     "November 2026 Deal Catalog | Search by Category",
     "Search the Candy Cart deal catalog by product or category. Filter reported offers, save favorites and compare upcoming sales.",
     "Search the complete holiday deal catalog",
     "Filter cataloged offers by product and category, save favorites and compare upcoming sale windows. Reported deal prices can change; follow the source and retailer links for current terms."
   ],
   [
-    "/black-friday/ad-scans/",
+    "/deals/ad-scans/",
     "November 2026 Ad Scans & Retailer Circulars",
     "Find November 2026 ad previews, retailer circulars and official sale pages. Search by store and follow publisher links to check offers and dates.",
     "Find a retailer's holiday ad or sale preview",
@@ -234,7 +234,7 @@ export function publishSearchPages(distDir) {
   if(!fs.existsSync(file)) throw new Error('Missing indexable page: '+file);
   fs.writeFileSync(file,pageHtml(fs.readFileSync(file,'utf8'),page));
  }
- const aliases={'fm1-emu/index.html':'/trumpagotchi-fm1/','studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/','black-friday/amazon-discount-finder/index.html':'/amazon-deal-hunter/'};
+ const aliases={'fm1-emu/index.html':'/trumpagotchi-fm1/','studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/','deals/amazon-discount-finder/index.html':'/amazon-deal-hunter/'};
  for(const [file,route] of Object.entries(aliases)){
   const target=path.join(distDir,file);
   let html=fs.readFileSync(target,'utf8').replace(/<link\b(?=[^>]*rel=["']canonical["'])[^>]*>/gi,'').replace(/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/gi,'');

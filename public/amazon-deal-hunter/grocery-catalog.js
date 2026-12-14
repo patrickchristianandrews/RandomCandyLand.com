@@ -54,7 +54,7 @@ function render(){
 async function load(){
  const id=++request;status.textContent='Loading grocery catalog…';
  const get=async path=>{const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('Unavailable');return r.json()};
- const [direct,reported]=await Promise.allSettled([get('/amazon-deal-hunter/grocery-feed.json'),get('/black-friday/live-feed.json')]);
+ const [direct,reported]=await Promise.allSettled([get('/amazon-deal-hunter/grocery-feed.json'),get('/deals/live-feed.json')]);
  if(id!==request)return;
  products=[];leads=[];
  if(direct.status==='fulfilled'){

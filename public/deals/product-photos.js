@@ -39,7 +39,7 @@
   });
   const safeURL=candidate=>{
     if(typeof candidate!=='string')return null;
-    if(/^\/black-friday\/product-images\/[a-z0-9_-]+\.(?:jpg|png|webp)$/i.test(candidate))return candidate;
+    if(/^\/deals\/product-images\/[a-z0-9_-]+\.(?:jpg|png|webp)$/i.test(candidate))return candidate;
     try{
       const url=new URL(candidate);
       if(url.protocol!=='https:'||/\.(?:svg|gif)$/i.test(url.pathname)||/\b(?:logo|banner|pixel|tracker|tracking|advert)\b/i.test(url.pathname))return null;

@@ -7,13 +7,13 @@
  */
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import '../public/black-friday/deal-category.js';
+import '../public/deals/deal-category.js';
 import {retainDeals,hasConfirmedEnded} from './holiday-deal-retention.mjs';
 
-const OUT='public/black-friday/live-feed.json';
-const ADS_OUT='public/black-friday/ad-scans.json';
-const PREVIOUS='https://randomcandyland.com/black-friday/live-feed.json';
-const PREVIOUS_ADS='https://randomcandyland.com/black-friday/ad-scans.json';
+const OUT='public/deals/live-feed.json';
+const ADS_OUT='public/deals/ad-scans.json';
+const PREVIOUS='https://randomcandyland.com/deals/live-feed.json';
+const PREVIOUS_ADS='https://randomcandyland.com/deals/ad-scans.json';
 const now=new Date(),day=now.toISOString().slice(0,10);
 const FEEDS=[
  {name:'DealNews · newest',group:'DealNews',url:'https://www.dealnews.com/?rss=1&sort=time',domains:['dealnews.com']},
@@ -260,7 +260,7 @@ deduped.sort((a,b)=>(b.publishedAt||'').localeCompare(a.publishedAt||''));
 const counts={};
 for(const d of deduped)for(const r of d.reportedBy||[{publisher:d.sourceType}])counts[r.publisher]=(counts[r.publisher]||0)+1;
 const curatedHistory={};
-const curatedPage=await readFile('public/black-friday/index.html','utf8');
+const curatedPage=await readFile('public/deals/index.html','utf8');
 const curatedRows=curatedPage.match(/const curated=(\[\[.*?\]\])\.map\(/s);
 if(curatedRows)for(const row of JSON.parse(curatedRows[1])){
  const key=row[0]+'|'+row[7];
@@ -268,7 +268,7 @@ if(curatedRows)for(const row of JSON.parse(curatedRows[1])){
  curatedHistory[key]=mergePrices(previous,[{date:row[9],price:row[4]}]);
 }
 const result={curatedHistory,generatedAt:now.toISOString(),sourcesSucceeded:sourceStatus.filter(x=>x.ok).length,sourcesConfigured:FEEDS.length,sourceStatus,feedItems:deduped.length,rawItems:candidates.length,mergedDuplicates,retainedFromEarlier:retained.retainedCount,refreshedOffers:retained.refreshedCount,sourceCounts:counts,sourceNotice:usedFallback?'All publisher feeds failed; indexed leads are retained with unverified availability.':'Deals stay indexed until a known end date or ended status. Previously reported leads are not verified in stock; confirm final price and availability with the retailer.',deals:deduped};
-await mkdir('public/black-friday',{recursive:true});
+await mkdir('public/deals',{recursive:true});
 await writeFile(OUT,JSON.stringify(result));
 console.log('Holiday Radar:',deduped.length,'unique offers,',mergedDuplicates,'duplicates merged;',result.sourcesSucceeded+'/'+FEEDS.length,'RSS feeds succeeded');
 
@@ -293,7 +293,7 @@ function parseAdListing(raw){
 // separate from the one publisher feed. This ensures ad coverage does not collapse
 // when one publisher fails and never mislabels a sale page as a photographed ad.
 const adSource='https://blackfriday.ltd/ads/';
-const adCatalog=JSON.parse(await readFile('public/black-friday/ad-sources.json','utf8'));
+const adCatalog=JSON.parse(await readFile('public/deals/ad-sources.json','utf8'));
 const priorAds=await readJSON(PREVIOUS_ADS);
 const adKey=entry=>{
  try{

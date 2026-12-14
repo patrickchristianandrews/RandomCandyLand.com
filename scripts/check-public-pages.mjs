@@ -2,11 +2,11 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const required = [
-  ['dist/black-friday/index.html', ['Candy Cart','id="hot-list"','/black-friday/all/?view=upcoming','id="ad-scans"','class="ad-scan-promo"','/black-friday/ad-scans/','deal-runner','Tidbit','Sugarfoot','id="runner-image"','@keyframes runner-bounce','scurryTo(runner,fromX,stopX']],
-  ['dist/black-friday/ad-scans/index.html', ['Ad Scan Library','id="scan-grid"','id="search"','id="kind"','id="sort"','/black-friday/ad-scans.json','GTM-TQRDB5KL']],
-  ['dist/black-friday/all/index.html', ['appendDeals()','data-feed="popular"','data-feed="upcoming"','id="catalog-list"']],
+  ['dist/deals/index.html', ['Candy Cart','id="hot-list"','/deals/all/?view=upcoming','id="ad-scans"','class="ad-scan-promo"','/deals/ad-scans/','deal-runner','Tidbit','Sugarfoot','id="runner-image"','@keyframes runner-bounce','scurryTo(runner,fromX,stopX']],
+  ['dist/deals/ad-scans/index.html', ['Ad Scan Library','id="scan-grid"','id="search"','id="kind"','id="sort"','/deals/ad-scans.json','GTM-TQRDB5KL']],
+  ['dist/deals/all/index.html', ['appendDeals()','data-feed="popular"','data-feed="upcoming"','id="catalog-list"']],
   ['dist/amazon-deal-hunter/index.html', ['Amazon Deal Hunter','data-amazon-finder','data-mode="full"','GTM-TQRDB5KL']],
-  ['dist/black-friday/amazon-discount-finder/index.html', ['Amazon Deal Hunter 2026','data-amazon-finder','data-mode="full"','id="af-recent"','GTM-TQRDB5KL']],
+  ['dist/deals/amazon-discount-finder/index.html', ['Amazon Deal Hunter 2026','data-amazon-finder','data-mode="full"','id="af-recent"','GTM-TQRDB5KL']],
   ['dist/index.html', ['id="root"', 'Random Candy Land']],
   ['dist/trump/index.html', ['id="root"']],
   ['dist/after-dark/index.html', ['id="ageGate"', 'id="enter"', 'letVisitorIn', 'id="toys"', 'id="toy-grid"', 'toy-library.js?v=']],
@@ -29,21 +29,21 @@ let failures = 0;
 /* The 24 Hot Deals lead, then the All 2026 Deals tab, ad scans and categories.
    The retired oversized intro banner must not be restored. */
 try {
- const landing=fs.readFileSync('dist/black-friday/index.html','utf8');
- const adPage=fs.readFileSync('dist/black-friday/ad-scans/index.html','utf8');
+ const landing=fs.readFileSync('dist/deals/index.html','utf8');
+ const adPage=fs.readFileSync('dist/deals/ad-scans/index.html','utf8');
  const hot=landing.indexOf('<section class="hot-section"');
  const allDeals=landing.indexOf('id="all-deals-jump"');
  const promo=landing.indexOf('class="ad-scan-promo"');
  const categories=landing.indexOf('<section class="cat-panel"');
  if(hot<0||allDeals<hot||promo<allDeals||categories<promo||landing.includes('<section class="hero">')||landing.includes('class="scan-strip"')||landing.includes('id="scan-list"'))throw Error('24 hot deals must lead, followed by All 2026 Deals, ad scans and categories; no large banner');
- if(!landing.includes('href="/black-friday/ad-scans/"'))throw Error('Ad scan promotion missing dedicated library link');
+ if(!landing.includes('href="/deals/ad-scans/"'))throw Error('Ad scan promotion missing dedicated library link');
  const inline=[...adPage.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)];
  for(let n=0;n<inline.length;n++)new vm.Script(inline[n][1],{filename:'ad scan library script '+(n+1)});
  if(!adPage.includes("addEventListener('click'")||!adPage.includes('refresh();')||!adPage.includes('id="clear"'))throw Error('Search/filter controls are missing');
  console.log('✓ Ad-scan library search code parses; the ad promotion follows the 24 picks and All 2026 Deals tab.');
 } catch(e){console.error('Holiday ad scan layout regression:',e.message);failures++;}
 
-for(const path of ['dist/black-friday/index.html','dist/black-friday/all/index.html']){
+for(const path of ['dist/deals/index.html','dist/deals/all/index.html']){
   if(fs.existsSync(path) && fs.readFileSync(path,'utf8').includes('data-amazon-finder')){
     console.error('Amazon Deal Hunter must remain separate from the Black Friday deal pages:',path);
     failures++;
@@ -54,7 +54,7 @@ for(const path of ['dist/black-friday/index.html','dist/black-friday/all/index.h
 /* Original Amazon Deal Hunter: validate safe URL construction, bounds and
    fallback without depending on a live Amazon scraper. */
 try{
- const script=fs.readFileSync('dist/black-friday/amazon-finder.js','utf8');
+ const script=fs.readFileSync('dist/deals/amazon-finder.js','utf8');
  const context={window:{},document:{querySelectorAll:()=>[],querySelector:()=>null},URL,URLSearchParams};
  vm.runInNewContext(script,context,{filename:'Amazon Deal Hunter 2026'});
  const api=context.window.RandomCandyAmazonFinder;
@@ -1095,7 +1095,7 @@ for (const [slug,markers] of [
 
 // Holiday Radar: published feeds must expose independently checked sources,
 // avoid duplicate source URLs, and keep 2026 ad previews separate from expired archives.
-for(const file of ['public/black-friday/live-feed.json','public/black-friday/ad-scans.json']){
+for(const file of ['public/deals/live-feed.json','public/deals/ad-scans.json']){
  if(!fs.existsSync(file)){console.error('Holiday Radar source index absent:',file);failures++;continue;}
  try{
   const payload=JSON.parse(fs.readFileSync(file,'utf8'));
