@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-14T05:56:32Z",
+  "updatedAt": "2026-12-14T07:02:04Z",
   "offers": [
+    {
+      "id": "wit-harold-night-20261214",
+      "title": "Free Harold Night improv comedy at Studio Theatre",
+      "category": "Comedy tickets",
+      "brand": "Washington Improv Theater",
+      "description": "December 14, 2026 at 7:30 and 8:30 p.m. ET, Studio Theatre, 1501 14th Street NW, Washington, DC. Two teams per show create long-form comedy from an audience suggestion; optional open improv jam at 9:30 p.m.",
+      "url": "https://witdc.org/shows/harold-night/",
+      "sourceUrl": "https://witdc.org/watch/",
+      "source": "Washington Improv Theater",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-14",
+      "checkedAt": "2026-12-14",
+      "status": "Active",
+      "terms": "Free admission; optional pay-what-you-choose donation. Reserve a free ticket; arrive 15 minutes early because reservation does not guarantee seating. Unclaimed seats released at showtime. Parking, age restrictions and remaining capacity not confirmed. Jam sign-up separate.",
+      "eventDates": [
+        "2026-12-14"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-usbg-holiday-trains-2026",
       "title": "Free holiday model trains and botanical displays",
@@ -530,22 +550,6 @@
       "checkedAt": "2026-12-11",
       "status": "active",
       "terms": "Free Epic account and free base game required to use the add-on. No promo code. Offer ends January 7 at 11 a.m. Eastern; regional store availability may vary. Optional in-game purchases; checkout not tested."
-    },
-    {
-      "id": "arbys-sandwich-bogo-20261213",
-      "title": "Arby's buy one sandwich, get one free",
-      "category": "BOGO",
-      "brand": "Arby's",
-      "description": "Loaded Rewards members can buy one eligible sandwich and receive a second of equal or lesser value free December 10–13. Sign in or join and redeem the offer directly with Arby's. Equal-priced sandwiches save 50% before tax and fees.",
-      "url": "https://www.arbys.com/",
-      "sourceUrl": "https://www.arbys.com/?locationID=8528&y_source=1_MjAyMzUyMzY1NS01NTMtbG9jYXRpb24ub3JkZXJfdXJs",
-      "source": "Arby's",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-10",
-      "status": "Active",
-      "terms": "Participating US locations; active rewards account required; limit one; excludes cheesesteak, limited-time products and modifiers; no third-party delivery or stacking; taxes and fees extra. No public code specified."
     },
     {
       "id": "seattle-westlake-skating-20261212",
@@ -1694,22 +1698,6 @@
       "status": "Listed by provider",
       "terms": "Reserve a free time slot; extra photo packages optional and paid. Activities vary by store.",
       "setting": "indoor"
-    },
-    {
-      "id": "apple-charlie-brown-2026",
-      "title": "Watch A Charlie Brown Christmas free December 12–13",
-      "category": "Digital",
-      "brand": "Apple TV",
-      "description": "Apple announced a two-day free streaming window for the holiday special.",
-      "url": "https://tv.apple.com/us/movie/a-charlie-brown-christmas/umc.cmc.mbxalimrwrtq72wj4h601pyf",
-      "sourceUrl": "https://www.apple.com/tv-pr/news/2026/09/theres-no-place-like-apple-tv-for-the-holidays/",
-      "source": "Apple TV",
-      "costType": "No purchase",
-      "region": "US; other regions may vary",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-01",
-      "status": "Upcoming",
-      "terms": "Free only December 12–13; do not activate the paid subscription trial to claim this offer. Outside the window normal subscription terms apply."
     },
     {
       "id": "open-door-tea-samples",
