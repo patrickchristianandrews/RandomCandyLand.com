@@ -1,0 +1,53 @@
+name: Deploy Unwrapped to Cloudflare
+on:
+  workflow_dispatch:
+  push:
+    branches: [unwrapped-cloudflare-migration]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: unwrapped-cloudflare-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Check Cloudflare authorization
+        shell: bash
+        run: |
+          if [[ -z "$CLOUDFLARE_API_TOKEN" || -z "$CLOUDFLARE_ACCOUNT_ID" ]]; then
+            echo "::error::Cloudflare authorization required: configure CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in repository Actions secrets."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Publish standalone Worker and attach registered domain
+        run: npx wrangler deploy --domain theunwrapping.com
+      - name: Verify production home and all five PDFs
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://theunwrapping.com
+          for n in {1..12}; do
+            if curl -fsS --max-time 15 "$base/" -o /tmp/uw-home && grep -qi Unwrapped /tmp/uw-home; then
+              break
+            fi
+            sleep 5
+          done
+          grep -qi Unwrapped /tmp/uw-home
+          for report in rowan-personal-report ellis-personal-report rowan-current-partner-report rowan-prospective-partner-report rowan-ellis-comparison; do
+            curl -fsS --max-time 30 "$base/after-dark/report-samples/complete-$report.pdf" -o /tmp/uw-report.pdf
+            test "$(head -c 5 /tmp/uw-report.pdf)" = '%PDF-'
+            echo "Verified $report"
+          done
+          echo "Production home and five reports verified."
