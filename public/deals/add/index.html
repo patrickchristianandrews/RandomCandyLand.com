@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add a deal · Candy Cart</title>
+<style>
+body{margin:auto;padding:1.25rem;max-width:34rem;background:linear-gradient(145deg,#201731,#50204e) fixed;color:#fff5fc;font:1rem/1.5 system-ui}a{color:#ffbee4}h1,h2{margin-bottom:.4rem}form,article{background:#241931;border:1px solid #946896;border-radius:18px;padding:1.2rem;margin:1rem 0;overflow-wrap:anywhere}input,button{box-sizing:border-box;font:inherit;padding:.7rem;border:0;border-radius:10px}input{display:block;width:100%;margin:.3rem 0 1rem;background:#fff7fd}button{background:#ffbbe1;color:#301633;font-weight:bold;cursor:pointer;margin-right:.6rem}button+button{background:transparent;color:#ffc6e4}#status{color:#ffd3ef}
+</style><main>
+<a href="/deals/">← Candy Cart</a> · <a href="/deals/all/">All Deals</a>
+<h1>Add a deal</h1>
+Save a find in this browser and share it with friends. Personal deals stay off the public feed.
+<form id="entry">
+<label>Product and model<input name="product" required maxlength="120" pattern=".*\S.*"></label>
+<label>Store<input name="store" required maxlength="60" pattern=".*\S.*"></label>
+<label>Price ($)<input name="price" type="number" inputmode="decimal" min="0.01" step="0.01" required></label>
+<label>Product link<input name="link" type="url" placeholder="https://" maxlength="1500" required></label>
+<label>Coupon, shipping or restrictions (optional)<input name="terms" maxlength="240"></label>
+<button>Save deal</button></form>
+<p id="status" role="status"></p><h2>My deals</h2><div id="list"></div></main>
+<script>
+const form=document.querySelector('#entry'),list=document.querySelector('#list'),notice=document.querySelector('#status'),key='candy-cart-personal-v1';
+function safe(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!/(^|\.)slickdeals\.net\.?$/i.test(u.hostname)}catch{return false}}
+function read(){return JSON.parse(localStorage.getItem(key)||'[]')}
+function save(rows){localStorage.setItem(key,JSON.stringify(rows));render()}
+function render(){
+ list.replaceChildren();
+ const rows=read();
+ if(!rows.length)list.textContent='Your finds will appear here.';
+ for(const row of rows){
+ if(!safe(row.link))continue;
+ const card=document.createElement('article'),a=document.createElement('a'),p=document.createElement('p'),share=document.createElement('button'),remove=document.createElement('button');
+ a.href=row.link;a.textContent=row.product;a.target='_blank';a.rel='noopener noreferrer';
+ p.textContent='$'+Number(row.price).toFixed(2)+' at '+row.store+(row.terms?' · '+row.terms:'')+' · Added '+row.date;
+ share.textContent='Share deal';remove.textContent='Remove';
+ share.onclick=async()=>{const text=a.textContent+' — '+p.textContent;try{if(navigator.share)await navigator.share({text,url:a.href});else{await navigator.clipboard.writeText(text+' '+a.href);share.textContent='Copied!'}}catch(e){if(e.name!=='AbortError')prompt('Copy deal',text+' '+a.href)}};
+ remove.onclick=()=>{try{save(read().filter(r=>r.link!==row.link));notice.textContent='Deal removed.'}catch{notice.textContent='Unable to remove deal.'}};
+ card.append(a,p,share,remove);list.append(card)
+ }}
+form.onsubmit=e=>{e.preventDefault();const row=Object.fromEntries(new FormData(form));if(!safe(row.link)){notice.textContent='Enter a direct HTTPS store link without login details.';form.elements.link.focus();return}
+ row.link=new URL(row.link).href;row.date=new Date().toLocaleDateString('en-US');
+ try{save([row,...read().filter(r=>r.link!==row.link)]);form.reset();notice.textContent='Saved to My deals.';notice.scrollIntoView()}catch{notice.textContent='Could not save. Check browser storage.'}};
+try{render()}catch{notice.textContent='Browser storage is unavailable.'}
+</script></html>
