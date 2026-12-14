@@ -118,3 +118,36 @@ body>.wrap { max-width:1240px; padding:24px clamp(16px,4vw,48px) 48px; }
 }
 @media(prefers-reduced-motion:reduce) { #home.od-hub-home.od-compact-home .od-compact-hero .ad-discovery-image { animation:none!important; transform:none; will-change:auto; } }
 }
+
+@media screen {
+body>.wrap{width:100%;box-sizing:border-box;margin-inline:auto}
+.top.od-simple-site-header{justify-content:center;position:relative!important;padding-inline:clamp(14px,5vw,65px)}
+.top.od-simple-site-header>.brand{margin-inline:auto!important;justify-content:center;width:auto!important;max-width:calc(100% - 80px)}
+.top.od-simple-site-header>.top-current{display:none}
+.top.od-simple-site-header .od-ribbon-nav.uw-guided-menu{justify-content:center}
+.uw-corner-home{position:absolute;right:12px;top:10px;display:grid;place-items:center;width:44px;height:44px;border-radius:10px}
+.uw-corner-home img{width:36px;height:36px;display:block}.uw-corner-home:focus-visible{outline:3px solid #efcfaa}
+.uw-explore{margin-inline:auto!important;width:100%;box-sizing:border-box}
+#home.od-hub-home.od-compact-home .ad-home-hero-copy{width:100%;max-width:680px;text-align:center;margin-inline:auto}
+#home.od-hub-home.od-compact-home .od-compact-hero h1,#home.od-hub-home.od-compact-home .od-compact-hero .lead{margin-inline:auto}
+.uw-ui-hero-actions,.uw-ui-trust,.uw-home-links,.uw-section-shortcuts{justify-content:center}
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration{justify-self:center;justify-items:center}
+#home.od-compact-home .od-compact-tools h2,#home.od-compact-home .od-compact-footnote,#home.od-compact-home .afterdark-landing-safety,#home .uw-home-more h3,#home .uw-home-random-intro{text-align:center}
+#home.od-compact-home .od-compact-tool .od-compact-actions{justify-content:center}
+#home .uw-home-random-intro p{max-width:68ch;margin-inline:auto}
+#home .uw-home-random-picker{width:min(100%,700px);box-sizing:border-box;margin-inline:auto}
+#home .uw-home-random-note{text-align:center}
+.tab:not(#home){max-width:1120px;margin-inline:auto}
+#quiz,#psych-quiz{max-width:790px;margin-inline:auto}
+#quiz .quiz-page-heading,#psych-quiz .quiz-page-heading{text-align:center;margin-inline:auto!important}
+#quiz .quiz-page-heading p,#psych-quiz .quiz-page-heading p{margin-inline:auto!important}
+.quiz-nav-actions{justify-content:center}
+.ad-section-art-banner{justify-items:center}
+.ad-section-art-banner .ad-section-copy{width:100%;text-align:center}
+.ad-section-art-banner .ad-section-copy p{margin-inline:auto}
+.uw-report-paths-intro{text-align:center;max-width:70ch;margin-inline:auto}
+.uw-report-path-card{align-items:center;text-align:center}
+#partner-view > .eyebrow,#partner-view > h2{display:block;text-align:center}
+.footer{text-align:center}
+@media(max-width:760px){.uw-report-path-card{text-align:left;align-items:start}.top.od-simple-site-header{padding-inline:12px}.uw-corner-home{right:8px;top:7px}}
+}

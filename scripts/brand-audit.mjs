@@ -25,6 +25,11 @@ try{
   const animation=await discovery.evaluate(e=>getComputedStyle(e).animationName);assert.equal(animation,'uw-world-float','Discovery animation missing');
   const first=await discovery.evaluate(e=>getComputedStyle(e).transform);await page.waitForTimeout(750);const second=await discovery.evaluate(e=>getComputedStyle(e).transform);assert.notEqual(first,second,'Discovery illustration is not moving');
   await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await discovery.evaluate(e=>getComputedStyle(e).animationName),'none','Reduced motion not respected');await page.emulateMedia({reducedMotion:'no-preference'});
+  assert.equal(await page.locator('.uw-discovery-caption').count(),0,'Discovery caption not removed');
+  assert(await page.locator('.uw-corner-home').isVisible(),'Corner home logo missing');
+  assert.equal(await page.locator('.ad-home-hero-copy').evaluate(e=>getComputedStyle(e).textAlign),'center');
+  await page.evaluate(()=>document.querySelector('[data-tab="notebook"]').click());
+  await page.locator('.uw-corner-home').click();assert(await page.locator('#home').isVisible(),'Corner logo did not return home');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3);assert(!overflow,'Horizontal overflow on home '+width);
   for(const [label,id] of [['Start exploring','quiz'],['Preview reports','samples']]){
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
