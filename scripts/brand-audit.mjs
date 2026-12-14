@@ -16,6 +16,8 @@ try{
   const enter=page.locator('#enter');if(await enter.isVisible())await enter.click();
   assert(await page.locator('#home').isVisible(),'Home not visible '+width);
   const logo=page.locator('.uw-corner-home img').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
+  const iconSize=await logo.evaluate(e=>({width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,row:parseFloat(getComputedStyle(e.closest('header')).gridTemplateRows),slot:e.parentElement.getBoundingClientRect().height}));
+  assert(Math.abs(iconSize.height-iconSize.row)<1&&Math.abs(iconSize.width-iconSize.height)<1&&Math.abs(iconSize.height-iconSize.slot)<1,'Logo must fill the toolbar row '+JSON.stringify(iconSize));
   const discovery=page.locator('.ad-home-illustration .ad-discovery-image');
   assert(await discovery.isVisible(),'Discovery emblem not visible '+width);
   assert(await discovery.evaluate(e=>e.complete&&e.naturalWidth>0&&e.src.includes('discovery-emblem.svg')),'Original emblem missing '+width);
