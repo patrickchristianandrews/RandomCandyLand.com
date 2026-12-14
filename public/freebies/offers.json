@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T12:02:55.768Z",
+  "updatedAt": "2026-12-14T14:01:36.891Z",
   "offers": [
+    {
+      "id": "nogravity-switchmas-20261217",
+      "title": "Switchmas: free Nintendo Switch games for eligible giveaway-chain owners",
+      "category": "Digital games",
+      "brand": "No Gravity Games",
+      "description": "Claim the daily game at $0 in the console Nintendo eShop if you own all preceding giveaway games. December 16 finale offers Good Night, Knight and another game for 48 hours.",
+      "url": "https://switchmas.nogravitygames.com/",
+      "sourceUrl": "https://switchmas.nogravitygames.com/",
+      "source": "No Gravity Games",
+      "costType": "Eligibility required",
+      "region": "US / Americas Nintendo accounts",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-14",
+      "status": "Listed by provider",
+      "terms": "Americas Nintendo account and ownership of all previous giveaway titles required. Daily unlock at midnight Pacific; claim within 24 hours except finale (48 hours). Free starter codes exhausted. Missed games cost $1.99 each to rejoin; not a no-purchase offer for users missing required titles. No code required. Checkout not tested."
+    },
     {
       "id": "kv331-synthmaster2-20261214",
       "title": "Free SynthMaster 2 music production software ($49 value) — ends Dec. 14",
