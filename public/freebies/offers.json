@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-14T11:00:00Z",
+  "updatedAt": "2026-12-14T12:02:55.768Z",
   "offers": [
+    {
+      "id": "kv331-synthmaster2-20261214",
+      "title": "Free SynthMaster 2 music production software ($49 value) — ends Dec. 14",
+      "category": "Digital games",
+      "brand": "KV331 Audio",
+      "description": "Full desktop software synthesizer for Windows and macOS with 2,000 presets. Official product page lists $0 instead of $49. Select Buy Now under the desktop price, not the demo, confirm $0 and complete checkout; download from the User Area.",
+      "url": "https://www.synthmaster.com/synthmaster.aspx",
+      "sourceUrl": "https://www.synthmaster.com/news.aspx",
+      "source": "KV331 Audio official December 7 announcement and product page",
+      "costType": "No purchase",
+      "region": "Online / worldwide",
+      "expiration": "2026-12-14",
+      "checkedAt": "2026-12-14",
+      "status": "Listed by provider",
+      "terms": "Registration and zero-dollar checkout required; no code needed. Optional expansions and upgrades cost extra. Exact cutoff time and regional storefront restrictions not confirmed. No checkout testing.",
+      "setting": "online"
+    },
     {
       "id": "dc-peacock-room-shutters-20261217",
       "title": "Free Peacock Room shutters opening — see Whistler’s masterpiece in daylight",
