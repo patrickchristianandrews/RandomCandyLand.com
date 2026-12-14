@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-14T08:00:00Z",
+  "updatedAt": "2026-12-14T10:04:46Z",
   "offers": [
+    {
+      "id": "valentine-free-salsa-2026-12-17",
+      "title": "Free beginner salsa and bachata dance lessons at The Valentine",
+      "category": "Unique experiences",
+      "brand": "Mambo Bones Salsa Dance Studio",
+      "description": "December 17, 2026, 6–7 p.m. ET at The Valentine, 1015 E Clay St, Richmond, VA. Learn two social dance styles in a beginner-friendly class; come alone or with a partner.",
+      "url": "https://www.mambobones.com/event-details/free-salsa-at-the-valentine-museum-2026-12-17-18-00",
+      "sourceUrl": "https://www.mambobones.com/event-details/free-salsa-at-the-valentine-museum-2026-12-17-18-00",
+      "source": "Mambo Bones Salsa Dance Studio",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-14",
+      "status": "Active",
+      "terms": "Select free general admission ($0) and register on the organizer page. No experience or partner required. Remaining capacity, parking charges and age limits not confirmed. Checkout not tested.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "eventStart": "2026-12-17",
+      "eventEnd": "2026-12-17"
+    },
     {
       "id": "dc-downtown-holiday-market-20261223",
       "title": "Free DowntownDC Holiday Market and live entertainment",
