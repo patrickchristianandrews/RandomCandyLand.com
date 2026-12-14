@@ -15,6 +15,10 @@ try{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'/',{waitUntil:'networkidle'});
   const enter=page.locator('#enter');if(await enter.isVisible())await enter.click();
   assert(await page.locator('#home').isVisible(),'Home not visible '+width);
+  assert(await page.locator('#uw-install-banner').isVisible(),'Top install prompt missing');
+  await page.locator('#uw-install-iphone').click();assert(await page.locator('#uw-install-instructions').isVisible());assert((await page.locator('#uw-install-steps').innerText()).includes('Add to Home Screen'));
+  await page.locator('#uw-install-close').click();assert(!(await page.locator('#uw-install-instructions').isVisible()));
+  assert((await page.locator('#uw-install-copy, .uw-install-copy').innerText()).includes('private backup'));
   const logo=page.locator('.uw-corner-home img').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
   const iconSize=await logo.evaluate(e=>({width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,row:parseFloat(getComputedStyle(e.closest('header')).gridTemplateRows),slot:e.parentElement.getBoundingClientRect().height}));
   assert(Math.abs(iconSize.height-iconSize.row)<1&&Math.abs(iconSize.width-iconSize.height)<1&&Math.abs(iconSize.height-iconSize.slot)<1,'Logo must fill the toolbar row '+JSON.stringify(iconSize));
