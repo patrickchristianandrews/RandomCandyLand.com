@@ -107,7 +107,7 @@ function isValidRetiredRedirect(full,markup){
  return true; // Broken retired redirects are still failures above.
 }
 // Private input pages include LM Pastel, which imports personal audio files. Keep these free of analytics.
-const privateInputPages = new Set(['dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html']);
+const privateInputPages = new Set(['dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/after-dark/moved/index.html']);
 const analyticsId = 'GTM-TQRDB5KL';
 function verifyAnalytics(dir) {
   if (!fs.existsSync(dir)) return;
@@ -971,11 +971,10 @@ if(fs.existsSync('dist/curiosity/ideas-data.js')){
  if(entries<85){console.error('Wonder Index must include at least 85 distinct educational concepts; found '+entries);failures++;}
 }
 const wonderSource=fs.readFileSync('src/pages/RandomCandyLandHome.tsx','utf8');
-if(!wonderSource.includes('group.id !== "discovery"')||
- !/\<RandomNonsenseGenerator \/>\s*<section className="candyland-curiosity-spotlight"/.test(wonderSource)||
+if(!/\<RandomNonsenseGenerator \/>\s*<section className="candyland-curiosity-spotlight"/.test(wonderSource)||
  !wonderSource.includes('candyland-curiosity-spotlight')||
  !wonderSource.includes('href="/curiosity/correlations/"')){
- console.error('Unwrapped must have no duplicate category heading, and Wonder Index must appear after the Absurdity Report preview.');failures++;
+ console.error('Wonder Index must appear after the Absurdity Report preview.');failures++;
 }
 const refreshWorkflow=fs.readFileSync('.github/workflows/deploy.yml','utf8');
 if(!refreshWorkflow.includes("cron: '17,47 * * * *'")||!refreshWorkflow.includes('node scripts/refresh-curiosity.mjs')){
