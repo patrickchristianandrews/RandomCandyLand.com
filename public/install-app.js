@@ -18,7 +18,7 @@ function mount(){
  function show(platform){
   panel.hidden=false;android.setAttribute('aria-expanded',String(platform==='android'));iphone.setAttribute('aria-expanded',String(platform==='iphone'));
   $('uw-install-title').textContent=platform==='iphone'?'Install on iPhone':'Install on Android';
-  $('uw-install-steps').textContent=platform==='iphone'?'Open Unwrapped in Safari. Tap Share, choose Add to Home Screen, enable Open as Web App if shown, then tap Add. Open Unwrapped from your Home Screen.':'Open Unwrapped in Chrome. Tap the three-dot menu, choose Install app or Add to Home screen, then confirm Install. Open Unwrapped from your app list or Home Screen.';
+  $('uw-install-steps').textContent=platform==='iphone'?'In Safari, tap Share → Add to Home Screen → Add. If you see Open as Web App, turn it on. You can now launch Unwrapped directly from your Home Screen.':'In Chrome, open the three-dot menu → Install app (or Add to Home screen) → Install. Launch Unwrapped directly from your Home Screen or app list.';
  }
  function update(){banner.hidden=standalone();if(standalone())close();}
  android.addEventListener('click',async()=>{

@@ -19,6 +19,7 @@ try{
   await page.locator('#uw-install-iphone').click();assert(await page.locator('#uw-install-instructions').isVisible());assert((await page.locator('#uw-install-steps').innerText()).includes('Add to Home Screen'));
   await page.locator('#uw-install-close').click();assert(!(await page.locator('#uw-install-instructions').isVisible()));
   assert((await page.locator('#uw-install-copy, .uw-install-copy').innerText()).includes('private backup'));
+  await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
   const logo=page.locator('.uw-corner-home img').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
   const iconSize=await logo.evaluate(e=>({width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,row:parseFloat(getComputedStyle(e.closest('header')).gridTemplateRows),slot:e.parentElement.getBoundingClientRect().height}));
   assert(Math.abs(iconSize.height-iconSize.row)<1&&Math.abs(iconSize.width-iconSize.height)<1&&Math.abs(iconSize.height-iconSize.slot)<1,'Logo must fill the toolbar row '+JSON.stringify(iconSize));
