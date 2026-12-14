@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-14T07:02:04Z",
+  "updatedAt": "2026-12-14T08:00:00Z",
   "offers": [
+    {
+      "id": "dc-downtown-holiday-market-20261223",
+      "title": "Free DowntownDC Holiday Market and live entertainment",
+      "category": "Unique experiences",
+      "brand": "DowntownDC BID",
+      "description": "F Street NW between 7th and 9th Streets, Washington, DC. Through December 23, 2026: Monday–Thursday noon–8 p.m., Friday–Saturday 11 a.m.–9 p.m., Sunday 11 a.m.–8 p.m. ET. Open-air winter village with 121 vendors, holiday lights, children's play area and live stage entertainment Thursday–Sunday.",
+      "url": "https://www.downtowndc.org/holiday-market/",
+      "sourceUrl": "https://www.downtowndc.org/holiday-market/faq/",
+      "source": "DowntownDC BID",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-14",
+      "status": "Active",
+      "terms": "Free public admission; shopping, food and drinks optional and paid. Street closures and parking restrictions apply; Gallery Place–Chinatown Metro nearby. Capacity and parking prices not confirmed.",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2026-12-23",
+      "setting": "outdoor"
+    },
     {
       "id": "wit-harold-night-20261214",
       "title": "Free Harold Night improv comedy at Studio Theatre",
@@ -943,7 +962,7 @@
       "terms": "While supplies last; in-store sampling. No purchase stated."
     },
     {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-14",
       "status": "Listed by provider",
       "costType": "No purchase",
       "id": "vb-snowglobe-spectacular-2026",
