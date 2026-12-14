@@ -181,6 +181,7 @@ function showReadable(pack,root){
 }
 function renderViewer(pack,preview=false){
  const area=$('partner-invitation');if(!area)return;
+ if(preview)window.UnwrappedNavigation?.go('partner-view');
  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('visible',t.id==='partner-view'));
  document.querySelectorAll('[data-tab]').forEach(t=>t.classList.remove('selected'));
  if($('afterdark-current'))$('afterdark-current').textContent='Shared results';
@@ -318,7 +319,7 @@ function open(){
  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('visible',t.id==='share-results'));
  document.querySelectorAll('[data-tab]').forEach(t=>t.classList.remove('selected'));
  if($('afterdark-current'))$('afterdark-current').textContent='Choose what to share';
- history.replaceState(null,'','#share-results');
+ window.UnwrappedNavigation?.go('share-results');
  render();
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -381,7 +382,7 @@ function mount(){
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('visible',t.id==='partner-view'));
   $('partner-invitation')?.replaceChildren(el('p','This shared-results link is invalid or could not be opened. Ask the sender for a new link.'));
  }}
- window.AfterDarkPartnerShare=Object.freeze({open,preview:()=>{
+ window.AfterDarkPartnerShare=Object.freeze({restoreLink:raw=>{const p=decode(raw.slice('partner-results?data='.length));if(p)renderViewer(p);},open,preview:()=>{
   const {pack,error}=buildPack();if(error){status(error);return false}
   renderViewer(pack,true);return true
  },buildPack:()=>buildPack(),decode,refresh:render});

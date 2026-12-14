@@ -15,7 +15,7 @@ try{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'/',{waitUntil:'networkidle'});
   const enter=page.locator('#enter');if(await enter.isVisible())await enter.click();
   assert(await page.locator('#home').isVisible(),'Home not visible '+width);
-  const logo=page.locator('.uw-brand-icon').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
+  const logo=page.locator('.uw-corner-home img').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
   const discovery=page.locator('.ad-home-illustration .ad-discovery-image');
   assert(await discovery.isVisible(),'Discovery emblem not visible '+width);
   assert(await discovery.evaluate(e=>e.complete&&e.naturalWidth>0&&e.src.includes('discovery-emblem.svg')),'Original emblem missing '+width);
@@ -30,8 +30,20 @@ try{
   assert.equal(await page.locator('.ad-home-hero-copy').evaluate(e=>getComputedStyle(e).textAlign),'center');
   await page.evaluate(()=>document.querySelector('[data-tab="notebook"]').click());
   await page.locator('.uw-corner-home').click();assert(await page.locator('#home').isVisible(),'Corner logo did not return home');
+  assert.equal(await page.locator('header.od-simple-site-header img').count(),1,'Header must have one logo');
+  assert.equal((await page.locator('header.od-simple-site-header > .brand').innerText()).trim(),'Unwrapped');
+  await page.locator('#uw-choose-path').click();
+  assert.equal(await page.locator('.uw-path-card').count(),2,'Two pathways required');
+  await page.locator('.uw-path-card [data-tab="quiz"]').click();assert(await page.locator('#quiz').isVisible());
+  await page.goBack();assert(await page.locator('#home').isVisible(),'Browser back did not restore home');
+  await page.goForward();assert(await page.locator('#quiz').isVisible(),'Browser forward did not restore quiz');
+  await page.goBack();await page.locator('.uw-path-card [data-tab="psych-quiz"]').click();assert(await page.locator('#psych-quiz').isVisible());
+  await page.goBack();assert(await page.locator('#home').isVisible(),'Personality pathway back failed');
+  await page.locator('.uw-both-paths [data-tab="notebook"]').click();assert(await page.locator('.uw-share-flow').isVisible());
+  assert((await page.locator('.uw-share-flow').innerText()).includes('Partner Share File (.json)'));
+  await page.goBack();assert(await page.locator('#home').isVisible(),'Report center back failed');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3);assert(!overflow,'Horizontal overflow on home '+width);
-  for(const [label,id] of [['Start exploring','quiz'],['Preview reports','samples']]){
+  for(const [label,id] of [['Preview reports','samples']]){
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
    await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());assert(await page.locator('#home').isVisible());
   }

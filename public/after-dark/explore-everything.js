@@ -5,14 +5,14 @@
 const $=id=>document.getElementById(id);
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
 const categories=[
- {tab:'quiz',title:'Sexual Preferences Quiz',group:'Quizzes',description:'Take or resume the 69-question interest quiz.',terms:'quiz explicit preferences fantasy interests anal pegging strap-on giving receiving sex activities'},
- {tab:'psych-quiz',title:'Psychology Quiz',group:'Quizzes',description:'Explore everyday patterns and combine your results.',terms:'psychology questionnaire personality relationships emotional 32 questions nonsexual'},
+ {tab:'quiz',title:'Sexual Psychology',group:'Quizzes',description:'Take or resume the 69-question interest quiz.',terms:'quiz explicit preferences fantasy interests anal pegging strap-on giving receiving sex activities'},
+ {tab:'psych-quiz',title:'Personality & Relationship Psychology',group:'Quizzes',description:'Explore everyday patterns and combine your results.',terms:'psychology questionnaire personality relationships emotional 32 questions nonsexual'},
  {tab:'notebook',title:'My Reports & Uploads',group:'Reports',description:'Create, save, import or compare reports and restore your answers.',terms:'export pdf report download upload import json backup recover restore partner combined compare share results'},
  {tab:'samples',title:'Sample Reports',group:'Reports',description:'See fictional example reports before taking the quizzes.',terms:'preview examples samples pdf fictional reports'},
  {tab:'notebook',reportPath:'personal',title:'Personal Report',group:'Reports',description:'Your quiz-derived insights and recommended ideas.',terms:'my personal report download profile results findings psychology preferences'},
  {tab:'notebook',reportPath:'partner',title:'Current Partner Report',group:'Reports',description:'A selected report for someone you are already with.',terms:'share pdf relationship boyfriend girlfriend spouse existing partner'},
  {tab:'notebook',reportPath:'prospective',title:'Prospective Partner Report',group:'Reports',description:'Quiz-derived introduction for someone you might date; no extra writing.',terms:'new partner getting to know me introduction prospective dating'},
- {tab:'notebook',reportPath:'combined',title:'Combined Partner Report',group:'Reports',description:'Compare two approved exports and find useful conversations.',terms:'combined comparison upload two people dynamics differences heads up'},
+ {tab:'notebook',reportPath:'combined',title:'Couple Combined Report',group:'Reports',description:'Import two Partner Share files (.json), one from each person.',terms:'combined comparison upload two people dynamics differences heads up'},
  {tab:'atlas',title:'Browse Interests & Curiosities',group:'Explore',description:'Look up topics, mark curiosity and see related ideas.',terms:'explore categories shelf library interest kink fetish curiosity body sensation taboo anal pegging'},
  {tab:'ideas',title:'Idea Lab',group:'Explore',description:'Draw ideas, set Freak Level and combine toys and themes.',terms:'idea generator random suggestions freak level sex ideas couples toys combine together him her scenario fantasy'},
  {tab:'toys',title:'Sex Toy Guide',group:'Explore',description:'Search toy types, strap-ons, anal-safe designs, fit and care.',terms:'sex toys sex toy dildo strap-on strap on pegging harness anal prostate vibrators accessories toy guide'},
@@ -28,7 +28,7 @@ function goto(tab,opts={}){
    const target=$(tab);
    if(!target)return;
    document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('visible',x===target));
-   history.replaceState(null,'','#'+tab);
+   window.UnwrappedNavigation?.go(tab);
  }
  const field=opts.search&&$(opts.search);
  if(field&&opts.value){field.value=opts.value;field.dispatchEvent(new Event('input',{bubbles:true}));field.dispatchEvent(new Event('change',{bubbles:true}))}

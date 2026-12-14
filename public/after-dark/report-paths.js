@@ -13,7 +13,7 @@
    if(button)button.click();
    else {
     document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('visible',x.id===id));
-    if(location.hash.slice(1)!==id)history.replaceState(null,'','#'+id);
+    window.UnwrappedNavigation?.go(id);
    }
   }
   function goTo(id){
@@ -66,9 +66,14 @@
     }
     return;
    }
+   if(type==='share'){
+    if(!hasAnswers()){message('Answer at least one question in either pathway before creating your Partner Share File.');goTo('uw-report-paths');return;}
+    const exportDetails=$('uc-export');if(exportDetails)exportDetails.open=true;
+    message('Select what to disclose and download your Partner Share File (.json). Your partner makes their own file separately.');goTo('uc-export');return;
+   }
    if(type==='combined'){
     const exportDetails=$('uc-export');
-    message('For a two-person report, each person first exports a consent-selected report file from their quiz results. Import both selected files below to compare your shared answers and communication needs.');
+    message('For a Couple Combined Report, import two Partner Share files (.json), one from each person. PDFs and private backups cannot be used.');
     if(exportDetails&&hasAnswers())exportDetails.open=true;
     goTo('uc-comparison');
    }
@@ -77,7 +82,7 @@
    const control=event.target.closest('[data-report-path]');
    if(!control)return;
    const type=control.dataset.reportPath;
-   if(!['personal','partner','prospective','combined'].includes(type))return;
+   if(!['personal','partner','prospective','combined','share'].includes(type))return;
    open(type);
   });
   window.UnwrappedReportPaths=Object.freeze({open});

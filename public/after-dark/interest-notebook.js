@@ -28,7 +28,7 @@
     document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('visible',e.id==='notebook'));
     document.querySelectorAll('[data-tab]').forEach(e=>e.classList.toggle('selected',e.dataset.tab==='notebook'));
     if($('afterdark-current'))$('afterdark-current').textContent='My Saved Interests';
-    history.replaceState(null,'','#notebook');renderNotebook();scrollTo({top:0,behavior:'smooth'});
+    window.UnwrappedNavigation?.go('notebook');renderNotebook();scrollTo({top:0,behavior:'smooth'});
   }
   function saveTopic(t){
     if(!t?.id||!topics().some(x=>x.id===t.id))return;
@@ -176,6 +176,7 @@
   function showInvitation(pack,preview=false){
     const area=$('partner-invitation');if(!area)return;
     area.replaceChildren();
+    if(preview)window.UnwrappedNavigation?.go('partner-view');
     document.querySelectorAll('.tab').forEach(el=>el.classList.toggle('visible',el.id==='partner-view'));
     if($('afterdark-current'))$('afterdark-current').textContent='An Invitation to Listen';
     area.append(item('h3',(pack.name||'Someone')+' would like to share something with you.'));
@@ -210,7 +211,7 @@
   for(const b of document.querySelectorAll('[data-tab=notebook]'))b.addEventListener('click',renderNotebook);
   window.addEventListener('afterprint',()=>{document.body.classList.remove('print-notebook','print-detailed-report');$('print-document')?.remove();});
   const shortcut=button('💌 My Saved Interests',goNotebook,'notebook-fab');shortcut.setAttribute('aria-label','Open my private saved interests notebook');document.body.append(shortcut);
-  window.InterestNotebook={saveTopic,goNotebook,renderNotebook,printQuiz,printNotebook,showInvitation,
+  window.InterestNotebook={restoreInvitation:raw=>{const p=decode(raw.slice('partner-view?data='.length));if(p)showInvitation(p);},saveTopic,goNotebook,renderNotebook,printQuiz,printNotebook,showInvitation,
     getPersonalNote:id=>topics().some(t=>t.id===id)?{...(notes[id]||{})}:{}};
   if(location.hash==='#notebook')renderNotebook();
 })();
