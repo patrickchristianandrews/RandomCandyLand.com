@@ -181,6 +181,13 @@ async function request(url,timeout=12000){
  }finally{clearTimeout(timer);}
 }
 const readJSON=async url=>{try{return JSON.parse(await request(url,8000));}catch{return null;}};
+const firePage=await readFile('public/deals/community/index.html','utf8');
+const verifiedScores=new Map([...firePage.matchAll(/\/f\/(\d+)[^"]*"[^>]*>[^<]*<\/a>\s*·\s*\+(\d+)\s+net score/gi)].map(m=>[m[1],Number(m[2])]));
+function passesScore(d){
+ if(d.sourceType!=='Slickdeals'&&!/^https?:\/\/(?:[\w-]+\.)*slickdeals\.net\//i.test(d.source))return true;
+ const id=d.source?.match(/\/f\/(\d+)|[?&]t=(\d+)/);
+ return (d.netDealScore??verifiedScores.get(id?.[1]||id?.[2])??0)>=30;
+}
 const previousFeed=await readJSON(PREVIOUS);
 const previous=Array.isArray(previousFeed?.deals)?previousFeed.deals:[];
 const oldByLink=new Map(previous.filter(x=>x&&typeof x.source==='string').map(x=>[cleanUrl(x.source),x]));
@@ -212,6 +219,10 @@ for(const feed of FEEDS){
    if(Number.isFinite(price)&&price>0&&!hist.some(h=>h.date===day&&Number(h.price)===price))hist.push({date:day,price});
    const itemPhoto=imageFromItem(item,title);
    const incoming={id,name:title,category:category(title),store:retailer(title),image:itemPhoto||(old?.imageVerified===true?old.image:null)||null,imageVerified:Boolean(itemPhoto||(old?.imageVerified===true&&old.image)),price,reference:null,spec:'',source:link,sourceType:feed.group,checked:Number.isFinite(epoch)?new Date(epoch).toISOString().slice(0,10):day,publishedAt:Number.isFinite(epoch)?new Date(epoch).toISOString():null,why:'',catch:'Deal reported by linked publisher. Check retailer, exact model, stock, final price, coupon terms and shipping at source.',popular:Boolean(feed.popular),featured:Boolean(feed.featured),reportedBy:[{publisher:feed.group,url:link}],history:mergePrices(hist)};
+   if(feed.group==='Slickdeals'){
+    const score=tag(item,'sd:dealScore')||tag(item,'dealScore');
+    if(/^[+-]?\d+$/.test(score))incoming.netDealScore=Number(score);
+   }
    const existing=byLink.get(link);
    if(existing){
     existing.popular ||= incoming.popular;existing.featured ||= incoming.featured;
@@ -228,7 +239,7 @@ for(const feed of FEEDS){
 // Missing from an RSS refresh does not mean a deal ended.
 const usedFallback=!sourceStatus.some(x=>x.ok);
 const retained=retainDeals([...byLink.values()],previous,now.toISOString(),cleanUrl);
-let candidates=retained.deals.map(d=>globalThis.RCLDealCategory.assign(d));
+let candidates=retained.deals.filter(passesScore).map(d=>globalThis.RCLDealCategory.assign(d));
 candidates=candidates.filter(d=>!hasConfirmedEnded(d,now.getTime()));
 candidates.sort((a,b)=>Number(b.feedStatus==='recently_reported')-Number(a.feedStatus==='recently_reported')||
   (b.publishedAt||b.checked||'').localeCompare(a.publishedAt||a.checked||'')||
