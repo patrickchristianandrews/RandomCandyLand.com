@@ -21,13 +21,17 @@ try{
   assert(await discovery.evaluate(e=>e.complete&&e.naturalWidth>0&&e.src.includes('discovery-emblem.svg')),'Original emblem missing '+width);
   assert.equal(await page.locator('#chat,[data-tab="chat"],[data-goto="chat"],#askForm').count(),0,'Retired feature is still present');
   assert(!/\bMira\b/i.test(await page.locator('body').innerText()),'Retired assistant referenced');
+  const bounds=await discovery.boundingBox();assert(bounds&&bounds.y>=0&&bounds.y+bounds.height<=height-64,'Discovery illustration not fully above the fold '+width+': '+JSON.stringify(bounds));
+  const animation=await discovery.evaluate(e=>getComputedStyle(e).animationName);assert.equal(animation,'uw-world-float','Discovery animation missing');
+  const first=await discovery.evaluate(e=>getComputedStyle(e).transform);await page.waitForTimeout(750);const second=await discovery.evaluate(e=>getComputedStyle(e).transform);assert.notEqual(first,second,'Discovery illustration is not moving');
+  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await discovery.evaluate(e=>getComputedStyle(e).animationName),'none','Reduced motion not respected');await page.emulateMedia({reducedMotion:'no-preference'});
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3);assert(!overflow,'Horizontal overflow on home '+width);
   for(const [label,id] of [['Start exploring','quiz'],['Preview reports','samples']]){
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
    await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());assert(await page.locator('#home').isVisible());
   }
   for(const id of ['psych-quiz','notebook','atlas','guide','ideas','toys','howto']){await page.evaluate(id=>document.querySelector('[data-tab="'+id+'"]').click(),id);assert(await page.locator('#'+id).isVisible(),'Tab '+id+' not visible');}
-  assert.equal(errors.length,0,errors.join(' | '));results.push({width,home:true,logo:true,navigation:true,noOverflow:true,jsErrors:errors.length});
+  assert.equal(errors.length,0,errors.join(' | '));results.push({width,home:true,logo:true,discoveryAboveFold:true,discoveryAnimated:true,reducedMotion:true,navigation:true,noOverflow:true,jsErrors:errors.length});
   if(!live){await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());await page.screenshot({path:'dist/after-dark/report-samples/brand-home-'+width+'.png',fullPage:false});}
   await context.close();
  }

@@ -51,7 +51,7 @@ function build(){
  add(cover,'h2','Before you read');
  add(cover,'p','I chose these pages because they say something about what catches my attention. Some are interests I know; others are ideas I am still thinking about. I wanted you to have the context, not just the headlines.');
  add(cover,'p','No expectations attached. We can talk about whatever stands out, ask each other questions, or leave a topic right here.');
- add(cover,'p','This copy contains only the sections I chose to share.','partner-pdf-muted');
+ add(cover,'p','This copy contains the enabled sections; it may include intimate interests I selected in my quiz.','partner-pdf-muted');
  root.append(cover);
  const toc=make('div',undefined,'partner-report-contents');
  add(toc,'h2','What’s inside');
@@ -224,7 +224,7 @@ function mount(parent){
  panel=make('section',undefined,'partner-pdf-chooser');
  add(panel,'span','A COPY FOR YOUR PARTNER','eyebrow');
  add(panel,'h3','Choose what they get to see.');
- add(panel,'p','Choose the sections you want someone to read. Private answers and personal notes stay out unless you include them.');
+ add(panel,'p','Review the preselected sections before saving. Interests I picked can include intimate topics from your quiz; uncheck that section if you prefer not to share them. Exact quiz answers and personal notes are optional and off by default.');
  const disclosure=make('details',undefined,'partner-pdf-options');
  const summary=make('summary','Choose sections for my partner’s PDF');
  disclosure.append(summary);

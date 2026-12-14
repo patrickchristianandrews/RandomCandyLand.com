@@ -270,7 +270,7 @@ async function uploadAndCompare(aText,bText){
       return reject(Error('Combined report leaked full private saved answers'));
     document.querySelector('#uc-comparison')?.scrollIntoView({block:'start'});
     return resolve({combined:true,outputCharacters:text.length,comparedSections:result.querySelectorAll('.uc-result').length,
-      matchedPsychologyAnswers:result.querySelectorAll('.uc-answer-pair').length,
+      matchedPsychologyAnswers:result.querySelectorAll('.uc-answer-comparison .uc-answer-pair').length,
       sharedPsychologyThemes:Number(result.querySelector('.uc-metric strong')?.textContent||0),
       privacyReviewed:true});
    }
@@ -375,7 +375,7 @@ async function uploadAndCompare(aText,bText){
   const comparing=await navigate(site+'/after-dark/');
   await comparing.evaluate("document.querySelector('#enter')?.click();true");
   const merged=await comparing.evaluate('('+uploadAndCompare.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
-  if(merged.matchedPsychologyAnswers<6||merged.sharedPsychologyThemes<1)throw Error('Combined report failed to compare consent-selected psychology answers and shared themes');
+  if(merged.matchedPsychologyAnswers<6||merged.matchedPsychologyAnswers>32||merged.sharedPsychologyThemes<1)throw Error('Combined report failed to compare consent-selected psychology answers and shared themes');
   const compareImage=await comparing.command('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
   fs.writeFileSync(path.join(outputDir,'rowan-ellis-comparison-preview.png'),Buffer.from(compareImage.data,'base64'));
   const comparisonPrinter=await openIsolatedPrint(comparing,'#uc-results','print-unwrapped-comparison ad-entered');

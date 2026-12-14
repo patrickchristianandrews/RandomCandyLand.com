@@ -99,3 +99,22 @@ body>.wrap { max-width:1240px; padding:24px clamp(16px,4vw,48px) 48px; }
 #home.od-compact-home .od-compact-tool .od-compact-actions .btn{flex:1 1 120px}
 }
 }
+
+/* Make the original discovery planet prominent in the first mobile viewport. */
+@media screen {
+@keyframes uw-world-float { 0%,100% { transform:translateY(0) rotate(-1deg); } 50% { transform:translateY(-13px) rotate(1deg); } }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration { display:grid!important; overflow:visible; visibility:visible; opacity:1; padding:14px 0 0; }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-discovery-image { display:block!important; visibility:visible; opacity:1; animation:uw-world-float 6s ease-in-out infinite; will-change:transform; }
+@media(max-width:760px) {
+#home.od-hub-home.od-compact-home .od-compact-hero { gap:8px; padding:18px 22px 24px; }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration { order:-1; max-width:200px; padding:12px 0 6px; margin:0 auto; }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-discovery-image { max-width:165px; }
+#home.od-hub-home.od-compact-home .od-compact-kicker { margin-bottom:10px; }
+#home.od-hub-home.od-compact-home .od-compact-hero h1 { font-size:clamp(35px,9vw,52px); margin-bottom:12px; }
+#home.od-hub-home.od-compact-home .od-compact-hero h1 .ad-home-heading-second { margin-top:8px; }
+#home.od-hub-home.od-compact-home .od-compact-hero .lead { line-height:1.55; }
+.uw-ui-hero-actions { margin-top:14px; }
+.uw-ui-trust { margin-top:14px; }
+}
+@media(prefers-reduced-motion:reduce) { #home.od-hub-home.od-compact-home .od-compact-hero .ad-discovery-image { animation:none!important; transform:none; will-change:auto; } }
+}
