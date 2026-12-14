@@ -255,6 +255,11 @@ function compare(a,b){
   out.append(toySection);
  }
  const matchedAnswers=questionMatches(a.answers,b.answers);
+ const sameCount=matchedAnswers.filter(x=>JSON.stringify((x.one.selection||[]).map(cleanLabel).sort())===JSON.stringify((x.two.selection||[]).map(cleanLabel).sort())).length;
+ const summary=E('section',undefined,'uc-review-summary');summary.append(E('h4','Your next conversation, at a glance'),E('p',matchedAnswers.length+' mutually disclosed questions · '+sameCount+' matching selections · '+(matchedAnswers.length-sameCount)+' different selections. Counts describe shared answers, not compatibility.','uc-note'));
+ if(both.length)summary.append(E('p','Start with '+readableTheme(both[0].one.label)+': '+topicPrompt(both[0].one.label)));
+ summary.append(E('p','Anything not disclosed by both people remains unknown. Choose one topic, listen independently, and agree only on an optional next step.','uc-note'));
+ out.insertBefore(summary,dashboard.nextSibling);
  if(matchedAnswers.length){
   const box=E('section',undefined,'uc-answer-comparison');
   box.append(E('h4','Your answers, side by side'),E('p','These are the exact questions you both agreed to include. Compare your words, then talk about what each answer means to you. Anything you did not approve stays private.','uc-note'));

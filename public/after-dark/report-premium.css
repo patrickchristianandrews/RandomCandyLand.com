@@ -181,3 +181,5 @@
  body.print-notebook.print-detailed-report #print-document .od-flyer-qr a{font-size:7pt!important}
  body.print-notebook.print-detailed-report #print-document .od-flyer-footnote{font-size:6.8pt!important;margin:3mm 0 0!important;padding:0 2mm!important}
 }
+
+.report-highlights-summary,.uc-review-summary{border:1px solid #d9bdce;border-left:4px solid #a36a8e;border-radius:10px;background:#f9f1f6;color:#4c354b;padding:14px 17px;margin:12px 0 18px}.uc-review-summary{background:#30243a;border-color:#876581;color:#fff2f9}.uc-review-summary h4{margin:0 0 8px}.report-highlights-summary h3{margin:0 0 8px}@media print{#print-document .report-highlights-edition .report-highlights-summary{break-inside:avoid!important}#print-document .report-highlights-edition .afterdark-methodology-last-page{break-before:auto!important;page-break-before:auto!important;min-height:0!important;max-height:none!important}body.print-unwrapped-comparison .uc-review-summary{background:#fff8fc!important;color:#40263b!important;break-inside:avoid!important}}

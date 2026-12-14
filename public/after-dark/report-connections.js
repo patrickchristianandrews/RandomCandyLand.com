@@ -256,5 +256,21 @@ function enhancePersonal(root,d){
  else root.append(child);
  return root;
 }
-window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport});
+/* Short edition, leaving existing detailed and expanded editions available. */
+function highlightsReport(root){
+ if(!root||root.dataset.highlightsReport==='true')return root;
+ compactReport(root);root.dataset.highlightsReport='true';root.classList.add('report-highlights-edition');
+ const cover=root.querySelector('.report-cover'),title=cover?.querySelector('h1');if(title)title.textContent='My Personal Insights';
+ const roadmap=cover?.querySelector('.report-roadmap');if(roadmap)roadmap.replaceChildren(make('strong','','YOUR HIGHLIGHTS EDITION'),make('p','','Main themes, selected interests, boundaries and next steps. Original responses and full evidence are available in the detailed and expanded reports.'));
+ const overview=[...root.children].find(el=>el.querySelector(':scope > h2')?.textContent.startsWith('01 ·'));
+ if(overview){const d=window.AfterDarkCanonicalReport?.buildData?.();const top=Object.entries(d?.axes?.combined||{}).filter(([k,v])=>v>0&&d.lenses?.[k]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k])=>d.lenses[k].label);const block=make('div','report-highlights-summary');add(block,'h3','','Start here');add(block,'p','','Most represented themes in your selected answers: '+(top.join(' · ')||'More answers are needed')+'. These are descriptive patterns, not personality diagnoses.');add(block,'p','','Your stated interests and boundaries take priority over suggestions. Start with one theme that feels meaningful and one optional conversation or reflection.');overview.prepend(block);}
+ root.querySelectorAll('.report-appendix').forEach(el=>el.remove());
+ for(const n of root.querySelectorAll('p'))if(!n.children.length&&/appendices/i.test(n.textContent))n.textContent=n.textContent.replace(/Appendices A and B|the appendices|appendices/gi,'the separately available detailed report');
+ root.querySelectorAll('.report-comparison-pair').forEach((el,i)=>{if(i>=4)el.remove()});
+ root.querySelectorAll('.report-cross-pair-table tbody tr').forEach((el,i)=>{if(i>=6)el.remove()});
+ root.querySelectorAll('.report-person-thread').forEach((el,i)=>{if(i>=2)el.remove()});
+ root.querySelectorAll('.report-person-weave').forEach((el,i)=>{if(i>=2)el.remove()});
+ return root;
+}
+window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport,highlightsReport});
 })();

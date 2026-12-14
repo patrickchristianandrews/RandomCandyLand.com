@@ -126,7 +126,11 @@ function preparePrintableReport(){
  // visitor cleanup removes #print-document, so suppress cleanup only for this
  // isolated fictional PDF capture. Live visitors retain normal afterprint behavior.
  window.addEventListener('afterprint',event=>event.stopImmediatePropagation(),{capture:true});
- // The public example uses the same readable default as the visitor download.
+ // Verify the new highlights edition without changing the comprehensive sample.
+ const highlights=report.cloneNode(true);
+ window.UnwrappedReportConnections?.highlightsReport?.(highlights);
+ if(!highlights.classList.contains('report-highlights-edition')||highlights.querySelector('.report-appendix')||!highlights.querySelector('.report-highlights-summary')||!highlights.querySelector('.report-whole-person')||!highlights.querySelector('.report-visual-dashboard')||highlights.textContent.length>=report.textContent.length)throw Error('Highlights edition failed to preserve core insights or reduce repeated detail');
+ // Existing public examples continue to use the detailed edition with original answers.
  window.UnwrappedReportConnections?.compactReport?.(report);
  const main=document.createElement('main');main.id='print-document';main.append(report);
  const style=document.createElement('style');

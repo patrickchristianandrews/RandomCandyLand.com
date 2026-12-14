@@ -5,7 +5,7 @@ const make=(tag,str,cls)=>{const x=document.createElement(tag);if(str!==undefine
 const add=(node,tag,str,cls)=>{const x=make(tag,str,cls);node.append(x);return x};
 const btn=(label,cb,cls='btn')=>{const b=make('button',label,cls);b.type='button';b.addEventListener('click',cb);return b};
 const selectedPsych=new Set(),selectedSex=new Set(),knownPsych=new Set();
-let showPsych=true,showSex=false,showToys=false,panel=null,preview=null,message=null;
+let showPsych=true,showSex=false,showToys=false,panel=null,preview=null,message=null,reviewedText=null;
 let refreshQuizChoices=()=>{};
 function summaryData(){return window.AfterDarkCanonicalReport?.buildData?.()||null;}
 function selectedQuestions(data){return(data?.psych?.questions||[]).filter(q=>q.selected?.length).map(q=>({
@@ -188,13 +188,14 @@ function content(){
  return root;
 }
 function doPreview(){
- try{refreshQuizChoices();preview.replaceChildren(content());preview.hidden=false;message.textContent='Preview ready. Review everything before sharing.'}
+ try{refreshQuizChoices();const report=content();preview.replaceChildren(report);preview.hidden=false;reviewedText=report.textContent;message.textContent='Preview ready. Review everything before sharing.'}
  catch(e){message.textContent=e.message;preview.hidden=true}
 }
 function print(){
  try{
   refreshQuizChoices();
   const report=content();
+  if(preview.hidden||reviewedText!==report.textContent){doPreview();message.textContent='Review this exact preview, then select Save my report as PDF again.';return;}
   let doc=$('print-document');if(!doc){doc=make('div');doc.id='print-document';document.body.append(doc);}
   doc.replaceChildren(report);
   document.body.classList.add('print-notebook','print-detailed-report','print-partner-report');

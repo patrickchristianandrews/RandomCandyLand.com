@@ -19,7 +19,7 @@ const menu=[
  ['notes','My personal notes','Private written reflections, included only if checked']
 ];
 const selected=new Set(['overview','interests','themes','conversations']);
-let panel=null,previewArea=null;
+let panel=null,previewArea=null,reviewedText=null;
 function section(root,title,description){
  const s=make('section',undefined,'partner-report-section');
  add(s,'h2',title);
@@ -204,12 +204,13 @@ function build(){
 function renderPreview(){
  if(!previewArea)return;
  previewArea.replaceChildren();
- try{previewArea.append(build());previewArea.hidden=false;}
+ try{const report=build();previewArea.append(report);previewArea.hidden=false;reviewedText=report.textContent;const status=$('partner-pdf-status');if(status)status.textContent='Preview ready. Review all included information before saving.';}
  catch(err){add(previewArea,'p',err.message,'partner-pdf-muted');previewArea.hidden=false}
 }
 function print(){
  try{
   const report=build();
+  if(reviewedText!==report.textContent){renderPreview();const status=$('partner-pdf-status');if(status)status.textContent='Please review this exact preview, then click Save partner PDF again.';return;}
   let documentRoot=$('print-document');
   if(!documentRoot){documentRoot=make('div');documentRoot.id='print-document';document.body.append(documentRoot);}
   documentRoot.replaceChildren(report);
@@ -232,7 +233,7 @@ function mount(parent){
  for(const [id,title,description] of menu){
   const label=make('label',undefined,'partner-pdf-option');
   const input=make('input');input.type='checkbox';input.value=id;input.checked=selected.has(id);
-  input.onchange=()=>{if(input.checked)selected.add(id);else selected.delete(id);counter.textContent=selected.size+' sections selected'};
+  input.onchange=()=>{if(input.checked)selected.add(id);else selected.delete(id);reviewedText=null;if(previewArea)previewArea.hidden=true;counter.textContent=selected.size+' sections selected'};
   const text=make('span');add(text,'strong',title);add(text,'small',description);
   label.append(input,text);options.append(label);
  }

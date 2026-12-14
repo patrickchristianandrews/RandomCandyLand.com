@@ -165,7 +165,7 @@
     if(!report){
       setStatus('Detailed report could not be prepared. Reload Unwrapped and try again.');return;
     }
-    if(mode!=='full')window.UnwrappedReportConnections?.compactReport?.(report);
+    if(mode==='highlights')window.UnwrappedReportConnections?.highlightsReport?.(report);else if(mode!=='full')window.UnwrappedReportConnections?.compactReport?.(report);
     let doc=$('print-document');
     if(!doc){doc=item('div');doc.id='print-document';document.body.append(doc);}
     doc.replaceChildren(report);
