@@ -49,6 +49,7 @@ try{
   await page.goBack();assert(await page.locator('#home').isVisible(),'Personality pathway back failed');
   await page.locator('.uw-both-paths [data-tab="notebook"]').click();assert(await page.locator('.uw-share-flow').isVisible());
   assert((await page.locator('.uw-share-flow').innerText()).includes('Partner Share File (.json)'));
+  assert.equal(await page.locator('.uw-explore-here').count(),0,'Redundant current section label should not appear beside Explore Unwrapped');
   await page.goBack();assert(await page.locator('#home').isVisible(),'Report center back failed');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3);assert(!overflow,'Horizontal overflow on home '+width);
   for(const [label,id] of [['Preview reports','samples']]){

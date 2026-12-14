@@ -82,8 +82,7 @@ function addSearch(){
  const dock=el('section','uw-explore');dock.id='uw-explore';dock.setAttribute('aria-label','Find and open anything in Unwrapped');
  const head=el('div','uw-explore-head');
  const title=el('strong','uw-explore-title','Explore Unwrapped');
- const here=el('span','uw-explore-here','');
- head.append(title,here);
+ head.append(title);
  const label=el('label','uw-explore-search-label');label.htmlFor='uw-find';
  const input=el('input','uw-explore-input');input.type='search';input.id='uw-find';input.autocomplete='off';
  input.placeholder='Search anything: reports, ideas, quizzes, guides, topics…';input.setAttribute('aria-label','Search Unwrapped sections, interests and sex toy types');
@@ -148,7 +147,6 @@ function addSearch(){
  dock.append(head,label,quick,directory,results);
  header.insertAdjacentElement('afterend',dock);
  const sync=()=>{const current=document.querySelector('.tab.visible')?.id||'home';
-  here.textContent=(categories.find(x=>x.tab===current)?.title)||'Home';
   quick.querySelectorAll('[data-destination]').forEach(b=>{b.classList.toggle('is-active',b.dataset.destination===current)});
  };
  document.querySelectorAll('.tab').forEach(tab=>new MutationObserver(sync).observe(tab,{attributes:true,attributeFilter:['class']}));
