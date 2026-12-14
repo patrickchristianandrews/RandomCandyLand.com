@@ -60,3 +60,6 @@ jobs:
             echo "Verified $report"
           done
           echo "Production home and five reports verified."
+
+      - name: Second quality pass on deployed site (desktop and mobile)
+        run: node scripts/brand-audit.mjs https://theunwrapping.com

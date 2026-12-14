@@ -35,6 +35,7 @@ function choiceList(parent,items,which){
 function content(){
  const data=summaryData(),root=make('div',undefined,'partner-pdf-report new-partner-report');
  const cover=make('header',undefined,'partner-report-cover new-partner-cover');
+ {const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=3';mark.className='uw-report-mark';mark.alt='Unwrapped';mark.width=48;mark.height=48;cover.append(mark);}
  add(cover,'p','UNWRAPPED · GETTING TO KNOW THE PERSON','partner-report-eyebrow');
  add(cover,'h1','Getting to know me.');
  add(cover,'p','The person, the little things, and what connection looks like to me.','partner-report-subtitle');

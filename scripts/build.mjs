@@ -27,10 +27,17 @@ for(const f of walk(out)){
  fs.writeFileSync(f,s);
 }
 const icon=path.join(out,'tool-icons/unwrapped.svg');
-for(const size of [192,512,180]){
- const name=size===180?'apple-touch-icon.png':'icon-'+size+'.png';
+for(const size of [192,512,180,32,16]){
+ const name=size===180?'apple-touch-icon.png':size<=32?'favicon-'+size+'.png':'icon-'+size+'.png';
  await sharp(icon).resize(size,size).png().toFile(path.join(out,name));
 }
+// Solid background and inset mark satisfy Android's circular maskable safe zone.
+const mask=await sharp(icon).resize(416,416).png().toBuffer();
+await sharp({create:{width:512,height:512,channels:4,background:'#211c26'}}).composite([{input:mask,gravity:'centre'}]).png().toFile(path.join(out,'icon-maskable.png'));
+const fav=fs.readFileSync(path.join(out,'favicon-32.png'));
+const ico=Buffer.alloc(22);ico.writeUInt16LE(1,2);ico.writeUInt16LE(1,4);ico[6]=32;ico[7]=32;ico.writeUInt16LE(1,10);ico.writeUInt16LE(32,12);ico.writeUInt32LE(fav.length,14);ico.writeUInt32LE(22,18);fs.writeFileSync(path.join(out,'favicon.ico'),Buffer.concat([ico,fav]));
+const social=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><linearGradient id="b"><stop stop-color="#392632"/><stop offset="1" stop-color="#15141b"/></linearGradient></defs><rect width="1200" height="630" fill="url(#b)"/><text x="515" y="263" fill="#fff4e9" font-family="Georgia,serif" font-size="78">Unwrapped.</text><text x="520" y="326" fill="#efc4b3" font-family="Georgia,serif" font-size="32">Understand every layer.</text><text x="520" y="373" fill="#efc4b3" font-family="Georgia,serif" font-size="32">Appreciate the whole person.</text><text x="520" y="452" fill="#cdbdc8" font-family="sans-serif" font-size="21" letter-spacing="2">THEUNWRAPPING.COM</text></svg>');
+await sharp(social).composite([{input:await sharp(icon).resize(330,330).png().toBuffer(),left:120,top:150}]).png().toFile(path.join(out,'social-preview.png'));
 fs.copyFileSync(path.join(out,'after-dark/index.html'),path.join(out,'index.html'));
 fs.mkdirSync(path.join(out,'exit'),{recursive:true});
 fs.writeFileSync(path.join(out,'exit/index.html'),'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Exit</title><main><h1>You have left Unwrapped.</h1><p>You may close this tab.</p></main></html>');

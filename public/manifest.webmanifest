@@ -5,23 +5,32 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#201331",
-  "theme_color": "#170d26",
+  "background_color": "#211c26",
+  "theme_color": "#211c26",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "/icon-192.png?v=3",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/icon-512.png?v=3",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/tool-icons/unwrapped.svg",
+      "src": "/icon-maskable.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/tool-icons/unwrapped.svg?v=3",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
