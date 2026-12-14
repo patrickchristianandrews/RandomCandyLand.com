@@ -150,7 +150,7 @@ function visualActionPaths(out,labels){
 function compare(a,b){
  const out=$('uc-results');out.replaceChildren();
  $('uc-print').hidden=false;
- const mark=E('img',undefined,'uw-report-mark');mark.src='/tool-icons/unwrapped.svg?v=3';mark.alt='Unwrapped';mark.width=48;mark.height=48;out.append(mark);
+ const mark=E('img',undefined,'uw-report-mark');mark.src='/tool-icons/unwrapped.svg?v=4';mark.alt='Unwrapped';mark.width=48;mark.height=48;out.append(mark);
  out.append(E('h3','Getting to know each other: '+(a.from||'Partner A')+' + '+(b.from||'Partner B')));
  out.append(E('p','This report compares only what each of you chose to share. It highlights common ground, different perspectives, and questions worth talking about. If a topic is missing, it may simply have been kept private.','uc-note'));
  const both=common(a.themes,b.themes),aOnly=only(a.themes,b.themes),bOnly=only(b.themes,a.themes);

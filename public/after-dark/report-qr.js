@@ -14,7 +14,7 @@ function create(){
  const flyer=element('section',undefined,'afterdark-qr-section afterdark-methodology-last-page afterdark-share-flyer');
  flyer.setAttribute('aria-label','Last page: shareable flyer about Unwrapped and QR code to the program');
  const mast=element('div',undefined,'od-flyer-mast');
- const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=3';mark.alt='Unwrapped';mark.className='uw-flyer-mark';mark.width=42;mark.height=42;mast.append(mark);
+ const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=4';mark.alt='Unwrapped';mark.className='uw-flyer-mark';mark.width=42;mark.height=42;mast.append(mark);
  mast.append(element('span','FROM RANDOM CANDY LAND','od-flyer-eyebrow'));
  mast.append(element('span','UNWRAPPED','od-flyer-brand'));
  mast.append(element('span','UNDERSTAND EVERY LAYER. APPRECIATE THE WHOLE PERSON.','od-flyer-tagline'));

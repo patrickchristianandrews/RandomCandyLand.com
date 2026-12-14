@@ -44,7 +44,7 @@ function build(){
  if(!selected.size)throw Error('Choose at least one section to share.');
  const root=make('div',undefined,'afterdark-detailed-report report-editorial partner-pdf-report');
  const cover=make('header',undefined,'partner-report-cover');
- {const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=3';mark.className='uw-report-mark';mark.alt='Unwrapped';mark.width=48;mark.height=48;cover.append(mark);}
+ {const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=4';mark.className='uw-report-mark';mark.alt='Unwrapped';mark.width=48;mark.height=48;cover.append(mark);}
  add(cover,'p','UNWRAPPED · A PERSONAL CONVERSATION','partner-report-eyebrow');
  add(cover,'h1','Something I wanted to share');
  add(cover,'p','A conversation, not a checklist.','partner-report-subtitle');

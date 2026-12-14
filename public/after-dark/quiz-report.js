@@ -205,7 +205,7 @@ function build(){
  const doc=el('div',undefined,'afterdark-detailed-report');
  doc.setAttribute('data-report-version','4');
  const cover=el('header',undefined,'report-cover');
- {const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=3';mark.className='uw-report-mark';mark.alt='Unwrapped';mark.width=48;mark.height=48;cover.append(mark);}
+ {const mark=document.createElement('img');mark.src='/tool-icons/unwrapped.svg?v=4';mark.className='uw-report-mark';mark.alt='Unwrapped';mark.width=48;mark.height=48;cover.append(mark);}
  add(cover,'p','UNWRAPPED · WHAT MY ANSWERS REVEAL','report-kicker');
  add(cover,'h1','My Interests & Psychology Report');
  add(cover,'p','A closer look at what interests you, the themes behind your answers, and the questions worth exploring further. Your choices stay yours.','report-lead');

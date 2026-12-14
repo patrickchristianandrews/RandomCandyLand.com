@@ -27,9 +27,12 @@ try{
   await context.close();
  }
  const request=await browser.newContext();
+ const exactMark=await request.request.get(base+'/tool-icons/unwrapped.svg?v=4');
+ assert(exactMark.ok(),'Brand mark not reachable');
+ assert.equal(await exactMark.text(),fs.readFileSync(path.join(root,'tool-icons/unwrapped.svg'),'utf8'),'Published icon differs from approved logo');
  const man=await (await request.request.get(base+'/manifest.webmanifest')).json();assert(man.icons.some(i=>i.purpose==='maskable'));
  for(const icon of [...man.icons.map(i=>i.src),'/favicon.ico','/favicon-16.png','/favicon-32.png','/apple-touch-icon.png','/social-preview.png']){const r=await request.request.get(base+icon);assert(r.ok(),'Missing icon '+icon);assert((await r.body()).length>100,'Empty '+icon);}
- for(const route of ['/after-dark/report-samples/','/after-dark/psychology-lab/']){const r=await request.request.get(base+route);assert(r.ok());const s=await r.text();assert(s.includes('favicon-32.png?v=3')&&s.includes('uw-brand-icon'),'Missing secondary page branding '+route);}
+ for(const route of ['/after-dark/report-samples/','/after-dark/psychology-lab/']){const r=await request.request.get(base+route);assert(r.ok());const s=await r.text();assert(s.includes('favicon-32.png?v=4')&&s.includes('uw-brand-icon'),'Missing secondary page branding '+route);}
  for(const name of ['rowan-personal-report','ellis-personal-report','rowan-current-partner-report','rowan-prospective-partner-report','rowan-ellis-comparison']){const r=await request.request.get(base+'/after-dark/report-samples/complete-'+name+'.pdf');assert(r.ok());assert.equal((await r.body()).subarray(0,5).toString(),'%PDF-');}
  assert.equal((await request.request.get(base+'/after-dark/report-samples/nonexistent-report.pdf')).status(),404);
  await request.close();console.log('Brand and desktop/mobile navigation audit passed:',JSON.stringify(results));
