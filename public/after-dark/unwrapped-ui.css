@@ -73,3 +73,29 @@ body>.wrap { max-width:1240px; padding:24px clamp(16px,4vw,48px) 48px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 }
+
+@media screen {
+/* Discovery edition: restore the original illustrated world and improve the visual hierarchy. */
+#home.od-hub-home.od-compact-home .od-compact-hero { grid-template-columns:minmax(0,1.25fr) minmax(180px,.9fr); gap:clamp(22px,4vw,52px); padding:clamp(24px,4.5vw,54px); background:radial-gradient(ellipse at 85% 45%,#50394e 0,transparent 63%),#25212b; }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration { display:grid; max-width:385px; min-height:0; aspect-ratio:auto; align-content:center; gap:10px; filter:none; }
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration img { width:100%; max-width:365px; border-radius:0; height:auto; object-fit:contain; }
+.uw-discovery-caption { font:650 10px/1.5 system-ui,sans-serif; text-align:center; letter-spacing:.22em; color:#f0c8b7; }
+#home.od-compact-home .od-compact-tools-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+#home.od-compact-home .od-compact-tool { display:grid; grid-template-columns:minmax(96px, .6fr) minmax(0,1.4fr); align-items:center; gap:14px 20px; padding:22px; }
+#home.od-compact-home .od-compact-tool .ad-card-visual { height:112px; max-height:112px; }
+#home.od-compact-home .od-compact-tool .od-compact-actions { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:8px; align-self:end; margin-top:0; }
+#home.od-compact-home .od-compact-tool h3 { font-size:clamp(21px,2vw,27px); }
+#home.od-compact-home .od-compact-tool p { margin-bottom:0; }
+.uw-guided-menu button:focus-visible,.uw-guided-menu summary:focus-visible,.btn:focus-visible,a:focus-visible { outline:3px solid #f3d5b6; outline-offset:3px; }
+@media(max-width:900px){#home.od-compact-home .od-compact-tool{display:flex;align-items:stretch;gap:12px}#home.od-compact-home .od-compact-tool .ad-card-visual{height:100px}}
+@media(max-width:760px){
+#home.od-hub-home.od-compact-home .od-compact-hero {grid-template-columns:1fr;gap:16px;padding:24px}
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration{display:grid;max-width:200px;min-height:0;margin:0 auto;gap:6px}
+#home.od-hub-home.od-compact-home .od-compact-hero .ad-home-illustration img{width:100%;max-width:180px}
+#home.od-compact-home .od-compact-tools-grid{grid-template-columns:1fr;gap:12px}
+#home.od-compact-home .od-compact-tool{display:grid;grid-template-columns:76px minmax(0,1fr);padding:16px;align-items:center}
+#home.od-compact-home .od-compact-tool .ad-card-visual{height:80px;max-height:80px}
+#home.od-compact-home .od-compact-tool .od-compact-actions{display:flex;grid-column:1/-1}
+#home.od-compact-home .od-compact-tool .od-compact-actions .btn{flex:1 1 120px}
+}
+}

@@ -338,15 +338,15 @@ function build(d){
   const step=put(plan,'article','report-person-day');
   put(step,'strong','',title);put(step,'p','',text);
  }
- const further=put(root,'div','report-person-chapter report-person-mira');
- put(further,'h3','','7. Questions to bring to Mira—or a trusted conversation');
+ const further=put(root,'div','report-person-chapter report-person-reflection');
+ put(further,'h3','','7. Questions for reflection or a trusted conversation');
  for(const sentence of [
   'Where do my strongest everyday and intimate themes genuinely agree, and where might they only share the same vocabulary?',
   'How can I tell whether I am asking for reassurance, closeness, appreciation, autonomy or sensory comfort?',
   'Which of my fantasy-only answers are best left as imagination, and how could I explain that clearly?',
   'How do I talk about a difference without interpreting it as rejection or a compatibility score?',
   'Which experiments are meaningful for me without becoming demands on another person?'
- ])put(further,'p','report-person-mira-question',sentence);
+ ])put(further,'p','report-person-reflection-question',sentence);
  put(root,'p','report-person-limit','Method note: all question anchors and counts come from selected answers in these quizzes; the descriptions and conversation ideas are educational possibilities. A theme can be coded by multiple questions and counts are not probabilities. Some questions overlap by design. This program has not been clinically validated to determine origins, hidden preferences, diagnoses or relationship compatibility.');
  return root;
 }

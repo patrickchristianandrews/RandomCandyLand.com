@@ -16,12 +16,17 @@ try{
   const enter=page.locator('#enter');if(await enter.isVisible())await enter.click();
   assert(await page.locator('#home').isVisible(),'Home not visible '+width);
   const logo=page.locator('.uw-brand-icon').first();assert(await logo.isVisible(),'Header icon not visible '+width);assert(await logo.evaluate(e=>e.complete&&e.naturalWidth>0),'Icon failed to load');
+  const discovery=page.locator('.ad-home-illustration .ad-discovery-image');
+  assert(await discovery.isVisible(),'Discovery emblem not visible '+width);
+  assert(await discovery.evaluate(e=>e.complete&&e.naturalWidth>0&&e.src.includes('discovery-emblem.svg')),'Original emblem missing '+width);
+  assert.equal(await page.locator('#chat,[data-tab="chat"],[data-goto="chat"],#askForm').count(),0,'Retired feature is still present');
+  assert(!/\bMira\b/i.test(await page.locator('body').innerText()),'Retired assistant referenced');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3);assert(!overflow,'Horizontal overflow on home '+width);
   for(const [label,id] of [['Start exploring','quiz'],['Preview reports','samples']]){
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
    await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());assert(await page.locator('#home').isVisible());
   }
-  for(const id of ['psych-quiz','notebook','chat','atlas','guide','ideas','toys','howto']){await page.evaluate(id=>document.querySelector('[data-tab="'+id+'"]').click(),id);assert(await page.locator('#'+id).isVisible(),'Tab '+id+' not visible');}
+  for(const id of ['psych-quiz','notebook','atlas','guide','ideas','toys','howto']){await page.evaluate(id=>document.querySelector('[data-tab="'+id+'"]').click(),id);assert(await page.locator('#'+id).isVisible(),'Tab '+id+' not visible');}
   assert.equal(errors.length,0,errors.join(' | '));results.push({width,home:true,logo:true,navigation:true,noOverflow:true,jsErrors:errors.length});
   if(!live){await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());await page.screenshot({path:'dist/after-dark/report-samples/brand-home-'+width+'.png',fullPage:false});}
   await context.close();
@@ -32,8 +37,9 @@ try{
  assert.equal(await exactMark.text(),fs.readFileSync(path.join(root,'tool-icons/unwrapped.svg'),'utf8'),'Published icon differs from approved logo');
  const man=await (await request.request.get(base+'/manifest.webmanifest')).json();assert(man.icons.some(i=>i.purpose==='maskable'));
  for(const icon of [...man.icons.map(i=>i.src),'/favicon.ico','/favicon-16.png','/favicon-32.png','/apple-touch-icon.png','/social-preview.png']){const r=await request.request.get(base+icon);assert(r.ok(),'Missing icon '+icon);assert((await r.body()).length>100,'Empty '+icon);}
- for(const route of ['/after-dark/report-samples/','/after-dark/psychology-lab/']){const r=await request.request.get(base+route);assert(r.ok());const s=await r.text();assert(s.includes('favicon-32.png?v=4')&&s.includes('uw-brand-icon'),'Missing secondary page branding '+route);}
+ for(const route of ['/after-dark/report-samples/','/after-dark/psychology-lab/']){const r=await request.request.get(base+route);assert(r.ok());const s=await r.text();assert(!/\bMira\b/i.test(s),'Retired assistant on '+route);assert(s.includes('favicon-32.png?v=4')&&s.includes('uw-brand-icon'),'Missing secondary page branding '+route);}
  for(const name of ['rowan-personal-report','ellis-personal-report','rowan-current-partner-report','rowan-prospective-partner-report','rowan-ellis-comparison']){const r=await request.request.get(base+'/after-dark/report-samples/complete-'+name+'.pdf');assert(r.ok());assert.equal((await r.body()).subarray(0,5).toString(),'%PDF-');}
  assert.equal((await request.request.get(base+'/after-dark/report-samples/nonexistent-report.pdf')).status(),404);
+ const retired=await request.request.get(base+'/after-dark/mira-conversation.js');assert.equal(retired.status(),404,'Retired assistant script must not be published');
  await request.close();console.log('Brand and desktop/mobile navigation audit passed:',JSON.stringify(results));
 }finally{await browser.close();if(server)await new Promise(r=>server.close(r));}

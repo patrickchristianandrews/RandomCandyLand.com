@@ -381,7 +381,7 @@ function init(){
  root.querySelector('#toy-show-all')?.addEventListener('click',()=>{window.UnwrappedToyExplorer?.toggleAll?.();render()});
  render();renderMatches();
 }
-// Use the same guide for Mira answers, the standalone explorer, and report exports.
+// Use the same guide for the standalone explorer and report exports.
 function answer(question){
  const raw=normalize(question);
  if(!/\b(sex toys?|adult toys?|vibrat\w*|wand|bullet|air.?pulse|dildo|prostate massager|anal plug|butt plug|sleeve|stroker|strap.?on|strapon|harness|pegging|remote.controlled toy|toy guide|cock ring|penis ring)\b/i.test(raw)&&!TOYS.some(t=>normalize(t.name).length>9&&raw.includes(normalize(t.name)))&&!Object.values(extension?.matchTerms||{}).some(arr=>arr.some(term=>term.length>=7&&raw.includes(normalize(term)))))return '';

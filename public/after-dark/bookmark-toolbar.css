@@ -295,7 +295,7 @@ body.print-quiz .od-bookmark-bar,body.print-notebook .od-bookmark-bar,body.print
 /* 2026-11-05 bottom dock. Keep the actions on screen as the document scrolls. */
 :root{--unwrapped-dock-height:78px}
 body:has(#od-bookmark-bar){padding-bottom:calc(var(--unwrapped-dock-height) + env(safe-area-inset-bottom,0px) + 14px)}
-body:has(#od-bookmark-bar) :is(#home,#atlas,#quiz,#psych-quiz,#psych,#ideas,#chat,#howto,#guide,#notebook){scroll-margin-bottom:calc(var(--unwrapped-dock-height) + 18px)}
+body:has(#od-bookmark-bar) :is(#home,#atlas,#quiz,#psych-quiz,#psych,#ideas,#howto,#guide,#notebook){scroll-margin-bottom:calc(var(--unwrapped-dock-height) + 18px)}
 body #od-bookmark-bar{
  position:fixed!important;top:auto!important;bottom:calc(9px + env(safe-area-inset-bottom,0px))!important;
  left:50%!important;transform:translateX(-50%)!important;

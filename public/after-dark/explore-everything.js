@@ -16,7 +16,6 @@ const categories=[
  {tab:'atlas',title:'Browse Interests & Curiosities',group:'Explore',description:'Look up topics, mark curiosity and see related ideas.',terms:'explore categories shelf library interest kink fetish curiosity body sensation taboo anal pegging'},
  {tab:'ideas',title:'Idea Lab',group:'Explore',description:'Draw ideas, set Freak Level and combine toys and themes.',terms:'idea generator random suggestions freak level sex ideas couples toys combine together him her scenario fantasy'},
  {tab:'toys',title:'Sex Toy Guide',group:'Explore',description:'Search toy types, strap-ons, anal-safe designs, fit and care.',terms:'sex toys sex toy dildo strap-on strap on pegging harness anal prostate vibrators accessories toy guide'},
- {tab:'chat',title:'Ask Mira',group:'Explore',description:'Ask a question about results, preferences or communication.',terms:'ask chat assistant mira explain report question why'},
  {tab:'howto',title:'Intimacy & Anatomy Guides',group:'Learn',description:'Find anatomical and sexual wellness explanations.',terms:'guides learning how to pleasure orgasm clitoral anal vaginal nipple prostate anatomy'},
  {tab:'psych',title:'Psychology & Feelings',group:'Learn',description:'Read about trust, motivation, relationships and curiosity.',terms:'psychology emotions feelings motives why interests connections origins'},
  {tab:'guide',title:'Resources & FAQs',group:'Learn',description:'Find help, safety information and frequently asked questions.',terms:'faq resources help privacy safety consent questions support'}

@@ -10,7 +10,7 @@ const PSYCH=()=>window.AfterDarkPsychQuizBridge;
 const BOOKMARK_KEY='afterdark_reading_places_v1';
 const FORMAT='afterdark-private-quiz-transfer';
 const VERSION=1;
-const allowedTabs=new Set(['atlas','quiz','psych-quiz','psych','ideas','chat','howto','guide','notebook']);
+const allowedTabs=new Set(['atlas','quiz','psych-quiz','psych','ideas','howto','guide','notebook']);
 const el=(tag,text,cls)=>{
  const e=document.createElement(tag);
  if(text!==undefined)e.textContent=text;
@@ -64,7 +64,7 @@ function setStatus(message){
  if(feedback)feedback.textContent=message;
 }
 function friendlyTab(tab){
- return {'quiz':'Sexual Preferences Quiz','psych-quiz':'Psychology Quiz','howto':'Orgasm Guides','atlas':'Curiosity Cabinet','psych':'Psychology Library','ideas':'Idea Lab','chat':'Ask Mira','guide':'Resources','notebook':'My Notebook'}[tab]||'your reading';
+ return {'quiz':'Sexual Preferences Quiz','psych-quiz':'Psychology Quiz','howto':'Orgasm Guides','atlas':'Curiosity Cabinet','psych':'Psychology Library','ideas':'Idea Lab':'Ask Mira','guide':'Resources','notebook':'My Notebook'}[tab]||'your reading';
 }
 function goTo(tab){
  if(tab==='quiz'){DIRECT()?.resume?.();return;}

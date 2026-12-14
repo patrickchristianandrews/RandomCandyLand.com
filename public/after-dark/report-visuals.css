@@ -333,7 +333,7 @@
 .report-person-day{display:grid;grid-template-columns:160px 1fr;gap:13px;padding:9px 0;border-bottom:1px solid #e8dce7}
 .report-person-day strong{font:800 11px/1.6 system-ui,sans-serif;color:#765079}
 .report-person-day p{margin:0}
-.report-person-mira-question{padding:11px 14px;margin:8px 0;border-radius:8px;border:1px solid #e3d5e5;background:#faf6fb}
+.report-person-reflection-question{padding:11px 14px;margin:8px 0;border-radius:8px;border:1px solid #e3d5e5;background:#faf6fb}
 @media(max-width:740px){.report-whole-person{padding:17px 13px}.report-person-angles{grid-template-columns:1fr}.report-person-evidence{grid-template-columns:1fr}.report-person-day{grid-template-columns:1fr;gap:2px}.report-person-choice-list{columns:1}}
 @media print{
  #print-document .report-whole-person{border:0!important;padding:0!important;background:#fff!important}
