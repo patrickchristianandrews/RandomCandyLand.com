@@ -28,6 +28,8 @@ try{
   const first=await discovery.evaluate(e=>getComputedStyle(e).transform);await page.waitForTimeout(750);const second=await discovery.evaluate(e=>getComputedStyle(e).transform);assert.notEqual(first,second,'Discovery illustration is not moving');
   await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await discovery.evaluate(e=>getComputedStyle(e).animationName),'none','Reduced motion not respected');await page.emulateMedia({reducedMotion:'no-preference'});
   assert.equal(await page.locator('.uw-discovery-caption').count(),0,'Discovery caption not removed');
+  assert.equal(await page.locator('.ad-home-hero-copy .od-compact-kicker').count(),0,'Redundant homepage wordmark not removed');
+  assert.equal((await page.locator('.ad-home-hero-copy h1').textContent()).replace(/\s+/g,' ').trim(),'Get Comfortable.Get Unwrapped. Live Better.');
   assert(await page.locator('.uw-corner-home').isVisible(),'Corner home logo missing');
   assert.equal(await page.locator('.ad-home-hero-copy').evaluate(e=>getComputedStyle(e).textAlign),'center');
   await page.evaluate(()=>document.querySelector('[data-tab="notebook"]').click());
