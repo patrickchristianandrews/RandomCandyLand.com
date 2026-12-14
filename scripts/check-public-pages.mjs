@@ -213,19 +213,11 @@ if(!amazonHomeSource.includes('candy-home-amazon-link') ||
 const afterDarkManifest=fs.readFileSync('dist/app-manifests/after-dark.webmanifest','utf8');
 if(!homeInstallSource.includes('className="rcl-workshop-header"') ||
     !homeInstallSource.includes("name:'Random AI',url:'/studio/'") ||
-    !homeInstallSource.includes("title:'Unwrapped'") ||
-    !homeInstallSource.includes("href:'/after-dark/'") ||
     !homeInstallSource.includes('className="candyland-world"') ||
     !homeInstallSource.includes('src="/icon.svg"')){
-   console.error('Workshop homepage must keep the Random AI shortcut, original brand icon, Explorer Candyland carousel and distinct Unwrapped destination.');failures++;
+   console.error('Workshop homepage must keep the Random AI shortcut, original brand icon, Explorer Candyland carousel.');failures++;
 }
-if(!homeInstallSource.includes("title:'Unwrapped'")||
-   !homeInstallSource.includes("name:'Unwrapped'")||
-   !homeInstallSource.includes("There's more to you. Understand every layer. Appreciate the whole person.")||
-   !afterDarkManifest.includes('"name": "Unwrapped | Random Candy Land"')||
-   !afterDarkManifest.includes('/tool-icons/unwrapped.svg')){
-  console.error('Unwrapped homepage, tagline or installable app branding is missing.');failures++;
-}
+if(homeInstallSource.includes("title:'Unwrapped'")||homeInstallSource.includes("name:'Unwrapped'")||homeInstallSource.includes("href:'/after-dark/'")||homeInstallSource.includes("id:'discovery'")){console.error('Unwrapped must no longer be promoted as a Random Candy Land application.');failures++;}
 // The complete fictional reports are produced from real quiz state during CI, not manually written prose.
 for(const filename of ['complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf','complete-rowan-ellis-comparison.pdf','complete-rowan-current-partner-report.pdf','complete-rowan-prospective-partner-report.pdf']){
  const pdfPath='dist/after-dark/report-samples/'+filename;
@@ -514,7 +506,6 @@ const toolIcons = [
   'tool-icons/casino.svg',
   'tool-icons/simon.svg',
   'tool-icons/candy-match.svg',
-  'tool-icons/unwrapped.svg',
   'tool-icons/osint-academy.svg',
   'tool-icons/the-corridors.svg',
   'tool-icons/the-docket.svg',
@@ -803,23 +794,9 @@ if(homeInstallSource.includes('candyland-grouped-collections') ||
    !homeInstallSource.includes('<details className="candyland-install-apps"')){
   console.error('Homepage must show the game shelves and install options without Meridian Universe promotion.'); failures++;
 }
-// Keep Unwrapped concise: one branded card with explanation, no oversized report grid.
-const categoryBlock=homeInstallSource.slice(homeInstallSource.indexOf('const COLLECTIONS = ['),homeInstallSource.indexOf('] as const;',homeInstallSource.indexOf('const COLLECTIONS = [')));
-const homepageStyle=fs.readFileSync('src/index.css','utf8');
-if(!/^const COLLECTIONS = \[\s*\{id:'discovery'/.test(categoryBlock) ||
-   !homeInstallSource.includes('candyland-unwrapped-feature-card') ||
-   !homeInstallSource.includes('candyland-unwrapped-feature-description') ||
-   !homeInstallSource.includes('Explore your intimate side. Understand the whole person.') ||
-   !homeInstallSource.includes('partner-friendly reports') ||
-   !homeInstallSource.includes("href:'/after-dark/'") ||
-   !homeInstallSource.includes('/tool-icons/unwrapped.svg') ||
-   !homeInstallSource.includes('candyland-unwrapped-feature-cta') ||
-   homeInstallSource.includes('candyland-unwrapped-feature-report-panel') ||
-   homeInstallSource.includes('candyland-unwrapped-feature-journey') ||
-   !homepageStyle.includes('candyland-unwrapped-feature-card') ||
-   !homepageStyle.includes('candyland-unwrapped-feature-description')) {
-  console.error('Explore & Understand must lead with the compact Unwrapped logo, useful explanation and one CTA.');failures++;
-}
+// Old Unwrapped pages exist solely to permit private same-origin recovery while visitors migrate.
+const migrationSource=fs.readFileSync('dist/after-dark/migration.js','utf8');
+if(!migrationSource.includes('https://theunwrapping.com')||!migrationSource.includes('legacy-transfer')||!fs.existsSync('dist/after-dark/moved/index.html')||!fs.readFileSync('dist/after-dark/index.html','utf8').includes('/after-dark/migration.js')){console.error('Unwrapped migration and private recovery link must remain available.');failures++;}
 // The approved workshop layout puts the ORIGINAL app logo immediately to the right
 // of the "Random Candy Land" wordmark at the right end of the navigation bar.
 const featuredHeader=homeInstallSource.slice(homeInstallSource.indexOf('<header className="rcl-workshop-header"'),homeInstallSource.indexOf('</header>')+9);

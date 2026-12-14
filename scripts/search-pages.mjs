@@ -93,27 +93,6 @@ export const pages = [
     "Choose a short lesson, try its challenge and refine a prompt you can use in Random AI. Practice writing, research, images and code with guided exercises and a live Prompt Builder."
   ],
   [
-    "/after-dark/",
-    "Unwrapped | Self-Discovery & Relationship Quizzes",
-    "Explore psychology, communication and adult interests with Unwrapped quizzes. Create personal reports and choose what to share in partner comparisons. Ages 18+.",
-    "Understand yourself and share what matters",
-    "Take the psychology quiz, the adult interests quiz or both. Use your answers to explore personal themes, create a report and choose specific information to share with a partner."
-  ],
-  [
-    "/after-dark/psychology-lab/",
-    "Clue Compass | Habits, Curiosity & Psychology Quiz",
-    "Explore everyday habits, comfort and curiosity with the Clue Compass questionnaire. Read possible interpretations and research-aware explanations for adults.",
-    "Explore habits without jumping to conclusions",
-    "Start with everyday-life questions and explore themes in comfort, sensation and curiosity. Read possible interpretations alongside their limits; a daily habit does not establish an intimate preference."
-  ],
-  [
-    "/after-dark/report-samples/",
-    "Unwrapped Report Samples | Personal & Partner File Guide",
-    "Preview fictional Unwrapped personal and partner reports. Learn which PDF or JSON file to download, share or import for a consent-selected comparison.",
-    "Preview reports and choose the right file",
-    "See fictional examples before completing your quizzes. Use a PDF for reading, a private JSON backup for restoring answers and a consent-selected JSON file for partner comparisons."
-  ],
-  [
     "/curiosity/",
     "The Wonder Index | Curious Ideas & Research Discovery",
     "Discover thought-provoking ideas, psychology research and surprising patterns in real data. Choose a short read, explore publications or test a correlation.",

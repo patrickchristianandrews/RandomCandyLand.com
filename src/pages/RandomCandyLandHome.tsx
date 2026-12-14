@@ -71,7 +71,6 @@ function isRunningInstalledCandyLand(): boolean {
 // These routes each have a separate web-app manifest and start URL.
 const INSTALL_CHOICES = [
   {icon:'/icon.svg',name:'Full Candy Land',url:'/'},
-  {icon:'/tool-icons/unwrapped.svg',name:'Unwrapped',url:'/after-dark/'},
   {icon:'/tool-icons/trumpagotchi-2.svg',name:'Trumpagotchi OG',url:'/trump/'},
   {icon:'/trumpagotchi-fm1/pixel-icon.svg',name:'FM-1 Trumpagotchi',url:'/trumpagotchi-fm1/'},
   {icon:'/tool-icons/goo-rush.svg',name:'Goo Rush',url:'/goo-rush/'},
@@ -87,9 +86,8 @@ const INSTALL_CHOICES = [
   {icon:'/tool-icons/wonder-index.svg',name:'The Wonder Index',url:'/curiosity/'},
 ] as const;
 
-const TOOL_MENU_NAMES = ['Unwrapped','Trumpagotchi OG','FM-1 Trumpagotchi','Goo Rush','Candy Poker','Simon Says','Candy Match','Trace Public Sources','The Corridors','The Docket','Random AI','AI Academy','The Wonder Index'] as const;
+const TOOL_MENU_NAMES = ['Trumpagotchi OG','FM-1 Trumpagotchi','Goo Rush','Candy Poker','Simon Says','Candy Match','Trace Public Sources','The Corridors','The Docket','Random AI','AI Academy','The Wonder Index'] as const;
 const TOOL_MENU_ICONS = [
-  '/tool-icons/unwrapped.svg',
   '/tool-icons/trumpagotchi-2.svg',
   '/trumpagotchi-fm1/pixel-icon.svg',
   '/tool-icons/goo-rush.svg',
@@ -105,23 +103,21 @@ const TOOL_MENU_ICONS = [
 ] as const;
 
 const PORTALS: Portal[] = [
-  {icon:TOOL_MENU_ICONS[0],title:'Unwrapped',blurb:"There's more to you. Understand every layer. Appreciate the whole person. Explore psychology, feelings, attraction, communication and relationships, then share what matters through quizzes, guides and partner-friendly reports.",kind:'discovery',label:'KNOW YOURSELF · SHARE MORE · 18+',palette:'purple',href:'/after-dark/'},
-  {icon:TOOL_MENU_ICONS[1],title:'Trumpagotchi OG',blurb:"The original talking Trumpagotchi: care for him, play mini-games, and hear complete recorded reactions.",kind:'ongoing',label:'RETRO DIGIPET',palette:'peach',oldPet:true},
-  {icon:TOOL_MENU_ICONS[2],title:'FM-1 Trumpagotchi',blurb:"A playful pixel-art digital pet with food, praise, cleaning, naps, news and music. Keep your tiny pet happy.",kind:'ongoing',label:'NOW PLAYABLE · PIXEL PET',palette:'pink',href:'/trumpagotchi-fm1/'},
-  {icon:TOOL_MENU_ICONS[3],title:'GOO RUSH! — Candy Arcade',blurb:"A lightning-fast candy-hunting game with combos, fever bonuses, same-screen 2-player duels, daily puzzles, and friend challenges.",kind:'multiplayer',label:'NEW · SOLO & MULTIPLAYER',palette:'pink',href:'/goo-rush/',multiplayer:'same-screen',duration:'5–15 MIN'},
-  {icon:TOOL_MENU_ICONS[4],title:'Candy Land Poker',blurb:'Play five-card draw poker against Candybot or invite a friend. Exchange up to three cards, compete across five rounds, and see exactly why each winning hand wins. Virtual chips only.',kind:'multiplayer',label:'FIVE-CARD DRAW · SOLO OR ONLINE FRIEND',palette:'purple',href:'/candy-casino/',multiplayer:'online',duration:'5–30 MIN'},
-  {icon:TOOL_MENU_ICONS[5],title:'Candy Simon Says!',blurb:"Watch four adorable musical gummies light up, then repeat the candy pattern to win stars and reach the next level.",kind:'quick',label:'NEW · MUSIC MEMORY',palette:'peach',href:'/candy-simon/'},
-  {icon:TOOL_MENU_ICONS[6],title:'Candy Match!',blurb:"Flip colorful mystery cards, find two of the same candy, build your memory and beat your best score.",kind:'multiplayer',label:'NEW · MATCHING PAIRS',palette:'purple',href:'/candy-match/',multiplayer:'same-screen',duration:'5–15 MIN'},
-  {icon:TOOL_MENU_ICONS[7],title:'Trace Public Sources Dictionary',blurb:'Search public records, verify sources, find live camera networks, and organize your findings.',kind:'research',label:'RESEARCH REFERENCE',palette:'blue',href:'/osint-academy/'},
+  {icon:TOOL_MENU_ICONS[0],title:'Trumpagotchi OG',blurb:"The original talking Trumpagotchi: care for him, play mini-games, and hear complete recorded reactions.",kind:'ongoing',label:'RETRO DIGIPET',palette:'peach',oldPet:true},
+  {icon:TOOL_MENU_ICONS[1],title:'FM-1 Trumpagotchi',blurb:"A playful pixel-art digital pet with food, praise, cleaning, naps, news and music. Keep your tiny pet happy.",kind:'ongoing',label:'NOW PLAYABLE · PIXEL PET',palette:'pink',href:'/trumpagotchi-fm1/'},
+  {icon:TOOL_MENU_ICONS[2],title:'GOO RUSH! — Candy Arcade',blurb:"A lightning-fast candy-hunting game with combos, fever bonuses, same-screen 2-player duels, daily puzzles, and friend challenges.",kind:'multiplayer',label:'NEW · SOLO & MULTIPLAYER',palette:'pink',href:'/goo-rush/',multiplayer:'same-screen',duration:'5–15 MIN'},
+  {icon:TOOL_MENU_ICONS[3],title:'Candy Land Poker',blurb:'Play five-card draw poker against Candybot or invite a friend. Exchange up to three cards, compete across five rounds, and see exactly why each winning hand wins. Virtual chips only.',kind:'multiplayer',label:'FIVE-CARD DRAW · SOLO OR ONLINE FRIEND',palette:'purple',href:'/candy-casino/',multiplayer:'online',duration:'5–30 MIN'},
+  {icon:TOOL_MENU_ICONS[4],title:'Candy Simon Says!',blurb:"Watch four adorable musical gummies light up, then repeat the candy pattern to win stars and reach the next level.",kind:'quick',label:'NEW · MUSIC MEMORY',palette:'peach',href:'/candy-simon/'},
+  {icon:TOOL_MENU_ICONS[5],title:'Candy Match!',blurb:"Flip colorful mystery cards, find two of the same candy, build your memory and beat your best score.",kind:'multiplayer',label:'NEW · MATCHING PAIRS',palette:'purple',href:'/candy-match/',multiplayer:'same-screen',duration:'5–15 MIN'},
+  {icon:TOOL_MENU_ICONS[6],title:'Trace Public Sources Dictionary',blurb:'Search public records, verify sources, find live camera networks, and organize your findings.',kind:'research',label:'RESEARCH REFERENCE',palette:'blue',href:'/osint-academy/'},
   {icon:'/tool-icons/osint-academy.svg',title:'Executive Directory',blurb:'Find customer escalation teams, executive business emails, and support numbers.',kind:'research',label:'CUSTOMER ESCALATIONS',palette:'blue',href:'/executive-directory/',duration:'FIND A CONTACT ↗'},
-  {icon:TOOL_MENU_ICONS[8],title:'The Corridors: Rise to Power',blurb:'Enter seven chapters of shifting political alliances. Negotiate with factions and uncover the decisions behind closed doors.',kind:'story',label:'INTERACTIVE POLITICAL STORY',palette:'blue',href:'/the-corridors/',duration:'30–60 MIN'},
-  {icon:TOOL_MENU_ICONS[9],title:'The Docket',blurb:'Enter the courtroom. Review evidence, question witnesses, build a case and navigate five investigations, verdicts, and appeals.',kind:'story',label:'LEGAL INVESTIGATION SIMULATION',palette:'peach',href:'/the-docket/',duration:'30–60 MIN'},
+  {icon:TOOL_MENU_ICONS[7],title:'The Corridors: Rise to Power',blurb:'Enter seven chapters of shifting political alliances. Negotiate with factions and uncover the decisions behind closed doors.',kind:'story',label:'INTERACTIVE POLITICAL STORY',palette:'blue',href:'/the-corridors/',duration:'30–60 MIN'},
+  {icon:TOOL_MENU_ICONS[8],title:'The Docket',blurb:'Enter the courtroom. Review evidence, question witnesses, build a case and navigate five investigations, verdicts, and appeals.',kind:'story',label:'LEGAL INVESTIGATION SIMULATION',palette:'peach',href:'/the-docket/',duration:'30–60 MIN'},
   {icon:'/tool-icons/image-studio.svg',title:'Image Studio',blurb:'Create AI images from an idea, choose a shape and model, then download or save your art.',kind:'learning',label:'AI IMAGE MAKER',palette:'pink',href:'/image-studio/'},
-  {icon:TOOL_MENU_ICONS[11],title:'AI Academy',blurb:'Stop guessing what to type. Master prompting with 13 illustrated lessons, hands-on challenges, interactive quizzes and a live Prompt Builder.',kind:'learning',label:'FREE LEARNING LAB · 13 LESSONS',palette:'blue',href:'/ai-academy/',duration:'SELF-PACED COURSE'},
+  {icon:TOOL_MENU_ICONS[10],title:'AI Academy',blurb:'Stop guessing what to type. Master prompting with 13 illustrated lessons, hands-on challenges, interactive quizzes and a live Prompt Builder.',kind:'learning',label:'FREE LEARNING LAB · 13 LESSONS',palette:'blue',href:'/ai-academy/',duration:'SELF-PACED COURSE'},
 ];
 
 const COLLECTIONS = [
-  {id:'discovery',title:'Explore & Understand',description:'A fuller picture of who you are—psychology, personal interests, relationships and how to express what matters.',symbol:'🌙',time:'DISCOVER · CONNECT'},
   {id:'research',title:'Public Research',description:'Find public records and learn how to check them.',symbol:'🔎',time:'REFERENCE'},
   {id:'multiplayer',title:'Multiplayer & Play Together',description:'Play with other people. Online rooms and same-screen modes are clearly marked.',symbol:'👥',time:'PLAY TOGETHER'},
   {id:'quick',title:'Quick Games',description:'Jump in for a round, puzzle or friendly challenge. No long commitment.',symbol:'⚡',time:'2–15 MIN'},
@@ -135,7 +131,6 @@ const MAP_STOPS = [
   {name: 'Story District', detail: 'Navigate political alliances or build a case in court.', art: '/world-scenes/stories.webp', target: '#shelf-story', action: 'Browse stories', color: 'violet'},
   {name: 'Pet Park', detail: 'Feed, play with, and check in on your tiny companions.', art: '/world-scenes/pets.webp', target: '#shelf-ongoing', action: 'Meet the pets', color: 'mint'},
   {name: 'Wonder Index', detail: 'Follow curious ideas, new research, and strange correlations.', art: '/world-scenes/wonder.webp', target: '#curiosity-spotlight-title', action: 'Explore the index', color: 'blue'},
-  {name: 'Unwrapped', detail: 'Explore your personality, interests, and relationships. Ages 18+.', art: '/world-scenes/unwrapped.webp', target: '/after-dark/', action: 'Open Unwrapped', color: 'violet'},
   {name: 'Image Studio', detail: 'Create AI images from your own prompts, styles, shapes and models.', art: '/world-scenes/wonder.webp', target: '/image-studio/', action: 'Make an image', color: 'violet'},
   {name: 'Research Library', detail: 'Find public records, verify sources, or look up a customer escalation contact.', art: '/world-scenes/research.webp', target: '#shelf-research', action: 'Browse research tools', color: 'blue'},
 ] as const;
@@ -362,10 +357,9 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
               const games = PORTALS.filter(portal => portal.kind === group.id);
               return (<>
                 <section className={'candyland-play-shelf candyland-play-shelf-'+group.id} key={group.id} aria-labelledby={'shelf-'+group.id}>
-                  {group.id !== "discovery" && (
                   <div className="candyland-play-shelf-heading">
                     <div className="candyland-play-shelf-lead">
-                      <span className="candyland-play-shelf-emoji" aria-hidden="true">{group.id === 'discovery' ? <img src="/tool-icons/unwrapped.svg" width={40} height={40} alt="" loading="lazy" /> : group.symbol}</span>
+                      <span className="candyland-play-shelf-emoji" aria-hidden="true">{group.symbol}</span>
                       <div>
                         <h2 id={'shelf-'+group.id}>{group.title}</h2>
                         <p>{group.description}</p>
@@ -373,43 +367,25 @@ export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomePr
                     </div>
                     <span className="candyland-play-shelf-time">{group.time} · {games.length} {games.length===1 ? 'experience' : 'experiences'}</span>
                   </div>
-                  )}
                   <nav className="candyland-hero-tools" data-count={games.length} aria-label={group.title}>
                     {games.map(portal => {
                       const content = <>
                         <span className="candyland-hero-tool-image">
-                          <span className="candyland-unwrapped-logo-glow" aria-hidden="true" />
                           <img src={portal.icon} width={120} height={120} alt="" loading="lazy" />
 
                         </span>
                         <span className="candyland-hero-tool-info">
-                          {portal.kind === 'discovery' ? (
-                            <>
-                              <span className="candyland-unwrapped-feature-eyebrow">✦ A DIFFERENT KIND OF SELF-DISCOVERY · 18+</span>
-                              <span className="candyland-hero-tool-name">{portal.title}</span>
-                              <span className="candyland-unwrapped-feature-body">
-                                <span className="candyland-unwrapped-feature-headline">Explore your intimate side. Understand the whole person.</span>
-                                <span className="candyland-unwrapped-feature-description">Explore your intimate side or broader psychology separately, or blend both for a holistic understanding of how everything connects. Explore practical toy-use guides for male and female anatomy, plus tailored reading suggestions in your private report. Choose exactly which highlights to share, then compare selected partner reports for communication and understanding.</span>
-                                <span className="candyland-unwrapped-feature-output-title">EXPLORE EVERY LAYER · TAKE HOME REAL INSIGHTS</span>
-                                <span className="candyland-unwrapped-feature-footer">
-                                  <span className="candyland-unwrapped-feature-help">Private, self-paced reflection · Adults 18+ · Not a clinical assessment</span>
-                                  <span className="candyland-unwrapped-feature-cta">Explore Unwrapped <span aria-hidden="true">↗</span></span>
-                                </span>
-                              </span>
-                            </>
-                          ) : (
-                            <>
+                          <>
                               <span className="candyland-hero-tool-name">{portal.title}</span>
                               <span className="candyland-hero-tool-blurb">{portal.blurb}</span>
                               <span className="candyland-hero-tool-duration">{portal.kind === 'research' ? (portal.duration || 'OPEN DICTIONARY ↗') : portal.duration || (group.id === 'quick' ? '5–15 MIN' : group.id === 'ongoing' ? 'DROP IN ANYTIME' : 'EXPLORE')}</span>
                               {portal.kind !== 'research' && <span className={'candyland-multiplayer-tag '+(portal.multiplayer||'single')}>{portal.multiplayer==='online'?'🌐 Online friends · relay required':portal.multiplayer==='same-screen'?'👥 Same-screen multiplayer':'👤 Single-player / solo'}</span>}
                             </>
-                          )}
                         </span>
                       </>;
                       return portal.oldPet
                         ? <button key={portal.title} type="button" onClick={onNavigateToTrump} className="candyland-hero-tool-link" aria-label={'Open '+portal.title}>{content}</button>
-                        : <a key={portal.title} href={portal.href} className={'candyland-hero-tool-link'+(portal.kind === 'discovery' ? ' candyland-unwrapped-feature-card' : '')} aria-label={'Open '+portal.title}>{content}</a>;
+                        : <a key={portal.title} href={portal.href} className="candyland-hero-tool-link" aria-label={'Open '+portal.title}>{content}</a>;
                     })}
                   </nav>
                 </section>
