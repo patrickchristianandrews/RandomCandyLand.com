@@ -1,6 +1,7 @@
 // Browser-level regression checks for After Dark, requiring no npm test packages.
 // Uses Chrome DevTools Protocol and the runner's installed Google Chrome.
 import fs from 'node:fs';
+import { chromium } from 'playwright';
 import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
@@ -8,7 +9,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { setTimeout as delay } from 'node:timers/promises';
 
 const root=path.resolve('dist');
-const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml'};
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.pdf':'application/pdf','.webmanifest':'application/manifest+json'};
 const server=http.createServer((req,res)=>{
   const uri=decodeURIComponent((req.url||'/').split('?')[0]);
   const filename=path.resolve(root,'.'+uri,(uri.endsWith('/')||!path.extname(uri))?'index.html':'');
@@ -20,7 +21,7 @@ const server=http.createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const port=server.address().port;
-const chrome=['google-chrome','chromium','chromium-browser'].find(c=>spawnSync('which',[c]).status===0);
+const chrome=process.env.CHROME_BIN || ['google-chrome','chromium','chromium-browser'].find(c=>spawnSync('which',[c]).status===0) || chromium.executablePath();
 if(!chrome)throw new Error('Browser smoke tests need Chrome or Chromium');
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'rcd-chrome-'));
 const chromeLogPath=path.join(profile,'chrome-startup.log');

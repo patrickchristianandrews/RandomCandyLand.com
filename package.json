@@ -1,47 +1,19 @@
 {
-  "name": "react-example",
+  "name": "theunwrapping",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "tsx server.ts",
-    "build": "npm run build:holiday-feeds && node scripts/refresh-amazon-grocery.mjs && vite build && node scripts/build-standalone.mjs && node scripts/check-visitor-copy.mjs && python3 scripts/install-liquid-wave.py && npm run verify:holiday-feeds",
-    "start": "node server.ts",
-    "preview": "vite preview",
-    "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit",
-    "audit:copy": "node scripts/check-visitor-copy.mjs",
-    "build:holiday-feeds": "node --input-type=module -e \"import {readFileSync} from 'node:fs'; const fresh=(file,key)=>{try{const data=JSON.parse(readFileSync('public/deals/'+file,'utf8')); const age=Date.now()-Date.parse(data.generatedAt); return Array.isArray(data[key])&&age>=0&&age<1800000;}catch{return false;}}; if(!fresh('live-feed.json','deals')||!fresh('ad-scans.json','ads')){await import('./scripts/refresh-holiday-deals.mjs'); await import('./scripts/cache-holiday-deal-images.mjs');} if(!fresh('live-feed.json','deals')||!fresh('ad-scans.json','ads'))throw new Error('Holiday catalog build artifacts missing or stale');\"",
-    "verify:holiday-feeds": "node --input-type=module -e \"import {readFileSync} from 'node:fs'; for(const [file,key] of [['live-feed.json','deals'],['ad-scans.json','ads']]){const data=JSON.parse(readFileSync('dist/deals/'+file,'utf8')); if(!Array.isArray(data[key])||!Number.isFinite(Date.parse(data.generatedAt)))throw new Error('Invalid published holiday feed: '+file); console.log('Published holiday '+key+': '+data[key].length+' at '+data.generatedAt);}\""
+  "engines": {
+    "node": ">=22"
   },
-  "dependencies": {
-    "@google/genai": "^2.4.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/canvas-confetti": "^1.9.0",
-    "@types/three": "^0.186.0",
-    "@types/ws": "^8.18.2",
-    "@vitejs/plugin-react": "^6.1.1",
-    "canvas-confetti": "^1.9.4",
-    "dotenv": "^17.2.3",
-    "express": "^4.21.2",
-    "lucide-react": "^0.546.0",
-    "motion": "^12.23.24",
-    "qrcode.react": "^4.2.0",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
-    "three": "^0.186.1",
-    "vite": "^8.3.0",
-    "ws": "^8.22.0"
+  "scripts": {
+    "build:assets": "node scripts/build.mjs",
+    "build": "node scripts/build.mjs && node scripts/generate-unwrapped-demo-reports.mjs && node scripts/verify.mjs",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "autoprefixer": "^10.4.21",
-    "esbuild": "^0.25.0",
-    "tailwindcss": "^4.3.3",
-    "tsx": "^4.21.0",
-    "typescript": "^7.0.2",
-    "@types/express": "^4.17.21"
+    "playwright": "^1.56.0",
+    "sharp": "^0.34.0",
+    "wrangler": "^4.0.0"
   }
 }

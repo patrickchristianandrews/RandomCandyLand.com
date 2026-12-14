@@ -1,4 +1,7 @@
-/liquid-wave/neon-tides-install/*
-  Cache-Control: no-store, max-age=0, must-revalidate
-/liquid-wave/install/*
-  Cache-Control: no-store, max-age=0, must-revalidate
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/after-dark/report-samples/*.pdf
+  Content-Type: application/pdf
