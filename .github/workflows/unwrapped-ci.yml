@@ -1,0 +1,25 @@
+name: Unwrapped standalone build and verification
+on:
+  push:
+    branches: [unwrapped-cloudflare-migration, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unwrapped-cloudflare-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
