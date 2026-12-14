@@ -45,15 +45,20 @@ jobs:
         run: |
           set -euo pipefail
           base=https://theunwrapping.com
-          for n in {1..12}; do
-            if curl -fsS --max-time 15 "$base/" -o /tmp/uw-home && grep -qi Unwrapped /tmp/uw-home; then
+          ready=0
+          for n in {1..18}; do
+            if curl -fsS --max-time 15 "$base/?release=pathways9&attempt=$n" -o /tmp/uw-home &&
+              grep -q "unwrapped-ui.css?v=pathways9" /tmp/uw-home &&
+              grep -q 'id="uw-pathways"' /tmp/uw-home &&
+              curl -fsS --max-time 30 "$base/after-dark/unwrapped-ui.css?v=pathways9&attempt=$n" -o /tmp/uw-style &&
+              grep -q "standalone interface refresh" /tmp/uw-style; then
+              ready=1
               break
             fi
+            echo "Production release marker not yet visible (attempt $n)"
             sleep 5
           done
-          grep -qi Unwrapped /tmp/uw-home
-          grep -q "unwrapped-ui.css?v=pathways9" /tmp/uw-home
-          curl -fsS --max-time 30 "$base/after-dark/unwrapped-ui.css?v=pathways9" | grep -q "standalone interface refresh"
+          test "$ready" = 1 || { echo "::error::Production did not serve the expected release marker"; exit 1; }
           for report in rowan-personal-report ellis-personal-report rowan-current-partner-report rowan-prospective-partner-report rowan-ellis-comparison; do
             curl -fsS --max-time 30 "$base/after-dark/report-samples/complete-$report.pdf" -o /tmp/uw-report.pdf
             test "$(head -c 5 /tmp/uw-report.pdf)" = '%PDF-'
