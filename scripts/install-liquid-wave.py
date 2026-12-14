@@ -2,7 +2,7 @@
 """Publish the Liquid Wave FM-1 installer at /liquid-wave/install/ from the newest foma release.
 
 Runs inside the site's deploy workflow AFTER the page checks. It never fails the build:
-on any problem it publishes a short notice page that links to the GitHub releases instead.
+on any problem it publishes a short notice page that links to the Pocket Wave 7 release instead.
 Test mode: LIQUID_ZIP=/path/to/Pocket-Wave-complete.zip skips the network.
 """
 import hashlib, io, json, os, re, shutil, sys, time, urllib.request, zipfile
@@ -72,17 +72,12 @@ def notice(reason):
         '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<title>Liquid Wave FM-1 installer</title></head><body style="font:16px/1.5 system-ui;max-width:640px;margin:40px auto;padding:0 16px;color:#4a2a3a;background:#fff6fb">'
         '<h1>Liquid Wave FM-1 installer</h1><p>The installer is temporarily unavailable on this page.</p>'
-        '<p>You can still download the package from <a href="%s">the GitHub releases</a>. '
-        'It is experimental and has not been tested on a real FM-1.</p><p><a href="/liquid-wave/">Back to Liquid Wave</a></p></body></html>' % RELEASES)
+        '<p>You can still download the package from <a href="%s">the Pocket Wave 7 release</a>. '
+        'It is experimental and has not been tested on a real FM-1.</p><p><a href="/liquid-wave/">Back to Liquid Wave</a></p></body></html>' % (RELEASES + '/tag/pocket-wave-7'))
     (DEST / 'index.html').write_text(add_site_analytics(page), encoding='utf-8')
     print('::warning::Liquid Wave installer not published: ' + reason)
 
 def newest_package():
-    if os.environ.get('LIQUID_BETA') == '1':
-        # Public release asset URL does not consume GitHub REST API rate limits.
-        tag = 'advanced-liquid-wave-beta'
-        asset = 'Advanced-Liquid-Wave-beta.zip'
-        return get(RELEASES + '/download/' + tag + '/' + asset), {'tag_name': tag}, asset
     local = os.environ.get('LIQUID_ZIP')
     if local: return Path(local).read_bytes(), {'tag_name': 'local-test', 'published_at': ''}, Path(local).name
     # Keep the original installer at the previously verified stable package.
@@ -106,14 +101,6 @@ def main():
         m = re.search(r'firmware sha256:\s*([0-9a-f]{64})', rev)
         if not m: raise RuntimeError('package has no firmware checksum to verify against')
         if m.group(1) != sha: raise RuntimeError('firmware checksum mismatch')
-        # Reject an older beta rather than silently publish it under the newest link.
-        if os.environ.get('LIQUID_BETA') == '1':
-            expected = os.environ.get('LIQUID_BETA_SHA256', '8ee175200cd9f3d47f6b88ef9fbc3938b9c54c050e094ce1da6ba0779f9ce116')
-            if sha != expected:
-                # A later release may be newer. Compare directly with the current FWSC asset.
-                current = get(RELEASES + '/download/advanced-liquid-wave-beta/Advanced-Liquid-Wave-beta.fwsc')
-                if hashlib.sha256(current).hexdigest() != sha:
-                    raise RuntimeError('beta ZIP and current FWSC release do not match')
         revision = re.search(r'(?im)^(?:git (?:commit|revision)|commit|revision|source revision|source commit):\s*([0-9a-f]{7,40})', rev)
         revision_id = revision.group(1) if revision else ''
         shutil.rmtree(DEST, ignore_errors=True); DEST.mkdir(parents=True)
@@ -130,12 +117,6 @@ def main():
                 s = s.replace('../browser-toy/index.html', '/liquid-wave/')
                 if rel_path.as_posix() == 'index.html':
                     s = re.sub(r'(<body[^>]*>)', r'\1\n<p style="margin:8px 14px"><a href="/liquid-wave/">&larr; Back to Liquid Wave</a></p>', s, count=1)
-                if os.environ.get('LIQUID_BETA') == '1' and rel_path.as_posix() == 'index.html':
-                    s = re.sub(r'(<body[^>]*>)', r'\1<p style="margin:12px;padding:12px;border:2px solid #b77836"><strong>Advanced Liquid Wave Beta</strong> — Experimental hardware firmware. Emulator tested; physical FM-1 unverified. Back up settings and read Rescue before installing.</p>', s, count=1)
-                if rel_path.as_posix() == 'index.html' and os.environ.get('LIQUID_BETA') == '1':
-                    # Distinguish exact binary builds in the UI, even when the beta tag is reused.
-                    badge = '<p style="margin:12px;font:13px monospace">Firmware SHA-256: <code style="overflow-wrap:anywhere">' + sha + '</code></p>'
-                    s = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + badge, s, count=1)
                 if rel_path.suffix.lower() == '.html': s = add_site_analytics(s)
                 b = s.encode('utf-8')
             out.write_bytes(b)
@@ -146,48 +127,6 @@ def main():
     except Exception as ex:
         notice(str(ex))
     return 0
-
-
-def publish_wifi():
-    """Keep the native Wi-Fi build separate; verify its own package and installer."""
-    dest = DIST / 'liquid-wave' / 'wifi-install'
-    tag = 'advanced-liquid-wave-wifi-experimental'
-    url = RELEASES + '/download/' + tag + '/Advanced-Liquid-Wave-WiFi-ocean-installer.zip'
-    try:
-        with zipfile.ZipFile(io.BytesIO(get(url))) as z:
-            raw = z.read('firmware.fwsc')
-            meta = json.loads(z.read('release.json'))
-            sha = hashlib.sha256(raw).hexdigest()
-            product = ''.join(chr((raw[i*48+47]-i-1)&255) for i in range(20) if raw[i*48+47]!=125)
-            if (len(raw) != 611496 or product != 'FM-1_9600' or
-                meta.get('revision') != 'da38931161a3e8e7b9f4b74eb0fb27f0b788b423' or
-                meta.get('firmware_sha256') != sha or sha != 'e197ba2c49029fa46343b6da75723635e81f6a8c181df79bf434319ed8c50f79' or b'FELUCCA-LOADER-1' not in raw):
-                raise RuntimeError('Wi-Fi firmware identity or checksum mismatch')
-            html = z.read('index.html').decode('utf-8')
-            if 'id="go"' not in html or 'FM-1_9600' not in html or '"pkg": "firmware.fwsc"' not in html:
-                raise RuntimeError('Wi-Fi Web MIDI installer does not match this firmware')
-            # The native USB descriptor is Liquid Wave WiFi, not FM-1.
-            # Extend only the port-name allowlist; retain the actual FM-1 SysEx handshake.
-            old_filter = '/fm-?1|felucca|ota|composite|sinco|usb-midi/i'
-            new_filter = '/fm-?1|felucca|ota|composite|sinco|usb-midi|liquid[ -]?wave/i'
-            if old_filter in html:
-                html = html.replace(old_filter, new_filter)
-            elif new_filter not in html:
-                raise RuntimeError('Wi-Fi MIDI device-name filter not recognized')
-            html = html.replace('href="../"', 'href="/liquid-wave/"')
-            shutil.rmtree(dest, ignore_errors=True)
-            dest.mkdir(parents=True)
-            (dest / 'index.html').write_text(add_site_analytics(html), encoding='utf-8')
-            (dest / 'firmware.fwsc').write_bytes(raw)
-            (dest / 'release.json').write_text(json.dumps(meta, indent=2), encoding='utf-8')
-            print('Wi-Fi installer published, verified firmware sha256 ' + sha)
-    except Exception as ex:
-        # Do not substitute the standard firmware or display a fake install button.
-        shutil.rmtree(dest, ignore_errors=True)
-        dest.mkdir(parents=True)
-        page = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wi-Fi installer unavailable</title></head><body style="font:16px system-ui;max-width:640px;margin:40px auto;padding:16px"><h1>Wi-Fi + Radio installer</h1><p>The separate USB installer package could not be retrieved or verified. No firmware will be installed here.</p><p><a href="https://github.com/patrickchristianandrews/foma/releases/tag/advanced-liquid-wave-wifi-experimental">Wi-Fi release</a> · <a href="/liquid-wave/">Back to Liquid Wave</a></p></body></html>'
-        (dest / 'index.html').write_text(add_site_analytics(page), encoding='utf-8')
-        print('::warning::Wi-Fi installer not published: ' + str(ex))
 
 
 def publish_neon_tides():
@@ -238,15 +177,11 @@ def publish_neon_tides():
     except Exception as ex:
         shutil.rmtree(dest, ignore_errors=True)
         dest.mkdir(parents=True)
-        page = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neon Tides test installer</title></head><body style="font:16px system-ui;max-width:640px;margin:40px auto;padding:16px"><h1>Neon Tides test installer</h1><p>The new test package is not available or could not be verified. No installation can start from this page.</p><p><a href="/liquid-wave/wifi-install/">Existing Wi-Fi installer</a> · <a href="/liquid-wave/">Back to Liquid Wave</a></p></body></html>'
+        page = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neon Tides test installer</title></head><body style="font:16px system-ui;max-width:640px;margin:40px auto;padding:16px"><h1>Neon Tides test installer</h1><p>The new test package is not available or could not be verified. No installation can start from this page.</p><p><a href="/liquid-wave/">Back to Liquid Wave</a></p></body></html>'
         (dest / 'index.html').write_text(add_site_analytics(page), encoding='utf-8')
         print('::warning::Neon Tides test installer not published: ' + str(ex))
 
 if __name__ == '__main__':
     main()
-    DEST = DIST / 'liquid-wave' / 'beta-install'
-    os.environ['LIQUID_BETA'] = '1'
-    main()
-    publish_wifi()
     publish_neon_tides()
     sys.exit(0)

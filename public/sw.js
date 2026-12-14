@@ -2,7 +2,7 @@
  * Do not cache API responses, media, uploads, or cross-origin resources.
  * Never delete caches belonging to WebLLM, models, or other browser runtimes.
  */
-const CACHE='random-candy-land-public-v17-gameplay-eight';
+const CACHE='random-candy-land-public-v18-deals';
 const SHELL=['/','/index.html','/manifest.json','/icon-192.png','/icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -16,7 +16,7 @@ self.addEventListener('fetch',event=>{
   const url=new URL(req.url);
   if(url.origin!==self.location.origin || url.pathname.startsWith('/api/'))return;
   // Hardware updater pages must never be served from the offline cache.
-  if(/^\/liquid-wave\/(?:beta-install|install)(?:\/|$)/.test(url.pathname)){
+  if(/^\/liquid-wave\/(?:[a-z-]*-install|install)(?:\/|$)/.test(url.pathname)){
     event.respondWith(fetch(new Request(req,{cache:'no-store'})));
     return;
   }
