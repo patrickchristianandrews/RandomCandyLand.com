@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-14T10:04:46Z",
+  "updatedAt": "2026-12-14T11:00:00Z",
   "offers": [
+    {
+      "id": "dc-peacock-room-shutters-20261217",
+      "title": "Free Peacock Room shutters opening — see Whistler’s masterpiece in daylight",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of Asian Art",
+      "description": "Thursday December 17, 2026, noon–5:30 p.m. ET, West Building Gallery 12, 1050 Independence Ave SW, Washington, DC. On the third Thursday of each month the museum opens the shutters to illuminate Whistler’s ornate painted room and Asian ceramics with natural daylight.",
+      "url": "https://asia.si.edu/whats-on/events/event-series/peacock-room-shutters-opening/",
+      "sourceUrl": "https://asia.si.edu/whats-on/events/event-series/peacock-room-shutters-opening/",
+      "source": "National Museum of Asian Art official event series",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-14",
+      "status": "Listed by provider",
+      "terms": "Museum and public program admission are free. See official schedule; event-specific reservation requirements, capacity and parking costs not confirmed. No checkout testing.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "eventStart": "2026-12-17",
+      "eventEnd": "2026-12-17",
+      "setting": "indoor"
+    },
     {
       "id": "valentine-free-salsa-2026-12-17",
       "title": "Free beginner salsa and bachata dance lessons at The Valentine",
