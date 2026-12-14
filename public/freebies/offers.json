@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:57:38.853Z",
+  "updatedAt": "2026-12-14T05:56:32Z",
   "offers": [
     {
       "id": "dc-usbg-holiday-trains-2026",
@@ -1001,35 +1001,6 @@
       "eventStart": "2026-12-04",
       "eventEnd": "2027-01-04",
       "setting": "outdoor"
-    },
-    {
-      "id": "sf-lets-glow-202612",
-      "title": "Let's Glow SF projection arts festival",
-      "category": "Unique experiences",
-      "brand": "Downtown SF Partnership",
-      "description": "Animated architectural projections by 19 international artists and studios in downtown San Francisco, CA. Dec 4 opening celebration 6–7 p.m. PT, projections 7–10 p.m.; Dec 5–13 projections 5:30–10 p.m. PT.",
-      "url": "https://downtownsf.org/things-to-do/lets-glow-sf",
-      "sourceUrl": "https://downtownsf.org/things-to-do/lets-glow-sf",
-      "source": "Downtown SF Partnership",
-      "costType": "No purchase",
-      "region": "San Francisco, CA",
-      "expiration": "2026-12-13",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free family-friendly festival; free RSVP offered for opening celebration outside Ferry Building. Parking and transport costs not confirmed.",
-      "setting": "outdoor",
-      "eventDates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ]
     },
     {
       "id": "winter-garden-projection-show-202612",
