@@ -151,3 +151,14 @@ body>.wrap{width:100%;box-sizing:border-box;margin-inline:auto}
 .footer{text-align:center}
 @media(max-width:760px){.uw-report-path-card{text-align:left;align-items:start}.top.od-simple-site-header{padding-inline:12px}.uw-corner-home{right:8px;top:7px}}
 }
+
+/* Reserve distinct grid cells for mobile menu and home logo; never overlap. */
+@media screen {
+.top.od-simple-site-header{grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;padding-inline:14px}
+.top.od-simple-site-header>.brand{grid-column:2;grid-row:1;max-width:100%;justify-self:center;min-width:0}
+.top.od-simple-site-header>.top-current{display:none!important}
+.top.od-simple-site-header>.uw-corner-home{position:static;grid-column:3;grid-row:1;justify-self:end;z-index:2}
+.top.od-simple-site-header>#od-nav-toggle{grid-column:1;grid-row:1;min-width:44px;padding:6px;justify-self:start}
+.top.od-simple-site-header>#od-nav-toggle .od-nav-text,.top.od-simple-site-header>#od-nav-toggle .od-nav-chevron{display:none}
+@media(max-width:760px){.top.od-simple-site-header{padding-inline:10px}.top.od-simple-site-header>.brand{gap:7px;font-size:clamp(10px,3vw,14px);letter-spacing:.08em}.top.od-simple-site-header>.brand .uw-brand-icon{width:28px;height:28px}}
+}
