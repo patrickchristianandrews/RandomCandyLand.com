@@ -131,7 +131,8 @@ function preparePrintableReport(mode='readable'){
  window.UnwrappedReportConnections.edition(report,mode);
  if(!report.querySelector('.report-whole-person')||!report.querySelector('.report-visual-dashboard')||!report.querySelector('.report-linked-contents'))throw Error('Edition omitted core synthesis, visuals or contents: '+mode);
  if(mode!=='full'&&(report.querySelector('.report-appendix')||report.textContent.length>=before))throw Error('Short edition retained raw answer appendix or failed to reduce content');
- if(mode==='full'&&report.querySelectorAll('.report-appendix').length!==2)throw Error('Comprehensive report omitted original answer records');
+ if(mode==='full'&&(report.querySelectorAll('.report-appendix').length!==2||report.querySelectorAll('.report-appendix .report-answer').length!==101))throw Error('Comprehensive report omitted original answer records');
+ if(!report.querySelector('.report-discovery-card .report-discovery-evidence'))throw Error('Answer-linked discovery cards missing');
  const main=document.createElement('main');main.id='print-document';main.append(report);
  const style=document.createElement('style');
  style.textContent=`@page{size:A4;margin:13mm 12mm}html,body{background:#fff!important;color:#382643!important}body.print-notebook.print-detailed-report #print-document{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;display:block!important}#print-document .report-demo-caption{padding:13px 16px;margin:0 0 19px;border:2px solid #b384ae;border-radius:10px;color:#553361;background:#f8eff8}#print-document .report-demo-caption strong{font:850 13px system-ui,sans-serif}#print-document .report-demo-caption p{font:600 11px/1.5 system-ui,sans-serif;margin:7px 0 0}#print-document details{display:block!important}#print-document .report-section{break-inside:auto!important}#print-document .report-cross-topic-lens{break-inside:avoid!important}#print-document table{break-inside:auto!important}#print-document tr{break-inside:avoid!important}`;
@@ -312,6 +313,32 @@ async function verifyUploadExperience(aText,bText){
  if($('uc-b').files.length||!empty())throw Error('Remove file did not reset report');
  return{firstFileConfirmation:true,oneFileReport:true,staleReportCleared:true,malformedRejected:true,pdfGuidance:true,privateBackupGuidance:true,duplicateRejected:true,displayNames:true,removeFile:true};
 }
+async function verifyUniversalIntake(aText,bText){
+ const $=id=>document.getElementById(id),wait=async(predicate,label)=>{for(let i=0;i<100;i++){if(predicate())return;await new Promise(r=>setTimeout(r,40));}throw Error('Unified file intake: '+label);};
+ const choose=(files)=>{const dt=new DataTransfer();for(const [body,name,type] of files)dt.items.add(new File([body],name,{type:type||'application/json'}));const input=$('uw-open-picker');input.files=dt.files;input.dispatchEvent(new Event('change',{bubbles:true}));};
+ const status=()=>$('uw-open-status').textContent;
+ const before=JSON.stringify(window.AfterDarkDirectQuizBridge?.exportState?.());
+ const privateBefore=JSON.stringify(window.AfterDarkPsychQuizBridge?.exportState?.());
+ choose([[JSON.stringify({format:'afterdark-private-quiz-transfer',version:1,direct:{},psych:null}),'private.json']]);
+ await wait(()=>status().includes('Nothing has been restored'),'private classification');
+ const oldConfirm=window.confirm;window.confirm=()=>false;
+ try{$('uw-open-action').click();await new Promise(r=>setTimeout(r,80));}finally{window.confirm=oldConfirm;}
+ if(before!==JSON.stringify(window.AfterDarkDirectQuizBridge?.exportState?.())||privateBefore!==JSON.stringify(window.AfterDarkPsychQuizBridge?.exportState?.()))throw Error('Selecting or cancelling a private file changed quiz data');
+ $('uw-open-cancel').click();
+ choose([[aText,'first.json']]);await wait(()=>status().includes('Partner Share file detected'),'one-file classification');
+ $('uw-open-action').click();await wait(()=>status().includes('Report created below'),'single-file routing');
+ if($('uc-print').hidden||!$('uc-results').textContent.includes('Start here'))throw Error('Unified single import missing outcome');
+ choose([[aText,'first.json'],[bText,'second.json']]);await wait(()=>status().includes('Two Partner Share files detected'),'two-file classification');
+ $('uw-open-action').click();await wait(()=>status().includes('Report created below'),'dual-file routing');
+ if(!$('uc-results').querySelector('.uc-conversation-cards')||!$('uc-results').querySelector('.uc-monthly-checkin'))throw Error('New relationship guidance missing');
+ choose([[aText,'duplicate1.json'],[aText,'duplicate2.json']]);await wait(()=>status().includes('same report'),'duplicate rejection');
+ if(!$('uw-open-action').hidden)throw Error('Duplicate intake enabled action');
+ choose([['%PDF-1.7','readable.pdf','application/pdf']]);await wait(()=>status().includes('PDFs are for reading'),'PDF rejection');
+ choose([[JSON.stringify({format:'afterdark-private-quiz-transfer',version:1,direct:{}}),'private.json'],[aText,'shared.json']]);await wait(()=>status().includes('Restore private backups separately'),'mixed file rejection');
+ $('uw-open-cancel').click();
+ if(before!==JSON.stringify(window.AfterDarkDirectQuizBridge?.exportState?.())||privateBefore!==JSON.stringify(window.AfterDarkPsychQuizBridge?.exportState?.()))throw Error('Partner files changed private quiz data');
+ return{privateConfirmation:true,privateCancellation:true,singleFileRouting:true,dualFileRouting:true,duplicateRejected:true,pdfRejected:true,mixedRejected:true,privateStateUnchanged:true};
+}
   const site='http://127.0.0.1:'+port;
   // Print from a clean same-origin page, not the live quiz page: that page has
   // print-cleanup handlers and asynchronous UI controllers that can clear the
@@ -419,6 +446,8 @@ async function verifyUploadExperience(aText,bText){
   if(selectedFiles.length!==2)throw Error('A selective partner JSON file was not exported for each fictional user');
   const comparing=await navigate(site+'/after-dark/');
   await comparing.evaluate("document.querySelector('#enter')?.click();true");
+  const universalUX=await comparing.evaluate('('+verifyUniversalIntake.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
+  console.log('✓ Universal import regression checks: '+JSON.stringify(universalUX));
   const uploadUX=await comparing.evaluate('('+verifyUploadExperience.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
   console.log('✓ Upload council regression checks: '+JSON.stringify(uploadUX));
   const merged=await comparing.evaluate('('+uploadAndCompare.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
@@ -448,7 +477,7 @@ async function verifyUploadExperience(aText,bText){
     generated:new Date().toISOString(),case:'Two actual 69+32 fictional quiz completions, exports/imports, selective partner upload, and combined report PDF',
     journeys:audit.map(x=>({name:x.key,complete:[x.direct,x.psych],import:x.privateQuizImport,
       safeSelectiveShare:x.selectivePartnerExport,pdfBytes:x.pdfBytes,reportThemes:x.themes,reportSubConnections:x.subConnections})),
-    comparison:{...merged,pdfBytes:mergedBytes.length},uploadUX,
+    comparison:{...merged,pdfBytes:mergedBytes.length},uploadUX,universalUX,
     evidenceFiles:['complete-rowan-personal-highlights.pdf','complete-rowan-personal-comprehensive.pdf','complete-rowan-imported-partner-report.pdf','complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf',
       'complete-rowan-ellis-comparison.pdf','complete-rowan-current-partner-report.pdf',
       'complete-rowan-prospective-partner-report.pdf','complete-rowan-report-preview.png',
