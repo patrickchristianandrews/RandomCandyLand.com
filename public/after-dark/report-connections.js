@@ -299,9 +299,60 @@ function consolidateFull(root){
  for(const path of root.querySelectorAll('.report-cross-topic')){
   for(const details of path.querySelectorAll('.report-cross-more'))details.remove();
  }
+ // The full cross-theme matrix and the original answer appendices are the reference.
+ // Topic paths retain the theme names, explanatory paragraphs and question IDs.
+ for(const path of root.querySelectorAll('.report-cross-topic')){
+  for(const box of path.querySelectorAll('.report-cross-evidence')){
+   const answers=[...box.querySelectorAll('.report-cross-response')];
+   if(!answers.length)continue;
+   const refs=answers.map(x=>x.textContent.match(/^Q\d+/)?.[0]).filter(Boolean);
+   if(!refs.length)continue;
+   answers.forEach(x=>x.remove());
+   add(box,'p','report-cross-small','Example question links: '+refs.join(', ')+'. See the full connection matrix and answer appendices for their wording.');
+  }
+ }
  const limits=[...root.querySelectorAll(':scope > section')].find(x=>x.querySelector(':scope > h2')?.textContent.startsWith('07 ·'));
  if(limits)add(limits,'p','report-muted','Common guidance applies to every profile: possible influences are not verified causes. Respect freely given consent, safety, boundaries and fantasy-only choices; seek qualified support for distress, impairment or risk. All saved answers remain in the appendices.');
 }
+// Evidence cards are built exclusively from saved selections, not inferred traits.
+function discovery(d,interactive=false){
+ const root=make('div','report-discovery');
+ add(root,'h3','','Your answers at a glance');
+ add(root,'p','report-muted','These are recurring coded themes, not personality scores or clinical findings. One answer can support several themes.');
+ const direct=collect(d,'direct'),psych=collect(d,'psych');
+ const rows=Object.keys(d.lenses||{}).map(tag=>({tag,a:evidenceFor(direct,tag),b:evidenceFor(psych,tag)})).filter(t=>t.a.length||t.b.length);
+ const count=items=>new Set(items.map(x=>x.number)).size;
+ rows.sort((a,b)=>Number(!!b.a.length&&!!b.b.length)-Number(!!a.a.length&&!!a.b.length)||Math.min(count(b.a),count(b.b))-Math.min(count(a.a),count(a.b))||count(b.a)+count(b.b)-count(a.a)-count(a.b));
+ if(!rows.length)add(root,'p','','No coded themes yet. Complete either questionnaire to populate this view.');
+ for(const row of rows.slice(0,5)){
+  const c=make(interactive?'details':'article','report-discovery-card');
+  const head=add(c,interactive?'summary':'h4','',label(d,row.tag));
+  const ac=count(row.a),bc=count(row.b);
+  add(c,'p','report-discovery-count',ac+' Sexual Psychology question'+(ac===1?'':'s')+' · '+bc+' Personality & Relationship Psychology question'+(bc===1?'':'s'));
+  add(c,'p','',ac&&bc?'This theme occurs in both sets of answers. Consider whether the meaning is similar across contexts or simply uses a shared category.':'This theme occurs in one questionnaire only. The other questionnaire does not provide corresponding evidence.');
+  const evidence=add(c,'div','report-discovery-evidence');
+  for(const [title,items] of [['Sexual Psychology',row.a],['Personality & Relationship Psychology',row.b]])if(items.length){
+   const witness=items[0];const entry=add(evidence,'p','');add(entry,'strong','',title+' Q'+witness.number+': ');entry.append(document.createTextNode(witness.answer+(witness.intent&&witness.intent!=='Not specified'?' ('+witness.intent+')':'')));
+  }
+  add(c,'p','report-discovery-prompt','Reflect: When does '+label(d,row.tag).toLowerCase()+' matter to me, and when might the same answer mean something different?');
+  root.append(c);
+ }
+ const omitted=[];for(const [key,title] of [['direct','Sexual Psychology'],['psych','Personality & Relationship Psychology']]){
+  const qs=d[key]?.questions||[],unanswered=qs.filter(q=>!q.selected?.length);
+  if(unanswered.length)omitted.push(title+': '+unanswered.length+' questions without selected answers');
+ }
+ if(omitted.length)add(root,'p','report-muted','Still unexplored: '+omitted.join(' · ')+'. Missing answers are unknown, not negative responses.');
+ return root;
+}
+function mountDiscovery(){
+ const button=document.getElementById('uw-discover-preview'),area=document.getElementById('uw-discover-content');
+ if(!button||!area)return;
+ button.onclick=()=>{if(!area.hidden){area.hidden=true;area.replaceChildren();button.setAttribute('aria-expanded','false');return;}
+ const d=window.AfterDarkCanonicalReport?.buildData?.();area.replaceChildren(d?discovery(d,true):make('p','','Complete a questionnaire first.'));area.hidden=false;button.setAttribute('aria-expanded','true');};
+ // Do not retain a private preview after navigating away from its report center.
+ document.addEventListener('click',e=>{const tab=e.target.closest('[data-tab]');if(tab&&tab.dataset.tab!=='notebook'){area.hidden=true;area.replaceChildren();button.setAttribute('aria-expanded','false');}});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mountDiscovery,{once:true});else mountDiscovery();
 function edition(root,mode='readable'){
  if(!root)return root;
  const title=root.querySelector('.report-cover h1'),roadmap=root.querySelector('.report-roadmap');
@@ -328,12 +379,15 @@ function edition(root,mode='readable'){
    if(h.startsWith('5.'))[...x.querySelectorAll('.report-person-step')].slice(2).forEach(y=>y.remove());
   });
   root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
+  root.querySelectorAll('.report-visual-dashboard .unwrapped-web').forEach(x=>x.remove());
  }else if(mode==='full'){
   root.classList.add('report-comprehensive-edition');consolidateFull(root);
   if(title)title.textContent='My Comprehensive Personal Report';
  }else{
   compactReport(root);
   root.classList.add('report-detailed-edition');
+  root.querySelectorAll('.report-glance,.report-quick-map,.report-cross-more').forEach(x=>x.remove());
+  const profiles=[...root.querySelectorAll('.report-interest-readable')];for(const card of profiles){const list=card.querySelector('.report-evidence');if(list){const items=[...list.querySelectorAll('li')];items.slice(2).forEach(x=>x.remove());}}
   if(title)title.textContent='My Detailed Personal Report';
   root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
   // Extensive catalogs and full background discussions remain in Comprehensive.
@@ -346,6 +400,18 @@ function edition(root,mode='readable'){
  const label=mode==='highlights'?'PERSONAL HIGHLIGHTS':mode==='full'?'PERSONAL COMPREHENSIVE':'PERSONAL DETAILED';
  if(roadmap)roadmap.replaceChildren(make('strong','',label),make('p','',mode==='full'?'Expanded topic profiles, linked evidence and all original questionnaire answers; repeated general guidance is consolidated.':mode==='highlights'?'Key discoveries, selected evidence, boundaries and practical next steps. Full answers and background material are in the comprehensive edition.':'A deeper reading of your patterns, selected evidence, personal profiles and practical guidance. Complete original answers, catalogs and expanded evidence are in the comprehensive edition.'));
  if(mode!=='full')for(const n of root.querySelectorAll('p'))if(!n.children.length)n.textContent=n.textContent.replace(/Unconfirmed ideas appear separately in Section 05\./g,'Unconfirmed ideas are included in the comprehensive edition.');
+ const d=window.AfterDarkCanonicalReport?.buildData?.();
+ const overview=[...root.children].find(x=>x.querySelector(':scope > h2')?.textContent.startsWith('01 ·'));
+ if(d&&overview){
+  const old=overview.querySelector('.report-highlights-summary');if(old)old.remove();
+  const insight=overview.querySelector('.report-insight');if(insight)insight.remove();
+  const summary=discovery(d,false);overview.prepend(summary);
+  if(mode==='highlights'){
+   // Concise edition includes the three best-supported discovery cards.
+   [...summary.querySelectorAll('.report-discovery-card')].slice(3).forEach(x=>x.remove());
+   [...root.querySelectorAll('.report-whole-person .report-person-weave')].slice(1).forEach(x=>x.remove());
+  }
+ }
  const toc=make('nav','report-linked-contents');toc.setAttribute('aria-label','Report contents');
  add(toc,'h3','','Find your way through this report');
  const list=add(toc,'ol','');
@@ -357,5 +423,5 @@ function edition(root,mode='readable'){
  const cover=root.querySelector('.report-cover');if(cover)cover.append(toc);
  return root;
 }
-window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport,highlightsReport,edition});
+window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport,highlightsReport,edition,discovery});
 })();

@@ -236,7 +236,7 @@ function compare(a,b){
   out.append(lens);
  }
  addText(out,'What this picture really means','Shared labels are starting points for a conversation, not proof of agreement. Different answers can reveal useful needs or simply different experiences. A topic count cannot tell you whether a relationship will work.');
- if(both.length)addText(out,'Everyday themes you both shared',both.map(x=>readableTheme(x.one.label)).join(' · ')+'. Ask when these patterns show up in daily life and what support feels helpful to each person.');
+ // Shared themes already appear in the opening map and discussion section.
  if(together.length)addText(out,'Intimate topics you both chose to discuss',together.map(x=>x.one.title).join(' · ')+'. Compare what each interest means personally, including fantasy versus real-life intentions and boundaries.');
  if(aOnly.length||bOnly.length)addText(out,'What each of you emphasized differently',(a.from||'Partner A')+': '+(aOnly.map(x=>readableTheme(x.label)).join(', ')||'none separately selected')+'. '+(b.from||'Partner B')+': '+(bOnly.map(x=>readableTheme(x.label)).join(', ')||'none separately selected')+'. Ask each other how to offer support rather than assuming these represent opposite personalities.');
  if(ia.length||ib.length)addText(out,'Intimate topics shared by only one person',(a.from||'Partner A')+': '+(ia.map(x=>x.title).join(', ')||'none separately selected')+'. '+(b.from||'Partner B')+': '+(ib.map(x=>x.title).join(', ')||'none separately selected')+'. Each person can share curiosity without pressure to participate, agree, or explain private material.');
@@ -277,6 +277,21 @@ function compare(a,b){
  ['Day 7 · Check in','Ask what felt helpful, what did not, and what each person would like to revisit.']
  ];for(const [heading,prompt] of prompts){const day=E('article',undefined,'uc-week-day');day.append(E('strong',heading),E('p',prompt));plan.append(day);}
  out.append(plan);
+ const cards=E('section',undefined,'uc-conversation-cards');cards.append(E('h4','Conversations drawn from your shared answers'),E('p','These prompts quote information both of you deliberately disclosed. A difference is not a problem to solve.','uc-note'));
+ const normalized=q=>JSON.stringify((q.selection||[]).map(cleanLabel).sort());
+ const everyday=matchedAnswers.filter(x=>x.one.quiz==='psych'&&x.two.quiz==='psych');
+ const different=everyday.filter(x=>normalized(x.one)!==normalized(x.two));
+ const equal=everyday.filter(x=>normalized(x.one)===normalized(x.two));
+ for(const x of [...equal.slice(0,1),...different.slice(0,2)]){
+  const c=E('article',undefined,'uc-answer-pair');c.append(E('strong',normalized(x.one)===normalized(x.two)?'A shared answer to understand':'Two perspectives worth hearing'),E('p',x.one.question),E('p',(a.from||'Partner A')+': '+x.one.selection.join(' · ')),E('p',(b.from||'Partner B')+': '+x.two.selection.join(' · ')),E('p','Ask: What does your answer look like in an ordinary week? What would you like me to understand?'));
+  cards.append(c);
+ }
+ if(!everyday.length)cards.append(E('p','There are no mutually shared everyday questions to quote. You can still talk about a theme you chose to share.'));
+ out.append(cards);
+ const monthly=E('section',undefined,'uc-monthly-checkin');monthly.append(E('h4','An optional monthly check-in'),E('p','Revisit one mutually welcome conversation. What worked? What felt misunderstood? What would each of you prefer to change or leave alone? You do not need to upload or save new answers.'));
+ if(both.length)monthly.append(E('p','Start with a theme both of you disclosed: '+readableTheme(both[0].one.label)+'. '+topicPrompt(both[0].one.label)));
+ out.append(monthly);
+
  if(matchedAnswers.length){
   const box=E('section',undefined,'uc-answer-comparison');
   box.append(E('h4','Your answers, side by side'),E('p','These are the exact questions you both agreed to include. Compare your words, then talk about what each answer means to you. Anything you did not approve stays private.','uc-note'));
@@ -401,6 +416,65 @@ function mount(){
   }catch(e){if(run!==revision)return;$('uc-results').replaceChildren();print.hidden=true;status((two?'Could not compare: ':'Could not create partner report: ')+(e.message||'Invalid file.'));}
  };
  solo.onclick=()=>generate(false);dual.onclick=()=>generate(true);
+ // Universal file intake: inspect locally, then require an explicit action.
+ const intake=$('uw-open-files'),picker=$('uw-open-picker'),intakeStatus=$('uw-open-status'),next=$('uw-open-action'),cancel=$('uw-open-cancel'),list=$('uw-open-list');
+ let intakeRevision=0,pending=null,busy=false;
+ const resetIntake=()=>{intakeRevision++;pending=null;picker.value='';list.replaceChildren();next.hidden=true;next.disabled=false;cancel.hidden=true;intakeStatus.textContent='Choose one or two Unwrapped JSON files. Your files stay on this device.';};
+ const inspect=async(files)=>{
+  if(busy)return;
+  const run=++intakeRevision;pending=null;next.hidden=true;next.disabled=false;cancel.hidden=!files.length;list.replaceChildren();
+  if(!files.length){resetIntake();return;}
+  intakeStatus.textContent='Checking file type and contents locally…';
+  try{
+   if(files.length>2)throw Error('Choose no more than two files at a time.');
+   const items=[];
+   for(const file of files){
+    if(file.size>1000000)throw Error('This file exceeds the 1 MB limit. Export a new Unwrapped file.');
+    if(/\.pdf$/i.test(file.name)||file.type==='application/pdf')throw Error('PDFs are for reading. Choose the original Unwrapped .json file.');
+    let raw;try{raw=JSON.parse(await file.text())}catch{throw Error('This file is not readable JSON. Request a fresh Unwrapped file.');}
+    if(raw?.format==='afterdark-private-quiz-transfer'){
+     if(raw.version!==1)throw Error('This private backup version is not supported. Re-export it from the original version of Unwrapped.');
+     if(file.size>500000)throw Error('Private backups must be smaller than 500 KB.');
+     items.push({file,kind:'private',detail:'Private backup detected. Contents will be validated again before restoration.'});
+    }else{
+     const pack=validate(raw);
+     items.push({file,kind:'share',pack,detail:pack.answers.length+' shared answers · '+pack.themes.length+' themes · '+pack.interests.length+' topics'});
+    }
+   }
+   if(run!==intakeRevision)return;
+   if(items.some(x=>x.kind==='private')&&items.length!==1)throw Error('Restore private backups separately. Only two Partner Share files can be combined.');
+   if(items.length===2&&JSON.stringify(items[0].pack)===JSON.stringify(items[1].pack))throw Error('These two files contain the same report. Choose a different file from each person.');
+   pending=items;for(const item of items){const li=E('li');li.append(E('strong',item.file.name),E('p',item.detail));list.append(li);}
+   const privateFile=items[0].kind==='private';
+   intakeStatus.textContent=privateFile?'Private backup detected. Nothing has been restored. Confirm only if this is your own backup.':items.length===2?'Two Partner Share files detected. Ready to create a couple report.':'Partner Share file detected. Ready to create a partner report.';
+   next.textContent=privateFile?'Review and restore my backup':items.length===2?'Create Couple Combined Report':'Create Partner Report';next.hidden=false;
+  }catch(e){if(run!==intakeRevision)return;intakeStatus.textContent=e.message;pending=null;}
+ };
+ picker.addEventListener('change',()=>inspect([...picker.files]));
+ for(const event of ['dragover','drop'])intake.addEventListener(event,e=>{e.preventDefault();if(event==='drop')inspect([...e.dataTransfer.files]);});
+ cancel.onclick=()=>{if(!busy)resetIntake();};
+ next.onclick=async()=>{
+  if(!pending||busy)return;const items=pending;
+  if(items[0].kind==='private'){
+   if(!window.confirm('Restore this private backup to your own device? Matching saved quiz answers may be replaced. Only continue if the file belongs to you.'))return;
+   busy=true;next.disabled=true;picker.disabled=true;cancel.disabled=true;
+   try{const ok=await window.AfterDarkProgressTransfer?.importQuiz?.(items[0].file);if(ok){resetIntake();intakeStatus.textContent='Your private backup was restored. Your personal report is ready.';if($('uc-export').open)exportChoices();}else intakeStatus.textContent='Backup was not restored. See the import feedback; existing quiz data was not intentionally replaced.';}
+   catch{intakeStatus.textContent='Could not restore this backup. Use the private recovery controls to review the error.';}
+   finally{busy=false;next.disabled=false;picker.disabled=false;cancel.disabled=false;}
+   return;
+  }
+  try{
+   for(const [i,key] of ['a','b'].entries()){
+    const input=fields[key].input;if(items[i]){const dt=new DataTransfer();dt.items.add(items[i].file);input.files=dt.files;}else input.value='';
+    input.dispatchEvent(new Event('change',{bubbles:true}));
+   }
+   // Use the same validated renderer as the ordinary file controls.
+   await generate(items.length===2);
+   if(!$('uc-print').hidden){resetIntake();intakeStatus.textContent='Report created below. Review the included information before saving.';$('uc-results').scrollIntoView({block:'start'});}
+   else intakeStatus.textContent='Report not created. Review the message in the partner file section below.';
+  }catch{intakeStatus.textContent='This browser could not transfer files to the report controls. Choose your files directly in the Partner Share section below.';}
+ };
+
  const view=$('uw-view-personal'),backup=$('uw-save-private'),importInput=$('uw-import-private'),workflowStatus=$('uw-workflow-status');
  if(view)view.onclick=()=>{
   if(!hasPersonalAnswers()){workflowStatus.textContent='Complete or import at least one quiz first. Use the quizzes in the top menu to get started.';return}

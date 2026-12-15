@@ -257,8 +257,8 @@ function build(d){
  if(joint.length){
   const main=joint.slice(0,3).map(x=>human(d,x.k).toLowerCase());
   put(summary,'p','','When I read my two questionnaires together, the strongest recurring connections are '+main.join(', ')+'. Those categories are represented in both my intimate responses and my everyday choices. Rather than treating them as isolated labels, I can look at the situations that give each one meaning and how the needs might support—or compete with—each other.');
-  const a=joint[0],b=joint[1]||a;
-  put(summary,'p','','For instance, in the preference quiz I selected '+fmtQuote(a.d[0].answer)+' (Q'+a.d[0].number+'). In the everyday quiz I selected '+fmtQuote(b.p[0].answer)+' (Q'+b.p[0].number+'). Both choices point toward different pieces of my experience. Their relationship is worth exploring, but one does not establish the cause of the other.');
+  const a=joint[0],b=a;
+  put(summary,'p','','For instance, in the preference quiz I selected '+fmtQuote(a.d[0].answer)+' (Q'+a.d[0].number+'). In the everyday quiz I selected '+fmtQuote(b.p[0].answer)+' (Q'+b.p[0].number+'). Both choices share the same coded theme, although their meaning may differ by context. Their relationship is worth exploring, but one does not establish the cause of the other.');
   if(joint.length>=3)put(summary,'p','','A third lens—'+human(d,joint[2].k).toLowerCase()+'—may change how I interpret the first two. Looking through several lenses prevents a single strong answer from becoming an overgeneralized story about who I am.');
  }else put(summary,'p','','My two quizzes do not yet supply enough matching evidence for a full cross-context story. I can still use the specific answers below without filling gaps with guesses.');
  const directly=confirmed.slice(0,5).map(x=>x.name);
@@ -305,7 +305,7 @@ function build(d){
   }
  }
  if(fantasy.length)put(boundary,'p','','My actual answers contain '+fantasy.length+' question'+(fantasy.length===1?'':'s')+' labeled fantasy-only. That means imagination, not agreement to act. Example: Q'+fantasy[0].number+' · '+fantasy[0].selected[0].text+'.');
- if(explicitNo.length)put(boundary,'p','','Examples of clear declines in my actual selections: '+explicitNo.slice(0,3).map(q=>'Q'+q.number+' · '+q.selected[0].text).join(' / ')+'. They are not overwritten by related psychological themes.');
+ if(explicitNo.length)put(boundary,'p','','Examples of clear declines in my actual selections: '+explicitNo.slice(0,3).map(q=>'Q'+q.number+' · '+q.selected.find(a=>neg.test(a.text)).text).join(' / ')+'. They are not overwritten by related psychological themes.');
  put(boundary,'p','report-person-limit','A “not for me” choice is never a challenge to overcome. Consent requires an independent, specific, voluntary agreement, and someone can change their mind.');
  const communication=put(root,'div','report-person-chapter report-person-communication');
  put(communication,'h3','','5. From insight to better communication');

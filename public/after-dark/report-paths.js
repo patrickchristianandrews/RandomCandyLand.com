@@ -75,7 +75,7 @@
     const exportDetails=$('uc-export');
     message('For a Couple Combined Report, import two Partner Share files (.json), one from each person. PDFs and private backups cannot be used.');
     if(exportDetails&&hasAnswers())exportDetails.open=true;
-    goTo('uc-comparison');
+    goTo('uw-open-files');
    }
   }
   document.addEventListener('click',event=>{
