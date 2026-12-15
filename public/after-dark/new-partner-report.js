@@ -97,10 +97,11 @@ function content(){
    add(nuance,'h3','What these answers cannot tell you');
    add(nuance,'p','My answers are a starting point, not a compatibility score. Asking, listening, noticing context, and respecting a different answer matter more than matching a label.');
    overview.append(nuance);
+   root.insertBefore(overview,everyday);
   }
  }
  if(showPsych&&selectedPsych.size){
-  const psy=section('02 · The answers behind this introduction','Actual responses I selected in the nonsexual Psychology Quiz. These are reflections, not a personality diagnosis.');
+  const psy=section('Selected answers behind this introduction','Actual responses I selected in the Personality & Relationship Psychology questionnaire. These are reflections, not a personality diagnosis.');
   const permitted=selectedQuestions(data).filter(x=>selectedPsych.has(x.id));
   for(const q of permitted){
    const c=make('article',undefined,'partner-report-card');

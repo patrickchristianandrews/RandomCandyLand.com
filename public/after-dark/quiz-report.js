@@ -225,8 +225,8 @@ function build(){
  doc.append(cover);
  const overview=section(doc,'01 · Your Answers, Unwrapped');
  const enough=data.direct.answered>0&&data.psych.answered>0;
- add(overview,'p','Sexual-preferences questions answered: '+data.direct.answered+'/'+data.direct.questions.length+(data.direct.complete?' (quiz finished)':' (still in progress)')+'.');
- add(overview,'p','Non-explicit psychology questions answered: '+data.psych.answered+'/32'+(data.psych.complete?' (quiz finished)':' (still in progress)')+'.');
+ add(overview,'p','Sexual Psychology questions answered: '+data.direct.answered+'/'+data.direct.questions.length+(data.direct.complete?' (quiz finished)':' (still in progress)')+'.');
+ add(overview,'p','Personality & Relationship Psychology questions answered: '+data.psych.answered+'/32'+(data.psych.complete?' (quiz finished)':' (still in progress)')+'.');
  add(overview,'p',enough?
   'Both sets of responses contribute to ONE shared interest ranking. Similar themes across the two quizzes strengthen a descriptive connection; any difference is a conversation or reflection question—not a contradictory diagnosis.':
   'This report contains only the quiz responses completed so far. Finish or import the other quiz to add its evidence. A psychology-only response cannot establish a specific sexual preference.','report-emphasis');
@@ -418,8 +418,8 @@ const communicate=section(doc,'06 · Making sense of this with a partner','A pra
  'A fantasy, a suggested interest, a high illustrative score, or another person’s interest is not an instruction to act on it.',
  'Only adults who freely agree can decide whether to discuss or explore an activity. No interest requires participation.'
  ]);
- appendix(doc,'Appendix A · Sexual-preferences answer record',data.direct);
- appendix(doc,'Appendix B · Non-explicit psychology answer record',data.psych);
+ appendix(doc,'Appendix A · Sexual Psychology answer record',data.direct);
+ appendix(doc,'Appendix B · Personality & Relationship Psychology answer record',data.psych);
  add(doc,'footer','Private document generated locally in your browser. No answers were sent to a server to create this report. Keep saved copies confidential.','report-footer');
  return doc;
 }

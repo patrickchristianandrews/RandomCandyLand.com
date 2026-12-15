@@ -51,14 +51,14 @@
    }
    if(type==='prospective'){
     if(!hasPsych()){
-     message('To introduce your everyday personality and communication style, take the Psychology Quiz first. No writing or profile forms are required. The Sexual Preferences Quiz is optional for intimate details.');
+     message('To introduce your everyday personality and communication style, take the Personality & Relationship Psychology questionnaire first. No writing or profile forms are required. Sexual Psychology is optional for intimate details.');
      goTo('uw-report-paths');return;
     }
     window.AfterDarkNewPartnerReport?.mount?.();
     // The report's own generator refreshes current choices when the report tab opens.
     if(window.AfterDarkNewPartnerReport?.preview){
      window.AfterDarkNewPartnerReport.preview();
-     message('Generated from your Psychology Quiz answers. Review your introduction below; intimate details and toy topics stay OFF until you deliberately include them.');
+     message('Generated from your Personality & Relationship Psychology answers. Review your introduction below; intimate details and toy topics stay OFF until you deliberately include them.');
      goTo('new-partner-report');
     }else{
      message('This version could not load the automatic prospective-partner report. Please do not enter an extra biography.');

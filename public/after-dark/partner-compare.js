@@ -151,7 +151,7 @@ function compare(a,b){
  const out=$('uc-results');out.replaceChildren();
  $('uc-print').hidden=false;
  const mark=E('img',undefined,'uw-report-mark');mark.src='/tool-icons/unwrapped.svg?v=4';mark.alt='Unwrapped';mark.width=48;mark.height=48;out.append(mark);
- out.append(E('h3','Getting to know each other: '+(a.from||'Partner A')+' + '+(b.from||'Partner B')));
+ out.append(E('h3','Couple Combined Report: '+(a.from||'Partner A')+' + '+(b.from||'Partner B')));
  out.append(E('p','This report compares only what each of you chose to share. It highlights common ground, different perspectives, and questions worth talking about. If a topic is missing, it may simply have been kept private.','uc-note'));
  const both=common(a.themes,b.themes),aOnly=only(a.themes,b.themes),bOnly=only(b.themes,a.themes);
  const together=common(a.interests,b.interests),ia=only(a.interests,b.interests),ib=only(b.interests,a.interests);
@@ -260,6 +260,17 @@ function compare(a,b){
  if(both.length)summary.append(E('p','Start with '+readableTheme(both[0].one.label)+': '+topicPrompt(both[0].one.label)));
  summary.append(E('p','Anything not disclosed by both people remains unknown. Choose one topic, listen independently, and agree only on an optional next step.','uc-note'));
  out.insertBefore(summary,dashboard.nextSibling);
+ const plan=E('section',undefined,'uc-week-plan');plan.append(E('h4','Seven days of understanding each other'),E('p','Choose only conversations you both welcome. These are optional prompts, not assignments or predictions.','uc-note'));
+ const prompts=[
+ ['Day 1 · Start with common ground',both.length?topicPrompt(both[0].one.label):'Share one thing each of you values in everyday life.'],
+ ['Day 2 · Understand a different answer',matchedAnswers.some(x=>JSON.stringify((x.one.selection||[]).map(cleanLabel).sort())!==JSON.stringify((x.two.selection||[]).map(cleanLabel).sort()))?'Choose one differently answered question from the side-by-side section. Explain your own meaning before responding.':'Ask about a familiar routine you each experience differently.'],
+ ['Day 3 · Notice what helps',both[1]?topicPrompt(both[1].one.label):'Ask how each of you likes to receive support.'],
+ ['Day 4 · Make room for individuality','Each name one preference or boundary that deserves respect without explanation.'],
+ ['Day 5 · Appreciate a small gesture',both[2]?topicPrompt(both[2].one.label):'Tell each other about a small gesture you appreciate.'],
+ ['Day 6 · Try one optional adjustment','Agree on one small everyday change that suits both of you, or leave things as they are.'],
+ ['Day 7 · Check in','Ask what felt helpful, what did not, and what each person would like to revisit.']
+ ];for(const [heading,prompt] of prompts){const day=E('article',undefined,'uc-week-day');day.append(E('strong',heading),E('p',prompt));plan.append(day);}
+ out.append(plan);
  if(matchedAnswers.length){
   const box=E('section',undefined,'uc-answer-comparison');
   box.append(E('h4','Your answers, side by side'),E('p','These are the exact questions you both agreed to include. Compare your words, then talk about what each answer means to you. Anything you did not approve stays private.','uc-note'));
@@ -273,7 +284,7 @@ function compare(a,b){
     if(answer.intentLabel)side.append(E('small','Stated intention: '+answer.intentLabel));
     pair.append(side);
    }
-   const same=x.one.selection.map(v=>cleanLabel(v)).join('|')===x.two.selection.map(v=>cleanLabel(v)).join('|');
+   const same=JSON.stringify((x.one.selection||[]).map(cleanLabel).sort())===JSON.stringify((x.two.selection||[]).map(cleanLabel).sort());
    card.append(pair,E('p',same?
      'You chose the same answer. Does it mean the same thing to both of you?':
      'You answered differently. Ask what shaped each choice and what would help both of you feel understood.','uc-note'));
@@ -351,8 +362,11 @@ function mount(){
  const view=$('uw-view-personal'),backup=$('uw-save-private'),importInput=$('uw-import-private'),workflowStatus=$('uw-workflow-status');
  if(view)view.onclick=()=>{
   if(!hasPersonalAnswers()){workflowStatus.textContent='Complete or import at least one quiz first. Use the quizzes in the top menu to get started.';return}
-  window.AfterDarkProgressTransfer?.report?.();
+  window.InterestNotebook?.printQuiz('quizCard','highlights');
  };
+ const printEdition=mode=>{if(!hasPersonalAnswers()){workflowStatus.textContent='Answer at least one questionnaire question or import a private backup first.';return;}window.InterestNotebook?.printQuiz('quizCard',mode);};
+ $('uw-view-detailed')?.addEventListener('click',()=>printEdition('readable'));
+ $('uw-view-comprehensive')?.addEventListener('click',()=>printEdition('full'));
  if(backup)backup.onclick=()=>{
   if(!hasPersonalAnswers()){workflowStatus.textContent='No saved quiz answers on this device yet. Complete or import a quiz first.';return}
   window.AfterDarkProgressTransfer?.exportQuiz?.('both');

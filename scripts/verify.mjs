@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 const root='dist';
-const expected=['rowan-personal-report','ellis-personal-report','rowan-current-partner-report','rowan-prospective-partner-report','rowan-ellis-comparison'];
+const expected=['rowan-personal-highlights','rowan-personal-report','ellis-personal-report','rowan-personal-comprehensive','rowan-current-partner-report','rowan-prospective-partner-report','rowan-imported-partner-report','rowan-ellis-comparison'];
 for(const name of expected){
  const f=path.join(root,'after-dark/report-samples','complete-'+name+'.pdf');
  const b=fs.readFileSync(f);assert(b.length>6000&&b.subarray(0,5).toString()==='%PDF-',f+' not a valid generated PDF');
@@ -20,4 +20,4 @@ for(const f of walk(root)){
   assert(fs.existsSync(p)||fs.existsSync(p+'.html')||fs.existsSync(path.join(p,'index.html')),f+' missing local resource '+u);
  }
 }
-console.log('Standalone link, legacy host, and five-report checks passed.');
+console.log('Standalone link, legacy host, and eight-report checks passed.');

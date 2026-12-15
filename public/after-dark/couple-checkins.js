@@ -126,12 +126,12 @@ function render(out,a,b){
  const section=E('section','uc-lookouts');
  section.id='uc-lookouts';
  section.setAttribute('aria-label','Things to talk through early based on mutually shared quiz results');
- section.append(E('h4','Things to look out for — and work on together'),
-  E('p','These are useful heads-ups, not red flags, diagnoses, or a prediction of compatibility. Every observation below comes from information BOTH people deliberately included in their shared files. Unshared answers are unknown, not disagreements.','uc-lookouts-intro'));
+ section.append(E('h4','','Things to look out for — and work on together'),
+  E('p','uc-lookouts-intro','These are useful heads-ups, not red flags, diagnoses, or a prediction of compatibility. Every observation below comes from information BOTH people deliberately included in their shared files. Unshared answers are unknown, not disagreements.'));
  const findings=analyze(a,b);
  if(!findings.length){
   const note=E('div','uc-lookout-empty');
-  note.append(E('strong','No specific differences could be established from the shared material.'),
+  note.append(E('strong','','No specific differences could be established from the shared material.'),
    E('p','','You can still check in about communication, closeness, personal space and expectations. For more tailored comparisons, both people can separately choose to share answers to the same psychology questions. Never infer a hidden preference from missing information.'));
   section.append(note);
  }else{

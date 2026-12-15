@@ -167,3 +167,6 @@
  body.print-unwrapped-comparison #uc-results .uc-lookout-evidence p{color:#453947!important}
  body.print-unwrapped-comparison #uc-results .uc-lookout-grid{grid-template-columns:1fr 1fr}
 }
+
+#uc-results .uc-week-plan{display:grid;gap:8px;border:1px solid #98779b;padding:15px;border-radius:12px}#uc-results .uc-week-day{padding:10px;border-radius:8px;background:#ffffff09}#uc-results .uc-week-day p{margin:5px 0 0}#uc-results .uc-action-topic{overflow-wrap:normal;word-break:normal;min-width:0}
+@media print{body.print-unwrapped-comparison #uc-results .uc-action-paths{display:block!important;break-inside:auto!important}body.print-unwrapped-comparison #uc-results .uc-action-path{display:grid!important;grid-template-columns:minmax(110px,1.1fr) 18px minmax(0,2.5fr)!important;gap:8px!important;margin:0 0 7px!important;break-inside:avoid!important}body.print-unwrapped-comparison #uc-results .uc-action-topic{overflow-wrap:normal!important;word-break:normal!important;white-space:normal!important}body.print-unwrapped-comparison #uc-results .uc-week-plan{display:block!important;color:#382b3e!important;background:#fff!important;break-inside:auto!important}body.print-unwrapped-comparison #uc-results .uc-week-day{background:#f8f1f7!important;color:#382b3e!important;break-inside:avoid!important;margin-bottom:6px}}

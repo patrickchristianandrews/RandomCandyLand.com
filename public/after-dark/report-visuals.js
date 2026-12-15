@@ -146,8 +146,8 @@ function enhancePersonal(root,d){
  const panel=intro('Your results, clearly mapped','A reading guide to the responses you saved—not a clinical or predictive assessment.');
  panel.classList.add('report-visual-dashboard');
  const progress=put(panel,'div','report-visual-progress');
- meter(progress,'Sexual Preferences Quiz',d.direct?.answered,(d.direct?.questions||[]).length);
- meter(progress,'Everyday Psychology Quiz',d.psych?.answered,(d.psych?.questions||[]).length);
+ meter(progress,'Sexual Psychology',d.direct?.answered,(d.direct?.questions||[]).length);
+ meter(progress,'Personality & Relationship Psychology',d.psych?.answered,(d.psych?.questions||[]).length);
  classificationTable(panel,d.interests||[]);
  comparisonTable(panel,d);
  addConnectionMap(panel,d);

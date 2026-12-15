@@ -59,10 +59,15 @@ function build(){
  if(selected.has('overview')){
   const s=section(root,'The highlights','A quick look at the questions I answered.');
   const stats=make('div',undefined,'partner-summary-tiles');
-  for(const [value,label] of [[d.direct.answered+'/'+d.direct.questions.length,'Preferences answered'],[d.psych.answered+'/'+d.psych.questions.length,'Psychology answered'],[identified(d).length,'Interests I named']]){
+  for(const [value,label] of [[d.direct.answered+'/'+d.direct.questions.length,'Sexual Psychology answered'],[d.psych.answered+'/'+d.psych.questions.length,'Personality & Relationship Psychology answered'],[identified(d).length,'Interests I named']]){
    const c=make('div',undefined,'partner-summary-tile');add(c,'strong',value);add(c,'span',label);stats.append(c);
   }
   s.append(stats);add(s,'p','These results are a way of organizing my reflections, not a test of whether we are a good match.','partner-pdf-muted');
+ }
+ if(selected.has('themes')){
+  const s=section(root,'What I would like you to understand','The themes I chose to include are a starting point, not a diagnosis or a demand.');
+  const themes=Object.entries(d.axes?.combined||{}).filter(([k,v])=>v>0&&d.lenses?.[k]).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  for(const [key] of themes){const lens=d.lenses[key];const c=topic(s,lens.label,'A theme in my selected report',lens.detail);if(selected.has('conversations'))add(c,'p','Ask me when this theme matters to me and what support feels useful.','partner-pdf-muted');}
  }
  if(selected.has('interests')){
   const s=section(root,'Interests I picked','These are topics I marked or chose in my answers. Being curious does not always mean wanting to do something.');

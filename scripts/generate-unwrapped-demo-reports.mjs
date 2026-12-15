@@ -102,7 +102,7 @@ function fictionalProfile(key){
   sharedThemes:p.matchingThemes,chosenInterests:p.selectedInterests,totalTopics:p.allTopics,
   topLenses:Object.entries(p.data.axes.combined||{}).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([tag])=>p.data.lenses[tag]?.label||tag)};
 }
-function preparePrintableReport(){
+function preparePrintableReport(mode='readable'){
  const p=window.__UnwrappedDemo;
  const report=window.AfterDarkDetailedReport.build();
  if(!report?.querySelector('.report-visual-dashboard')||!report?.querySelector('.report-deep-connections'))
@@ -126,12 +126,12 @@ function preparePrintableReport(){
  // visitor cleanup removes #print-document, so suppress cleanup only for this
  // isolated fictional PDF capture. Live visitors retain normal afterprint behavior.
  window.addEventListener('afterprint',event=>event.stopImmediatePropagation(),{capture:true});
- // Verify the new highlights edition without changing the comprehensive sample.
- const highlights=report.cloneNode(true);
- window.UnwrappedReportConnections?.highlightsReport?.(highlights);
- if(!highlights.classList.contains('report-highlights-edition')||highlights.querySelector('.report-appendix')||!highlights.querySelector('.report-highlights-summary')||!highlights.querySelector('.report-whole-person')||!highlights.querySelector('.report-visual-dashboard')||highlights.textContent.length>=report.textContent.length)throw Error('Highlights edition failed to preserve core insights or reduce repeated detail');
- // Existing public examples continue to use the detailed edition with original answers.
- window.UnwrappedReportConnections?.compactReport?.(report);
+ // Build the actual requested edition with the same renderer visitors use.
+ const before=report.textContent.length;
+ window.UnwrappedReportConnections.edition(report,mode);
+ if(!report.querySelector('.report-whole-person')||!report.querySelector('.report-visual-dashboard')||!report.querySelector('.report-linked-contents'))throw Error('Edition omitted core synthesis, visuals or contents: '+mode);
+ if(mode!=='full'&&(report.querySelector('.report-appendix')||report.textContent.length>=before))throw Error('Short edition retained raw answer appendix or failed to reduce content');
+ if(mode==='full'&&report.querySelectorAll('.report-appendix').length!==2)throw Error('Comprehensive report omitted original answer records');
  const main=document.createElement('main');main.id='print-document';main.append(report);
  const style=document.createElement('style');
  style.textContent=`@page{size:A4;margin:13mm 12mm}html,body{background:#fff!important;color:#382643!important}body.print-notebook.print-detailed-report #print-document{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;display:block!important}#print-document .report-demo-caption{padding:13px 16px;margin:0 0 19px;border:2px solid #b384ae;border-radius:10px;color:#553361;background:#f8eff8}#print-document .report-demo-caption strong{font:850 13px system-ui,sans-serif}#print-document .report-demo-caption p{font:600 11px/1.5 system-ui,sans-serif;margin:7px 0 0}#print-document details{display:block!important}#print-document .report-section{break-inside:auto!important}#print-document .report-cross-topic-lens{break-inside:avoid!important}#print-document table{break-inside:auto!important}#print-document tr{break-inside:avoid!important}`;
@@ -348,6 +348,20 @@ async function uploadAndCompare(aText,bText){
       selectivePartnerExport:{approvedInterests:exports.sharedInterests,approvedPsychologyThemes:exports.sharedThemes,approvedPsychologyAnswers:exports.sharedPsychAnswers,privateAnswersIncluded:false,toysIncluded:false}});
     console.log('✓ Generated full fictional '+key+' report: '+result.direct+'+'+result.psych+' answers, '+prepared.themes+' themes, '+prepared.subConnections+' sub-connections, '+bytes.length+' bytes');
     if(key==='rowan'){
+      for(const [mode,filename] of [['highlights','complete-rowan-personal-highlights.pdf'],['full','complete-rowan-personal-comprehensive.pdf']]){
+        const restore=await navigate(site+'/after-dark/');
+        await restore.evaluate('localStorage.clear();sessionStorage.clear();true');
+        const editionPage=await navigate(site+'/after-dark/');
+        await editionPage.evaluate("document.querySelector('#enter')?.click();true");
+        await editionPage.evaluate('('+verifyRealImport.toString()+')('+JSON.stringify(exports.privateJSON)+')');
+        await editionPage.evaluate("window.__UnwrappedDemo={profile:{label:'Rowan',description:'Fictional demonstration; not a real person.'}};true");
+        const details=await editionPage.evaluate('('+preparePrintableReport.toString()+')('+JSON.stringify(mode)+')');
+        if(!details.complete)throw Error('Edition lacks completion evidence '+mode);
+        const editionPrinter=await openIsolatedPrint(editionPage,'#print-document','print-notebook print-detailed-report ad-entered');
+        const pdf=await editionPrinter.command('Page.printToPDF',{printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false,landscape:false,transferMode:'ReturnAsBase64'});
+        const buf=Buffer.from(pdf.data||'','base64');if(buf.length<10000||buf.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid edition PDF '+mode);
+        fs.writeFileSync(path.join(outputDir,filename),buf);console.log('✓ Generated actual '+mode+' edition: '+buf.length+' PDF bytes');
+      }
       // These two demonstrations are generated from the same restored, fully
       // answered fictional quiz, using the public report builders and default
       // non-intimate disclosure settings (not hand-authored sample paragraphs).
@@ -380,6 +394,17 @@ async function uploadAndCompare(aText,bText){
   await comparing.evaluate("document.querySelector('#enter')?.click();true");
   const merged=await comparing.evaluate('('+uploadAndCompare.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
   if(merged.matchedPsychologyAnswers<6||merged.matchedPsychologyAnswers>32||merged.sharedPsychologyThemes<1)throw Error('Combined report failed to compare consent-selected psychology answers and shared themes');
+  // Test and render the one-file partner report as well as the two-person one.
+  const soloPage=await navigate(site+'/after-dark/');
+  await soloPage.evaluate("document.querySelector('#enter')?.click();true");
+  const soloData=await soloPage.evaluate("(async()=>{const input=document.querySelector('#uc-a');const transfer=new DataTransfer();transfer.items.add(new File(["+JSON.stringify(selectedFiles[0])+"],'rowan-share.json',{type:'application/json'}));input.files=transfer.files;input.dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#uc-partner').click();for(let i=0;i<80;i++){await new Promise(r=>setTimeout(r,50));const out=document.querySelector('#uc-results');if(out?.textContent.includes('A little more about'))return out.textContent.length;}throw Error('Single-file partner report did not render');})()");
+  if(soloData<1000)throw Error('Single-file report incomplete');
+  const soloPrint=await openIsolatedPrint(soloPage,'#uc-results','print-unwrapped-comparison print-unwrapped-solo ad-entered');
+  const soloPDF=await soloPrint.command('Page.printToPDF',{printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false,landscape:false,transferMode:'ReturnAsBase64'});
+  const soloBytes=Buffer.from(soloPDF.data||'','base64');if(soloBytes.length<6000||soloBytes.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid single-file PDF');
+  fs.writeFileSync(path.join(outputDir,'complete-rowan-imported-partner-report.pdf'),soloBytes);
+  const comparisonQA=await comparing.evaluate("(()=>{const root=document.querySelector('#uc-results');return{plan:root.querySelectorAll('.uc-week-day').length,rawLabel:root.textContent.includes('uc-lookouts-intro'),intro:!!root.querySelector('.uc-lookouts-intro')}})()");
+  if(comparisonQA.plan!==7||comparisonQA.rawLabel||!comparisonQA.intro)throw Error('Comparison council corrections missing '+JSON.stringify(comparisonQA));
   const compareImage=await comparing.command('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
   fs.writeFileSync(path.join(outputDir,'rowan-ellis-comparison-preview.png'),Buffer.from(compareImage.data,'base64'));
   const comparisonPrinter=await openIsolatedPrint(comparing,'#uc-results','print-unwrapped-comparison ad-entered');
@@ -395,7 +420,7 @@ async function uploadAndCompare(aText,bText){
     journeys:audit.map(x=>({name:x.key,complete:[x.direct,x.psych],import:x.privateQuizImport,
       safeSelectiveShare:x.selectivePartnerExport,pdfBytes:x.pdfBytes,reportThemes:x.themes,reportSubConnections:x.subConnections})),
     comparison:{...merged,pdfBytes:mergedBytes.length},
-    evidenceFiles:['complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf',
+    evidenceFiles:['complete-rowan-personal-highlights.pdf','complete-rowan-personal-comprehensive.pdf','complete-rowan-imported-partner-report.pdf','complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf',
       'complete-rowan-ellis-comparison.pdf','complete-rowan-current-partner-report.pdf',
       'complete-rowan-prospective-partner-report.pdf','complete-rowan-report-preview.png',
       'complete-ellis-report-preview.png','rowan-ellis-comparison-preview.png']

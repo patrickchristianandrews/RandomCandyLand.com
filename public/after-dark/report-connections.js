@@ -272,5 +272,56 @@ function highlightsReport(root){
  root.querySelectorAll('.report-person-weave').forEach((el,i)=>{if(i>=2)el.remove()});
  return root;
 }
-window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport,highlightsReport});
+function edition(root,mode='readable'){
+ if(!root)return root;
+ const title=root.querySelector('.report-cover h1'),roadmap=root.querySelector('.report-roadmap');
+ if(mode==='highlights'){
+  highlightsReport(root);
+  // Focus on the interpretation, a small number of answer-linked examples and practical guidance.
+  for(const section of [...root.querySelectorAll(':scope > section.report-section')]){
+   const heading=section.querySelector(':scope > h2')?.textContent||'';
+   if(/^(02 ·|03 ·|05 ·|Your selected activities|Understanding how associations|Sex toy guide|Selected adult-media interests)/.test(heading))section.remove();
+   if(heading.startsWith('04 ·')){
+    [...section.querySelectorAll('article.report-interest')].slice(2).forEach(x=>x.remove());
+    section.querySelectorAll('.report-cluster').forEach(x=>{if(!x.querySelector('article.report-interest'))x.remove()});
+    section.querySelectorAll('.report-readable-remaining').forEach(x=>x.remove());
+   }
+  }
+  root.querySelectorAll('.report-deep-connections').forEach(x=>x.remove());
+  root.querySelectorAll('.report-whole-person .report-person-chapter').forEach(x=>{
+   const h=x.querySelector('h3')?.textContent||'';
+   if(/^(1\.|7\.)/.test(h))x.remove();
+   if(h.startsWith('3.'))[...x.querySelectorAll('.report-person-contrast')].slice(1).forEach(y=>y.remove());
+   if(h.startsWith('5.'))[...x.querySelectorAll('.report-person-step')].slice(2).forEach(y=>y.remove());
+  });
+  root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
+ }else if(mode==='full'){
+  root.classList.add('report-comprehensive-edition');
+  if(title)title.textContent='My Comprehensive Personal Report';
+ }else{
+  compactReport(root);
+  root.classList.add('report-detailed-edition');
+  if(title)title.textContent='My Detailed Personal Report';
+  root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
+  // Extensive catalogs and full background discussions remain in Comprehensive.
+  for(const section of [...root.querySelectorAll(':scope > section.report-section')]){
+   const heading=section.querySelector(':scope > h2')?.textContent||'';
+   if(/^(05 ·|Understanding how associations|Sex toy guide|Selected adult-media interests)/.test(heading))section.remove();
+  }
+ }
+ if(mode!=='full')for(const n of root.querySelectorAll('p,li'))if(!n.children.length&&/appendix|appendices|the separately available detailed report/i.test(n.textContent))n.textContent=n.textContent.replace(/(?:Appendices A and B|Appendix A|Appendix B|the appendices|appendices|the separately available detailed report)/gi,'the comprehensive report');
+ const label=mode==='highlights'?'PERSONAL HIGHLIGHTS':mode==='full'?'PERSONAL COMPREHENSIVE':'PERSONAL DETAILED';
+ if(roadmap)roadmap.replaceChildren(make('strong','',label),make('p','',mode==='full'?'All available evidence, expanded profiles and original questionnaire answers.':mode==='highlights'?'Key discoveries, selected evidence, boundaries and practical next steps. Full answers and background material are in the comprehensive edition.':'A deeper reading of your patterns, selected evidence, personal profiles and practical guidance. Complete original answers, catalogs and expanded evidence are in the comprehensive edition.'));
+ const toc=make('nav','report-linked-contents');toc.setAttribute('aria-label','Report contents');
+ add(toc,'h3','','Find your way through this report');
+ const list=add(toc,'ol','');
+ [...root.children].filter(x=>x.matches('section')&&x.querySelector(':scope > h2')).forEach((section,i)=>{
+  section.id='uw-pdf-section-'+(i+1);
+  const link=make('a','',section.querySelector(':scope > h2').textContent);link.href='#'+section.id;
+  add(list,'li','').append(link);
+ });
+ const cover=root.querySelector('.report-cover');if(cover)cover.append(toc);
+ return root;
+}
+window.UnwrappedReportConnections=Object.freeze({build,enhancePersonal,compactReport,highlightsReport,edition});
 })();
