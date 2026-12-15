@@ -57,6 +57,19 @@ try{
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
    await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());assert(await page.locator('#home').isVisible());
   }
+  await page.evaluate(()=>document.querySelector('[data-tab="atlas"]').click());
+  const count=page.locator('#topicGrid article.topic');assert.equal(await count.count(),18,'Cabinet page size');
+  const firstTopic=await count.first().getAttribute('data-share-topic');
+  await page.locator('#atlas-next').click();assert.notEqual(await count.first().getAttribute('data-share-topic'),firstTopic,'Pagination did not advance');
+  await page.locator('#atlas-prev').click();assert.equal(await count.first().getAttribute('data-share-topic'),firstTopic);
+  const title=await count.first().locator('h3').innerText();await page.locator('#search').fill(title);assert((await count.allTextContents()).some(x=>x.includes(title)),'Search lost matching topic');
+  await page.locator('#search').fill('zzzz-no-such-topic-987');assert.equal(await count.count(),0);assert((await page.locator('#topicCount').innerText()).includes('No matching topics'));
+  await page.locator('#atlas-reset').click();assert.equal(await count.count(),18);
+  await count.first().locator('button').filter({hasText:'Interested'}).first().click();await page.locator('#atlas-mark').selectOption('yes');assert.equal(await count.count(),1,'Marked filter must show selected topic');await page.locator('#atlas-reset').click();
+  await page.evaluate(()=>document.querySelector('[data-tab="psych"]').click());assert(await page.locator('.uw-reading-start').isVisible());
+  const lens=page.locator('.uw-psych-lens').first();assert.equal(await lens.getAttribute('open'),null);await lens.locator('summary').click();assert.notEqual(await lens.getAttribute('open'),null);
+  await page.evaluate(()=>document.querySelector('[data-tab="howto"]').click());await page.locator('[data-guide-open]').first().click();assert(await page.locator('#howto-guide-detail').isVisible());assert(!(await page.locator('#howto-guide-detail').innerText()).includes('Whisper Line'),'Retired feature link remains');
+  console.log('Cabinet pagination, search, marked filter, progressive reading and guide navigation passed at '+width);
   const sectionAudit=[];
   // Audit all public sections, with the two file/share-only views reported separately.
   const tabIds=await page.locator('.tab[id]').evaluateAll(tabs=>tabs.map(t=>t.id));

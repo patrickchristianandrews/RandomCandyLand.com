@@ -62,7 +62,7 @@ function content(){
    const heading=el('div',undefined,'od-origin-card-head');
    const label=el('span',cat,'od-origin-category');const h=el('h4',title);
    heading.append(label,h);card.append(heading);
-   for(const p of ps)card.append(el('p',p));
+   const reading=el('details',undefined,'od-origin-topic-detail');reading.append(el('summary','Read the explanation'));for(const p of ps)reading.append(el('p',p));card.append(reading);
    const promptBox=el('div',undefined,'od-origin-prompt');promptBox.append(el('strong','A better question'),el('p',prompt));card.append(promptBox);
    const caution=el('p',take,'od-origin-lesson');card.append(caution);
    card.append(btn('↗ Share this topic',()=>share(id,title),'od-origin-button'));
@@ -103,7 +103,7 @@ function deepLink(){
  const target=$('origin-'+id);if(!target)return;
  document.querySelector('[data-tab="psych"]')?.click();
  requestAnimationFrame(()=>requestAnimationFrame(()=>{
-  target.classList.add('od-origin-linked');
+  target.classList.add('od-origin-linked');const detail=target.querySelector('details');if(detail)detail.open=true;
   target.scrollIntoView({block:'start',behavior:'instant'});
  }));
 }

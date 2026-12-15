@@ -582,15 +582,14 @@ function open(id){
  const ol=make('ol');g.steps.forEach(s=>ol.append(make('li',s)));steps.append(ol);out.append(steps);
  const myth=make('div',undefined,'howto-guide-callout');myth.append(make('h3','What not to assume'),make('p',g.myth));out.append(myth);
  const care=make('div',undefined,'howto-guide-callout howto-guide-care');care.append(make('h3','Comfort & safety'),make('p',g.safety));out.append(care);
- const refs=make('div',undefined,'howto-guide-sources');refs.append(make('h3','Sexual-health sources & further reading'));
+ const refs=make('div',undefined,'howto-guide-sources');refs.append(make('h3','Sexual-health sources & further reading'),make('p','These resources provide general educational context. Individual comfort varies; they do not guarantee a particular outcome.'))
  for(const key of g.sources){const s=sources[key];if(!s)continue;const a=make('a',s.label+' ↗');a.href=s.url;a.rel='noopener noreferrer';a.target='_blank';refs.append(a)}out.append(refs);
  const actions=make('div',undefined,'result-actions');
  const back=make('button','← All guides','btn alt');back.onclick=()=>{selectedId='';out.hidden=true;document.getElementById('howto-filters')?.scrollIntoView({behavior:'smooth',block:'start'})};
- const ask=make('button','💬 The Whisper Line about this','btn alt');ask.onclick=()=>{document.querySelector('[data-tab=chat]')?.click();const inp=$('chatText');if(inp){inp.value='What is a practical, safe starting approach for '+g.title+'?';inp.focus();}};
  const browse=make('button','📚 Browse the Curiosity Cabinet','btn alt');browse.onclick=()=>document.querySelector('[data-tab=atlas]')?.click();
  const share=make('button','↗ Share this guide','btn');
  share.onclick=()=>window.RandomCandyLandShare?.shareItem?.('guide',g.id,g.title);
- actions.append(share,back,ask,browse);out.append(actions);
+ actions.append(share,back,browse);out.append(actions);
  out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function init(){
