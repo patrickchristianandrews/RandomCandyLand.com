@@ -184,8 +184,8 @@ function compactReport(root){
    if(lead)add(card,'p','',lead);
    const sections=[...original.querySelectorAll(':scope > h4')];
    const following=label=>sections.find(x=>x.textContent.includes(label))?.nextElementSibling?.textContent||'';
-   const reason=following('What the results actually indicate');
-   const psychology=following('The psychology tied');
+   const reason=following('Why this topic appears')||following('What the results actually indicate');
+   const psychology=following('Psychology and possible associations')||following('The psychology tied');
    if(reason)add(card,'p','',reason);
    if(psychology)add(card,'p','',psychology);
    const proof=[...original.querySelectorAll('.report-evidence li')].slice(0,2);
@@ -272,6 +272,36 @@ function highlightsReport(root){
  root.querySelectorAll('.report-person-weave').forEach((el,i)=>{if(i>=2)el.remove()});
  return root;
 }
+// Remove duplicate general guidance, while retaining every original answer in the appendices
+// and every topic's own specific meaning, evidence links and boundary information.
+function consolidateFull(root){
+ const repeated=/^(Some possibilities include sensation, attention, trust, novelty|An interest can be part of healthy adult sexuality|Partner responses are independent\.|Reconsider or seek professional support if it involves pressure)/;
+ for(const card of root.querySelectorAll('article.report-interest')){
+  for(const p of card.querySelectorAll(':scope > p'))if(repeated.test(p.textContent)){
+   const heading=p.previousElementSibling;if(heading?.tagName==='H4'&&/Possible origins|Comfort, safety and limits/.test(heading.textContent)&&p.nextElementSibling?.tagName!=='P')heading.remove();
+   p.remove();
+  }
+  for(const list of card.querySelectorAll('.report-evidence')){
+   const entries=[...list.querySelectorAll(':scope > li')];if(entries.length<3)continue;
+   const remaining=entries.slice(2);const refs=remaining.map(x=>x.querySelector('strong')?.textContent?.match(/Q\d+/)?.[0]).filter(Boolean);
+   if(refs.length!==remaining.length)continue;
+   remaining.forEach(x=>x.remove());add(list,'li','report-muted','Additional linked questions: '+refs.join(', ')+'. Read the complete response record in the appendices.');
+  }
+ }
+ // Keep all named/unconfirmed topics, but remove duplicate full profile paragraphs for unconfirmed suggestions.
+ for(const card of root.querySelectorAll('.report-unconfirmed-collection article.report-interest')){
+  const keep=new Set([...card.children].filter(x=>x.matches('h3,.report-kicker,.report-status,.report-intent-label,.report-lead,.report-lenses,.report-evidence,.report-scoring-caption')));
+  const headings=[...card.querySelectorAll(':scope > h4')];for(const h of headings){if(/Why this topic appears|Psychology and possible associations|Evidence from your answers/.test(h.textContent)){keep.add(h);let n=h.nextElementSibling;while(n&&n.tagName!=='H4'){keep.add(n);n=n.nextElementSibling;}}}
+  for(const child of [...card.children])if(!keep.has(child))child.remove();
+  add(card,'p','report-muted','This is an unconfirmed connection for reflection, not a declared interest. See the report’s shared guidance and original answers.');
+ }
+ // Cross-topic paths need not repeat entire theme-wide answer lists.
+ for(const path of root.querySelectorAll('.report-cross-topic')){
+  for(const details of path.querySelectorAll('.report-cross-more'))details.remove();
+ }
+ const limits=[...root.querySelectorAll(':scope > section')].find(x=>x.querySelector(':scope > h2')?.textContent.startsWith('07 ·'));
+ if(limits)add(limits,'p','report-muted','Common guidance applies to every profile: possible influences are not verified causes. Respect freely given consent, safety, boundaries and fantasy-only choices; seek qualified support for distress, impairment or risk. All saved answers remain in the appendices.');
+}
 function edition(root,mode='readable'){
  if(!root)return root;
  const title=root.querySelector('.report-cover h1'),roadmap=root.querySelector('.report-roadmap');
@@ -288,6 +318,9 @@ function edition(root,mode='readable'){
    }
   }
   root.querySelectorAll('.report-deep-connections').forEach(x=>x.remove());
+  root.querySelectorAll('.report-glance,.report-quick-map,.report-web-section').forEach(x=>x.remove());
+  const dashboard=root.querySelector('.report-visual-dashboard');if(dashboard){dashboard.querySelectorAll('.report-visual-classification,.report-visual-matrix-wrap').forEach(x=>x.remove());}
+  const boundary=[...root.querySelectorAll(':scope > section.report-section')].find(x=>x.querySelector('h2')?.textContent.startsWith('Confirmed selections'));if(boundary){const heading=[...boundary.querySelectorAll(':scope > h3')].find(x=>x.textContent.startsWith('Suggestions for reading'));if(heading){const next=heading.nextElementSibling;if(next?.tagName==='UL')next.remove();heading.remove();}}
   root.querySelectorAll('.report-whole-person .report-person-chapter').forEach(x=>{
    const h=x.querySelector('h3')?.textContent||'';
    if(/^(1\.|7\.)/.test(h))x.remove();
@@ -296,7 +329,7 @@ function edition(root,mode='readable'){
   });
   root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
  }else if(mode==='full'){
-  root.classList.add('report-comprehensive-edition');
+  root.classList.add('report-comprehensive-edition');consolidateFull(root);
   if(title)title.textContent='My Comprehensive Personal Report';
  }else{
   compactReport(root);
@@ -311,7 +344,8 @@ function edition(root,mode='readable'){
  }
  if(mode!=='full')for(const n of root.querySelectorAll('p,li'))if(!n.children.length&&/appendix|appendices|the separately available detailed report/i.test(n.textContent))n.textContent=n.textContent.replace(/(?:Appendices A and B|Appendix A|Appendix B|the appendices|appendices|the separately available detailed report)/gi,'the comprehensive report');
  const label=mode==='highlights'?'PERSONAL HIGHLIGHTS':mode==='full'?'PERSONAL COMPREHENSIVE':'PERSONAL DETAILED';
- if(roadmap)roadmap.replaceChildren(make('strong','',label),make('p','',mode==='full'?'All available evidence, expanded profiles and original questionnaire answers.':mode==='highlights'?'Key discoveries, selected evidence, boundaries and practical next steps. Full answers and background material are in the comprehensive edition.':'A deeper reading of your patterns, selected evidence, personal profiles and practical guidance. Complete original answers, catalogs and expanded evidence are in the comprehensive edition.'));
+ if(roadmap)roadmap.replaceChildren(make('strong','',label),make('p','',mode==='full'?'Expanded topic profiles, linked evidence and all original questionnaire answers; repeated general guidance is consolidated.':mode==='highlights'?'Key discoveries, selected evidence, boundaries and practical next steps. Full answers and background material are in the comprehensive edition.':'A deeper reading of your patterns, selected evidence, personal profiles and practical guidance. Complete original answers, catalogs and expanded evidence are in the comprehensive edition.'));
+ if(mode!=='full')for(const n of root.querySelectorAll('p'))if(!n.children.length)n.textContent=n.textContent.replace(/Unconfirmed ideas appear separately in Section 05\./g,'Unconfirmed ideas are included in the comprehensive edition.');
  const toc=make('nav','report-linked-contents');toc.setAttribute('aria-label','Report contents');
  add(toc,'h3','','Find your way through this report');
  const list=add(toc,'ol','');

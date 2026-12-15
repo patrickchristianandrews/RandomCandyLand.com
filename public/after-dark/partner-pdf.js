@@ -86,7 +86,7 @@ function build(){
      const chosen=[...new Set(preferences.map(x=>x.intentLabel).filter(x=>x&&x!=='Not specified'))];
      if(chosen.length)add(c,'p','How I described my interest: '+chosen.join(' / '),'partner-report-status');
      if(selected.has('themes')&&item.psych)add(c,'p','Optional interpretation I chose to share: '+item.psych,'partner-pdf-muted');
-     if(selected.has('conversations'))add(c,'p','A question we could talk about: What part of this topic is most meaningful, and what would we each prefer to keep private or imaginary?','partner-pdf-muted');
+     // Common conversation guidance appears once in the conversation section below.
    }
   }
  }

@@ -53,7 +53,7 @@ function content(){
  };
  const everyday=section('01 · A few things worth knowing','A brief introduction based on actual nonsexual quiz answers, not an additional profile or a personality diagnosis.');
  const highlights=selectedQuestions(data).filter(x=>showPsych&&selectedPsych.has(x.id)).slice(0,3);
- for(const q of highlights){
+ for(const q of highlights.slice(0,2)){
   const card=make('article',undefined,'partner-report-card');
   add(card,'h3',q.heading);
   add(card,'p','My answer: '+q.answer);

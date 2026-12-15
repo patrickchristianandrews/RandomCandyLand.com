@@ -80,15 +80,16 @@ function build(){
 }
 function save(){
  const pack=build();if(!pack){status('Select at least one item first.');return}
+ try{validate(pack);if(new Blob([JSON.stringify(pack,null,2)]).size>1000000)throw Error('Choose fewer items before downloading.')}catch(e){status('Could not prepare share file: '+e.message);return}
  const blob=new Blob([JSON.stringify(pack,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=E('a');
  a.href=url;a.download='unwrapped-shared-report-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
  status('Selected report downloaded. Share this file only with someone you trust.');
 }
 function validate(raw){
- if(!raw||typeof raw!=='object'||Array.isArray(raw)||raw.format!==FORMAT||raw.version!==1)throw Error('Choose a selected Unwrapped comparison report (.json), not a full quiz backup or PDF.');
+ if(!raw||typeof raw!=='object'||Array.isArray(raw)||raw.format!==FORMAT||raw.version!==1)throw Error('This is not a supported Partner Share File. Ask the sender to open Unwrapped, choose what to share and download the Partner Share File (.json).');
  const arr=(x,n)=>Array.isArray(x)&&x.length<=n;
  const str=(s,n)=>typeof s==='string'&&s.length<=n;
- if(!str(raw.from,55)||!arr(raw.interests,30)||!arr(raw.themes,50)||!arr(raw.answers,110)||(raw.toys!==undefined&&!arr(raw.toys,2)))throw Error('Unsupported report structure or size.');
+ if(!str(raw.from,55)||!arr(raw.interests,500)||!arr(raw.themes,50)||!arr(raw.answers,110)||(raw.toys!==undefined&&!arr(raw.toys,2)))throw Error('Unsupported report structure or size.');
  if(!raw.interests.every(x=>x&&str(x.title,110)&&str(x.category,80)&&str(x.status,105)&&str(x.description,330)&&arr(x.themes,8)&&x.themes.every(v=>str(v,100))))throw Error('Invalid interest entries.');
  if(!raw.themes.every(x=>x&&str(x.label,110)&&str(x.description,330)))throw Error('Invalid psychology entries.');
  if(!raw.answers.every(x=>x&&['direct','psych'].includes(x.quiz)&&str(x.question,230)&&arr(x.selection,60)&&x.selection.every(v=>str(v,160))&&str(x.intentLabel||'',80)))throw Error('Invalid answer entries.');
@@ -97,15 +98,20 @@ function validate(raw){
  return raw;
 }
 async function readFile(file){
- if(!file||file.size>200000)throw Error('Choose a selected JSON report under 200 KB.');
- return validate(JSON.parse(await file.text()));
+ if(!file)throw Error('Choose a Partner Share File first.');
+ if(file.size>1000000)throw Error('This file is larger than 1 MB. Ask the sender to export a new Partner Share File with fewer selections.');
+ if(/\.pdf$/i.test(file.name)||file.type==='application/pdf')throw Error('This is a PDF for reading. Ask for the Partner Share File (.json) instead.');
+ let raw;try{raw=JSON.parse(await file.text())}catch{throw Error('This file could not be read as an Unwrapped JSON file. Ask the sender to download a fresh Partner Share File.');}
+ if(raw&&raw.format!==FORMAT&&(raw.direct!==undefined||raw.psych!==undefined))throw Error('This appears to be a private quiz backup. Keep it private. To restore your own answers, use Save or restore your personal report above; for comparing, request a Partner Share File.');
+ return validate(raw);
 }
 const common=(a,b)=>{const map=new Map(a.map(x=>[cleanLabel(x.label||x.title),x]));return b.filter(x=>map.has(cleanLabel(x.label||x.title))).map(x=>({one:map.get(cleanLabel(x.label||x.title)),two:x}))};
 const only=(a,b)=>{const keys=new Set(b.map(x=>cleanLabel(x.label||x.title)));return a.filter(x=>!keys.has(cleanLabel(x.label||x.title)))};
 const addText=(root,title,body)=>{const c=E('article',undefined,'uc-result');c.append(E('h4',title),E('p',body));root.append(c)};
 const questionMatches=(a,b)=>{
- const byQuestion=new Map(a.map(x=>[String(x.question).trim().toLocaleLowerCase(),x]));
- return b.flatMap(x=>{const first=byQuestion.get(String(x.question).trim().toLocaleLowerCase());return first?[{one:first,two:x}]:[]});
+ const key=x=>x.quiz+':'+String(x.question).trim().toLocaleLowerCase();
+ const byQuestion=new Map(a.map(x=>[key(x),x]));
+ return b.flatMap(x=>{const first=byQuestion.get(key(x));return first?[{one:first,two:x}]:[]});
 };
 const readableTheme=s=>{
  const names={
@@ -303,12 +309,16 @@ function renderPartner(pack){
  const out=$('uc-results');out.replaceChildren();$('uc-print').hidden=false;
  document.body.classList.add('print-unwrapped-solo');
  const displayName=pack.from||'Me';
+ const mark=E('img',undefined,'uw-report-mark');mark.src='/tool-icons/unwrapped.svg?v=4';mark.alt='Unwrapped';mark.width=48;mark.height=48;out.append(mark);
  out.append(E('h3','A little more about '+displayName),E('p','This partner-friendly report includes only the information deliberately chosen in the exported file. It is an invitation to understand one another, not an expectation, assessment or consent to any activity.','uc-note'));
  const section=(heading,description)=>{
   const root=E('section',undefined,'uc-result');root.append(E('h4',heading));
   if(description)root.append(E('p',description,'uc-note'));
   out.append(root);return root;
  };
+ const overview=section('Start here','A summary of the information this person chose to share, not a judgment of personality or compatibility.');
+ overview.append(E('p',pack.answers.length+' selected answers · '+pack.themes.length+' themes · '+pack.interests.length+' topics.'));
+ for(const t of pack.themes.slice(0,3)){const card=E('article',undefined,'uc-answer-pair');card.append(E('strong',readableTheme(t.label)),E('p',topicPrompt(t.label)));overview.append(card);}
  if(pack.themes.length){
   const root=section('How I experience the world','These everyday themes are starting points for conversation, not diagnoses.');
   for(const t of pack.themes){const item=E('article',undefined,'uc-answer-pair');item.append(E('strong',readableTheme(t.label)),E('p',t.description));root.append(item)}
@@ -337,28 +347,60 @@ function hasPersonalAnswers(){
 function mount(){
  const host=$('uc-comparison');if(!host)return;
  host.innerHTML="<span class=\"eyebrow\">PARTNER SHARE FILE · SELECT WHAT TO DISCLOSE</span><h2>Create my Partner Share File</h2><p>Use your completed quiz results to create a <strong>selected report (.json)</strong>. This is the file Unwrapped accepts to make a partner-friendly or combined report. Review exactly what goes into it before downloading; none of your private notes or unselected answers is included.</p><details id=\"uc-export\"><summary>Choose sections &amp; download my Partner Share File</summary><div id=\"uc-select\"></div><button class=\"btn\" type=\"button\" id=\"uc-save\">Download Partner Share File (.json)</button><p class=\"uc-note\">Choose at least one section. Sharing your private backup is not required. Toy guidance stays OFF unless you explicitly select it.</p></details><div class=\"uc-upload-head\"><span class=\"eyebrow\">COUPLE COMBINED REPORT · IMPORT FILES</span><h3>Import one or two Partner Share files</h3><p>Import a selected report file from yourself for a partner-friendly summary, or import one from each person to create a combined comparison. The files are read locally; no report is transmitted to the site.</p></div><div class=\"uc-upload\"><label>Your Partner Share File (.json)<input id=\"uc-a\" type=\"file\" accept=\".json,application/json\"></label><label>Second person's Partner Share File (.json) — optional<input id=\"uc-b\" type=\"file\" accept=\".json,application/json\"></label></div><div class=\"uw-report-actions\"><button class=\"btn\" type=\"button\" id=\"uc-partner\">Create partner report from 1 file</button><button class=\"btn alt\" type=\"button\" id=\"uc-compare\">Create Couple Combined Report from 2 files</button></div><button class=\"btn alt\" type=\"button\" id=\"uc-print\" hidden>Download report as PDF (Print / Save as PDF)</button><p id=\"uc-status\" role=\"status\" aria-live=\"polite\"></p><div id=\"uc-results\" aria-live=\"polite\"></div><p class=\"uc-note\">PDF files are readable copies, not upload files. For uploading use a selected-report .json created here. A private full quiz backup is for restoring only your own quiz data in Step 1.</p>";
- const refresh=()=>{if($('uc-export')?.open)exportChoices()};
+ // Local file previews and generation state are independent from saved quiz data.
+ const upload=$('uc-comparison').querySelector('.uc-upload');
+ const help=E('div',undefined,'uc-receive-guide');help.append(E('h4','Received a file from someone? Start here.'),E('p','Choose the .json file they sent. One file creates a readable introduction; two files create a couple report. You do not need to take a quiz to read someone’s shared file. Nothing is uploaded to a server.'));
+ upload.before(help);
+ const solo=$('uc-partner'),dual=$('uc-compare'),print=$('uc-print');
+ const fields={};let revision=0;
+ const clearResult=()=>{revision++;$('uc-results').replaceChildren();print.hidden=true;document.body.classList.remove('print-unwrapped-solo','print-unwrapped-comparison');};
+ for(const [key,label] of [['a','First person'],['b','Second person (optional)']]){
+  const input=$('uc-'+key),wrap=input.parentElement;
+  wrap.firstChild.textContent=label+' · Partner Share File (.json) ';
+  const note=E('span','No file selected','uc-file-state');note.id='uc-file-state-'+key;note.setAttribute('role','status');input.setAttribute('aria-describedby',note.id);wrap.append(note);
+  const nameLabel=E('label',undefined,'uc-display-name');nameLabel.append(E('span','Display name (optional; stays on this device)'));
+  const name=E('input');name.type='text';name.maxLength=55;name.placeholder=key==='a'?'First person':'Second person';name.id='uc-name-'+key;nameLabel.append(name);wrap.append(nameLabel);
+  const clear=E('button','Remove file','btn alt uc-remove-file');clear.type='button';clear.hidden=true;wrap.append(clear);
+  fields[key]={input,note,name,clear,seq:0};
+  input.addEventListener('change',async()=>{
+   clearResult();status('Select a report option after checking your files.');
+   const state=fields[key],seq=++state.seq,file=input.files[0];name.value='';clear.hidden=!file;
+   note.dataset.state=file?'checking':'empty';note.textContent=file?'Checking '+file.name+'…':'No file selected';
+   if(!file)return;
+   try{const pack=await readFile(file);if(seq!==state.seq)return;note.dataset.state='ready';note.textContent='Ready · '+file.name+' · '+pack.answers.length+' answers, '+pack.themes.length+' themes, '+pack.interests.length+' topics';if(!name.value)name.value=pack.from||'';}
+   catch(e){if(seq!==state.seq)return;note.dataset.state='error';note.textContent=e.message;}
+  });
+  name.addEventListener('input',()=>{clearResult();status('Name changed. Create the report again to use this name.');});
+  clear.onclick=()=>{input.value='';input.dispatchEvent(new Event('change',{bubbles:true}));};
+ }
+ const preview=E('details',undefined,'uc-share-preview');preview.append(E('summary','Review the exact information in your share file'));
+ const previewBody=E('div',undefined,'uc-share-preview-body');preview.append(previewBody);$('uc-save').before(preview);
+ const refreshPreview=()=>{const pack=build();previewBody.replaceChildren();if(!pack){previewBody.append(E('p','No items selected.'));return;}
+  previewBody.append(E('p',pack.answers.length+' answers · '+pack.themes.length+' themes · '+pack.interests.length+' topics · '+(pack.toys||[]).length+' optional guidance entries.'));
+  for(const [label,items] of [['Themes',pack.themes.map(x=>x.label+' — '+x.description)],['Answers',pack.answers.map(x=>x.question+' — '+x.selection.join(' / ')+(x.intentLabel?' · '+x.intentLabel:''))],['Topics',pack.interests.map(x=>x.title+' — '+x.status+' · '+x.description+' · '+x.themes.join(', '))],['Optional guidance',(pack.toys||[]).map(x=>[x.title,x.mode,x.male,x.female,x.shared,x.safety].join(' · '))]]){if(!items.length)continue;const list=E('ul');for(const item of items)list.append(E('li',item));previewBody.append(E('h4',label),list);}
+ };
+ const refresh=()=>{if($('uc-export')?.open){exportChoices();refreshPreview();}};
  $('uc-export').addEventListener('toggle',refresh);
+ $('uc-select').addEventListener('change',refreshPreview);
+ preview.addEventListener('toggle',()=>{if(preview.open)refreshPreview();});
  $('uc-save').onclick=save;
- $('uc-print').onclick=()=>{if(!$('uc-results').children.length)return;document.body.classList.add('print-unwrapped-comparison');window.print()};
+ print.onclick=()=>{if(print.hidden||!$('uc-results').children.length)return;document.body.classList.add('print-unwrapped-comparison');window.print()};
  window.addEventListener('afterprint',()=>document.body.classList.remove('print-unwrapped-comparison'));
- const solo=$('uc-partner'),dual=$('uc-compare');
- solo.onclick=async()=>{
+ const generate=async(two)=>{
+  clearResult();const run=revision;
+  status('Checking your selected files…');
   try{
-   if(!$('uc-a').files[0])throw Error('Choose your selected report .json file first.');
-   const file=await readFile($('uc-a').files[0]);
-   renderPartner(file);status('Partner report ready. Select Download report as PDF to save a readable copy.');
-  }catch(e){$('uc-results').replaceChildren();$('uc-print').hidden=true;document.body.classList.remove('print-unwrapped-solo');status('Could not create partner report: '+(e.message||'Invalid file.'))}
+   const first=fields.a.input.files[0],second=fields.b.input.files[0];
+   if(!first||two&&!second)throw Error(two?'Choose one Partner Share File for each person.':'Choose the first Partner Share File.');
+   const [a,b]=await Promise.all([readFile(first),two?readFile(second):Promise.resolve(null)]);
+   if(run!==revision)return;
+   if(two&&JSON.stringify(a)===JSON.stringify(b))throw Error('Both files contain the same report. Choose a different file from the other person.');
+   const named=(pack,key)=>({...pack,from:fields[key].name.value.trim()||pack.from});
+   if(two){compare(named(a,'a'),named(b,'b'));status('Combined report ready. Only the chosen sections in each file were compared. Select Download report as PDF to save it.');}
+   else{renderPartner(named(a,'a'));status('Partner report ready. Select Download report as PDF to save a readable copy.');}
+  }catch(e){if(run!==revision)return;$('uc-results').replaceChildren();print.hidden=true;status((two?'Could not compare: ':'Could not create partner report: ')+(e.message||'Invalid file.'));}
  };
- dual.onclick=async()=>{
-  try{
-   if(!$('uc-a').files[0]||!$('uc-b').files[0])throw Error('Choose one selected report .json file for each person first.');
-   const [a,b]=await Promise.all([readFile($('uc-a').files[0]),readFile($('uc-b').files[0])]);
-   if(JSON.stringify(a)===JSON.stringify(b))throw Error('These are identical reports. Choose a distinct selected report from each person.');
-   document.body.classList.remove('print-unwrapped-solo');
-   compare(a,b);status('Combined report ready. Only the chosen sections in each file were compared. Select Download report as PDF to save it.');
-  }catch(e){$('uc-results').replaceChildren();$('uc-print').hidden=true;status('Could not compare: '+(e.message||'Invalid file.'))}
- };
+ solo.onclick=()=>generate(false);dual.onclick=()=>generate(true);
  const view=$('uw-view-personal'),backup=$('uw-save-private'),importInput=$('uw-import-private'),workflowStatus=$('uw-workflow-status');
  if(view)view.onclick=()=>{
   if(!hasPersonalAnswers()){workflowStatus.textContent='Complete or import at least one quiz first. Use the quizzes in the top menu to get started.';return}

@@ -285,6 +285,33 @@ async function uploadAndCompare(aText,bText){
  });
 }
 
+async function verifyUploadExperience(aText,bText){
+ const $=id=>document.getElementById(id),wait=async(predicate,label)=>{for(let i=0;i<100;i++){if(predicate())return;await new Promise(r=>setTimeout(r,40));}throw Error('Upload UX: '+label);};
+ const choose=(id,body,name,type='application/json')=>{const input=$(id),dt=new DataTransfer();dt.items.add(new File([body],name,{type}));input.files=dt.files;input.dispatchEvent(new Event('change',{bubbles:true}));};
+ const empty=()=>$('uc-print').hidden&&!$('uc-results').children.length;
+ choose('uc-a',aText,'first.json');await wait(()=>$('uc-file-state-a').dataset.state==='ready','first file confirmation');
+ $('uc-partner').click();await wait(()=>$('uc-status').textContent.includes('Partner report ready'),'one-file report');
+ if($('uc-print').hidden||!$('uc-results').textContent.includes('Start here'))throw Error('Missing one-file report or PDF control');
+ choose('uc-a','not valid JSON','broken.json');
+ if(!empty())throw Error('Old report or PDF still visible after file replacement');
+ await wait(()=>$('uc-file-state-a').dataset.state==='error','malformed JSON feedback');
+ $('uc-partner').click();await wait(()=>$('uc-status').textContent.includes('Could not create'),'invalid file rejected');
+ if(!empty())throw Error('Malformed file produced a report');
+ choose('uc-a','%PDF-1.7','report.pdf','application/pdf');await wait(()=>$('uc-file-state-a').textContent.includes('PDF for reading'),'PDF guidance');
+ choose('uc-a',JSON.stringify({format:'private-backup-example',direct:{},psych:{}}),'private.json');await wait(()=>$('uc-file-state-a').textContent.includes('private quiz backup'),'private backup guidance');
+ choose('uc-a',aText,'first.json');choose('uc-b',aText,'duplicate.json');await wait(()=>$('uc-file-state-a').dataset.state==='ready'&&$('uc-file-state-b').dataset.state==='ready','duplicate previews');
+ $('uc-compare').click();await wait(()=>$('uc-status').textContent.includes('same report'),'duplicate rejection');
+ if(!empty())throw Error('Duplicate file generated a comparison');
+ choose('uc-b',bText,'second.json');await wait(()=>$('uc-file-state-b').dataset.state==='ready','second file replacement');
+ $('uc-name-a').value='First test name';$('uc-name-a').dispatchEvent(new Event('input',{bubbles:true}));
+ $('uc-compare').click();await wait(()=>$('uc-status').textContent.includes('Combined report ready'),'named comparison');
+ if(!$('uc-results').textContent.includes('First test name'))throw Error('Display name not used');
+ $('uc-name-a').value='Changed name';$('uc-name-a').dispatchEvent(new Event('input',{bubbles:true}));
+ if(!empty())throw Error('Changing name did not invalidate old PDF');
+ $('uc-b').parentElement.querySelector('.uc-remove-file').click();
+ if($('uc-b').files.length||!empty())throw Error('Remove file did not reset report');
+ return{firstFileConfirmation:true,oneFileReport:true,staleReportCleared:true,malformedRejected:true,pdfGuidance:true,privateBackupGuidance:true,duplicateRejected:true,displayNames:true,removeFile:true};
+}
   const site='http://127.0.0.1:'+port;
   // Print from a clean same-origin page, not the live quiz page: that page has
   // print-cleanup handlers and asynchronous UI controllers that can clear the
@@ -392,6 +419,8 @@ async function uploadAndCompare(aText,bText){
   if(selectedFiles.length!==2)throw Error('A selective partner JSON file was not exported for each fictional user');
   const comparing=await navigate(site+'/after-dark/');
   await comparing.evaluate("document.querySelector('#enter')?.click();true");
+  const uploadUX=await comparing.evaluate('('+verifyUploadExperience.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
+  console.log('✓ Upload council regression checks: '+JSON.stringify(uploadUX));
   const merged=await comparing.evaluate('('+uploadAndCompare.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
   if(merged.matchedPsychologyAnswers<6||merged.matchedPsychologyAnswers>32||merged.sharedPsychologyThemes<1)throw Error('Combined report failed to compare consent-selected psychology answers and shared themes');
   const comparisonQA=await comparing.evaluate("(()=>{const root=document.querySelector('#uc-results');return{plan:root.querySelectorAll('.uc-week-day').length,rawLabel:root.textContent.includes('uc-lookouts-intro'),intro:!!root.querySelector('.uc-lookouts-intro')}})()");
@@ -419,7 +448,7 @@ async function uploadAndCompare(aText,bText){
     generated:new Date().toISOString(),case:'Two actual 69+32 fictional quiz completions, exports/imports, selective partner upload, and combined report PDF',
     journeys:audit.map(x=>({name:x.key,complete:[x.direct,x.psych],import:x.privateQuizImport,
       safeSelectiveShare:x.selectivePartnerExport,pdfBytes:x.pdfBytes,reportThemes:x.themes,reportSubConnections:x.subConnections})),
-    comparison:{...merged,pdfBytes:mergedBytes.length},
+    comparison:{...merged,pdfBytes:mergedBytes.length},uploadUX,
     evidenceFiles:['complete-rowan-personal-highlights.pdf','complete-rowan-personal-comprehensive.pdf','complete-rowan-imported-partner-report.pdf','complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf',
       'complete-rowan-ellis-comparison.pdf','complete-rowan-current-partner-report.pdf',
       'complete-rowan-prospective-partner-report.pdf','complete-rowan-report-preview.png',

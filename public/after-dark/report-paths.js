@@ -36,7 +36,7 @@
   function open(type){
    tab('notebook');
    if(type==='personal'){
-    message(hasAnswers()?'Your personal report is generated from the quizzes. Select View my personal report below to see it or save it as PDF.':'Start either quiz first, or import your previously saved quiz answers below. Your report is written automatically.');
+    message(hasAnswers()?'Your personal report is generated from the quizzes. Choose Highlights, Detailed or Comprehensive below to view or save your PDF.':'Start either quiz first, or import your previously saved quiz answers below. Your report is written automatically.');
     goTo('uw-personal-workflow');return;
    }
    if(type==='partner'){
