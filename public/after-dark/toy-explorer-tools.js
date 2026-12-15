@@ -13,12 +13,12 @@ const permitted=new Set(library.types.map(x=>x.id));
 const modes=[['read','Learning only'],['fantasy','Fantasy only'],['discuss','Open to talking about it'],['no','Not for me']];
 let stored={},compare=[],expanded=false,plan={};
 try{const raw=JSON.parse(localStorage.getItem(KEY)||'{}');if(raw&&typeof raw==='object'&&!Array.isArray(raw))for(const [key,mode] of Object.entries(raw)){if(permitted.has(key)&&modes.some(x=>x[0]===mode))stored[key]=mode}}catch{}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(stored))}catch{}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(stored));return true}catch{return false}}
 function saved(){return library.types.filter(t=>Object.prototype.hasOwnProperty.call(stored,t.id)).map(x=>({...x,stance:stored[x.id]}))}
 function status(message){const node=$('toy-explorer-status');if(node)node.textContent=message}
 function copyText(t){
  if(navigator.clipboard?.writeText)return navigator.clipboard.writeText(t).then(()=>status('Discussion notes copied; choose whether and with whom to share them.')).catch(()=>status('Clipboard unavailable. Your notes remain visible here.'));
- const a=make('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy');status('Discussion notes copied.')}catch{status('Copying is unavailable.')}a.remove();
+ const a=make('textarea');a.value=t;document.body.append(a);a.select();try{status(document.execCommand('copy')?'Discussion notes copied.':'Copying is unavailable.')}catch{status('Copying is unavailable.')}a.remove();
 }
 function shelf(){
  const area=$('toy-reading-list');if(!area)return;area.replaceChildren();
@@ -30,7 +30,7 @@ function shelf(){
   for(const [key,caption] of modes){const opt=make('option',caption);opt.value=key;opt.selected=key===t.stance;select.append(opt)}
   label.append(select);
   const actions=make('div',undefined,'toy-shelf-actions');
-  const compareBtn=make('button','Compare','btn alt');compareBtn.type='button';compareBtn.dataset.toyAddCompare=t.id;
+  const compareBtn=make('button','Compare','btn alt');compareBtn.type='button';compareBtn.dataset.toyAddCompare=t.id;compareBtn.setAttribute('aria-pressed',String(compare.includes(t.id)));
   const removeBtn=make('button','Remove','btn alt');removeBtn.type='button';removeBtn.dataset.toyRemove=t.id;
   actions.append(compareBtn,removeBtn);article.append(h,p,label,actions);area.append(article);
  }
@@ -42,9 +42,15 @@ function comparison(){
  const heading=make('div',undefined,'toy-compare-heading');
  heading.append(make('p',chosen.length?chosen.length+' of 3 topics selected. Compare suitability, care and communication—not a ranking of what someone should do.':'Choose up to three categories in their detail panels or saved reading shelf.','toy-shelf-desc'));
  const clear=make('button','Clear comparison','btn alt');clear.type='button';clear.dataset.toyClearCompare='true';clear.disabled=!chosen.length;heading.append(clear);root.append(heading);
+ host.querySelectorAll('[data-toy-add-compare]').forEach(b=>b.setAttribute('aria-pressed',String(compare.includes(b.dataset.toyAddCompare))));
  if(!chosen.length)return;
- const table=make('table',undefined,'toy-compare-table'),thead=make('thead'),tr=make('tr');tr.append(make('th','Consideration'));
- for(const t of chosen)tr.append(make('th',t.name));thead.append(tr);table.append(thead);
+ const hint=make('p','Scroll sideways if needed. Remove a single topic with its Remove button, or clear all.','toy-shelf-desc');root.append(hint);
+ const table=make('table',undefined,'toy-compare-table');table.setAttribute('aria-label','Comparison of the selected toy categories');
+ const thead=make('thead'),tr=make('tr'),consideration=make('th','Consideration');consideration.scope='col';tr.append(consideration);
+ for(const t of chosen){
+  const cell=make('th');cell.scope='col';cell.append(make('div',t.name));
+  const remove=make('button','Remove','btn alt');remove.type='button';remove.dataset.toyRemoveCompare=t.id;remove.setAttribute('aria-label','Remove '+t.name+' from comparison');cell.append(remove);tr.append(cell);
+ }thead.append(tr);table.append(thead);
  const tbody=make('tbody');
  const topics=[
   ['Type',t=>t.group],
@@ -56,8 +62,8 @@ function comparison(){
   ['Cleaning',t=>t.care||'Follow the specific product and material care instructions.'],
   ['Conversation',t=>t.talk||'Would this only be reading material, or something to discuss without pressure?']
  ];
- for(const [label,read] of topics){const row=make('tr');row.append(make('th',label));chosen.forEach(t=>row.append(make('td',read(t))));tbody.append(row)}
- table.append(tbody);const scroll=make('div',undefined,'toy-compare-scroller');scroll.append(table);root.append(scroll);
+ for(const [label,read] of topics){const row=make('tr'),heading=make('th',label);heading.scope='row';row.append(heading);chosen.forEach(t=>row.append(make('td',read(t))));tbody.append(row)}
+ table.append(tbody);const scroll=make('div',undefined,'toy-compare-scroller');scroll.tabIndex=0;scroll.setAttribute('role','region');scroll.setAttribute('aria-label','Scrollable toy category comparison');scroll.append(table);root.append(scroll);
 }
 function guides(){
  const root=$('toy-education-hub');if(!root)return;root.replaceChildren();
@@ -107,25 +113,28 @@ host.addEventListener('click',e=>{
   $('toy-grid')?.scrollIntoView({behavior:'smooth',block:'start'});return;
  }
  const add=button.dataset.toySave;
- if(add&&permitted.has(add)){stored[add]=stored[add]||'read';save();shelf();status('Added to private reading shelf. No partner sharing is enabled.');return}
+ if(add&&permitted.has(add)){stored[add]=stored[add]||'read';const persisted=save();shelf();status(persisted?'Added to private reading shelf. No partner sharing is enabled.':'Added for this visit only; browser storage is unavailable.');return}
  const remove=button.dataset.toyRemove;
- if(remove&&permitted.has(remove)){delete stored[remove];save();shelf();status('Removed from your saved reading shelf.');return}
+ if(remove&&permitted.has(remove)){delete stored[remove];const persisted=save();shelf();status(persisted?'Removed from your saved reading shelf.':'Removed for this visit, but browser storage could not be updated.');return}
  const compareId=button.dataset.toyAddCompare;
  if(compareId&&permitted.has(compareId)){
   if(compare.includes(compareId)){status('This category is already in the comparison.');return}
   if(compare.length===3){status('Comparison is limited to three categories. Clear it to choose more.');return}
   compare.push(compareId);comparison();status('Added to the comparison: '+library.find(compareId).name+'.');return;
  }
+ const removeCompare=button.dataset.toyRemoveCompare;
+ if(removeCompare&&compare.includes(removeCompare)){compare=compare.filter(id=>id!==removeCompare);comparison();status('Removed '+library.find(removeCompare).name+' from comparison.');$('toy-comparison')?.querySelector('[data-toy-remove-compare], [data-toy-clear-compare]:not(:disabled)')?.focus();return}
  if(button.dataset.toyClearCompare){compare=[];comparison();status('Comparison cleared.');return}
- if(button.id==='toy-clear-shelf'){if(!window.confirm('Clear your privately saved toy reading topics?'))return;stored={};save();shelf();status('Your local reading shelf was cleared.');return}
+ if(button.id==='toy-clear-shelf'){if(!window.confirm('Clear your privately saved toy reading topics?'))return;stored={};const persisted=save();shelf();status(persisted?'Your local reading shelf was cleared.':'Cleared for this visit, but browser storage could not be updated.');return}
  if(button.id==='toy-copy-questions'){void copyText(makeDiscussionText());return}
  if(button.id==='toy-go-ideas'){openIdea();return}
  if(button.id==='toy-reset-checklist'){plan={};checklist();return}
 });
 host.addEventListener('change',e=>{
- if(e.target.dataset.toyMode){const key=e.target.dataset.toyMode;if(permitted.has(key)&&stored[key]&&modes.some(x=>x[0]===e.target.value)){stored[key]=e.target.value;save();shelf();status('Reading stance updated privately. It does not change your original quiz answers.')}return}
+ if(e.target.dataset.toyMode){const key=e.target.dataset.toyMode;if(permitted.has(key)&&stored[key]&&modes.some(x=>x[0]===e.target.value)){stored[key]=e.target.value;const persisted=save();shelf();status(persisted?'Reading stance updated privately. It does not change your original quiz answers.':'Reading stance updated for this visit only; browser storage is unavailable.')}return}
  if(e.target.dataset.toyCheck!==undefined){plan[e.target.dataset.toyCheck]=e.target.checked;updateChecklist()}
 });
 window.UnwrappedToyExplorer=Object.freeze({saved,showAll:()=>expanded,toggleAll:()=>{expanded=!expanded;host.dispatchEvent(new Event('unwrapped-toy-list-changed'));return expanded},comparison:()=>compare.slice(),guideCount:extension.resource.guides.length});
 shelf();comparison();guides();checklist();
 })();
+

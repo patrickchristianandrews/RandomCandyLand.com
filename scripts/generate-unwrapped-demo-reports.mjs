@@ -182,11 +182,15 @@ async function captureRealExports(name){
   const choices=[...document.querySelectorAll('#uc-select label.uc-check>input')];
   const interestCount=window.AfterDarkCanonicalReport.buildData().interests.length;
   if(choices.length<interestCount+6)throw Error('No interest/psychology choices in selected report export');
+  if(choices.some(box=>box.checked))throw Error('Partner Share File defaulted to disclosing private information');
+  const beforeEmpty=blobs.length;
+  document.querySelector('#uc-save').click();
+  if(blobs.length!==beforeEmpty||!document.querySelector('#uc-status')?.textContent.includes('Select at least one item'))
+   throw Error('Unselected partner share produced a file or omitted guidance');
   // These are explicitly fictional people: deliberately opt in to interests,
   // underlying psychology lenses and a few nonsexual answers from each person.
   // This makes the combined demonstration useful without leaking either private backup.
-  // The newer report editor preselects nonsexual themes and psychology answers.
-  // Never click already-selected choices OFF while constructing these fictional samples.
+  // The editor is opt-in: all disclosures start off. Deliberately select test information.
   for(const choice of choices.slice(1,5))if(!choice.checked)choice.click();
   const broaderThemeChoices=[...document.querySelectorAll('#uc-select > label.uc-check > input')].slice(interestCount+1);
   for(const choice of broaderThemeChoices.slice(0,8))if(!choice.checked)choice.click();

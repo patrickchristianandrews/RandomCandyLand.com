@@ -13,7 +13,14 @@ try{
  for(const [width,height] of [[1440,900],[390,844]]){
   const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:1,isMobile:width<500,hasTouch:width<500});const page=await context.newPage();
   const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'/',{waitUntil:'networkidle'});
-  const enter=page.locator('#enter');if(await enter.isVisible())await enter.click();
+  const enter=page.locator('#enter');if(await enter.isVisible()){
+   assert.equal(await page.locator('#ageGate').getAttribute('role'),'dialog','Age gate should be a dialog');
+   assert.equal(await page.locator('#ageGate').getAttribute('aria-modal'),'true','Age gate should be modal');
+   assert.equal(await page.locator('.wrap[inert]').count(),1,'Behind-gate content must be inert');
+   await enter.click();
+   assert.equal(await page.locator('.wrap[inert]').count(),0,'Main content still inert after entry');
+   assert(await page.locator('#home h1').evaluate(el=>document.activeElement===el),'Entry should focus the home heading');
+  }
   assert(await page.locator('#home').isVisible(),'Home not visible '+width);
   assert(await page.locator('#uw-install-banner').isVisible(),'Top install prompt missing');
   await page.locator('#uw-install-iphone').click();assert(await page.locator('#uw-install-instructions').isVisible());assert((await page.locator('#uw-install-steps').innerText()).includes('Add to Home Screen'));
@@ -59,17 +66,91 @@ try{
   }
   await page.evaluate(()=>document.querySelector('[data-tab="atlas"]').click());
   const count=page.locator('#topicGrid article.topic');assert.equal(await count.count(),18,'Cabinet page size');
+  for(const id of ['cat','order'])assert(await page.locator('#'+id).getAttribute('aria-label'),'Missing accessible name on '+id);
   const firstTopic=await count.first().getAttribute('data-share-topic');
   await page.locator('#atlas-next').click();assert.notEqual(await count.first().getAttribute('data-share-topic'),firstTopic,'Pagination did not advance');
+  assert(await page.locator('#topicCount').evaluate(el=>document.activeElement===el),'Next page should focus its status');
   await page.locator('#atlas-prev').click();assert.equal(await count.first().getAttribute('data-share-topic'),firstTopic);
   const title=await count.first().locator('h3').innerText();await page.locator('#search').fill(title);assert((await count.allTextContents()).some(x=>x.includes(title)),'Search lost matching topic');
   await page.locator('#search').fill('zzzz-no-such-topic-987');assert.equal(await count.count(),0);assert((await page.locator('#topicCount').innerText()).includes('No matching topics'));
   await page.locator('#atlas-reset').click();assert.equal(await count.count(),18);
-  await count.first().locator('button').filter({hasText:'Interested'}).first().click();await page.locator('#atlas-mark').selectOption('yes');assert.equal(await count.count(),1,'Marked filter must show selected topic');await page.locator('#atlas-reset').click();
+  const details=count.first().locator('details');await details.locator('summary').click();
+  const interested=count.first().locator('button').filter({hasText:'Interested'}).first();await interested.focus();await interested.press('Space');
+  assert.notEqual(await details.getAttribute('open'),null,'Marking a topic unexpectedly collapsed its explanation');
+  assert(await interested.evaluate(el=>document.activeElement===el),'Marking a topic lost keyboard focus');
+  assert.equal(await interested.getAttribute('aria-pressed'),'true','Selection not announced');
+  await page.locator('#atlas-mark').selectOption('yes');assert.equal(await count.count(),1,'Marked filter must show selected topic');
+  await count.first().locator('button').filter({hasText:'Curious'}).first().click();
+  assert.equal(await count.count(),0,'Topic that no longer matches filter must disappear');
+  assert(await page.locator('#topicCount').evaluate(el=>document.activeElement===el),'Filter-removing mark action must focus the result status');
+  await page.locator('#cat').selectOption({index:1});
+  const globalSearch=page.locator('#uw-find');await globalSearch.fill(title);
+  await page.locator('#uw-find-results .uw-index-result').filter({has:page.locator('strong',{hasText:title})}).first().click();
+  assert.equal(await page.locator('#cat').inputValue(),'all','Global topic search retained category filter');
+  assert.equal(await page.locator('#atlas-mark').inputValue(),'all','Global topic search retained marked filter');
+  await page.waitForFunction(()=>document.activeElement===document.getElementById('search'),{},{timeout:3000});
+  assert((await count.allTextContents()).some(x=>x.includes(title)),'Global search result did not expose matching topic');
+  await page.locator('#atlas-reset').click();
   await page.evaluate(()=>document.querySelector('[data-tab="psych"]').click());assert(await page.locator('.uw-reading-start').isVisible());
   const lens=page.locator('.uw-psych-lens').first();assert.equal(await lens.getAttribute('open'),null);await lens.locator('summary').click();assert.notEqual(await lens.getAttribute('open'),null);
   await page.evaluate(()=>document.querySelector('[data-tab="howto"]').click());await page.locator('[data-guide-open]').first().click();assert(await page.locator('#howto-guide-detail').isVisible());assert(!(await page.locator('#howto-guide-detail').innerText()).includes('Whisper Line'),'Retired feature link remains');
-  console.log('Cabinet pagination, search, marked filter, progressive reading and guide navigation passed at '+width);
+  console.log('Cabinet pagination, search, keyboard focus, marked filter, global search, progressive reading and guide navigation passed at '+width);
+  // Specific theme applies to both suggestions. Fantasy is discussion-only even when devices are requested.
+  await page.evaluate(()=>document.querySelector('[data-tab="ideas"]').click());
+  await page.locator('#mood').selectOption('sensory');
+  const idea=page.locator('#ideaResult');const draw=page.locator('#drawIdea');
+  for(let i=0;i<5;i++){
+   await draw.click();
+   const themes=(await idea.getAttribute('data-idea-themes')||'').split(',').filter(Boolean);
+   assert(themes.length>0&&themes.every(x=>x==='sensory'),'Idea theme mismatch: '+themes);
+   assert.equal(await idea.locator('.freak-idea-toys').count(),0,'Device topics shown without opt-in');
+  }
+  await page.locator('.freak-boundaries summary').click();
+  assert(!(await page.locator('#freak-include-toys').isChecked()),'Device reading must default off');
+  await page.locator('#freak-include-toys').check();
+  await page.locator('#freak-fantasy-only').check();
+  await draw.click();
+  assert((await idea.innerText()).includes('FANTASY ONLY'),'Fantasy-only mode not indicated');
+  assert.equal(await idea.locator('.freak-idea-steps,.freak-do-heading,.freak-idea-toys').count(),0,'Fantasy-only output included action directions or device topics');
+  assert(!(await idea.innerText()).includes('Prepare this'),'Fantasy-only output included preparation');
+  await page.locator('#freak-fantasy-only').uncheck();
+  await page.locator('#freak-include-toys').uncheck();
+  // Compare/remove individual device categories without resetting remaining selections.
+  await page.evaluate(()=>document.querySelector('[data-tab="toys"]').click());
+  const cards=page.locator('#toy-grid [data-toy-open]');
+  for(let i=0;i<2;i++){
+   await cards.nth(i).click();
+   await page.locator('#toy-detail [data-toy-add-compare]').click();
+  }
+  assert.equal(await page.locator('#toy-comparison [data-toy-remove-compare]').count(),2,'Two chosen comparison topics should be individually removable');
+  await page.locator('#toy-comparison [data-toy-remove-compare]').first().click();
+  assert.equal(await page.locator('#toy-comparison [data-toy-remove-compare]').count(),1,'Removing one topic removed too many');
+  await page.locator('#toy-comparison [data-toy-clear-compare]').click();
+  assert.equal(await page.locator('#toy-comparison [data-toy-remove-compare]').count(),0,'Clearing comparison failed');
+  console.log('Idea Lab theme, default device opt-in, fantasy-only and toy comparison controls passed at '+width);
+  // Direct checklist and skipped questions must not be interpreted as low endorsement.
+  const lab=await context.newPage();lab.on('pageerror',e=>errors.push(e.message));
+  await lab.goto(base+'/after-dark/psychology-lab/?mode=checklist',{waitUntil:'domcontentloaded'});
+  const labEnter=lab.locator('#enter');if(await labEnter.isVisible())await labEnter.click();
+  const topicName=await lab.locator('#interestcards article h3').first().innerText();
+  await lab.locator('#interestcards select').first().selectOption('yes');
+  await lab.locator('#showreport').click();
+  const report=lab.locator('#reportbody');
+  assert((await report.innerText()).includes('No everyday-life answers to interpret.'),'Direct-only checklist implies a score');
+  assert((await report.innerText()).includes(topicName),'Directly selected topic was lost');
+  assert.equal(await report.locator('.meter').count(),0,'Direct-only report displayed a metric');
+  for(const partial of [false,true]){
+   await lab.goto(base+'/after-dark/psychology-lab/',{waitUntil:'domcontentloaded'});
+   if(await labEnter.isVisible())await labEnter.click();
+   await lab.locator('#startquiz').click();
+   for(let n=0;n<12;n++)await lab.locator('#qbox button').filter({hasText:partial&&n===0?'Very much':'Prefer to skip'}).click();
+   await lab.locator('#qbox button.btn.secondary').click();
+   await lab.locator('#showreport').click();
+   const txt=await report.innerText();
+   assert(txt.includes(partial?'Limited coverage':'No everyday-life answers to interpret.'),'Skipped answers were interpreted as scores');
+   assert.equal(await report.locator('.meter').count(),0,'Sparse evidence produced theme meters');
+  }
+  await lab.close();console.log('Clue Compass direct-only, all-skipped and partial-answer evidence checks passed at '+width);
   const sectionAudit=[];
   // Audit all public sections, with the two file/share-only views reported separately.
   const tabIds=await page.locator('.tab[id]').evaluateAll(tabs=>tabs.map(t=>t.id));
@@ -80,7 +161,8 @@ try{
    const visible=await section.isVisible();
    const metrics=await page.evaluate(id=>{const el=document.getElementById(id);return {overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),controls:el.querySelectorAll('button,input,select,textarea').length,heading:el.querySelector('h1,h2,h3')?.textContent?.trim()||'',textLength:el.innerText.length}},id);
    sectionAudit.push({id,opened,visible,...metrics});
-   if(['home','psych-quiz','quiz','notebook','atlas','guide','ideas','toys','howto','samples'].includes(id))assert(visible,'Tab '+id+' not visible');
+   assert(visible,'Public tab '+id+' not visible at '+width);
+   assert(metrics.overflow<=3,'Public tab '+id+' has horizontal overflow '+metrics.overflow+'px at '+width);
   }
   console.log('Sitewide section audit '+width+': '+JSON.stringify(sectionAudit));
   await page.evaluate(()=>document.querySelector('[data-tab="samples"]').click());assert.equal(await page.locator('.uw-sample-gallery .uw-sample-card').count(),8,'Every report edition needs a visible sample');

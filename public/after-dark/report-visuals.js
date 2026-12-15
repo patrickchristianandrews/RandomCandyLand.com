@@ -90,10 +90,10 @@ function comparisonTable(parent,d){
  const section=put(parent,'div','report-visual-matrix-wrap');
  put(section,'h4','', 'Where the two quizzes meet');
  put(section,'p','report-visual-note',
-  'Each bar is scaled to the most frequent theme within its own quiz. The bars show relative emphasis, not probabilities; the two quizzes have different question counts.');
+  'Each bar uses the highest coded theme score in its own questionnaire as a reference. The numbers are coded points, not probabilities or percentages of your personality. Do not compare bar lengths across questionnaires.');
  if(!entries.length){put(section,'p','report-visual-note','Complete some quiz questions to see a comparison.');return section;}
- const maxDirect=Math.max(1,...entries.map(x=>x.direct));
- const maxPsych=Math.max(1,...entries.map(x=>x.psych));
+ const maxDirect=Math.max(1,...Object.values(d?.axes?.direct||{}).map(finite));
+ const maxPsych=Math.max(1,...Object.values(d?.axes?.psych||{}).map(finite));
  const table=put(section,'table','report-visual-table report-visual-matrix');
  put(table,'caption','','Relative coded theme emphasis by questionnaire');
  const thead=put(table,'thead'),header=put(thead,'tr');
@@ -106,9 +106,9 @@ function comparisonTable(parent,d){
    const td=put(tr,'td','report-visual-data');
    const track=put(td,'span','report-visual-mini-track');
    track.setAttribute('role','img');
-   track.setAttribute('aria-label',e.label+'; '+(kind==='direct'?'preferences':'psychology')+' relative emphasis: '+percent(v,max)+' percent of that quiz’s highest theme');
+   track.setAttribute('aria-label',e.label+'; '+(kind==='direct'?'preferences':'psychology')+' coded points: '+v+'; bar relative to that questionnaire’s highest theme');
    const bar=put(track,'span','report-visual-mini-fill is-'+kind);bar.style.width=percent(v,max)+'%';
-   put(td,'small','',v?percent(v,max)+'% relative':'No coded match');
+   put(td,'small','',v?v+' coded '+(v===1?'point':'points'):'No coded match');
   }
  }
  put(section,'p','report-visual-footnote','Shared labels are prompts for reflection; they do not establish causes, prove preferences, or override a “Not for me” response.');
@@ -123,11 +123,11 @@ function addConnectionMap(panel,d){
  const chart=put(wrap,'div','report-connection-lanes');
  for(const item of entries){
   const lane=put(chart,'div','report-connection-lane');
-  const left=put(lane,'span','report-connection-node is-intimate',item.direct?'Intimate quiz':'Not selected');
+  const left=put(lane,'span','report-connection-node is-intimate',item.direct?'Intimate quiz':'No coded match');
   const bridge=put(lane,'span','report-connection-bridge');
   put(bridge,'i','report-connection-line'+(item.direct&&item.psych?' is-linked':''));
   put(bridge,'strong','',item.label);
-  const right=put(lane,'span','report-connection-node is-psych',item.psych?'Psychology quiz':'Not selected');
+  const right=put(lane,'span','report-connection-node is-psych',item.psych?'Psychology quiz':'No coded match');
   if(!item.direct)left.classList.add('is-empty');
   if(!item.psych)right.classList.add('is-empty');
  }

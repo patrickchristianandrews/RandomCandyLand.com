@@ -25,6 +25,15 @@ const local={
  get(key){try{return localStorage.getItem(key)}catch{return null}},
  set(key,value){try{localStorage.setItem(key,value);return true}catch{return false}}
 };
+// Compare complete saved state, independent of object-key order.
+const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])):value;
+const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
+const quizKey={direct:'afterdark_direct_quiz_v6',psych:'afterdark_psychology_quiz_v1'};
+const readState=kind=>(kind==='direct'?DIRECT():PSYCH())?.exportState?.();
+function persisted(kind,expected=readState(kind)){
+ const stored=safeJSON(local.get(quizKey[kind])||'null');
+ return Boolean(expected&&stored&&same(stored,expected));
+}
 const currentTab=()=>document.querySelector('.tab.visible')?.id||'home';
 const cleanSaved=()=>{
  const raw=safeJSON(local.get(BOOKMARK_KEY)||'null');
@@ -88,7 +97,7 @@ function resumePlace(){
    $(place.tab==='quiz'?'quizCard':'psychQuizCard')?.scrollIntoView?.({block:'start',behavior:'instant'});
   }else window.scrollTo({top:place.offset,behavior:'instant'});
   restoring=false;
-  setStatus('✓ Returned to '+friendlyTab(place.tab)+'. Your progress is saved locally.');
+  setStatus('Returned to '+friendlyTab(place.tab)+'. Check your quiz’s local save status before leaving.');
  },180);
 }
 function refreshReading(){
@@ -184,7 +193,7 @@ function validatePayload(value){
   if(!validKeys(answerSet)||!validKeys(noteSet))throw Error('Unexpected question in saved file');
   for(let i=0;i<questionCount;i++){
    const question=type==='direct'&&raw.questionVersion===2?questions.find(q=>q.id===i+1):
-    type==='direct'&&raw.questionVersion===3?questions.filter(q=>q.id<=56)[i]:questions[i];
+    type==='direct'&&[3,4].includes(raw.questionVersion)?questions.filter(q=>q.id<=(raw.questionVersion===3?56:62))[i]:questions[i];
    if(!question)throw Error('Cannot find question '+(i+1));
    if(Object.hasOwn(answerSet,i)){
     const entries=answerSet[i];
@@ -208,9 +217,12 @@ function validatePayload(value){
  }
  return{direct,psych,library:library||null};
 }
+let importInProgress=false;
 async function importFile(file){
  if(!file)return false;
- let previous=null,changes=false;
+ if(importInProgress){setStatus('Another restore is already running. Wait for it to finish.');return false;}
+ importInProgress=true;
+ let previous=null,touched=[],shelf=null,oldMarked=null,shelfChanged=false;
  try{
   if(file.size>500000)throw Error('This recovery file is too large (maximum 500 KB).');
   const pack=validatePayload(safeJSON(await file.text()));
@@ -220,56 +232,63 @@ async function importFile(file){
   if(replacing&&!window.confirm('You have existing quiz answers on this device. Importing will replace the matching quiz. Download a backup of your current answers first if you want to keep them. Continue?')){
    setStatus('Import cancelled; existing answers were not changed.');return false;
   }
-  const shelf=window.AfterDarkNotebookBridge;
-  if(pack.library&&(!shelf?.getTopics||!shelf?.getChoices||!shelf?.mark))throw Error('The saved-interest library is not ready. Nothing was imported.');
-  previous={direct:DIRECT()?.exportState?.()||null,psych:PSYCH()?.exportState?.()||null};
-  const oldMarked=pack.library?shelf.getChoices():null;
-  // Apply both validated quizzes, but preserve a rollback point until the
-  // on-device storage actually contains the imported data.
-  changes=true;
-  if(pack.direct&&!DIRECT()?.importState?.(pack.direct))throw Error('The saved sexual-preferences quiz could not be loaded.');
-  if(pack.psych&&!PSYCH()?.importState?.(pack.psych))throw Error('The saved psychology quiz could not be loaded.');
+  shelf=window.AfterDarkNotebookBridge;
+  if(pack.library&&(!shelf?.getTopics||!shelf?.getChoices||!shelf?.replaceChoices))throw Error('The saved-interest library is not ready. Nothing was imported.');
+  previous={direct:readState('direct')||null,psych:readState('psych')||null};
+  oldMarked=pack.library?shelf.getChoices():null;
+  // Scope rollback to only the states this transaction attempts to change.
+  if(pack.direct&&!previous.direct||pack.psych&&!previous.psych)throw Error('Cannot establish a recovery point. Nothing was imported.');
+  if(pack.direct){touched.push('direct');if(!DIRECT()?.importState?.(pack.direct))throw Error('The saved sexual-preferences quiz could not be loaded.');}
+  if(pack.psych){touched.push('psych');if(!PSYCH()?.importState?.(pack.psych))throw Error('The saved psychology quiz could not be loaded.');}
   const nowDirect=pack.direct?DIRECT()?.exportState?.():null;
   const nowPsych=pack.psych?PSYCH()?.exportState?.():null;
   if(pack.direct&&(!nowDirect||JSON.stringify(nowDirect.multiAnswers||{})==='{}'&&Object.keys(pack.direct.multiAnswers||{}).length))
    throw Error('The restored preferences quiz was incomplete.');
   if(pack.psych&&(!nowPsych||JSON.stringify(nowPsych.answers||{})==='{}'&&Object.keys(pack.psych.answers||{}).length))
    throw Error('The restored psychology quiz was incomplete.');
-  const persistedDirect=pack.direct?safeJSON(local.get('afterdark_direct_quiz_v6')):null;
-  const persistedPsych=pack.psych?safeJSON(local.get('afterdark_psychology_quiz_v1')):null;
-  if((pack.direct&&(!persistedDirect||JSON.stringify(persistedDirect.multiAnswers)!==JSON.stringify(nowDirect.multiAnswers)))||
-    (pack.psych&&(!persistedPsych||JSON.stringify(persistedPsych.answers)!==JSON.stringify(nowPsych.answers))))
-   throw Error('This browser did not persist the imported answers.');
-  // Restore only voluntarily marked interests once quiz state is confirmed.
+  if(pack.direct&&!persisted('direct',nowDirect)||pack.psych&&!persisted('psych',nowPsych))
+   throw Error('This browser did not persist the complete imported quiz state, including notes, saved question and preferences.');
+  // Merge valid explicitly marked interests after both quiz saves are verified.
+  let skippedMarks=0;
   if(pack.library){
    const known=new Set(shelf.getTopics().map(item=>item.id));
-   for(const [id,status] of Object.entries(pack.library))
-    if(known.has(id))shelf.mark(id,status);
+   const merged={...oldMarked};
+   for(const [id,status] of Object.entries(pack.library)){
+    if(known.has(id))merged[id]=status;else skippedMarks++;
+   }
+   shelfChanged=true;
+   if(!shelf.replaceChoices(merged)||!same(shelf.getChoices(),merged))throw Error('This browser did not save the restored interest marks.');
   }
-  changes=false;refreshPanels();
+  touched=[];shelfChanged=false;refreshPanels();
   const both=answered('direct')>0&&answered('psych')>0;
   setStatus('✓ Both file validation and browser-storage verification passed. Imported '+
    [pack.direct?'sexual-preferences':'',pack.psych?'psychology':''].filter(Boolean).join(' and ')+' data. '+
-   (pack.library?'Your selected private interest marks were restored. ':'')+
+   (pack.library?'Your selected private interest marks were restored. '+(skippedMarks?skippedMarks+' no longer available and skipped. ':''):'')+
    (both?'Both quizzes can contribute to your personal report.':'Finish or import your other quiz for a more complete report.'));
   window.UnwrappedDeliverySafety?.refresh?.();
   if(both)showCombined();
   return true;
  }catch(error){
-  let rolledBack=false;
-  if(changes&&previous){
-   try{
-    const d=!previous.direct||DIRECT()?.importState?.(previous.direct);
-    const p=!previous.psych||PSYCH()?.importState?.(previous.psych);
-    rolledBack=Boolean(d&&p);
+  let rolledBack=true;
+  const changed=touched.length>0||shelfChanged;
+  if(changed&&previous){
+   for(const kind of touched){
+    try{
+     const bridge=kind==='direct'?DIRECT():PSYCH();
+     const restored=bridge?.importState?.(previous[kind]);
+     if(!restored||!same(readState(kind),previous[kind])||!persisted(kind,previous[kind]))rolledBack=false;
+    }catch{rolledBack=false}
+   }
+   if(shelfChanged)try{
+    if(!shelf?.replaceChoices?.(oldMarked)||!same(shelf.getChoices(),oldMarked))rolledBack=false;
    }catch{rolledBack=false}
   }
   refreshPanels();
   window.UnwrappedDeliverySafety?.refresh?.();
   setStatus('⚠️ Import failed: '+String(error?.message||'Invalid file.')+
-    (changes?(rolledBack?' Your previous quiz answers were restored.':' Could not verify rollback—do not close this tab; export any answers still visible.'):' Your existing quiz answers were not changed.'));
+    (changed?(rolledBack?' Your previous quiz answers were restored and verified.':' Could not verify rollback—do not close this tab; export any answers still visible.'):' Your existing quiz answers were not changed.'));
   return false;
- }
+ }finally{importInProgress=false;}
 }
 function showCombined(){
  const d=DIRECT(),p=PSYCH();
@@ -290,9 +309,15 @@ function resetQuiz(kind){
  if(!window.confirm('Reset the '+label+'? This will permanently delete answers and notes for this quiz on this device. Your other quiz and saved reading will be kept. Download a backup first if needed.'))return;
  if(kind==='direct')bridge.reset?.();
  else bridge.restart?.();
+ let reliable=persisted(kind);
+ // Older migration keys can contain previous sensitive answers.
+ if(reliable&&kind==='direct'){
+  try{for(const key of ['afterdark_direct_quiz_v3','afterdark_direct_quiz_v4','afterdark_direct_quiz_v5'])localStorage.removeItem(key)}
+  catch{reliable=false}
+ }
  refreshPanels();
  if(currentTab()!==(kind==='direct'?'quiz':'psych-quiz'))goTo(kind==='direct'?'quiz':'psych-quiz');
- setStatus('✓ '+label+' reset. Your other quiz is unchanged.');
+ setStatus(reliable?'✓ '+label+' reset. Your other quiz is unchanged.':'⚠️ Could not verify removal from browser storage. Review your site-data settings before relying on this reset.');
 }
 function makeTransferPanel(kind){
  const card=el('section',undefined,'ad-progress-panel');
@@ -311,9 +336,14 @@ function makeTransferPanel(kind){
   const bridge=kind==='direct'?DIRECT():PSYCH();
   if(!bridge){setStatus('Quiz is unavailable.');return}
   if(!started(kind))bridge.resume?.();
-  savePlace();
+  if(!persisted(kind)){
+   setStatus('⚠️ Your answers are not verified in browser storage. Stay here and use Download this quiz or Back up answers to protect your work.');
+   window.UnwrappedDeliverySafety?.refresh?.();
+   return;
+  }
+  const bookmarkSaved=savePlace();
   goTo('home');refreshPanels();
-  setStatus('✓ Saved. Reopen the quiz and choose Resume.');
+  setStatus(bookmarkSaved?'✓ Saved. Reopen the quiz and choose Resume.':'✓ Quiz answers saved; browser reading bookmark could not be saved. Reopen the quiz manually.');
  },'btn alt'));
  toolbar.append(btn('↻ Reset quiz',()=>resetQuiz(kind),'btn alt ad-reset-quiz'));
  card.append(toolbar);
@@ -355,7 +385,7 @@ function refineDirectQuizPanel(){
  if(!save||!resume||!reset)return;
  const shell=el('div',undefined,'ad-focus-toolbar');
  const progress=el('div',undefined,'ad-focus-progress');
- progress.append(el('span','● AUTO-SAVED LOCALLY','ad-focus-saved'),headline);
+ progress.append(el('span','Checking local save…','ad-focus-saved'),headline);
  const actions=el('div',undefined,'ad-primary-actions ad-focus-actions');
  save.textContent='Save & exit';
  save.classList.add('ad-focus-exit');
@@ -436,3 +466,4 @@ window.AfterDarkProgressTransfer=Object.freeze({
  resumePlace
 });
 })();
+

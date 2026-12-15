@@ -11,10 +11,13 @@
  function load(){
   try{
    const v=JSON.parse(localStorage.getItem(key)||'null');
-   if(v&&typeof v==='object'){
-    answers=v.answers&&typeof v.answers==='object'?v.answers:{};
-    notes=v.notes&&typeof v.notes==='object'?v.notes:{};
-    if(Number.isInteger(v.position)&&v.position>=0&&v.position<=32)position=v.position;
+   if(v&&typeof v==='object'&&!Array.isArray(v)){
+    // Preserve valid entries, even if one has become malformed in storage.
+    for(let i=0;i<questions.length;i++){
+     if(Array.isArray(v.answers?.[i]))answers[i]=[...new Set(v.answers[i].filter(n=>Number.isInteger(n)&&n>=0&&n<questions[i].options.length))];
+     if(typeof v.notes?.[i]==='string')notes[i]=v.notes[i].slice(0,600);
+    }
+    if(Number.isInteger(v.position)&&v.position>=-1&&v.position<=questions.length)position=v.position;
    }
   }catch{}
  }
@@ -35,9 +38,12 @@
   for(let i=0;i<questions.length;i++){
    const choices=Array.isArray(answers[i])?[...new Set(answers[i].filter(n=>Number.isInteger(n)&&n>=0&&n<questions[i].options.length))]:[];
    if(choices.length||(notes[i]||'').trim())answered++;
-   for(const n of choices){
+   // Rejecting or skipping a prompt is an answer, not evidence of attraction.
+   const rejection=/^(?:none of these|neither(?:\b.*)?|i would rather skip this topic|i don't enjoy waiting|i prefer not to play with those rules|i prefer no withholding|no particular position or role)$/i;
+   const scored=choices.filter(n=>!rejection.test(questions[i].options[n].text.trim()));
+   for(const n of scored){
     for(const tag of questions[i].options[n].axes.split(' '))
-     axes[tag]=(axes[tag]||0)+1/Math.sqrt(choices.length);
+     axes[tag]=(axes[tag]||0)+1/Math.sqrt(scored.length);
    }
   }
   return {position,answered,complete:position>=questions.length,axes,answers,notes,
@@ -61,7 +67,7 @@
   if(position<0){
    box.append(el('span','NON-EXPLICIT · 32 QUESTIONS','eyebrow'),
     el('h3','Discover the themes behind your preferences'),
-    el('p','This companion asks about everyday choices, attention, imagination, anticipation and trust. It does not ask about sexual acts, and cannot predict them. Your answers combine with the Sexual Preferences Quiz in one ranked interest shelf.'));
+    el('p','This companion asks about everyday choices, attention, imagination, anticipation and trust. It does not ask about sexual acts, and cannot predict them. Your answers can add context about everyday preferences to a personal report alongside direct sexual-preference answers. A broad psychology theme cannot establish a specific attraction.'));
    const start=el('button','Start the psychology quiz →','btn');
    start.onclick=()=>{position=0;save();render()};box.append(start);return;
   }

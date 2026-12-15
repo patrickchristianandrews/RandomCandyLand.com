@@ -8,35 +8,41 @@ const cleanLabel=s=>cap(s,110).trim().toLocaleLowerCase();
 const status=msg=>{const n=$('uc-status');if(n)n.textContent=msg};
 const canBuild=()=>window.AfterDarkCanonicalReport?.buildData?.();
 let selection={interest:new Set(),theme:new Set(),answers:new Set(),toys:new Set()};
-const seenQuizDefaults=new Set();
+let selectionVersion='';
 const interesting=d=>d.interests||[];
+const isNamed=i=>Boolean(i.directSelection>0||i.specificSelected);
+const isConfirmed=i=>/^(?:marked interested|marked curious|interested|curious|named in (?:selected )?sexual[- ]quiz (?:selections|answers?|response)|named in a selected answer|specifically selected)$/i.test(String(i.status||'').trim());
+// Preserve deliberately selected choices while reviewing the same response set;
+// a new or edited response set requires fresh disclosure decisions.
+function prepareSelection(d){
+ const fingerprint=JSON.stringify([interesting(d).map(x=>[x.id,x.confidenceType]),
+   d.axes?.combined||{},...['direct','psych'].map(k=>(d[k]?.questions||[]).map(q=>[q.number,q.selected?.map(x=>x.text),q.intentLabel]))]);
+ if(selectionVersion!==fingerprint){Object.values(selection).forEach(set=>set.clear());selectionVersion=fingerprint;}
+}
 function exportChoices(){
  const d=canBuild(),root=$('uc-select');if(!root)return;
  root.replaceChildren();
  if(!d){root.append(E('p','Take one or both quizzes to create a selected report.'));return}
- // Preselect nonsexual quiz evidence only. Intimate interests and toys always require deliberate opt-in.
- for(const [key,value] of Object.entries(d.axes?.psych||{})){
-  if(Number(value)<=0||!d.lenses?.[key])continue;
-  const tag='theme:'+key;
-  if(!seenQuizDefaults.has(tag)){selection.theme.add(key);seenQuizDefaults.add(tag)}
- }
- for(const q of d.psych?.questions||[]){
-  if(!q.selected?.length)continue;
-  const key='psych:'+q.number,tag='answer:'+key;
-  if(!seenQuizDefaults.has(tag)){selection.answers.add(key);seenQuizDefaults.add(tag)}
- }
- const intro=E('p','Your nonsexual quiz highlights are selected automatically. Intimate interests and toys remain OFF until you choose them. Uncheck anything before downloading.','uc-note');root.append(intro);
+ prepareSelection(d);
+ const intro=E('p','Everything starts OFF. Choose what you want to disclose. Optional suggested topics and toy guidance require separate, individual selection. Sharing a topic never means agreeing to it.','uc-note');root.append(intro);
+ const everyday=E('button','Select everyday psychology highlights','btn alt');everyday.type='button';
+ everyday.onclick=()=>{
+  for(const [key,value] of Object.entries(d.axes?.psych||{}))if(Number(value)>0&&d.lenses?.[key])selection.theme.add(key);
+  for(const q of d.psych?.questions||[])if(q.selected?.length)selection.answers.add('psych:'+q.number);
+  exportChoices();root.dispatchEvent(new Event('change',{bubbles:true}));
+ };root.append(everyday);
  const all=E('label',undefined,'uc-check');const allBox=E('input');allBox.type='checkbox';
- all.append(allBox,document.createTextNode(' Include all available report highlights'));
+ all.append(allBox,document.createTextNode(' Include all named topics, themes and answered questions'));
  root.append(all); 
  const entries=[];
- function add(kind,key,text){
+ function add(kind,key,text,bulk=true){
   const label=E('label',undefined,'uc-check'),box=E('input');box.type='checkbox';box.checked=selection[kind].has(key);
   box.onchange=()=>{box.checked?selection[kind].add(key):selection[kind].delete(key);allBox.checked=entries.every(e=>e.checked)};
-  label.append(box,document.createTextNode(cap(text,180)));root.append(label);entries.push(box);
+  label.append(box,document.createTextNode(cap(text,180)));root.append(label);if(bulk)entries.push(box);
  }
- root.append(E('h4','Intimate interests and personal themes'));
- interesting(d).forEach(x=>add('interest',x.id,x.name+(x.directSelection?' · personally selected':' · suggested theme')));
+ root.append(E('h4','Intimate interests and optional reading topics'));
+ root.append(E('p','Named topics and optional suggestions are different. You can share a suggestion as a reading topic, but it will not be counted as a stated preference. Suggested topics stay OFF when selecting all.','uc-note'));
+ interesting(d).forEach(x=>add('interest',x.id,x.name+(isNamed(x)?' · named in your selections':' · OPTIONAL SUGGESTION, not a stated interest'),isNamed(x)));
  root.append(E('h4','Broader psychology'));
  Object.entries(d.axes?.combined||{}).filter(([k,v])=>v>0&&d.lenses?.[k]).sort((a,b)=>b[1]-a[1]).forEach(([key])=>add('theme',key,d.lenses[key].label));
  const answered=['direct','psych'].flatMap(kind=>(d[kind]?.questions||[]).filter(q=>q.selected?.length).map(q=>({kind,q})));
@@ -59,13 +65,15 @@ function exportChoices(){
   label.append(box,document.createTextNode(item.name+' · '+item.mode));body.append(label);
  }
  toySection.append(body);root.append(toySection);
- allBox.onchange=()=>{for(const kind of ['interest','theme','answers'])selection[kind].clear();
-  if(allBox.checked){interesting(d).forEach(x=>selection.interest.add(x.id));Object.entries(d.axes?.combined||{}).filter(([k,v])=>v>0&&d.lenses?.[k]).forEach(([k])=>selection.theme.add(k));answered.forEach(({kind,q})=>selection.answers.add(kind+':'+q.number))}
+ allBox.onchange=()=>{
+  for(const item of interesting(d))if(isNamed(item))selection.interest.delete(item.id);
+  for(const kind of ['theme','answers'])selection[kind].clear();
+  if(allBox.checked){interesting(d).filter(isNamed).forEach(x=>selection.interest.add(x.id));Object.entries(d.axes?.combined||{}).filter(([k,v])=>v>0&&d.lenses?.[k]).forEach(([k])=>selection.theme.add(k));answered.forEach(({kind,q})=>selection.answers.add(kind+':'+q.number))}
   entries.forEach(box=>box.checked=allBox.checked)};
  allBox.checked=entries.length>0&&entries.every(e=>e.checked);
 }
 function build(){
- const d=canBuild();if(!d)return null;
+ const d=canBuild();if(!d)return null;prepareSelection(d);
  const interests=interesting(d).filter(x=>selection.interest.has(x.id)).map(x=>({title:cap(x.name,110),category:cap(x.category,80),status:cap(x.confidenceType,105),description:cap(x.description,330),themes:(x.themeTags||[]).slice(0,8).map(k=>cap(d.lenses?.[k]?.label||k,100))}));
  const themes=Object.entries(d.axes?.combined||{}).filter(([k,v])=>v>0&&selection.theme.has(k)&&d.lenses?.[k]).map(([k])=>({label:cap(d.lenses[k].label,110),description:cap(d.lenses[k].detail,330)}));
  const answers=['direct','psych'].flatMap(kind=>(d[kind]?.questions||[]).filter(q=>selection.answers.has(kind+':'+q.number)&&q.selected?.length).map(q=>({quiz:kind,question:cap(q.question,230),selection:q.selected.map(x=>cap(x.text,160)).slice(0,60),intentLabel:kind==='direct'?cap(q.intentLabel,80):''})));
@@ -105,13 +113,15 @@ async function readFile(file){
  if(raw&&raw.format!==FORMAT&&(raw.direct!==undefined||raw.psych!==undefined))throw Error('This appears to be a private quiz backup. Keep it private. To restore your own answers, use Save or restore your personal report above; for comparing, request a Partner Share File.');
  return validate(raw);
 }
-const common=(a,b)=>{const map=new Map(a.map(x=>[cleanLabel(x.label||x.title),x]));return b.filter(x=>map.has(cleanLabel(x.label||x.title))).map(x=>({one:map.get(cleanLabel(x.label||x.title)),two:x}))};
-const only=(a,b)=>{const keys=new Set(b.map(x=>cleanLabel(x.label||x.title)));return a.filter(x=>!keys.has(cleanLabel(x.label||x.title)))};
+const uniqueBy=(items,key)=>[...new Map(items.filter(x=>key(x)).map(x=>[key(x),x])).values()];
+const topicKey=x=>cleanLabel(x.label||x.title);
+const common=(a,b)=>{const map=new Map(uniqueBy(a,topicKey).map(x=>[topicKey(x),x]));return uniqueBy(b,topicKey).filter(x=>map.has(topicKey(x))).map(x=>({one:map.get(topicKey(x)),two:x}))};
+const only=(a,b)=>{const keys=new Set(b.map(topicKey));return uniqueBy(a,topicKey).filter(x=>!keys.has(topicKey(x)))};
 const addText=(root,title,body)=>{const c=E('article',undefined,'uc-result');c.append(E('h4',title),E('p',body));root.append(c)};
 const questionMatches=(a,b)=>{
  const key=x=>x.quiz+':'+String(x.question).trim().toLocaleLowerCase();
- const byQuestion=new Map(a.map(x=>[key(x),x]));
- return b.flatMap(x=>{const first=byQuestion.get(key(x));return first?[{one:first,two:x}]:[]});
+ const byQuestion=new Map(uniqueBy(a,key).map(x=>[key(x),x]));
+ return uniqueBy(b,key).flatMap(x=>{const first=byQuestion.get(key(x));return first?[{one:first,two:x}]:[]});
 };
 const readableTheme=s=>{
  const names={
@@ -160,18 +170,20 @@ function compare(a,b){
  out.append(E('h3','Couple Combined Report: '+(a.from||'Partner A')+' + '+(b.from||'Partner B')));
  out.append(E('p','This report compares only what each of you chose to share. It highlights common ground, different perspectives, and questions worth talking about. If a topic is missing, it may simply have been kept private.','uc-note'));
  const both=common(a.themes,b.themes),aOnly=only(a.themes,b.themes),bOnly=only(b.themes,a.themes);
- const together=common(a.interests,b.interests),ia=only(a.interests,b.interests),ib=only(b.interests,a.interests);
+ const namedA=a.interests.filter(isConfirmed),namedB=b.interests.filter(isConfirmed);
+ const optionalA=uniqueBy(a.interests.filter(i=>!isConfirmed(i)),topicKey),optionalB=uniqueBy(b.interests.filter(i=>!isConfirmed(i)),topicKey);
+ const together=common(namedA,namedB),ia=only(namedA,namedB),ib=only(namedB,namedA);
  const commonToys=common(a.toys||[],b.toys||[]),aToys=only(a.toys||[],b.toys||[]),bToys=only(b.toys||[],a.toys||[]);
  const matchedPsychQuestions=questionMatches(a.answers.filter(x=>x.quiz==='psych'),b.answers.filter(x=>x.quiz==='psych'));
  const psychDisclosure=a.themes.length+b.themes.length+a.answers.filter(x=>x.quiz==='psych').length+b.answers.filter(x=>x.quiz==='psych').length;
 
  const dashboard=E('section',undefined,'uc-dashboard');dashboard.setAttribute('aria-label','Visual comparison of shared report selections');
  const tiles=E('div',undefined,'uc-metric-grid');
- for(const [value,label,context] of [[both.length,'Everyday themes you both shared','Included by both people'],[together.length,'Intimate topics you both shared','Included by both people'],[aOnly.length+bOnly.length,'Themes shared by just one person','Shared by one person, or not matched'],[ia.length+ib.length,'Intimate topics shared by one person','Shared by one person, or not matched']]){
+ for(const [value,label,context] of [[both.length,'Themes you both shared','Included by both people'],[together.length,'Named intimate topics you both shared','Included by both people'],[aOnly.length+bOnly.length,'Themes shared by just one person','Shared by one person, or not matched'],[ia.length+ib.length,'Named intimate topics shared by one person','Shared by one person, or not matched']]){
   const tile=E('div',undefined,'uc-metric');tile.append(E('strong',value),E('span',label),E('small',context));tiles.append(tile);
  }
- dashboard.append(E('h4','What your chosen answers have in common'),E('p','These numbers count topics you agreed to include. They are not a relationship score.','uc-note'),tiles);
- const labels=[['Psychology themes',both.length,aOnly.length,bOnly.length],['Intimate topics',together.length,ia.length,ib.length]];
+ dashboard.append(E('h4','What your chosen answers have in common'),E('p','These numbers count matching disclosed themes and named intimate topics only. Unconfirmed reading topics are shown separately and never count as shared preferences. This is not a relationship score.','uc-note'),tiles);
+ const labels=[['Psychology themes',both.length,aOnly.length,bOnly.length],['Named intimate topics',together.length,ia.length,ib.length]];
  const chart=E('div',undefined,'uc-chart');
  for(const [label,shared,first,second] of labels){
   const total=Math.max(1,shared+first+second),line=E('div',undefined,'uc-chart-line');
@@ -186,11 +198,23 @@ function compare(a,b){
  const webThemes=[...new Map([...a.themes,...b.themes].map(t=>[cleanLabel(t.label),t])).values()].slice(0,8)
   .map(t=>({id:t.label,label:t.label,direct:a.themes.some(v=>cleanLabel(v.label)===cleanLabel(t.label)),
    psych:b.themes.some(v=>cleanLabel(v.label)===cleanLabel(t.label))}));
- const webTopics=[...new Map([...a.interests,...b.interests].map(t=>[cleanLabel(t.title),t])).values()].slice(0,11)
-  .map(t=>({label:t.title,themeLabels:t.themes||[],kind:/unconfirmed|suggest/i.test(t.status)?'possible':'selected'}));
- const web=window.UnwrappedReportWeb?.create?.({center:'BOTH OF US',themes:webThemes,topics:webTopics,
-  bothLabel:'Theme disclosed by both of you',selectedLabel:'Topic explicitly shared',
-  intro:'Each line connects a topic one or both of you shared to a theme included in the same shared report. It does not show a hidden preference or rate your relationship.'});
+ // Require each edge to be supported by a topic and a theme in the SAME person's file.
+ // Merge valid edges from both people instead of silently overwriting A's links with B's.
+ const topicRows=new Map();
+ for(const [items,person] of [[namedA,a],[namedB,b]]){
+  const allowed=new Set(person.themes.map(t=>cleanLabel(t.label)));
+  for(const t of items){
+   const key=topicKey(t);if(!key)continue;
+   const row=topicRows.get(key)||{label:t.title,themeLabels:[],kind:'selected'};
+   row.themeLabels=[...new Set([...row.themeLabels,...(t.themes||[]).filter(x=>allowed.has(cleanLabel(x)))])];
+   topicRows.set(key,row);
+  }
+ }
+ const webTopics=[...topicRows.values()].filter(t=>t.themeLabels.some(x=>webThemes.some(y=>cleanLabel(y.label)===cleanLabel(x)))).slice(0,11);
+ const web=window.UnwrappedReportWeb?.create?.({center:'BOTH OF US',centerSubtitle:'Chosen disclosures',themes:webThemes,topics:webTopics,
+  bothLabel:'Theme disclosed by both of you',singleLabel:'Theme disclosed by one person',selectedLabel:'Named topic explicitly shared',sourceLabels:['First person','Second person'],
+  note:'Lines reflect overlap between a disclosed theme and a named topic in at least one file. They do not establish consent, shared desire or compatibility.',
+  intro:'Each line connects a named topic to a theme disclosed in the same file. An omitted topic may simply have been kept private.'});
  if(web){const heading=web.querySelector('figcaption');if(heading)heading.textContent='How the topics you shared connect';dashboard.append(web)}
  const sharedConnections=[...both.map(x=>({label:x.one.label,kind:'Psychology'})),...together.map(x=>({label:x.one.title,kind:'Intimate'}))].slice(0,8);
  if(sharedConnections.length){
@@ -208,13 +232,13 @@ function compare(a,b){
  }
  out.append(dashboard);
  // Evidence-based, constructive early check-ins from BOTH consent-selected files.
- window.UnwrappedCoupleCheckins?.render?.(out,a,b);
+ window.UnwrappedCoupleCheckins?.render?.(out,{...a,interests:namedA},{...b,interests:namedB});
  if(!psychDisclosure){
   addText(out,'Psychology comparison not included','Neither selected file includes psychology themes or answered psychology questions. This is a limited interests-only comparison, not a psychological or whole-person assessment. Each person can choose additional nonsexual topics and export a new selected report if they wish.');
  }else{
   const lens=E('section',undefined,'uc-action-paths');
-  lens.append(E('h4','What your everyday answers may tell you together'),
-   E('p','These are everyday themes each person chose to share. If a theme appears for just one of you, it may reflect a different answer or simply a choice to keep something private.','uc-note'));
+  lens.append(E('h4','What your shared themes and everyday answers may tell you together'),
+   E('p','These are themes each person chose to share. A theme can come from either questionnaire. When only one person includes it, that may reflect a different answer or a choice to keep something private.','uc-note'));
   for(const item of both.slice(0,8)){
    const row=E('article',undefined,'uc-answer-pair');
    row.append(E('strong',readableTheme(item.one.label)),
@@ -237,9 +261,19 @@ function compare(a,b){
  }
  addText(out,'What this picture really means','Shared labels are starting points for a conversation, not proof of agreement. Different answers can reveal useful needs or simply different experiences. A topic count cannot tell you whether a relationship will work.');
  // Shared themes already appear in the opening map and discussion section.
- if(together.length)addText(out,'Intimate topics you both chose to discuss',together.map(x=>x.one.title).join(' · ')+'. Compare what each interest means personally, including fantasy versus real-life intentions and boundaries.');
+ if(together.length)addText(out,'Named intimate topics you both chose to disclose',together.map(x=>x.one.title).join(' · ')+'. Compare what each interest means personally, including fantasy versus real-life intentions and boundaries.');
  if(aOnly.length||bOnly.length)addText(out,'What each of you emphasized differently',(a.from||'Partner A')+': '+(aOnly.map(x=>readableTheme(x.label)).join(', ')||'none separately selected')+'. '+(b.from||'Partner B')+': '+(bOnly.map(x=>readableTheme(x.label)).join(', ')||'none separately selected')+'. Ask each other how to offer support rather than assuming these represent opposite personalities.');
- if(ia.length||ib.length)addText(out,'Intimate topics shared by only one person',(a.from||'Partner A')+': '+(ia.map(x=>x.title).join(', ')||'none separately selected')+'. '+(b.from||'Partner B')+': '+(ib.map(x=>x.title).join(', ')||'none separately selected')+'. Each person can share curiosity without pressure to participate, agree, or explain private material.');
+ if(ia.length||ib.length)addText(out,'Named intimate topics shared by only one person',(a.from||'Partner A')+': '+(ia.map(x=>x.title).join(', ')||'none separately selected')+'. '+(b.from||'Partner B')+': '+(ib.map(x=>x.title).join(', ')||'none separately selected')+'. Each person can share curiosity without pressure to participate, agree, or explain private material.');
+ if(optionalA.length||optionalB.length){
+  const refs=E('section',undefined,'uc-answer-comparison');
+  refs.append(E('h4','Optional reading topics — not stated preferences'),E('p','These explicitly disclosed suggestions or older entries with unclear status are kept separate. They do not contribute to named-topic counts, shared ground or suggested relationship check-ins.','uc-note'));
+  for(const [person,items] of [[a,optionalA],[b,optionalB]])if(items.length){
+   const card=E('article',undefined,'uc-answer-pair');card.append(E('strong',person.from||(person===a?'Partner A':'Partner B')));
+   const list=E('ul');for(const item of items)list.append(E('li',item.title+' — '+(item.status||'Unconfirmed status')));
+   card.append(list);refs.append(card);
+  }
+  out.append(refs);
+ }
  if(commonToys.length||aToys.length||bToys.length){
   const toySection=E('section',undefined,'uc-answer-comparison');
   toySection.append(E('h4','Toy-guide topics separately approved for comparison'),
@@ -315,7 +349,7 @@ function compare(a,b){
   out.append(box);
  }
  visualActionPaths(out,[...both.map(x=>x.one.label),...aOnly.map(x=>x.label),...bOnly.map(x=>x.label)]);
- if(!both.length&&!together.length)addText(out,'Start with curiosity','Your selected sections have no exact shared labels. That may simply reflect different sharing choices. Ask what you value, what you need, and where you already work well together.');
+ if(!both.length&&!together.length)addText(out,'Start with curiosity','Your selected themes and named topics have no exact shared labels. That may simply reflect different sharing choices. Ask what you value, what you need, and where you already work well together.');
  addText(out,'Three conversations worth having','1. “When do you feel most understood by me?”  2. “When we differ, do you prefer time, reassurance, questions, or practical problem-solving?”  3. “What is one small change we can each try this week?”');
  addText(out,'One useful step this week','Each choose one everyday need from these answers. Explain what it looks like in real life, listen to how the other person experiences it, and agree on one small optional change. Check in later about whether it helped. Keep private topics private and respect any no or maybe.');
  addText(out,'Your choices and boundaries still matter','This is not a psychological assessment or compatibility score. Sharing an intimate interest never implies consent. Neither partner needs to disclose everything, and any activity requires specific, ongoing agreement.');
@@ -335,7 +369,7 @@ function renderPartner(pack){
  overview.append(E('p',pack.answers.length+' selected answers · '+pack.themes.length+' themes · '+pack.interests.length+' topics.'));
  for(const t of pack.themes.slice(0,3)){const card=E('article',undefined,'uc-answer-pair');card.append(E('strong',readableTheme(t.label)),E('p',topicPrompt(t.label)));overview.append(card);}
  if(pack.themes.length){
-  const root=section('How I experience the world','These everyday themes are starting points for conversation, not diagnoses.');
+  const root=section('Themes I chose to share','These themes can come from either questionnaire. They are starting points for conversation, not diagnoses.');
   for(const t of pack.themes){const item=E('article',undefined,'uc-answer-pair');item.append(E('strong',readableTheme(t.label)),E('p',t.description));root.append(item)}
  }
  if(pack.interests.length){

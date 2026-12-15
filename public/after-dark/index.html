@@ -244,11 +244,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 @media(max-width:600px){.ad-practical-guides-teaser{grid-template-columns:1fr;padding:14px;gap:11px}.ad-practical-guides-teaser>img{height:145px}.ad-practical-guides-copy .row .btn{width:100%}.howto-filter-row{grid-template-columns:1fr}.howto-guide-grid{grid-template-columns:1fr}.howto-guide-detail{padding:15px}.howto-guide-steps{padding:13px}.howto-highlight{padding:11px;min-height:125px}.howto-highlight strong{font-size:12px}.howto-highlight small{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.howto-guide-card{transition:none}}
 </style>
-<link rel="stylesheet" href="/after-dark/report-premium.css?v=council18"><link rel="stylesheet" href="/after-dark/report-visuals.css?v=discovery5"><link rel="stylesheet" href="/after-dark/report-web.css?v=insight-web-20261106-v1"><link rel="stylesheet" href="/after-dark/home-hub.css?v=20261031-discovery-directory-v2"><link rel="stylesheet" href="/site-home-icon.css?v=20261031-topright-v1"><link rel="stylesheet" href="/after-dark/navigation-ribbon.css?v=20261101-nav3"><link rel="stylesheet" href="/after-dark/menu-guide.css?v=20261107-guided-v1"><link rel="stylesheet" href="/after-dark/landing-ideas.css?v=20261107-v1"><link rel="stylesheet" href="/after-dark/explore-everything.css?v=20261107-find-everything-v2"><link rel="stylesheet" href="/after-dark/report-paths.css?v=quiz-derived-v1"><link rel="icon" type="image/svg+xml" href="/tool-icons/unwrapped.svg?v=4"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4"><link rel="icon" type="image/x-icon" href="/favicon.ico?v=4"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4"><meta name="application-name" content="Unwrapped"><meta property="og:site_name" content="Unwrapped"><meta property="og:image" content="https://theunwrapping.com/social-preview.png?v=4"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/after-dark/unwrapped-brand.css?v=5"></head><body>
+<link rel="stylesheet" href="/after-dark/report-premium.css?v=council19"><link rel="stylesheet" href="/after-dark/report-visuals.css?v=discovery5"><link rel="stylesheet" href="/after-dark/report-web.css?v=insight-web-20261106-v1"><link rel="stylesheet" href="/after-dark/home-hub.css?v=20261031-discovery-directory-v2"><link rel="stylesheet" href="/site-home-icon.css?v=20261031-topright-v1"><link rel="stylesheet" href="/after-dark/navigation-ribbon.css?v=20261101-nav3"><link rel="stylesheet" href="/after-dark/menu-guide.css?v=20261107-guided-v1"><link rel="stylesheet" href="/after-dark/landing-ideas.css?v=20261107-v1"><link rel="stylesheet" href="/after-dark/explore-everything.css?v=20261107-find-everything-v2"><link rel="stylesheet" href="/after-dark/report-paths.css?v=quiz-derived-v1"><link rel="icon" type="image/svg+xml" href="/tool-icons/unwrapped.svg?v=4"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=4"><link rel="icon" type="image/x-icon" href="/favicon.ico?v=4"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4"><meta name="application-name" content="Unwrapped"><meta property="og:site_name" content="Unwrapped"><meta property="og:image" content="https://theunwrapping.com/social-preview.png?v=4"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/after-dark/unwrapped-brand.css?v=5"></head><body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQRDB5KL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-<div id="ageGate" class="gate"><div class="card"><div class="eyebrow">18+ educational space</div><h2>Welcome to <span class="italic">Unwrapped.</span></h2><p>Learn about consensual adult interests, explore without judgment, and talk about curiosity at your own pace. You must be at least 18. No account is required.</p><p class="tiny">Your quiz responses and interest lists stay in your browser. This tool does not predict sexual preferences or replace therapy.</p><div class="row"><button class="btn" id="enter">I am 18 or older · Enter</button><a class="btn alt" href="/">Leave site</a></div></div></div>
+<div id="ageGate" class="gate" role="dialog" aria-modal="true" aria-labelledby="uw-age-title" aria-describedby="uw-age-description"><div class="card"><div class="eyebrow">18+ educational space</div><h2 id="uw-age-title">Welcome to <span class="italic">Unwrapped.</span></h2><p id="uw-age-description">Learn about consensual adult interests, explore without judgment, and talk about curiosity at your own pace. You must be at least 18. No account is required.</p><p class="tiny">Your quiz responses and interest lists stay in your browser. This tool does not predict sexual preferences or replace therapy.</p><div class="row"><button class="btn" id="enter">I am 18 or older · Enter</button><a class="btn alt" href="/exit/" id="uw-leave">Leave site</a></div></div></div>
 <script>
 /* Age entry is deliberately separate from the exploration library.
    Even if a long-running feature fails, the visitor can still enter. */
@@ -272,7 +272,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   function letVisitorIn(resetScroll) {
     try { sessionStorage.setItem('ad_18','yes'); } catch (e) {}
-    if (enter) enter.blur();
+    const explicit = resetScroll && typeof resetScroll === 'object';
+    function unlock() {
+      const wrap = document.querySelector('body>.wrap');
+      if (wrap) wrap.inert = false;
+      if (explicit) {
+        const heading = document.querySelector('.tab.visible h1,.tab.visible h2');
+        if (heading) { heading.tabIndex = -1; heading.focus({preventScroll:true}); }
+      }
+    }
+    if (document.querySelector('body>.wrap')) unlock();
+    else document.addEventListener('DOMContentLoaded',unlock,{once:true});
+    if (enter && !explicit) enter.blur();
     if (gate) {
       gate.classList.add('hidden');
       gate.setAttribute('aria-hidden','true');
@@ -282,13 +293,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     if (resetScroll !== false) resetEntryScroll();
   }
   if (enter) enter.addEventListener('click', letVisitorIn);
+  function focusGate() { if (gate && !gate.classList.contains('hidden')) enter?.focus({preventScroll:true}); }
+  document.addEventListener('DOMContentLoaded',focusGate,{once:true});
+  document.addEventListener('keydown',function(event){
+    if(event.key!=='Tab'||!gate||gate.classList.contains('hidden')) return;
+    const controls=Array.from(gate.querySelectorAll('button,a[href]'));
+    const first=controls[0],last=controls[controls.length-1];
+    if(!gate.contains(document.activeElement)||(event.shiftKey&&document.activeElement===first)||(!event.shiftKey&&document.activeElement===last)){
+      event.preventDefault();(event.shiftKey?last:first)?.focus();
+    }
+  });
   // Re-entering without an explicit deep link should also begin at the top.
   try { if (sessionStorage.getItem('ad_18') === 'yes') {
     letVisitorIn(!location.hash || location.hash === '#home');
   } } catch (e) {}
 })();
 </script>
-<div class="wrap">
+<div class="wrap" inert>
+<a class="uw-skip-link" href="#uw-main">Skip to page content</a>
 <header class="top od-simple-site-header" aria-label="Unwrapped header">
  <a class="brand uw-brand-lockup" href="/#home" data-tab="home" aria-label="Unwrapped home"><span>Unwrapped</span></a>
  <span id="afterdark-current" class="top-current" aria-live="polite">Unwrapped</span>
@@ -333,6 +355,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  <div class="uw-install-actions"><button type="button" class="btn alt" id="uw-install-android" aria-controls="uw-install-instructions" aria-expanded="false">Install for Android</button><button type="button" class="btn alt" id="uw-install-iphone" aria-controls="uw-install-instructions" aria-expanded="false">Install for iPhone</button></div>
  <div id="uw-install-instructions" class="uw-install-instructions" hidden><h3 id="uw-install-title">Install the app</h3><p id="uw-install-steps"></p><p>Already started? Save a private recovery backup before installing and restore it in the app if needed. Installation is not a backup: clearing app or site data can still erase your progress.</p><button type="button" class="btn alt" data-tab="notebook" data-report-path="personal">Save or restore my private backup</button><button type="button" class="btn alt" id="uw-install-close">Close</button></div>
 </aside>
+<main id="uw-main" tabindex="-1">
 <section id="home" class="tab visible od-hub-home od-compact-home" aria-label="Discover Unwrapped and choose what to explore">
  <div class="afterdark-landing-hero afterdark-home-hero od-compact-hero">
   <div class="ad-home-hero-copy">
@@ -453,7 +476,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 <section id="share-results" class="tab" aria-label="Choose exactly what results to share with a partner"><div id="partner-share-editor"><p>Loading your private share options…</p></div></section>
 <section id="partner-view" class="tab" aria-label="Private invitation to listen"><span class="eyebrow">AN INVITATION · NOT A REQUEST FOR AGREEMENT</span><h2>Something I'd like <span class="italic">you to understand.</span></h2><div id="partner-invitation" class="card"><p>Opening the selected invitation…</p></div></section>
-<section id="atlas" class="tab"><div class="ad-section-art-banner"><div class="ad-section-copy"><span class="eyebrow">EXPLORE · DISCOVER · UNDERSTAND</span><h2>The Curiosity <span class="italic">Cabinet.</span></h2><p class="lead">From familiar attractions to the ones nobody mentions at brunch. Find a topic, see what draws people to it, and decide what resonates.</p></div><img src="/after-dark/visuals/atlas.svg" width="600" height="400" alt="" loading="lazy"></div><span id="allCount" hidden></span><div class="controls"><input class="field" id="search" placeholder="Search themes, objects, experiences…" aria-label="Search topics"><select class="field" id="cat"><option value="all">Every category</option></select><select class="field" id="order"><option value="alphabetic">Alphabetical</option><option value="for-me">Your selections first</option></select></div><div class="uw-browse-tools"><label for="atlas-mark">My marked topics <select id="atlas-mark" class="field"><option value="all">All topics</option><option value="yes">Interested</option><option value="maybe">Curious</option><option value="no">Not for me</option><option value="unmarked">Not yet marked</option></select></label><button type="button" class="btn alt" id="atlas-reset">Clear filters</button></div><p class="tiny" id="topicCount" role="status" aria-live="polite"></p><div class="topics" id="topicGrid"></div><nav class="uw-browse-tools" aria-label="Topic pages"><button class="btn alt" type="button" id="atlas-prev">Previous</button><span id="atlas-page"></span><button class="btn alt" type="button" id="atlas-next">Next</button></nav></section>
+<section id="atlas" class="tab"><div class="ad-section-art-banner"><div class="ad-section-copy"><span class="eyebrow">EXPLORE · DISCOVER · UNDERSTAND</span><h2>The Curiosity <span class="italic">Cabinet.</span></h2><p class="lead">From familiar attractions to the ones nobody mentions at brunch. Find a topic, see what draws people to it, and decide what resonates.</p></div><img src="/after-dark/visuals/atlas.svg" width="600" height="400" alt="" loading="lazy"></div><span id="allCount" hidden></span><div class="controls"><input class="field" id="search" placeholder="Search themes, objects, experiences…" aria-label="Search topics"><select class="field" id="cat" aria-label="Filter topics by category"><option value="all">Every category</option></select><select class="field" id="order" aria-label="Sort topics"><option value="alphabetic">Alphabetical</option><option value="for-me">Your selections first</option></select></div><div class="uw-browse-tools"><label for="atlas-mark">My marked topics <select id="atlas-mark" class="field"><option value="all">All topics</option><option value="yes">Interested</option><option value="maybe">Curious</option><option value="no">Not for me</option><option value="unmarked">Not yet marked</option></select></label><button type="button" class="btn alt" id="atlas-reset">Clear filters</button></div><p class="tiny" id="topicCount" role="status" aria-live="polite" tabindex="-1"></p><div class="topics" id="topicGrid"></div><nav class="uw-browse-tools" aria-label="Topic pages"><button class="btn alt" type="button" id="atlas-prev">Previous</button><span id="atlas-page"></span><button class="btn alt" type="button" id="atlas-next">Next</button></nav></section>
 <section id="quiz" class="tab"><header class="quiz-page-heading"><span class="eyebrow">PATHWAY A · 15 FOCUSED SECTIONS · 69 QUESTIONS</span><h2>Sexual Psychology</h2><p>Explore intimate interests, preferences and boundaries. Take this on its own or combine it with Personality &amp; Relationship Psychology.</p></header><div class="card" id="quizCard"><div class="pill">69 individually saved questions · 15 streamlined sections</div><h3>Explore what actually interests you.</h3><p>Fantasies can stay fantasies. Every real-life activity requires separate consent.</p><button class="btn" id="startQuiz">Begin →</button></div><details class="custom-interest-editor" id="custom-interest-editor"><summary>＋ Something I’d like to try that wasn't listed</summary><div class="custom-interest-body"><label for="customInterestText">In your own words, what would you like to try, explore, or see a partner do?</label><textarea id="customInterestText" rows="3" maxlength="1200" placeholder="Write one idea per line. These are your own interests, not suggestions generated by the quiz."></textarea><label for="customInterestIntent">How would you like to explore these ideas?</label><select id="customInterestIntent"><option value="unsure">I'm exploring / not sure yet</option><option value="receive">Something I'd like to experience</option><option value="give">Something I'd like to do for a partner</option><option value="together">Something we'd try together</option><option value="watch">Something I'd like to watch a partner do</option><option value="fantasy">Just a fantasy or conversation for now</option></select><p class="custom-interest-note" id="customInterestStatus" role="status">Saved privately in this browser. You decide separately whether to include it in partner sharing.</p></div></details><div id="quizBelow"></div><div class="quiz-switch-row"><button type="button" class="btn alt" data-tab="psych-quiz">Step 2 · Explore Psychology →</button></div></section>
 <section id="psych-quiz" class="tab" aria-label="Non-explicit psychology quiz"><header class="quiz-page-heading"><span class="eyebrow">PATHWAY B · 32 QUESTIONS · PRIVATE AUTOSAVE</span><h2>Personality &amp; Relationship Psychology</h2><p>Explore everyday trust, communication, comfort and emotions. No sexual questionnaire is required. Combine both pathways if you wish.</p></header>
 <div class="quiz-switch-row"><button class="btn alt" data-tab="quiz" type="button">← Sexual Preferences Quiz</button></div>
@@ -562,10 +585,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  <p class="note"><strong>Before exploring:</strong> Agree on what's welcome and how to communicate a pause or stop. After that, there is no need to interrupt every comfortable moment with repeated instructions—pay attention to feedback and keep an enjoyable approach consistent. If someone asks to stop, withdraws consent, seems distressed, or experiences pain or bleeding, stop immediately. Responses vary; no orgasm is guaranteed, and these guides are not medical care.</p>
 </section>
 <section id="guide" class="tab"><div class="row"><button class="btn alt" type="button" data-tab="howto">📖 Explore 18 Orgasm Guides: nipple, vaginal, anal, testicular &amp; more →</button></div><div class="ad-section-art-banner"><div class="ad-section-copy"><span class="eyebrow">Practical grounding</span><h2>Start with <span class="italic">care.</span></h2></div><img src="/after-dark/visuals/guide.svg" width="600" height="400" alt="" loading="lazy" decoding="async"></div><div class="grid"><div class="card"><h3>Define your limits</h3><p>Use yes / maybe / no lists. A “maybe” means permission to discuss—not permission to act.</p></div><div class="card"><h3>Consent stays active</h3><p>Anyone can decline or stop at any time. Relationship status, costumes or roleplay do not change that.</p></div><div class="card"><h3>Keep fantasy separate</h3><p>Some themes are enjoyable only as fiction. That is valid. Never involve unknowing bystanders, minors or people unable to consent.</p></div><div class="card"><h3>Acknowledge risk</h3><p>Choking, breath restriction, unsafe restraints, sharps and impaired consent pose serious dangers. This guide does not teach these activities.</p></div></div><h3>Questions and answers</h3><div class="guide" id="faq"></div><h3>Outside resources</h3><p class="links"><a href="https://ncsfreedom.org/resource-library/" target="_blank" rel="noopener noreferrer">NCSF Resource Library</a><a href="https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Paraphilic-Disorders.pdf" target="_blank" rel="noopener noreferrer">American Psychiatric Association explainer</a><a href="https://www.merckmanuals.com/professional/psychiatric-disorders/paraphilias-and-paraphilic-disorders/overview-of-paraphilias-and-paraphilic-disorders" target="_blank" rel="noopener noreferrer">Merck clinical overview</a></p><div class="note">Uncommon interests are not automatically clinical disorders; significant personal distress, impairment or harm/nonconsent are different concerns. This is educational information, not treatment advice.</div></section>
-<footer class="footer">✳ Unwrapped · For adults 18+ · Read, reflect and decide for yourself. The site uses on-device storage for quiz selections. No registration is required. <a href="/">Return to RandomCandyLand</a></footer>
+</main>
+<footer class="footer">✳ Unwrapped · For adults 18+ · Read, reflect and decide for yourself. The site uses on-device storage for quiz selections. No registration is required.</footer>
 </div>
 <script src="/after-dark/adult-quiz.js?v=explicit32-20261030-v4"></script><script src="/after-dark/adult-quiz-expanded.js?v=integrated56-20261030-v1"></script><script src="/after-dark/adult-quiz-social-media.js?v=integrated62-20261030-v2-genders"></script><script src="/after-dark/adult-quiz-body-interests.js?v=body-interests-20261031-v2"></script><script src="/after-dark/quiz-groups.js?v=grouped69-20261031-v2"></script><script src="/after-dark/psychology-quiz.js?v=1"></script>
-<script src="/after-dark/psychology-interest-bridge.js?v=1"></script>
+<script src="/after-dark/psychology-interest-bridge.js?v=council19"></script>
 <script src="/after-dark/atlas-extra.js?v=1"></script>
 <script src="/after-dark/atlas-language.js?v=discovery5"></script>
 
@@ -597,7 +621,12 @@ function renderTabs(tab,opts={}){
  document.querySelectorAll('[data-tab]').forEach(el=>el.classList.toggle('selected',el.dataset.tab===tab));
  const labels={home:'Unwrapped',howto:'Practical Guides',toys:'Sex Toy Guide',atlas:'Curiosity Library',quiz:'Sexual Psychology','psych-quiz':'Personality & Relationship Psychology',psych:'Psychology & Feelings',ideas:'Idea Lab',guide:'Resources & Guidance',samples:'Sample Reports',notebook:'Reports & Uploads','partner-view':'Shared Invitation','share-results':'Share Selected Results'};
  const section=document.getElementById('afterdark-current');if(section)section.textContent=labels[tab]||'Unwrapped';
- window.scrollTo({top:0,behavior:opts.instant?'instant':'smooth'});
+ const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ window.scrollTo({top:0,behavior:opts.instant||reduceMotion?'instant':'smooth'});
+ if(opts.history!=='none'&&opts.focus!==false&&document.body.classList.contains('ad-entered')){
+  const heading=document.querySelector('#'+tab+' h1,#'+tab+' h2');
+  if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
+ }
 }
 function restoreUnwrappedRoute(){
  const raw=location.hash.slice(1);
@@ -613,31 +642,29 @@ function restoreUnwrappedRoute(){
 window.addEventListener('popstate',restoreUnwrappedRoute);
 window.addEventListener('hashchange',restoreUnwrappedRoute);
 window.UnwrappedNavigation=Object.freeze({go:renderTabs});
-document.querySelectorAll('[data-tab]').forEach(el=>el.onclick=event=>{if(el.matches("a"))event.preventDefault();renderTabs(el.dataset.tab)});
+document.querySelectorAll('[data-tab]').forEach(el=>el.onclick=event=>{if(el.matches("a"))event.preventDefault();renderTabs(el.dataset.tab,{focus:!el.hasAttribute('data-report-path')})});
 document.querySelectorAll('.od-ribbon-submenu [data-tab]').forEach(el=>el.addEventListener('click',()=>{
   const menu=el.closest('details');if(menu)menu.open=false;
 }));
 document.addEventListener('click',event=>{
   if(!event.target.closest('.od-ribbon-menu'))document.querySelectorAll('.od-ribbon-menu[open]').forEach(menu=>menu.open=false);
 });
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape')document.querySelectorAll('.od-ribbon-menu[open]').forEach(menu=>{menu.open=false;menu.querySelector('summary')?.focus()});
-});
 document.querySelectorAll('[data-goto]').forEach(el=>el.onclick=()=>renderTabs(el.dataset.goto));
+document.querySelector('.uw-skip-link')?.addEventListener('click',e=>{e.preventDefault();const heading=document.querySelector('.tab.visible h1,.tab.visible h2')||$('uw-main');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start',behavior:'instant'})}});
 document.getElementById('uw-choose-path')?.addEventListener('click',()=>document.getElementById('uw-pathways')?.scrollIntoView({behavior:'smooth',block:'start'}));
-function choiceButtons(obj){return ['Interested','Curious','Not for me'].map((text,i)=>{const b=document.createElement('button');b.textContent=text;const key=['yes','maybe','no'][i];b.setAttribute('aria-pressed',String(choices[obj.id]===key));if(choices[obj.id]===key)b.className=i===2?'avoid':'chosen';b.onclick=()=>{choices[obj.id]=key;save();renderAtlas();if(qIndex===qdata.length)showResults()};return b;});}
+function choiceButtons(obj){return ['Interested','Curious','Not for me'].map((text,i)=>{const b=document.createElement('button');b.textContent=text;const key=['yes','maybe','no'][i];b.dataset.choice=key;b.setAttribute('aria-label',text+' — '+obj.name);b.setAttribute('aria-pressed',String(choices[obj.id]===key));if(choices[obj.id]===key)b.className=i===2?'avoid':'chosen';b.onclick=()=>{choices[obj.id]=key;save();renderAtlas({keepOpen:true,restoreId:obj.id,restoreKey:key});if(qIndex===qdata.length)showResults()};return b;});}
 let atlasPage=0,atlasQuery='';
-function renderAtlas(){const q=$('search').value.toLowerCase().trim(),cat=$('cat').value,order=$('order').value,mark=$('atlas-mark').value;
+function renderAtlas(opts={}){const expandedIds=new Set(opts.keepOpen?Array.from(document.querySelectorAll('#topicGrid article.topic details[open]'),d=>d.closest('article').dataset.shareTopic):[]);const q=$('search').value.toLowerCase().trim(),cat=$('cat').value,order=$('order').value,mark=$('atlas-mark').value;
  const query=[q,cat,order,mark].join('|');if(query!==atlasQuery){atlasPage=0;atlasQuery=query;}
  const tokens=q.split(/\s+/).filter(Boolean);
  let filtered=topics.filter(x=>(cat==='all'||x.cat===cat)&&(mark==='all'||(mark==='unmarked'?!choices[x.id]:choices[x.id]===mark))&&tokens.every(word=>[x.name,x.description,x.cat,x.tags.join(' '),x.tags.map(k=>DB.lenses[k]?.[0]||'').join(' ')].join(' ').toLowerCase().includes(word)));if(order==='for-me')filtered.sort((a,b)=>({yes:3,maybe:2,no:1}[choices[b.id]]||0)-({yes:3,maybe:2,no:1}[choices[a.id]]||0));else filtered.sort((a,b)=>a.name.localeCompare(b.name));const perPage=18,total=filtered.length,pages=Math.max(1,Math.ceil(total/perPage));atlasPage=Math.min(atlasPage,pages-1);
  $('topicCount').textContent=(total?'Showing '+(atlasPage*perPage+1)+'–'+Math.min(total,(atlasPage+1)*perPage)+' of '+total:'No matching topics')+' · '+Object.values(choices).filter(v=>v==='yes'||v==='maybe').length+' interests marked';
  $('atlas-prev').disabled=atlasPage===0;$('atlas-next').disabled=atlasPage+1>=pages;$('atlas-page').textContent='Page '+(atlasPage+1)+' of '+pages;
- const grid=$('topicGrid');grid.replaceChildren(...filtered.slice(atlasPage*perPage,(atlasPage+1)*perPage).map(x=>{const el=document.createElement('article');el.className='topic';el.dataset.shareTopic=x.id;const m=document.createElement('div');m.className='meta';m.textContent=x.cat;const h=document.createElement('h3');h.textContent=x.name;const d=document.createElement('p');d.textContent=x.description;const why=document.createElement('div');why.className='insight';why.textContent='Possible psychology: '+x.tags.map(k=>DB.lenses[k]?.[0]).filter(Boolean).join(' + ')+'. '+x.psych;const row=document.createElement('div');row.className='tags';choiceButtons(x).forEach(b=>row.append(b));const detail=document.createElement('details');detail.className='uw-topic-detail';detail.append(elText('summary','Why this might be meaningful'),why);el.append(m,h,d,detail);if(x.warning){const caution=document.createElement('small');caution.className='tiny';caution.textContent='Higher-risk category · Education only';el.append(caution)}el.append(row);const shareLink=document.createElement('button');shareLink.type='button';shareLink.className='btn alt rcl-topic-share';shareLink.textContent='↗ Share this topic';shareLink.setAttribute('aria-label','Share '+x.name);shareLink.onclick=()=>window.RandomCandyLandShare?.shareItem?.('topic',x.id,x.name);el.append(shareLink);const saveButton=document.createElement('button');saveButton.type='button';saveButton.className='btn alt';saveButton.textContent='💾 Save & explain this interest';saveButton.style.marginTop='10px';saveButton.addEventListener('click',()=>window.InterestNotebook?.saveTopic(x));el.append(saveButton);return el}));}
+ const grid=$('topicGrid');grid.replaceChildren(...filtered.slice(atlasPage*perPage,(atlasPage+1)*perPage).map(x=>{const el=document.createElement('article');el.className='topic';el.dataset.shareTopic=x.id;const m=document.createElement('div');m.className='meta';m.textContent=x.cat;const h=document.createElement('h3');h.textContent=x.name;const d=document.createElement('p');d.textContent=x.description;const why=document.createElement('div');why.className='insight';why.textContent='Possible psychology: '+x.tags.map(k=>DB.lenses[k]?.[0]).filter(Boolean).join(' + ')+'. '+x.psych;const row=document.createElement('div');row.className='tags';choiceButtons(x).forEach(b=>row.append(b));const detail=document.createElement('details');detail.className='uw-topic-detail';detail.open=expandedIds.has(x.id);detail.append(elText('summary','Why this might be meaningful'),why);el.append(m,h,d,detail);if(x.warning){const caution=document.createElement('small');caution.className='tiny';caution.textContent='Higher-risk category · Education only';el.append(caution)}el.append(row);const shareLink=document.createElement('button');shareLink.type='button';shareLink.className='btn alt rcl-topic-share';shareLink.textContent='↗ Share this topic';shareLink.setAttribute('aria-label','Share '+x.name);shareLink.onclick=()=>window.RandomCandyLandShare?.shareItem?.('topic',x.id,x.name);el.append(shareLink);const saveButton=document.createElement('button');saveButton.type='button';saveButton.className='btn alt';saveButton.textContent='💾 Save & explain this interest';saveButton.style.marginTop='10px';saveButton.addEventListener('click',()=>window.InterestNotebook?.saveTopic(x));el.append(saveButton);return el}));if(opts.restoreId){const restored=grid.querySelector('[data-share-topic="'+opts.restoreId+'"] [data-choice="'+opts.restoreKey+'"]');(restored||$('topicCount')).focus({preventScroll:true});}}
 DB.categories.forEach(c=>{const o=document.createElement('option');o.value=c[0];o.textContent=c[1]+' '+c[0];$('cat').append(o)});
-$('search').addEventListener('input',renderAtlas);$('cat').addEventListener('change',renderAtlas);$('order').addEventListener('change',renderAtlas);$('atlas-mark').addEventListener('change',renderAtlas);$('atlas-reset').onclick=()=>{$('search').value='';$('cat').value='all';$('order').value='alphabetic';$('atlas-mark').value='all';atlasPage=0;renderAtlas()};for(const [id,delta] of [['atlas-prev',-1],['atlas-next',1]])$(id).onclick=()=>{atlasPage+=delta;renderAtlas();$('topicCount').scrollIntoView({block:'start'});};$('allCount').textContent=topics.length+' topics';renderAtlas();
+$('search').addEventListener('input',renderAtlas);$('cat').addEventListener('change',renderAtlas);$('order').addEventListener('change',renderAtlas);$('atlas-mark').addEventListener('change',renderAtlas);$('atlas-reset').onclick=()=>{$('search').value='';$('cat').value='all';$('order').value='alphabetic';$('atlas-mark').value='all';atlasPage=0;renderAtlas()};for(const [id,delta] of [['atlas-prev',-1],['atlas-next',1]])$(id).onclick=()=>{atlasPage+=delta;renderAtlas();$('topicCount').focus({preventScroll:true});$('topicCount').scrollIntoView({block:'start',behavior:'instant'});};$('allCount').textContent=topics.length+' topics';renderAtlas();
 function elText(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el;}
-function renderPsych(){const root=$('lenses');root.replaceChildren(...Object.entries(DB.lenses).map(([k,v])=>{const card=document.createElement('details');card.className='card uw-psych-lens';card.append(elText('summary',v[0]),elText('span','POSSIBLE INFLUENCE · '+k.toUpperCase(),'eyebrow'),elText('p',v[1]));return card}));const area=$('categoriesPsych');DB.categories.forEach(c=>{const d=document.createElement('details');const sum=elText('summary',c[1]+' '+c[0]);d.append(sum,elText('p',c[3]),elText('p','Explore this theme: '+c[2]));area.append(d)})}renderPsych();document.querySelectorAll('[data-uw-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.uwJump)?.scrollIntoView({block:'start'});}));
+function renderPsych(){const root=$('lenses');root.replaceChildren(...Object.entries(DB.lenses).map(([k,v])=>{const card=document.createElement('details');card.className='card uw-psych-lens';card.append(elText('summary',v[0]),elText('span','POSSIBLE INFLUENCE · '+k.toUpperCase(),'eyebrow'),elText('p',v[1]));return card}));const area=$('categoriesPsych');DB.categories.forEach(c=>{const d=document.createElement('details');const sum=elText('summary',c[1]+' '+c[0]);d.append(sum,elText('p',c[3]),elText('p','Explore this theme: '+c[2]));area.append(d)})}renderPsych();document.querySelectorAll('[data-uw-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const target=document.getElementById(a.dataset.uwJump);if(target){target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:'instant'});}}));
 let answered=0, deeperAnswered=0, deepIndex=-1, deeperAxes={}, personalReasons=[];
 const deepQs=[
 ['What most often makes a new interest worth exploring?',[
@@ -954,14 +981,14 @@ function combinedAxes(){
   return combined;
 }
 function interestMatches(){
-  const signals=combinedAxes();
+  const signals={...axes};
   const namedDirect=new Map();
   qdata.forEach((q,i)=>(multiAnswers[i]||[]).forEach(n=>{
+   if(q.dropdown||q.options[n]?.role==='none')return;
    for(const name of q.options[n]?.interests||[])namedDirect.set(name,(namedDirect.get(name)||0)+1);
   }));
   const highest=Math.max(1,...Object.values(signals));
-  const companion=window.AfterDarkPsychQuizBridge?.getProgress?.();
-  const coverage=Math.min(1,(Math.max(answered,companion?.answered||0)+deeperAnswered*1.5)/16);
+  const coverage=Math.min(1,answered/16);
   return topics.filter(x=>choices[x.id]!=='no'&&
      (x.cat!=='Body Fluids & Bodily Sensations'||choices[x.id]||namedDirect.has(x.name))&&
      (!x.warning||choices[x.id]==='yes'||choices[x.id]==='maybe'||namedDirect.has(x.name))).map(x=>{
@@ -971,9 +998,7 @@ function interestMatches(){
       ? x.tags.reduce((total,tag)=>total+(deeperAxes[tag]||0),0)/x.tags.length:0;
     const chosen=choices[x.id],direct=chosen==='yes'?2:chosen==='maybe'?1:0;
     const selectedSpecifically=namedDirect.get(x.name)||0;
-    const selectedFromDirect=qdata.reduce((n,q,i)=>n+(multiAnswers[i]||[]).filter(k=>q.options[k]?.axes.split(' ').some(t=>x.tags.includes(t))).length,0);
-    const selectedFromPsych=(window.AfterDarkPsychologyQuiz||[]).reduce((n,q,i)=>n+(companion?.answers?.[i]||[]).filter(k=>q.options[k]?.axes.split(' ').some(t=>x.tags.includes(t))).length,0);
-    const selectedSignals=Math.max(selectedFromDirect,selectedFromPsych);
+    const selectedSignals=qdata.reduce((n,q,i)=>n+Number(!q.dropdown&&(multiAnswers[i]||[]).some(k=>q.options[k]&&q.options[k].role!=='none'&&q.options[k].axes.split(' ').some(t=>x.tags.includes(t)))),0);
     // A direct Interested/Curious selection takes precedence over all theme matching.
     const percentage=chosen==='yes'?Math.min(99,90+Math.round(similarity*9)):
       chosen==='maybe'?Math.min(89,67+Math.round(similarity*18)):
@@ -983,8 +1008,8 @@ function interestMatches(){
       chosen==='maybe'?'You marked: Curious':
       selectedSpecifically?'Named in your selected sexual-quiz answers':
       selectedSignals>0?'Related to your quiz selections':'Topic theme overlap only';
-    return {x,percentage,source,direct,deeper,similarity,selectedSpecifically};
-  }).filter(r=>r.direct||r.selectedSpecifically||Math.max(answered,companion?.answered||0)+deeperAnswered>=8)
+    return {x,percentage,source,direct,deeper,similarity,selectedSpecifically,selectedSignals};
+  }).filter(r=>r.direct||r.selectedSpecifically||(answered>=8&&r.selectedSignals>=2&&r.percentage>20))
     .sort((a,b)=>b.direct-a.direct||b.selectedSpecifically-a.selectedSpecifically||b.percentage-a.percentage||a.x.name.localeCompare(b.x.name));
 }
 // Two concrete, consent-based paths per interest. Risk-bearing categories
@@ -1148,7 +1173,7 @@ function showResults(targetId='quizCard'){
   const overview=document.createElement('details');overview.className='psych-overview';overview.open=true;
   overview.append(elText('summary','🧠 Your psychological reflection report'));
   overview.append(elText('p','Patterns reflected by your choices: '+(themes.join(', ')||'not enough responses to interpret')+'. These dimensions are clues to discuss, not a diagnosis, fixed personality type, or proof of a specific preference.'));
-  overview.append(elText('p',hasBoth?'Both sets of answers contribute equally to this one interest shelf. Agreement reinforces themes; differences prompt questions rather than inventing a second result.':answered?'Your explicit preferences currently drive the shelf. Take the companion quiz for a theme comparison.':companionAnswered?'These are broad themes only. The psychological quiz cannot establish sexual preferences; the Sexual Preferences Quiz asks about those directly.':'Browse the Curiosity Library and mark what genuinely interests you.'));
+  overview.append(elText('p',hasBoth?'Both pathways help organise broad themes. Only specific adult-interest answers or direct selections tell us what you actually want to explore.':answered?'Your explicit preferences currently drive the shelf. Take the companion quiz for a theme comparison.':companionAnswered?'These are broad themes only. The psychological quiz cannot establish sexual preferences; the Sexual Preferences Quiz asks about those directly.':'Browse the Curiosity Library and mark what genuinely interests you.'));
   overview.append(elText('p','Possible alternative explanations: A preference for trust may describe everyday relationships, not a power-based interest; liking a costume or story may reflect art and imagination rather than anything intimate. Personal history, context, boundaries and change over time also matter.'));
   overview.append(elText('p','A practical next step is to explore unfamiliar themes privately, check what resonates, and mark specific interests in the Curiosity Library. Avoid treating the match scores as predictions.'));
   box.append(overview);
@@ -1233,7 +1258,7 @@ function showResults(targetId='quizCard'){
       .filter(r=>choices[r.x.id]!=='no').slice(0,12);
     const bridge=elText('section','','psych-specific-bridge');
     bridge.append(elText('span','FROM PSYCHOLOGICAL THEMES TO PARTICULAR INTERESTS','eyebrow'),
-      elText('h3','Specific adult interests your reflections may connect with'));
+      elText('h3','Optional library topics to read about'));
     bridge.append(elText('p','You can take the non-explicit quiz by itself and discover particular library topics. Each suggestion below names an interest from the adult library and shows the exact non-explicit answer that led here. These are editorial theme connections, not measured attraction probabilities or evidence that you want a specific activity.','quiz-help'));
     const cards=elText('div','','psych-specific-cards');
     recs.forEach(({x,links,reasons})=>{
@@ -1257,12 +1282,12 @@ function showResults(targetId='quizCard'){
       actions.append(open,saveInterest);card.append(actions);
       cards.append(card);
     });
-    if(!recs.length)cards.append(elText('p','Choose some responses in the non-explicit quiz to see specific interests connected to those answers.'));
+    if(!recs.length)cards.append(elText('p','No repeated broad reading connection was identified. You can always browse the library directly.'));
     bridge.append(cards);
     box.append(bridge);
   }
   const ranked=interestMatches();
-  const section=elText('section','','compare');section.append(elText('h3','Ranked interest matches'));
+  const section=elText('section','','compare');section.append(elText('h3','Interest selections and reading suggestions'));
   section.append(elText('p','Each interest includes suggested activities, a personal checklist, and a psychological reflection. Suggested activities are optional and do not imply you should try everything.'));
   const list=elText('div','','interest-results');
   ranked.slice(0,24).forEach(({x,percentage,source,direct})=>{
@@ -1286,7 +1311,7 @@ function showResults(targetId='quizCard'){
     r.append(saveButton);
     list.append(r);
   });
-  if(!ranked.length)list.append(elText('p','Answer at least eight questions or mark topics in the Curiosity Library to get personalized suggestions.'));
+  if(!ranked.length)list.append(elText('p','Answer adult-interest questions or mark topics in the Curiosity Cabinet to get interest suggestions; everyday psychology answers alone do not identify specific interests.'));
   section.append(list);box.append(section);
   const beyond=elText('section','','explore-beyond');
   beyond.append(elText('h3','🔭 Beyond your quiz: discover other interests'));
@@ -1450,16 +1475,13 @@ function quizOnlySignals(){
  return combined;
 }
 function quizOnlyInterests(){
- const signals=quizOnlySignals(),companion=window.AfterDarkPsychQuizBridge?.getProgress?.();
+ const signals={...axes};
  const namedDirect=new Map();
  qdata.forEach((q,i)=>(multiAnswers[i]||[]).forEach(n=>{
-  const option=q.options[n];if(!option||option.role==='none')return;
+  const option=q.options[n];if(q.dropdown||!option||option.role==='none')return;
   for(const name of option.interests||[])namedDirect.set(name,(namedDirect.get(name)||0)+1);
  }));
- const highest=Math.max(1,...Object.values(signals)),coverage=Math.min(1,Math.max(answered,companion?.answered||0)/16);
- const countFor=(arr,chosen,x)=>arr.reduce((total,q,i)=>total+(chosen?.[i]||[]).filter(k=>{
-  const option=q.options[k];return option&&option.role!=='none'&&option.axes.split(' ').some(t=>x.tags.includes(t));
- }).length,0);
+ const highest=Math.max(1,...Object.values(signals)),coverage=Math.min(1,answered/16);
  return topics.filter(x=>{
   // Sensitive specific categories must be directly named, never guessed from psychology themes.
   if(x.warning||x.cat==='Body Fluids & Bodily Sensations')return namedDirect.has(x.name);
@@ -1467,16 +1489,14 @@ function quizOnlyInterests(){
  }).map(x=>{
   const similarity=x.tags.length?x.tags.reduce((total,tag)=>total+Math.min(1,(signals[tag]||0)/highest),0)/x.tags.length:0;
   const selectedSpecifically=namedDirect.get(x.name)||0;
-  const selectedFromDirect=countFor(qdata,multiAnswers,x);
-  const selectedFromPsych=countFor(window.AfterDarkPsychologyQuiz||[],companion?.answers||{},x);
-  const selectedSignals=Math.max(selectedFromDirect,selectedFromPsych);
+  const selectedSignals=qdata.reduce((n,q,i)=>n+Number(!q.dropdown&&(multiAnswers[i]||[]).some(k=>q.options[k]&&q.options[k].role!=='none'&&q.options[k].axes.split(' ').some(t=>x.tags.includes(t)))),0);
   const percentage=selectedSpecifically
    ?Math.min(88,65+Math.min(14,selectedSpecifically*7)+Math.round(similarity*9))
    :Math.round(Math.min(85,(18+34*similarity+Math.min(4,selectedSignals)*5)*coverage));
   const source=selectedSpecifically?'Named in selected sexual-quiz answers':
    selectedSignals?'Related to quiz selections':'Topic theme overlap only';
-  return{x,percentage,source,direct:0,deeper:0,similarity,selectedSpecifically};
- }).filter(r=>r.selectedSpecifically||(Math.max(answered,companion?.answered||0)>=8&&r.percentage>20))
+  return{x,percentage,source,direct:0,deeper:0,similarity,selectedSpecifically,selectedSignals};
+ }).filter(r=>r.selectedSpecifically||(answered>=8&&r.selectedSignals>=2&&r.percentage>20))
   .sort((a,b)=>b.selectedSpecifically-a.selectedSpecifically||b.percentage-a.percentage||a.x.name.localeCompare(b.x.name));
 }
 
@@ -1526,8 +1546,23 @@ window.AfterDarkCanonicalReport=Object.freeze({
 window.AfterDarkNotebookBridge={
   getTopics:()=>topics,
   getChoices:()=>({...choices}),
+  replaceChoices:value=>{if(!value||typeof value!=='object'||Array.isArray(value))return false;const known=new Set(topics.map(x=>x.id));choices=Object.fromEntries(Object.entries(value).filter(([id,v])=>known.has(id)&&['yes','maybe','no'].includes(v)));save();renderAtlas();try{return JSON.stringify(JSON.parse(localStorage.getItem('afterdark_choices')||'{}'))===JSON.stringify(choices)}catch{return false}},
   mark:(id,value)=>{if(!topics.some(x=>x.id===id)||!['yes','maybe','no'].includes(value))return;choices[id]=value;save();renderAtlas();},
   getQuizReady:()=>qIndex>=qdata.length||Boolean(window.AfterDarkPsychQuizBridge?.getProgress?.()?.complete),
   quizText:()=>document.getElementById('quizCard')?.innerText||''
 };
-</script><link rel="stylesheet" href="/after-dark/partner-results-share.css?v=20261030-v1"><script src="/after-dark/toy-library-expanded.js?v=strap-on-expanded-20261107-v2"></script><script src="/after-dark/toy-library-additions.js?v=20261107-freak-library-v1"></script><script src="/after-dark/toy-library.js?v=discovery5"></script><script src="/after-dark/toy-idea-combiner.js?v=strap-on-expanded-20261107-v1" defer></script><script src="/after-dark/toy-discovery-quick.js?v=20261107-freak-picker-v1" defer></script><script src="/after-dark/specific-idea-bank.js?v=20261108-concrete-v1" defer></script><script src="/after-dark/idea-lab-enhanced.js?v=20261108-concrete-v1" defer></script><script src="/after-dark/landing-ideas.js?v=20261107-v1" defer></script><script src="/after-dark/toy-explorer-tools.js?v=strap-on-expanded-20261107-v2"></script><script src="/after-dark/quiz-report.js?v=council18"></script><script src="/after-dark/report-qr.js?v=review6"></script><script src="/after-dark/report-polish.js?v=fictional-demo-20261105-v1"></script><script src="/after-dark/discover-interests.js?v=20261031-categories-v1"></script><script src="/after-dark/partner-pdf.js?v=council18"></script><script src="/after-dark/new-partner-report.js?v=council18"></script><script src="/after-dark/report-connections.js?v=council18"></script><script src="/after-dark/report-whole-person.js?v=council18"></script><script src="/after-dark/report-web.js?v=insight-web-20261106-v1"></script><script src="/after-dark/report-visuals.js?v=council18"></script><script src="/after-dark/interest-notebook.js?v=council18"></script><script src="/after-dark/psychology-quiz-ui.js?v=1"></script><script src="/after-dark/intimacy-guides.js?v=council18"></script><script src="/after-dark/continue-and-transfer.js?v=discovery5" defer></script><script src="/after-dark/report-safety-net.js?v=verified-recovery-20261107-v1" defer></script><link rel="stylesheet" href="/after-dark/report-safety-net.css?v=verified-recovery-20261107-v1"><script src="/after-dark/partner-results-share.js?v=pathways9" defer></script><script src="/after-dark/bookmark-toolbar.js?v=discovery5" defer></script><script src="/after-dark/origins-pathways.js?v=council18" defer></script><script src="/after-dark/navigation-upgrade.js?v=20261101-nav3" defer></script><link rel="stylesheet" href="/after-dark/partner-compare.css?v=council18"><link rel="stylesheet" href="/after-dark/sample-reports.css?v=20261107-v1"><script src="/after-dark/couple-checkins.js?v=council18" defer></script><script src="/after-dark/partner-compare.js?v=council18" defer></script><script src="/after-dark/sample-report-links.js?v=20261107-v1" defer></script><script src="/after-dark/explore-everything.js?v=clean12" defer></script><script src="/after-dark/report-paths.js?v=council18" defer></script><link rel="stylesheet" href="/after-dark/unwrapped-ui.css?v=council18" media="screen"></body></html>
+</script><link rel="stylesheet" href="/after-dark/partner-results-share.css?v=20261030-v1"><script src="/after-dark/toy-library-expanded.js?v=strap-on-expanded-20261107-v2"></script><script src="/after-dark/toy-library-additions.js?v=20261107-freak-library-v1"></script><script src="/after-dark/toy-library.js?v=council19"></script><script src="/after-dark/toy-idea-combiner.js?v=council19" defer></script><script src="/after-dark/toy-discovery-quick.js?v=council19" defer></script><script src="/after-dark/specific-idea-bank.js?v=20261108-concrete-v1" defer></script><script src="/after-dark/idea-lab-enhanced.js?v=council19" defer></script><script src="/after-dark/landing-ideas.js?v=20261107-v1" defer></script><script src="/after-dark/toy-explorer-tools.js?v=council19"></script><script src="/after-dark/quiz-report.js?v=council19"></script><script src="/after-dark/report-qr.js?v=review6"></script><script src="/after-dark/report-polish.js?v=fictional-demo-20261105-v1"></script><script src="/after-dark/discover-interests.js?v=20261031-categories-v1"></script><script src="/after-dark/partner-pdf.js?v=council19"></script><script src="/after-dark/new-partner-report.js?v=council19"></script><script src="/after-dark/report-connections.js?v=council19"></script><script src="/after-dark/report-whole-person.js?v=council19"></script><script src="/after-dark/report-web.js?v=council19"></script><script src="/after-dark/report-visuals.js?v=council19"></script><script src="/after-dark/interest-notebook.js?v=council19"></script><script src="/after-dark/psychology-quiz-ui.js?v=council19"></script><script src="/after-dark/intimacy-guides.js?v=council19"></script><script src="/after-dark/continue-and-transfer.js?v=council19" defer></script><script src="/after-dark/report-safety-net.js?v=council19" defer></script><link rel="stylesheet" href="/after-dark/report-safety-net.css?v=verified-recovery-20261107-v1"><script src="/after-dark/partner-results-share.js?v=pathways9" defer></script><script src="/after-dark/bookmark-toolbar.js?v=discovery5" defer></script><script src="/after-dark/origins-pathways.js?v=council19" defer></script><script src="/after-dark/navigation-upgrade.js?v=20261101-nav3" defer></script><link rel="stylesheet" href="/after-dark/partner-compare.css?v=council19"><link rel="stylesheet" href="/after-dark/sample-reports.css?v=20261107-v1"><script src="/after-dark/couple-checkins.js?v=council19" defer></script><script src="/after-dark/partner-compare.js?v=council19" defer></script><script src="/after-dark/sample-report-links.js?v=20261107-v1" defer></script><script src="/after-dark/explore-everything.js?v=council19" defer></script><script src="/after-dark/report-paths.js?v=council19" defer></script><link rel="stylesheet" href="/after-dark/unwrapped-ui.css?v=council19" media="screen"><style media="screen">
+.uw-skip-link{position:absolute;left:12px;top:8px;transform:translateY(-200%);padding:12px 16px;z-index:1000;background:#fff1d9;color:#211d26;border:2px solid #211d26;border-radius:8px;font-weight:750}
+.uw-skip-link:focus{transform:none}
+#ageGate{overflow:auto;overscroll-behavior:contain}
+#ageGate .card{max-height:calc(100dvh - 36px);overflow:auto}
+#uw-main:focus-visible,#uw-main h1:focus-visible,#uw-main h2:focus-visible,#topicCount:focus-visible,#lenses:focus-visible,#origins-pathways:focus-visible,#categoriesPsych:focus-visible{outline:2px solid #efcfaa;outline-offset:4px}
+#atlas .topic .tags button{min-height:44px;font-size:13px;white-space:normal}
+#atlas .topic .insight{font-size:14px}
+#atlas .topic .meta,.uw-browse-tools select{font-size:14px}
+#atlas #topicCount{font-size:14px}
+.uw-topic-detail summary,.uw-psych-lens summary{min-height:44px;padding-block:10px}
+#atlas .uw-browse-tools .btn{min-height:44px}
+@media(max-width:480px){#atlas .controls,#atlas .uw-browse-tools label{display:grid;grid-template-columns:minmax(0,1fr);width:100%}#atlas .controls .field,#atlas .uw-browse-tools select{width:100%;min-width:0}#atlas .topic{padding:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+</style></body></html>

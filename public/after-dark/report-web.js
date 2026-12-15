@@ -17,7 +17,7 @@ const plainTheme=s=>({
  'fantasy and identity':'Imagination and self-expression'
 })[norm(s)]||String(s||'');
 
-function create({center='MY ANSWERS',themes=[],topics=[],intro='',bothLabel='Theme in both quizzes',selectedLabel='Interest you selected'}={}){
+function create({center='MY ANSWERS',centerSubtitle='The quiz responses',themes=[],topics=[],intro='',bothLabel='Theme in both quizzes',singleLabel='Theme in one quiz only',selectedLabel='Interest you selected',sourceLabels=['Sexual Psychology','Personality & Relationship Psychology'],note='Lines reflect coded overlaps in answers, not causes, hidden wishes, compatibility or consent.'}={}){
  const root=html('figure','unwrapped-web');
  append(root,'figcaption','unwrapped-web-title','The connections between your answers');
  append(root,'p','unwrapped-web-intro',intro||'Follow the lines from questionnaire themes to selected topics. Outlined ideas are optional, not established preferences.');
@@ -26,18 +26,19 @@ function create({center='MY ANSWERS',themes=[],topics=[],intro='',bothLabel='The
  if(!mids.length){append(root,'p','', 'Answer the questionnaires to see your connections.');return root}
  const svg=shape('svg',{viewBox:'0 0 1000 700',role:'img','aria-label':'A web connecting '+mids.map(t=>t.label).join(', ')+' to '+outs.map(t=>t.label).join(', ')});
  svg.classList.add('unwrapped-web-svg');
+ const connected=(item,theme)=>(item.themeIds||[]).some(v=>norm(v)===norm(theme.id))||(item.themeLabels||[]).some(v=>norm(v)===norm(theme.label));
  const drawLine=(a,b,type)=>svg.append(shape('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:'web-line '+type}));
  for(const t of mids)drawLine({x:500,y:345},t,t.direct&&t.psych?'both':'single');
  for(const item of outs){
   for(const theme of mids){
-   if((item.themeIds||[]).some(v=>norm(v)===norm(theme.id))||(item.themeLabels||[]).some(v=>norm(v)===norm(theme.label)))
+   if(connected(item,theme))
     drawLine(theme,item,item.kind==='possible'?'possible':'selected');
   }
  }
  const centerCircle=shape('g',{class:'web-center'});
  centerCircle.append(shape('circle',{cx:500,cy:345,r:67}));
  centerCircle.append(shape('text',{x:500,y:340,'text-anchor':'middle'},center));
- centerCircle.append(shape('text',{x:500,y:365,'text-anchor':'middle',class:'web-subtitle'},'The quiz responses'));
+ centerCircle.append(shape('text',{x:500,y:365,'text-anchor':'middle',class:'web-subtitle'},centerSubtitle));
  svg.append(centerCircle);
  const addNode=(n,type)=>{
   const w=type==='theme'?132:149,h=53,group=shape('g',{class:'web-node '+type});
@@ -54,10 +55,24 @@ function create({center='MY ANSWERS',themes=[],topics=[],intro='',bothLabel='The
  outs.forEach(t=>addNode(t,t.kind==='possible'?'possible':'selected'));
  root.append(svg);
  const legend=append(root,'div','unwrapped-web-legend');
- for(const [cl,label] of [['both',bothLabel],['selected',selectedLabel],['possible','Unconfirmed reading idea']]){
-  const item=append(legend,'span','unwrapped-legend-item');append(item,'i','unwrapped-legend-dot '+cl);append(item,'span','',label);
+ for(const [cl,label] of [['both',bothLabel],['single',singleLabel],['selected',selectedLabel],...(outs.some(x=>x.kind==='possible')?[['possible','Unconfirmed reading idea']]:[])]){
+  const item=append(legend,'span','unwrapped-legend-item');const marker=append(item,'i','unwrapped-legend-dot '+cl);if(cl==='single')marker.style.backgroundColor='#c2b3c9';append(item,'span','',label);
  }
- append(root,'p','unwrapped-web-note','Lines reflect coded overlaps in answers, not causes, hidden wishes, compatibility or consent. The original answer record remains in the appendix.');
+  // A readable equivalent explains the lines and source(s), even in small print or for screen readers.
+ const explanation=append(root,'div','unwrapped-web-reading');
+ append(explanation,'h4','','Connection key: read the graphic as text');
+ const rows=append(explanation,'ul','unwrapped-web-note');
+ for(const t of mids){
+  const li=append(rows,'li','');
+  append(li,'strong','',plainTheme(t.label)+' — ');
+  li.append(document.createTextNode([t.direct&&sourceLabels[0],t.psych&&sourceLabels[1]].filter(Boolean).join(' + ')||'Source unspecified'));
+  const selected=outs.filter(o=>connected(o,t)&&o.kind!=='possible').map(o=>o.label);
+  const possible=outs.filter(o=>connected(o,t)&&o.kind==='possible').map(o=>o.label);
+  if(selected.length)li.append(document.createTextNode('. Named topics: '+selected.join(', ')));
+  if(possible.length)li.append(document.createTextNode('. Optional reading: '+possible.join(', ')));
+  if(!selected.length&&!possible.length)li.append(document.createTextNode('. No topic linked in this view'));
+ }
+ append(root,'p','unwrapped-web-note',note);
  return root;
 }
 const chosen=i=>i.directSelection>0||i.specificSelected;

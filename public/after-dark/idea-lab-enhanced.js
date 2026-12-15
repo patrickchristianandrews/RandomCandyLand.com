@@ -73,35 +73,38 @@ function filtered(theme){
  const settings=exclusions(),band=tier(currentLevel());
  const bank=window.UnwrappedSpecificIdeaBank||DATA;
  return bank.filter(s=>s.tier===band&&(theme==='any'||theme===s.theme)
- &&(!settings.anal||!s.tags.includes('anal'))
- &&(!settings.power||!s.tags.includes('power'))
+ &&(!settings.anal||(!s.tags.includes('anal')&&!/\banal\b|\bpegging\b|prostate/i.test([s.title,s.setup||'',s.premise,...s.parts].join(' '))))
+ &&(!settings.power||(!s.tags.includes('power')&&s.theme!=='power'))
  &&(!settings.penetration||!s.tags.includes('penetration'))
  &&(!settings.penetration||!/(penetrat|strap.on|\banal\b|insertab|vaginal|dildo)/i.test([s.title,s.setup||'',s.premise,...s.parts].join(' ')))
  );
 }
 const fit=(toy,kind)=>['direct','conditional'].includes(window.UnwrappedToyLibrary?.bodyUses(toy.id)?.[kind]?.fit);
-const safeToy=(t,settings)=>t&&!((settings.anal||settings.penetration)&&(/\banal\b|\bprostate\b|\bpegging\b|\bstrap.on\b|vaginal|internal options/i.test([t.name,t.group].join(' '))));
-function chooseToy(group,kind,skipIds){
+function safeToy(t,settings){
+ const identity=[t.name,t.group,...(t.tags||[])].join(' ');
+ if(settings.anal&&/\banal\b|\bprostate\b|\bpegging\b/i.test(identity))return false;
+ if(settings.penetration&&/penetrat|insertab|dildo|internal options|strap.on|\banal\b|prostate|pegging/i.test(identity))return false;
+ if(settings.power&&/control|restraint|bondage|dominance|submission|\bpower\b/i.test(identity))return false;
+ return true;
+}
+function chooseToy(group,context,skipIds){
  const lib=window.UnwrappedToyLibrary;if(!lib)return null;const settings=exclusions();
- const select=$(kind==='male'?'toy-idea-him':'toy-idea-her');
- if(select?.value){const explicit=lib.find(select.value);if(explicit&&fit(explicit,kind)&&safeToy(explicit,settings)&&!skipIds.has(explicit.id))return explicit}
- let candidates=lib.types.filter(t=>fit(t,kind)&&safeToy(t,settings)&&!skipIds.has(t.id)&&!['Care, materials & barriers','Comfort & accessibility'].includes(t.group));
- const matching=candidates.filter(t=>t.group===group);
- const external=candidates.filter(t=>t.group==='External stimulation');
- const sensory=candidates.filter(t=>t.group==='Sensory & boundaries');
- if(matching.length)candidates=matching;
- else if(external.length)candidates=external;
- else if(sensory.length)candidates=sensory;
+ const contexts=context==='any'?['male','female']:[context];
+ // A device must relate to this activity's named category; never silently
+ // substitute another category or reuse selections from the separate Toy Guide.
+ const candidates=lib.types.filter(t=>t.group===group&&contexts.some(kind=>fit(t,kind))&&safeToy(t,settings)&&!skipIds.has(t.id));
  if(!candidates.length)return null;
  return candidates[Math.floor(Math.random()*candidates.length)];
 }
 function line(name,body){const d=E('div',undefined,'freak-idea-section');d.append(E('h4',name),E('p',body));return d}
-function scenarioText(s){
+function scenarioText(s,fantasy){
+ if(fantasy)return [s.title,'Fantasy-only discussion; no preparation or enactment.',s.question].filter(Boolean).join('\n');
  return [s.title,s.time?'Time: '+s.time:'',s.setup?'Prepare: '+s.setup:'',s.premise,'Do this in order:',...s.parts,s.question,s.caution].filter(Boolean).join('\n');
 }
-function aSpecificAct(s,number,total){
+function aSpecificAct(s,number,total,fantasy){
  const article=E('section',undefined,'freak-idea-act');
- if(total>1)article.append(E('h4','ACT '+number+' · '+s.title,'freak-act-title'));
+ if(total>1||fantasy)article.append(E('h4',(fantasy?'TOPIC ':'ACT ')+number+' · '+s.title,'freak-act-title'));
+ if(fantasy){article.append(line('Discuss the idea, not the activity',s.question),line('Private reflection','What part of this topic appeals as an imagined experience? Is there anything you prefer not to discuss?'));return article}
  if(s.time)article.append(E('div','⏱ '+s.time+' · One specific activity','freak-idea-time'));
  if(s.setup)article.append(line('Prepare this',s.setup));
  article.append(E('h4','Exactly what to do','freak-do-heading'));
@@ -110,72 +113,57 @@ function aSpecificAct(s,number,total){
  article.append(steps);
  return article;
 }
-function specificToyStep(toy,actLabel){
- const group=String(toy.group||'');
- if(/strap.on|harness/i.test(group+' '+toy.name))
-  return actLabel+': Treat '+toy.name+' as the fitted costume/role-reversal prop first. Check fit and comfort over clothing; discuss any separate intimate use, compatibility and barriers before it happens.';
- if(/anal|pelvic|prostate/i.test(group+' '+toy.name))
-  return actLabel+': Set '+toy.name+' alongside the scene props; agree on whether it is discussion-only. Any later use needs a device rated for that anatomy, appropriate lubrication and cleaning, and its own consent.';
- if(/external|vibrat|massag|wand/i.test(group+' '+toy.name))
-  return actLabel+': Add one short, pre-agreed test of '+toy.name+' on a manufacturer-approved external area at the lowest comfortable setting. Name who controls it and turn it off before moving on.';
- if(/sensory|blindfold|feather|tickl|temperature/i.test(group+' '+toy.name))
-  return actLabel+': Add '+toy.name+' to the prepared objects. Agree on an exact contact area, then try one brief pass; check comfort before any second pass.';
- return actLabel+': Put '+toy.name+' with the props and choose one clearly agreed, manufacturer-approved use during this act. Check body fit and cleaning instructions; skip it if the pairing does not make sense.';
-}
 function render(mode){
  const root=$('ideaResult');if(!root)return;
  const theme=$('mood')?.value||'any';
  const options=filtered(theme),first=choose(options);
  if(!first){
+  root.dataset.ideaThemes='';lastOutput='';
   root.replaceChildren(E('h3','No idea fits these limits.'),E('p','Try another theme or relax an optional filter. We will not override the boundaries you selected.'));
   return;
  }
  const level=currentLevel(),settings=exclusions(),lbl=levels.find(x=>level<=x.max);
  let second=null;
  if(mode==='full'){
-  const all=filtered('any');
-  second=choose(all.filter(x=>x.id!==first.id&&x.theme!==first.theme))||choose(all.filter(x=>x.id!==first.id));
+  const all=filtered(theme).filter(x=>x.id!==first.id);
+  second=(theme==='any'?choose(all.filter(x=>x.theme!==first.theme)):null)||choose(all);
  }
  const both=mode==='full'&&!!second;
- root.replaceChildren();root.dataset.ideaType='specific';
+ root.replaceChildren();root.dataset.ideaType='specific';root.dataset.ideaThemes=[first.theme,second?.theme].filter(Boolean).join(',');
  root.append(
-  E('span','ONE SPECIFIC PLAN · FREAK LEVEL '+level+'/10 · '+lbl.label.toUpperCase()+(settings.fantasy?' · FANTASY ONLY':''),'eyebrow'),
+  E('span',(settings.fantasy?'DISCUSSION ONLY':'CONSENT-FIRST IDEAS')+' · FREAK LEVEL '+level+'/10 · '+lbl.label.toUpperCase()+(settings.fantasy?' · FANTASY ONLY':''),'eyebrow'),
   E('h3',both?first.title+' → '+second.title:first.title),
-  E('p',first.premise,'freak-idea-premise')
+  E('p',settings.fantasy?'Consider the emotional meaning of these topics without planning or enacting them.':first.premise,'freak-idea-premise')
  );
- root.append(aSpecificAct(first,1,both?2:1));
+ root.append(aSpecificAct(first,1,both?2:1,settings.fantasy));
  if(both){
-  root.append(E('p','After act one, reset the space and check that both people still want to continue. Act two is a new choice—not an automatic escalation.','freak-idea-transition'),
-   E('p',second.premise,'freak-idea-premise'));
-  root.append(aSpecificAct(second,2,2));
+  root.append(E('p',settings.fantasy?'Choose whether to discuss the second topic; it is fine to stop here.':'After act one, reset the space and check that both people still want to continue. Act two is a new choice—not an automatic escalation.','freak-idea-transition'));
+  if(!settings.fantasy)root.append(E('p',second.premise,'freak-idea-premise'));
+  root.append(aSpecificAct(second,2,2,settings.fantasy));
  }
  const notes=E('div',undefined,'freak-idea-notes');
- notes.append(line('Afterward, ask this',first.question+(second?' '+second.question:'')));
+ if(!settings.fantasy)notes.append(line('Afterward, ask this',first.question+(second?' '+second.question:'')));
  if(settings.fantasy)notes.append(line('Keep it fictional','Use the scene as a story to imagine or discuss. Do not act it out; the fantasy-only setting is respected.'));
  let extra='',toyCopy=[];
- if(mode==='toy'||mode==='full'){
-  const lib=window.UnwrappedToyLibrary;
+ if(!settings.fantasy&&$('freak-include-toys')?.checked&&(mode==='toy'||mode==='full')){
+  const lib=window.UnwrappedToyLibrary,context=$('freak-toy-context')?.value||'any';
   const selectedIds=new Set(),toys=[];
-  const maleChoice=Boolean($('toy-idea-him')?.value),femaleChoice=Boolean($('toy-idea-her')?.value);
-  const firstKind=femaleChoice&&!maleChoice?'female':'male';
-  const firstToy=chooseToy(first.group,firstKind,selectedIds);
-  if(firstToy){toys.push({toy:firstToy,kind:firstKind,act:'Act 1'});selectedIds.add(firstToy.id)}
-  if(both){
-   const secondKind=firstKind==='male'?'female':'male';
-   const secondToy=chooseToy(second.group,secondKind,selectedIds);
-   if(secondToy){toys.push({toy:secondToy,kind:secondKind,act:'Act 2'});selectedIds.add(secondToy.id)}
-  }
+  [first,second].filter(Boolean).forEach((idea,index)=>{
+   const toy=chooseToy(idea.group,context,selectedIds);
+   if(toy){toys.push({toy,act:'Idea '+(index+1)});selectedIds.add(toy.id)}
+  });
   if(lib&&toys.length){
    const sec=E('section',undefined,'freak-idea-toys');
-   sec.append(E('h4',both?'An exact device option for each act':'How the device fits this exact idea'));
-   for(const {toy,kind,act} of toys){
+   sec.append(E('h4','Related device topics · optional reading'),E('p','Matched by category and your selected limits. This is not a direction to use a device or combine it with an activity.'));
+   for(const {toy,act} of toys){
     const item=E('article',undefined,'freak-toy-pair');
-    const instruction=specificToyStep(toy,act);
-    const anatomy=kind==='male'?'Penile / prostate anatomy context':'Vulvar / vaginal anatomy context';
-    item.append(E('span',act+' · '+anatomy,'freak-toy-label'),
-     E('h5',toy.name),E('p',instruction,'freak-toy-action'),
-     E('p',toy.summary),E('p','Body fit: '+(lib.bodyUses(toy.id)?.[kind]?.note||'Check product fit for this person.')),
-     E('p','Safety: '+toy.safety,'freak-toy-safety'));
+    const body=lib.bodyUses(toy.id),kinds=context==='any'?['male','female']:[context];
+    const bodyNotes=kinds.filter(kind=>fit(toy,kind)).map(kind=>(kind==='male'?'Penis / prostate context: ':'Vulva / vagina context: ')+body[kind].note);
+    const question=toy.talk||'Is this device category interesting to learn about, or would you prefer to leave it out?';
+    item.append(E('span',act+' · '+toy.group,'freak-toy-label'),
+     E('h5',toy.name),E('p',toy.summary),E('p','Discuss: '+question,'freak-toy-action'));
+    bodyNotes.forEach(note=>item.append(E('p',note)));
+    item.append(E('p','Safety: '+toy.safety,'freak-toy-safety'));
     const btn=E('button','Read about '+toy.name+' in the Toy Guide →','btn alt');btn.type='button';
     btn.addEventListener('click',()=>{
      document.querySelector('[data-tab="toys"]')?.click();
@@ -184,22 +172,23 @@ function render(mode){
      if(search){search.value=toy.name;search.dispatchEvent(new Event('input',{bubbles:true}))}
      $('toy-grid')?.querySelector('[data-toy-open="'+toy.id+'"]')?.click();
     });item.append(btn);sec.append(item);
-    toyCopy.push([instruction,'Body fit: '+(lib.bodyUses(toy.id)?.[kind]?.note||''),'Safety: '+toy.safety].join('\n'));
+    toyCopy.push([toy.name,'Discuss: '+question,...bodyNotes,'Safety: '+toy.safety].join('\n'));
    }
-   root.append(sec);
-   extra=toyCopy.join('\n\n');
+   root.append(sec);extra=toyCopy.join('\n\n');
+  }else{
+   notes.append(line('No device matched','No device fits the activity category, anatomy context and selected limits; the ideas remain usable without devices.'));
   }
  }
  notes.append(line('Boundaries and safer choices','Use only activities that every participant expressly agrees to. Set limits first; never add an unapproved person, act or toy. Any participant can stop immediately.'));
  root.append(notes);
  const actions=E('div',undefined,'freak-idea-actions');
  const again=E('button','🎲 Another random combination','btn');again.type='button';again.addEventListener('click',()=>render('full'));
- const copy=E('button','Copy this exact plan','btn alt');copy.type='button';copy.addEventListener('click',()=>{
+ const copy=E('button',settings.fantasy?'Copy discussion topics':'Copy this exact plan','btn alt');copy.type='button';copy.addEventListener('click',()=>{
   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(lastOutput).then(()=>{copy.textContent='Copied'}).catch(()=>{copy.textContent='Copy unavailable'});
   else copy.textContent='Copy unavailable';
  });
  actions.append(again,copy);root.append(actions);
- lastOutput=scenarioText(first)+(second?'\n\nSECOND ACT\n'+scenarioText(second):'')+(extra?'\n\nOPTIONAL DEVICES\n'+extra:'')+'\n\nConsent is specific and can be withdrawn at any time.'+(settings.fantasy?'\nFantasy-only: imagine or discuss, do not enact.':'');
+ lastOutput=scenarioText(first,settings.fantasy)+(second?'\n\nSECOND TOPIC\n'+scenarioText(second,settings.fantasy):'')+(extra?'\n\nOPTIONAL DEVICES\n'+extra:'')+'\n\nConsent is specific and can be withdrawn at any time.'+(settings.fantasy?'\nFantasy-only: imagine or discuss, do not enact.':'');
  root.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
 function init(){
@@ -227,13 +216,20 @@ function init(){
  ['freak-no-power','No power-play themes']
  ]){const label=E('label'),check=E('input');check.type='checkbox';check.id=id;label.append(check,E('span',title));options.append(label)}
  boundaries.append(options);level.insertAdjacentElement('afterend',boundaries);
+ const device=E('div',undefined,'freak-boundaries-options');
+ const deviceLabel=E('label'),deviceCheck=E('input');deviceCheck.id='freak-include-toys';deviceCheck.type='checkbox';deviceLabel.append(deviceCheck,E('span','Include related device topics (optional)'));
+ const deviceContextLabel=E('label','Body context: '),deviceContext=E('select');deviceContext.id='freak-toy-context';deviceContext.className='field';deviceContext.disabled=true;
+ for(const [value,label] of [['any','Any relevant anatomy'],['male','Penis / prostate'],['female','Vulva / vagina']]){const option=E('option',label);option.value=value;deviceContext.append(option)}
+ deviceContextLabel.append(deviceContext);device.append(deviceLabel,deviceContextLabel);boundaries.insertAdjacentElement('afterend',device);
+ function updateDevices(){const fantasy=$('freak-fantasy-only')?.checked;deviceCheck.disabled=Boolean(fantasy);deviceContext.disabled=Boolean(fantasy)||!deviceCheck.checked}
+ deviceCheck.addEventListener('change',updateDevices);$('freak-fantasy-only')?.addEventListener('change',updateDevices);updateDevices();
  const modebar=E('div',undefined,'freak-picker-actions');
  main.textContent='🎲 Generate Random Combination';
  main.classList.add('freak-main-random');
  main.onclick=()=>render('full');
  modebar.append(main);
- boundaries.insertAdjacentElement('afterend',modebar);
- const helper=E('p','One click creates a fresh random combination of two specific ideas and optional compatible toys. Your chosen Freak Level, theme, and boundaries still apply. No quiz or profile needed.','freak-picker-help');
+ device.insertAdjacentElement('afterend',modebar);
+ const helper=E('p','One click creates up to two ideas in your selected theme and level. Add optional device reading only when you choose it; limits are never overridden. No quiz or profile needed.','freak-picker-help');
  modebar.insertAdjacentElement('afterend',helper);
  update();
  window.UnwrappedFreakPicker=Object.freeze({generate:()=>render('full'),ideas:(window.UnwrappedSpecificIdeaBank||DATA).length,getLevel:currentLevel});

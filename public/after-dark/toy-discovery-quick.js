@@ -55,12 +55,15 @@ function initStudio(){
  search.append(status,results);
  const heading=studio.querySelector('.unwrapped-toy-idea-heading');
  if(heading)heading.insertAdjacentElement('afterend',search);else studio.prepend(search);
- const candidates=()=>library.types.filter(t=>(!activeGroup||t.group===activeGroup||(activeGroup==='Anal & pelvic'&&t.group==='Strap-ons & harnesses'))&&(!input.value.trim()||includes(t,input.value)));
+ const candidates=()=>library.types.filter(t=>(!activeGroup||t.group===activeGroup)&&(!input.value.trim()||includes(t,input.value)));
  function selectToy(toy){
   const him=$('toy-idea-him'),her=$('toy-idea-her');
-  if(him){him.value=fit(toy,'male')?toy.id:'';him.dispatchEvent(new Event('change',{bubbles:true}))}
-  if(her){her.value=fit(toy,'female')?toy.id:'';her.dispatchEvent(new Event('change',{bubbles:true}))}
-  const mode=fit(toy,'male')&&fit(toy,'female')?'together':fit(toy,'male')?'him':'her';
+  const male=fit(toy,'male'),female=fit(toy,'female');
+  if(!male&&!female){openGuide(toy);return}
+  if(him)him.value=male?toy.id:'';
+  if(her)her.value=female?toy.id:'';
+  const mode=male&&female?'together':male?'him':'her';
+  // Render exactly once for the selected result, not interim random picks from two change events.
   window.UnwrappedToyIdeas.generate(mode);
   $('toy-idea-output')?.scrollIntoView({block:'nearest',behavior:'smooth'});
  }
@@ -83,7 +86,7 @@ function initStudio(){
  input.addEventListener('input',render);
  input.addEventListener('keydown',e=>{if(e.key==='Enter'){const first=results.querySelector('button');if(first){e.preventDefault();first.click()}}});
  random.addEventListener('click',()=>{
-  const found=candidates().filter(t=>fit(t,'male')||fit(t,'female'));
+  const found=candidates();
   const chosen=choose(found,studioHistory);
   if(!chosen){status.textContent='No matching suggestions. Clear your filter or try a shorter search.';return}
   selectToy(chosen);
@@ -104,8 +107,7 @@ function initGuide(){
  clear.addEventListener('click',()=>{q.value='';category.value='';if(focus)focus.value='both';q.dispatchEvent(new Event('input',{bubbles:true}));status.textContent='Showing all categories.';q.focus()});
  surprise.addEventListener('click',()=>{
   const term=q.value.trim();
-  const kind=focus?.value||'both';
-  const pool=library.types.filter(t=>(!category.value||t.group===category.value)&&(!term||includes(t,term))&&(kind==='male'?fit(t,'male'):kind==='female'?fit(t,'female'):true));
+  const pool=library.types.filter(t=>(!category.value||t.group===category.value)&&(!term||includes(t,term)));
   const chosen=choose(pool,randomHistory);
   if(!chosen){status.textContent='No match for those filters. Clear the search and try again.';return}
   category.value='';q.value=chosen.name;q.dispatchEvent(new Event('input',{bubbles:true}));

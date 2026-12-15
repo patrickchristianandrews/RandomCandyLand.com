@@ -60,8 +60,8 @@ function openGuideButton(root,id){
  const button=el('button','Read '+(library()?.find(id)?.name||'this type')+' in the Sex Toy Guide ↗','btn alt');
  button.type='button';button.onclick=()=>{
   const trigger=document.querySelector('[data-tab="toys"]');trigger?.click();
-  const q=$('toy-search');if(q){q.value=library()?.find(id)?.name||'';q.dispatchEvent(new Event('input',{bubbles:true}));}
-  document.querySelector('#toy-grid')?.scrollIntoView({behavior:'smooth',block:'start'});
+  const q=$('toy-search'),filter=$('toy-filter');if(filter)filter.value='';if(q){q.value=library()?.find(id)?.name||'';q.dispatchEvent(new Event('input',{bubbles:true}));}
+  document.querySelector('#toy-grid')?.querySelector('[data-toy-open="'+id+'"]')?.click();
  };
  root.append(button);
 }
@@ -120,12 +120,14 @@ function setFromToy(id,kind='together'){
  const item=library()?.find(id);if(!item)return false;
  const guide=library()?.bodyUses(item.id);
  const male=['direct','conditional'].includes(guide.male.fit),female=['direct','conditional'].includes(guide.female.fit);
- if(male&&$('toy-idea-him'))$('toy-idea-him').value=item.id;
- if(female&&$('toy-idea-her'))$('toy-idea-her').value=item.id;
- if(kind==='together')generate('together');
- else generate(male?'him':'her');
+ if(!male&&!female)return false;
+ if($('toy-idea-him'))$('toy-idea-him').value=male?item.id:'';
+ if($('toy-idea-her'))$('toy-idea-her').value=female?item.id:'';
+ if(kind==='together'&&male&&female)generate('together');
+ else generate(kind==='her'&&female?'her':male?'him':'her');
  return true;
 }
 window.UnwrappedToyIdeas=Object.freeze({generate,setFromToy,pick,appropriate,selected:()=>({...last})});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+

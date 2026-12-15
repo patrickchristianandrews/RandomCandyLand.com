@@ -320,8 +320,8 @@ function init(){
   }
   detail.append(make('p','These are educational possibilities, not a checklist. Suitability depends on the device model, anatomy, individual comfort and informed consent.','toy-disclaimer'));
   const bar=make('div',undefined,'toy-actions');
-  const close=make('button','Close details','btn alt');close.type='button';close.onclick=()=>{detail.hidden=true;grid.querySelectorAll('[data-toy-open]').forEach(b=>b.setAttribute('aria-pressed','false'))};
-  const compare=make('button','＋ Compare this type','btn alt');compare.type='button';compare.dataset.toyAddCompare=id;
+  const close=make('button','Close details','btn alt');close.type='button';close.onclick=()=>{detail.hidden=true;grid.querySelectorAll('[data-toy-open]').forEach(b=>b.setAttribute('aria-pressed','false'));grid.querySelector('[data-toy-open="'+id+'"]')?.focus()};
+  const compare=make('button','＋ Compare this type','btn alt');compare.type='button';compare.dataset.toyAddCompare=id;compare.setAttribute('aria-pressed',String(window.UnwrappedToyExplorer?.comparison?.().includes(id)||false));
   const save=make('button','♡ Save to my reading shelf','btn alt');save.type='button';save.dataset.toySave=id;
   const idea=make('button','Discuss this in Idea Lab →','btn alt');idea.type='button';idea.onclick=()=>{document.querySelector('[data-tab="ideas"]')?.click();const select=document.getElementById('mood');if(select)select.value=toy.group.includes('Sensory')?'sensory':'toys';window.UnwrappedToyIdeas?.setFromToy?.(toy.id);const result=document.getElementById('ideaResult');if(result){result.replaceChildren();result.append(make('span','FROM THE SEX TOY GUIDE · OPTIONAL DISCUSSION','eyebrow'),make('h3','A conversation about '+toy.name),make('p',toy.talk||'What is appealing about learning about this category, and what would be off limits?'),make('p','Relevant safety: '+toy.safety),make('p','This is a discussion topic, not an invitation, a diagnosis or consent to try it. Both people can say no or keep it fantasy-only.'));result.scrollIntoView({behavior:'smooth',block:'nearest'})}};
   bar.append(compare,save,idea,close);detail.append(bar);detail.scrollIntoView({block:'nearest',behavior:'smooth'});
@@ -329,9 +329,10 @@ function init(){
  function render(){
   const q=normalize(search.value.trim()),category=filter.value;
   const focus=bodyFocus?.value||'both';
-  const items=TOYS.filter(x=>(!category||category===x.group||(category==='Anal & pelvic'&&x.group==='Strap-ons & harnesses'))&&(!q||normalize([x.name,x.summary,x.group,...x.uses,...x.tags,BODY_GUIDE[x.id].male.note,BODY_GUIDE[x.id].female.note].join(' ')).includes(q)));
-  grid.replaceChildren();count.textContent=items.length+' of '+TOYS.length+' toy categories';
+  const items=TOYS.filter(x=>(!category||category===x.group)&&(!q||normalize([x.name,x.summary,x.group,...x.uses,...x.tags,BODY_GUIDE[x.id].male.note,BODY_GUIDE[x.id].female.note].join(' ')).includes(q)));
+  grid.replaceChildren();
   const limit=(!q&&!category&&!window.UnwrappedToyExplorer?.showAll?.())?12:items.length;
+  count.textContent=items.length>limit?'Showing '+limit+' of '+items.length+' matching categories · '+TOYS.length+' total':items.length+' of '+TOYS.length+' toy categories';
   for(const t of items.slice(0,limit)){
    const card=make('article',undefined,'toy-card'),b=make('button',undefined,'toy-open');b.type='button';b.dataset.toyOpen=t.id;b.setAttribute('aria-pressed',String(detail.dataset.toyId===t.id&&!detail.hidden));
    b.append(make('span',t.icon,'toy-card-icon'),make('small',t.group),make('strong',t.name),make('span',t.summary,'toy-card-desc'));
