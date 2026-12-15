@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:57:26Z",
+  "updatedAt": "2026-12-15T06:00:30Z",
   "offers": [
     {
       "id": "dc-folger-holiday-films-202612",
@@ -40,23 +40,6 @@
       "checkedAt": "2026-12-14",
       "status": "Listed by provider",
       "terms": "Americas Nintendo account and ownership of all previous giveaway titles required. Daily unlock at midnight Pacific; claim within 24 hours except finale (48 hours). Free starter codes exhausted. Missed games cost $1.99 each to rejoin; not a no-purchase offer for users missing required titles. No code required. Checkout not tested."
-    },
-    {
-      "id": "kv331-synthmaster2-20261214",
-      "title": "Free SynthMaster 2 music production software ($49 value) — ends Dec. 14",
-      "category": "Digital games",
-      "brand": "KV331 Audio",
-      "description": "Full desktop software synthesizer for Windows and macOS with 2,000 presets. Official product page lists $0 instead of $49. Select Buy Now under the desktop price, not the demo, confirm $0 and complete checkout; download from the User Area.",
-      "url": "https://www.synthmaster.com/synthmaster.aspx",
-      "sourceUrl": "https://www.synthmaster.com/news.aspx",
-      "source": "KV331 Audio official December 7 announcement and product page",
-      "costType": "No purchase",
-      "region": "Online / worldwide",
-      "expiration": "2026-12-14",
-      "checkedAt": "2026-12-14",
-      "status": "Listed by provider",
-      "terms": "Registration and zero-dollar checkout required; no code needed. Optional expansions and upgrades cost extra. Exact cutoff time and regional storefront restrictions not confirmed. No checkout testing.",
-      "setting": "online"
     },
     {
       "id": "dc-peacock-room-shutters-20261217",
@@ -119,26 +102,6 @@
       "eventStart": "2026-11-27",
       "eventEnd": "2026-12-23",
       "setting": "outdoor"
-    },
-    {
-      "id": "wit-harold-night-20261214",
-      "title": "Free Harold Night improv comedy at Studio Theatre",
-      "category": "Comedy tickets",
-      "brand": "Washington Improv Theater",
-      "description": "December 14, 2026 at 7:30 and 8:30 p.m. ET, Studio Theatre, 1501 14th Street NW, Washington, DC. Two teams per show create long-form comedy from an audience suggestion; optional open improv jam at 9:30 p.m.",
-      "url": "https://witdc.org/shows/harold-night/",
-      "sourceUrl": "https://witdc.org/watch/",
-      "source": "Washington Improv Theater",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-14",
-      "checkedAt": "2026-12-14",
-      "status": "Active",
-      "terms": "Free admission; optional pay-what-you-choose donation. Reserve a free ticket; arrive 15 minutes early because reservation does not guarantee seating. Unclaimed seats released at showtime. Parking, age restrictions and remaining capacity not confirmed. Jam sign-up separate.",
-      "eventDates": [
-        "2026-12-14"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "dc-usbg-holiday-trains-2026",
