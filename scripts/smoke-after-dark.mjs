@@ -693,8 +693,10 @@ try{
     const cards = () => [...document.querySelectorAll('#cards article, #aroundCards article')];
     for (let i = 0; i < 100 && !document.querySelector('#category option:nth-child(2)'); i++) await new Promise(r => setTimeout(r,50));
     document.querySelector('[data-quick="Comedy tickets"]').click();
-    if (cards().some(c => !c.querySelector('.meta')?.textContent.includes('Comedy tickets')) ||
-        !document.querySelector('#aroundTown').hidden) throw Error('Comedy filter leaked an unrelated activity');
+    const catalog = await (await fetch('/freebies/offers.json')).json();
+    const comedy = new Set(catalog.offers.filter(o => o.category === 'Comedy tickets').map(o => o.title));
+    if (cards().some(c => !comedy.has(c.querySelector('h2')?.textContent)) ||
+        Number.parseInt(document.querySelector('#count').textContent) !== cards().length) throw Error('Comedy filter leaked an unrelated activity');
     const search = document.querySelector('#search');
     search.value = 'intentionally-unmatched-result'; search.dispatchEvent(new Event('input'));
     if (cards().length || !document.querySelector('#cards').textContent.includes('No listings match')) throw Error('Unmatched filter leaked an activity');

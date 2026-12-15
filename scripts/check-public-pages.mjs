@@ -334,9 +334,9 @@ for(const asset of ['dist/share-page.js','dist/share-page.css','dist/after-dark/
 for(const [file,tokens] of [
  ['dist/index.html',['share-page.js?v=sitewide-2','share-page.css?v=sitewide-2']],
  ['dist/after-dark/index.html',['share-page.js?v=sitewide-2','share-page.css?v=sitewide-2','guide-illustrations.css?v=20261031-v1']],
- ['dist/candy-casino/index.html',['share-page.js?v=sitewide-2']]
+ ['dist/liquid-wave/index.html',['share-page.js?v=sitewide-2']]
 ]){
- if(!fs.existsSync(file)){failures++;continue;}
+ if(!fs.existsSync(file)){console.error('Missing page for sharing check:',file);failures++;continue;}
  const html=fs.readFileSync(file,'utf8');
  for(const token of tokens)if(!html.includes(token)){console.error('Missing share/visual reference:',file,token);failures++}
 }
