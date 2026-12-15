@@ -44,7 +44,7 @@ function forecastType(p){const s=String(p.shortForecast||'').toLowerCase(),raw=p
 function forecastFor(o,d){const k=townOf(o);return k?forecastCache.get(k)?.days?.[d]||null:null}
 function preferenceScore(o,dates){if(!isEvent(o)||!o.setting)return 0;const scores=dates.map(d=>{const f=forecastFor(o,d);if(!f||f.type==='unknown')return 0;if(f.type==='rain')return o.setting==='indoor'||o.setting==='online'?2:o.setting==='mixed'?1:-1;if(f.type==='sun')return o.setting==='outdoor'?2:o.setting==='mixed'?1:0;return /snow|ice|freezing|thunderstorm/i.test(f.text||'')&&o.setting==='indoor'?2:0});return scores.length?Math.max(...scores):0}
 function formatForecast(f){return f.text+(typeof f.temp==='number'?' · '+f.temp+'°'+(f.unit||''):'')+(typeof f.pop==='number'?' · '+f.pop+'% precipitation':'')}
-function showWeather(){const w=q('weatherStatus'),k=q('town').value,days=selectedDates()||[today()];w.replaceChildren();if(!k){w.append(e('span','','Select a town for its automatic forecast. Individual dated events use their own city’s forecast. '));}else{const t=towns[k];w.append(e('strong','',t.label+' · '+(selectedDates()?'Selected dates':'Today')+' — '));const cache=forecastCache.get(k);for(const day of days){const f=cache?.days?.[day];w.append(e('span','',dateLabel(day)+': '+(f?formatForecast(f)+(f.type==='rain'?' — indoor activities recommended':f.type==='sun'?' — outdoor activities recommended':''):cache?.loading?'Loading forecast…':'Forecast unavailable')+' | '));}}w.append(link('National Weather Service','https://www.weather.gov/',''));w.append(e('span','',' · Daytime city forecasts, not exact event-time conditions. All activities remain available.'))}
+function showWeather(){const w=q('weatherStatus'),k=q('town').value,days=selectedDates()||[today()];w.replaceChildren();if(!k){w.append(e('span','','Select a town for its automatic forecast. Individual dated events use their own city’s forecast. '));}else{const t=towns[k];w.append(e('strong','',t.label+' · '+(selectedDates()?'Selected dates':'Today')+' — '));const cache=forecastCache.get(k);for(const day of days){const f=cache?.days?.[day];w.append(e('span','',dateLabel(day)+': '+(f?formatForecast(f)+(f.type==='rain'?' — indoor activities recommended':f.type==='sun'?' — outdoor activities recommended':''):cache?.loading?'Loading forecast…':'Forecast unavailable')+' | '));}}w.append(link('National Weather Service','https://www.weather.gov/',''));w.append(e('span','',' · Daytime city forecasts, not exact event-time conditions. Matching activities are ordered by forecast when available.'))}
 function settingMatch(o){const s=q('setting').value;return !s||o.setting===s}
 function townMatch(o){return !q('town').value||townOf(o)===q('town').value}
 function updateDates(){if(!data)return;const sel=q('eventDate'),old=sel.value,counts={};for(const o of data.offers.filter(x=>active(x)&&isEvent(x)&&townMatch(x))){for(const d of eventDates(o))counts[d]=(counts[d]||0)+1}sel.replaceChildren(e('option','','All dates'));sel.options[0].value='';for(const d of Object.keys(counts).sort()){const opt=e('option','',dateLabel(d)+' ('+counts[d]+')');opt.value=d;sel.append(opt)}if([...sel.options].some(x=>x.value===old))sel.value=old}
@@ -52,8 +52,107 @@ function updateTowns(){if(!data)return;const sel=q('town'),old=sel.value;sel.rep
 async function fetchForecast(k){const existing=forecastCache.get(k);if(existing&&(existing.loading||Date.now()-existing.checked<1800000))return;const t=towns[k];if(!t)return;forecastCache.set(k,{loading:true,checked:Date.now(),days:existing?.days||{}});try{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const opts={signal:controller.signal,headers:{Accept:'application/geo+json'}};const p=await fetch('https://api.weather.gov/points/'+t.lat+','+t.lon,opts);if(!p.ok)throw Error('points');const point=await p.json(),url=point.properties?.forecast;if(typeof url!=='string'||!url.startsWith('https://api.weather.gov/'))throw Error('forecast url');const f=await fetch(url,opts);if(!f.ok)throw Error('forecast');const body=await f.json(),days={};for(const x of body.properties?.periods||[]){if(!x.isDaytime||typeof x.startTime!=='string')continue;const date=x.startTime.slice(0,10);if(!dated(date))continue;days[date]={type:forecastType(x),text:x.shortForecast,temp:x.temperature,unit:x.temperatureUnit,pop:x.probabilityOfPrecipitation?.value};}forecastCache.set(k,{checked:Date.now(),days,error:!Object.keys(days).length});}finally{clearTimeout(timer)}}catch{forecastCache.set(k,{checked:Date.now(),days:{},error:true})}}
 async function refreshWeather(){if(!data||mode!=='experiences')return;const keys=q('town').value?[q('town').value]:Object.keys(towns).filter(k=>data.offers.some(o=>active(o)&&townOf(o)===k&&isEvent(o)));const pending=keys.map(fetchForecast);showWeather();await Promise.allSettled(pending);render()}
 function eventWeatherText(o){const days=relevantDates(o);const known=days.filter(d=>forecastFor(o,d));if(!known.length)return days.length?'Daytime forecast unavailable for these dates.':'';return known.slice(0,3).map(d=>{const f=forecastFor(o,d);return dateLabel(d)+': '+f.text+(typeof f.temp==='number'?' · '+f.temp+'°'+(f.unit||''):'')+(typeof f.pop==='number'?' · '+f.pop+'% precipitation':'')}).join(' | ')+(known.length<days.length?' · Other dates not yet forecast':'')}
-function renderAround(all){const section=q('aroundTown'),cards=q('aroundCards');cards.replaceChildren();const suggestions=all.filter(o=>o.localSuggestion&&townMatch(o)&&settingMatch(o));const sel=selectedDates(),days=sel||[today()],day=days[0];let rows=suggestions.slice();rows.sort((a,b)=>preferenceScore(b,days)-preferenceScore(a,days));section.hidden=false;q('aroundIntro').textContent='Local places to explore (not scheduled events). Suggestions are sorted for '+days.map(dateLabel).join(' / ')+' where forecasts exist. Check hours, closures and weather before visiting.';for(const o of rows){const c=e('article','card');c.append(e('span','pill',o.setting==='indoor'?'Rainy-day friendly':'Outdoor experience'),e('h2','',o.title),e('p','',o.description),e('div','meta',o.region+' · Free general access'),e('p','terms',o.terms));for(const d of days){const f=forecastFor(o,d);if(f)c.append(e('p','weather-info',dateLabel(d)+': '+formatForecast(f)))}const a=e('a','claim','View listing ↗');a.href=shareUrl(o);c.append(a,shareActions(o,c));cards.append(c)}if(!rows.length)cards.append(e('p','muted','No local suggestions match these filters yet. Try another town or activity setting.'))}
-function render(){if(!data||!mode)return;const search=q('search').value.trim().toLowerCase(),cat=q('category').value,cost=q('cost').value;const all=data.offers.filter(o=>active(o)&&inMode(o));const sel=selectedDates();const rows=all.filter(o=>townMatch(o)&&settingMatch(o)&&(!sel||(isEvent(o)&&relevantDates(o).length>0))&&(quick==='All categories'||(quick==='Things'?!isEvent(o):quick==='Experiences'?isEvent(o):quick==='No purchase'?o.costType==='No purchase':quick==='Promo codes'?/\b(?:promo code|coupon code|code\s+[A-Z0-9]{4,})\b/i.test([o.title,o.terms,o.description].join(' ')):quick==='BOGO'?/\b(?:bogo|buy one|buy 1|get one free|get 1 free)\b/i.test([o.title,o.terms,o.description].join(' ')):o.category===quick))&&(cat==='All categories'||o.category===cat)&&(cost==='All conditions'||o.costType===cost)&&[o.title,o.brand,o.description,o.region,o.terms,o.category].join(' ').toLowerCase().includes(search));const expiry=o=>dated(o.expiration)?o.expiration:'9999-12-31';rows.sort((a,b)=>q('sort').value==='Name A–Z'?a.title.localeCompare(b.title):q('sort').value==='Ending soon'?expiry(a).localeCompare(expiry(b)):String(b.checkedAt).localeCompare(String(a.checkedAt)));rows.sort((a,b)=>preferenceScore(b,relevantDates(b).length?relevantDates(b):(sel||[today()]))-preferenceScore(a,relevantDates(a).length?relevantDates(a):(sel||[today()])));if(sharedId){const target=all.find(o=>o.id===sharedId);if(target){const i=rows.findIndex(o=>o.id===sharedId);if(i>=0)rows.splice(i,1);rows.unshift(target)}else notify('This shared offer is expired or unavailable. Browse the current offers below.')}q('count').textContent=rows.length+' matching offers · '+all.length+' listed';q('cards').replaceChildren();for(const o of rows){const c=e('article','card'+(o.id===sharedId?' shared-offer':''));c.id='offer-'+o.id;c.append(e('span','pill'+(o.costType==='No purchase'?'':' conditional'),o.costType),e('h2','',o.title),e('div','meta',[o.category,o.brand,o.region].filter(Boolean).join(' · ')),e('p','',o.description),e('p','terms','Terms: '+(o.terms||'Check provider')+' · Ends: '+(o.expiration||'Not specified')),e('p','meta','Checked: '+o.checkedAt+' · '+(o.status||'Provider listing')),link('Claim / check availability ↗',o.url,'claim'),link('Source / terms ↗',o.sourceUrl,'meta'));c.append(shareActions(o,c));if(isEvent(o)){const ds=relevantDates(o);if(ds.length)c.insertBefore(e('p','date-note','Event dates: '+ds.slice(0,5).map(dateLabel).join(' · ')+(ds.length>5?' · +'+(ds.length-5)+' more':'')),c.querySelector('.claim'));if(o.setting)c.insertBefore(e('span','pill setting',o.setting==='mixed'?'Indoor & outdoor':o.setting.charAt(0).toUpperCase()+o.setting.slice(1)),c.querySelector('.claim'));const wt=eventWeatherText(o);if(wt)c.insertBefore(e('p','weather-info',wt),c.querySelector('.claim'))}q('cards').append(c);if(o.id===sharedId&&!sharedScrolled){sharedScrolled=true;requestAnimationFrame(()=>c.scrollIntoView({block:'start'}))}}if(!rows.length)q('cards').append(e('p','muted','No matching active offers. Try another date, town, weather or category.'));if(mode==='experiences'){renderAround(all);showWeather()}else q('aroundTown').hidden=true}
+function matchesOffer(o, filters) {
+  const {search, category, cost, dates} = filters;
+  if (!townMatch(o) || !settingMatch(o)) return false;
+  if (category !== 'All categories' && o.category !== category) return false;
+  if (cost !== 'All conditions' && o.costType !== cost) return false;
+  if (dates && !relevantDates(o).length) return false;
+  const text = [o.title, o.brand, o.description, o.region, o.terms, o.category].join(' ').toLowerCase();
+  if (!text.includes(search)) return false;
+  switch (quick) {
+    case 'All categories': return true;
+    case 'No purchase': return o.costType === 'No purchase';
+    case 'Promo codes': return /\b(?:promo code|coupon code|code\s+[a-z0-9]{4,})\b/i.test(text);
+    case 'BOGO': return o.category === 'BOGO' || /\b(?:bogo|buy one|buy 1|get one free|get 1 free)\b/i.test(text);
+    case 'Things': return !isEvent(o);
+    case 'Experiences': return isEvent(o);
+    default: return o.category === quick;
+  }
+}
+function renderAround(rows, days) {
+  const section = q('aroundTown'), cards = q('aroundCards');
+  cards.replaceChildren();
+  section.hidden = rows.length === 0;
+  if (!rows.length) return;
+  q('aroundIntro').textContent = 'Local places to explore. Check hours, closures and weather before visiting.';
+  for(const o of rows){const c=e('article','card');c.append(e('span','pill',o.setting==='indoor'?'Rainy-day friendly':'Outdoor experience'),e('h2','',o.title),e('p','',o.description),e('div','meta',o.region+' · '+(o.costType||o.category)),e('p','terms',o.terms));for(const d of days){const f=forecastFor(o,d);if(f)c.append(e('p','weather-info',dateLabel(d)+': '+formatForecast(f)))}const a=e('a','claim','View listing ↗');a.href=shareUrl(o);c.append(a,shareActions(o,c));cards.append(c)}
+}
+function render() {
+  if (!data || !mode) return;
+  const filters = {
+    search: q('search').value.trim().toLowerCase(),
+    category: q('category').value,
+    cost: q('cost').value,
+    dates: selectedDates()
+  };
+  const all = data.offers.filter(o => active(o) && inMode(o));
+  const matches = all.filter(o => matchesOffer(o, filters));
+  const days = filters.dates || [today()];
+  const expiry = o => dated(o.expiration) ? o.expiration : '9999-12-31';
+  const order = q('sort').value;
+  const score = o => {
+    const eventDays = relevantDates(o);
+    return preferenceScore(o, eventDays.length ? eventDays : days);
+  };
+  matches.sort((a,b) => score(b) - score(a) || (order === 'Name A–Z' ? a.title.localeCompare(b.title) :
+    order === 'Ending soon' ? expiry(a).localeCompare(expiry(b)) : String(b.checkedAt).localeCompare(String(a.checkedAt))));
+  const sharedIndex = matches.findIndex(o => o.id === sharedId);
+  if (sharedIndex > 0) matches.unshift(matches.splice(sharedIndex, 1)[0]);
+  if (sharedId && !all.some(o => o.id === sharedId)) notify('This shared offer is expired or unavailable.');
+  // One filtered set drives both sections, including shared links and weather refreshes.
+  const isLocalCard = o => o.localSuggestion && o.id !== sharedId;
+  renderAround(matches.filter(isLocalCard), days);
+  const narrowed = quick !== 'All categories' || filters.category !== 'All categories' ||
+    filters.cost !== 'All conditions' || !!filters.search || !!filters.dates || !!q('town').value || !!q('setting').value;
+  document.querySelectorAll('#browse .sources').forEach(section => { section.hidden = narrowed; });
+  q('count').textContent = matches.length + (matches.length === 1 ? ' matching listing' : ' matching listings');
+  q('cards').replaceChildren();
+  for (const o of matches.filter(o => !isLocalCard(o))) {
+    const c=e('article','card'+(o.id===sharedId?' shared-offer':''));c.id='offer-'+o.id;c.append(e('span','pill'+(o.costType==='No purchase'?'':' conditional'),o.costType),e('h2','',o.title),e('div','meta',[o.category,o.brand,o.region].filter(Boolean).join(' · ')),e('p','',o.description),e('p','terms','Terms: '+(o.terms||'Check provider')+' · Ends: '+(o.expiration||'Not specified')),e('p','meta','Checked: '+o.checkedAt+' · '+(o.status||'Provider listing')),link('Claim / check availability ↗',o.url,'claim'),link('Source / terms ↗',o.sourceUrl,'meta'));c.append(shareActions(o,c));if(isEvent(o)){const ds=relevantDates(o);if(ds.length)c.insertBefore(e('p','date-note','Event dates: '+ds.slice(0,5).map(dateLabel).join(' · ')+(ds.length>5?' · +'+(ds.length-5)+' more':'')),c.querySelector('.claim'));if(o.setting)c.insertBefore(e('span','pill setting',o.setting==='mixed'?'Indoor & outdoor':o.setting.charAt(0).toUpperCase()+o.setting.slice(1)),c.querySelector('.claim'));const wt=eventWeatherText(o);if(wt)c.insertBefore(e('p','weather-info',wt),c.querySelector('.claim'))}q('cards').append(c);if(o.id===sharedId&&!sharedScrolled){sharedScrolled=true;requestAnimationFrame(()=>c.scrollIntoView({block:'start'}))}}
+  if (!matches.length) q('cards').append(e('p','muted','No listings match these filters.'));
+  if (mode === 'experiences') showWeather();
+}
 async function load(){if(busy)return;busy=true;q('refresh').disabled=true;try{const res=await fetch('/freebies/offers.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!res.ok)throw Error();const d=await res.json();if(!Array.isArray(d.offers)||!Number.isFinite(Date.parse(d.updatedAt)))throw Error();data=d;updateTowns();if(sharedId){const target=data.offers.find(o=>o.id===sharedId&&active(o));if(target&&mode!==(isEvent(target)?'experiences':'things'))setMode(isEvent(target)?'experiences':'things');else if(!target&&!mode){setMode('things');notify('This shared offer is expired or unavailable.')}}updateDates();categories();q('status').textContent='Catalog data last changed: '+new Date(d.updatedAt).toLocaleString()+(Date.now()-Date.parse(d.updatedAt)>3*3600000?' · Update delayed':'');render();refreshWeather()}catch{q('status').textContent=data?'Refresh failed; showing last loaded offers.':'Catalog unavailable. Please try Refresh.'}finally{busy=false;q('refresh').disabled=false}}
-document.querySelectorAll('[data-quick]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.quick===quick));b.onclick=()=>{if(sharedId)clearShared();quick=b.dataset.quick;q('category').value='All categories';q('cost').value='All conditions';document.querySelectorAll('[data-quick]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()}});q('search').oninput=()=>{if(sharedId)clearShared();render()};for(const id of ['category','cost'])q(id).onchange=()=>{if(sharedId)clearShared();quick='All categories';document.querySelectorAll('[data-quick]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quick===quick)));render()};q('sort').onchange=render;for(const id of ['town','eventDate','setting'])q(id).onchange=()=>{if(sharedId)clearShared();if(id==='eventDate'){dateMode='';document.querySelectorAll('[data-date]').forEach(x=>x.setAttribute('aria-pressed','false'))}if(id==='town'){dateMode='';updateDates();refreshWeather()}render()};document.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{if(sharedId)clearShared();dateMode=b.dataset.date==='all'?'':b.dataset.date;q('eventDate').value='';document.querySelectorAll('[data-date]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(sharedId)clearShared();setMode(b.dataset.mode,true)});q('switchMode').onclick=()=>{if(sharedId)clearShared();setMode(mode==='things'?'experiences':'things',true)};q('homeChoice').onclick=()=>{if(sharedId)clearShared();setMode('');q('choices').querySelector('button').focus()};setMode(mode);q('refresh').onclick=load;load();setInterval(load,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+const quickButtons = [...document.querySelectorAll('[data-quick]')];
+const specialQuick = ['No purchase', 'Promo codes', 'BOGO'];
+function syncQuickButtons() {
+  for (const button of quickButtons) {
+    const selected = button.dataset.quick === quick &&
+      (quick !== 'All categories' || (q('category').value === 'All categories' && q('cost').value === 'All conditions'));
+    button.setAttribute('aria-pressed', String(selected));
+  }
+}
+for (const button of quickButtons) {
+  button.onclick = () => {
+    if (sharedId) clearShared();
+    quick = button.dataset.quick;
+    const category = q('category'), cost = q('cost');
+    if (quick === 'All categories') {
+      category.value = 'All categories';
+      cost.value = 'All conditions';
+    } else if (quick === 'No purchase') {
+      cost.value = 'No purchase';
+    } else {
+      category.value = !specialQuick.includes(quick) && [...category.options].some(o => o.value === quick) ? quick : 'All categories';
+    }
+    syncQuickButtons();
+    render();
+  };
+}
+q('search').oninput = () => { if (sharedId) clearShared(); render(); };
+q('category').onchange = () => {
+  if (sharedId) clearShared();
+  const category = q('category').value;
+  quick = quickButtons.some(b => b.dataset.quick === category) && !specialQuick.includes(category) ? category : 'All categories';
+  syncQuickButtons();
+  render();
+};
+q('cost').onchange = () => {
+  if (sharedId) clearShared();
+  if (quick === 'No purchase') quick = 'All categories';
+  syncQuickButtons();
+  render();
+};
+q('sort').onchange=render;for(const id of ['town','eventDate','setting'])q(id).onchange=()=>{if(sharedId)clearShared();if(id==='eventDate'){dateMode='';document.querySelectorAll('[data-date]').forEach(x=>x.setAttribute('aria-pressed','false'))}if(id==='town'){dateMode='';updateDates();refreshWeather()}render()};document.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{if(sharedId)clearShared();dateMode=b.dataset.date==='all'?'':b.dataset.date;q('eventDate').value='';document.querySelectorAll('[data-date]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(sharedId)clearShared();setMode(b.dataset.mode,true)});q('switchMode').onclick=()=>{if(sharedId)clearShared();setMode(mode==='things'?'experiences':'things',true)};q('homeChoice').onclick=()=>{if(sharedId)clearShared();setMode('');q('choices').querySelector('button').focus()};setMode(mode);q('refresh').onclick=load;load();setInterval(load,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 })();</script></body></html>
