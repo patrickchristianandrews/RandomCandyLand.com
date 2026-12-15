@@ -47,11 +47,11 @@ jobs:
           base=https://theunwrapping.com
           ready=0
           for n in {1..18}; do
-            if curl -fsS --max-time 15 "$base/?release=council16&attempt=$n" -o /tmp/uw-home &&
-              grep -q "unwrapped-ui.css?v=council16" /tmp/uw-home &&
+            if curl -fsS --max-time 15 "$base/?release=council17&attempt=$n" -o /tmp/uw-home &&
+              grep -q "unwrapped-ui.css?v=council17" /tmp/uw-home &&
               grep -q 'id="uw-pathways"' /tmp/uw-home &&
               grep -q 'id="uw-install-banner"' /tmp/uw-home &&
-              curl -fsS --max-time 30 "$base/after-dark/unwrapped-ui.css?v=council16&attempt=$n" -o /tmp/uw-style &&
+              curl -fsS --max-time 30 "$base/after-dark/unwrapped-ui.css?v=council17&attempt=$n" -o /tmp/uw-style &&
               grep -q "standalone interface refresh" /tmp/uw-style; then
               ready=1
               break

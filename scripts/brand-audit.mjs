@@ -57,9 +57,21 @@ try{
    await page.locator('#home .uw-ui-hero-actions button').filter({hasText:label}).click();assert(await page.locator('#'+id).isVisible(),'Homepage navigation failed '+id);
    await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());assert(await page.locator('#home').isVisible());
   }
-  for(const id of ['psych-quiz','notebook','atlas','guide','ideas','toys','howto']){await page.evaluate(id=>document.querySelector('[data-tab="'+id+'"]').click(),id);assert(await page.locator('#'+id).isVisible(),'Tab '+id+' not visible');}
+  const sectionAudit=[];
+  // Audit all public sections, with the two file/share-only views reported separately.
+  const tabIds=await page.locator('.tab[id]').evaluateAll(tabs=>tabs.map(t=>t.id));
+  for(const id of tabIds.filter(id=>!['share-results','partner-view'].includes(id))){
+   const opened=await page.evaluate(id=>{const el=document.querySelector('[data-tab="'+id+'"]');if(el){el.click();return true}location.hash=id;return false},id);
+   await page.waitForTimeout(120);
+   const section=page.locator('#'+id);
+   const visible=await section.isVisible();
+   const metrics=await page.evaluate(id=>{const el=document.getElementById(id);return {overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),controls:el.querySelectorAll('button,input,select,textarea').length,heading:el.querySelector('h1,h2,h3')?.textContent?.trim()||'',textLength:el.innerText.length}},id);
+   sectionAudit.push({id,opened,visible,...metrics});
+   if(['home','psych-quiz','quiz','notebook','atlas','guide','ideas','toys','howto','samples'].includes(id))assert(visible,'Tab '+id+' not visible');
+  }
+  console.log('Sitewide section audit '+width+': '+JSON.stringify(sectionAudit));
   await page.evaluate(()=>document.querySelector('[data-tab="samples"]').click());assert.equal(await page.locator('.uw-sample-gallery .uw-sample-card').count(),8,'Every report edition needs a visible sample');
-  assert.equal(errors.length,0,errors.join(' | '));results.push({width,home:true,logo:true,discoveryAboveFold:true,discoveryAnimated:true,reducedMotion:true,navigation:true,noOverflow:true,jsErrors:errors.length});
+  assert.equal(errors.length,0,errors.join(' | '));results.push({width,home:true,logo:true,discoveryAboveFold:true,discoveryAnimated:true,reducedMotion:true,navigation:true,noOverflow:true,jsErrors:errors.length,sectionAudit});
   if(!live){await page.evaluate(()=>document.querySelector('[data-tab="home"]').click());await page.screenshot({path:'dist/after-dark/report-samples/brand-home-'+width+'.png',fullPage:false});}
   await context.close();
  }

@@ -353,6 +353,96 @@ function mountDiscovery(){
  document.addEventListener('click',e=>{const tab=e.target.closest('[data-tab]');if(tab&&tab.dataset.tab!=='notebook'){area.hidden=true;area.replaceChildren();button.setAttribute('aria-expanded','false');}});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mountDiscovery,{once:true});else mountDiscovery();
+// Keep the complete response record and every named topic in Comprehensive.
+ // A reference index replaces repeated copies of the same question and theme paragraphs.
+function editorialReference(root,d){
+ if(!d)return;
+ const paths=root.querySelector('.report-cross-topics');
+ if(paths){
+  const selected=(d.interests||[]).filter(chosen),direct=collect(d,'direct'),psych=collect(d,'psych');
+  const table=make('table','report-cross-table report-editorial-index');
+  const head=add(add(table,'thead'),'tr');for(const title of ['Topic and status','Related themes','Question references'])add(head,'th','',title);
+  const body=add(table,'tbody');
+  for(const item of selected){
+   const row=add(body,'tr');const name=add(row,'th','',item.name);name.scope='row';
+   add(name,'small','',item.directSelection===2?'Interested':item.directSelection===1?'Curious':'Named in a selected answer');
+   const tags=[...new Set(item.themeTags||[])].filter(t=>d.lenses?.[t]);
+   add(row,'td','',tags.map(t=>label(d,t)).join(' · ')||'No coded theme');
+   const cell=add(row,'td','');
+   for(const [kind,records] of [['A',direct],['B',psych]]){
+    const refs=[...new Set(records.filter(r=>tags.includes(r.tag)).map(r=>r.number))].sort((a,b)=>a-b);
+    if(refs.length)add(cell,'p','',kind+': '+refs.join(', '));
+   }
+  }
+  paths.replaceChildren(make('h3','','3. Selected-topic evidence index'),make('p','report-muted','A = Sexual Psychology; B = Personality & Relationship Psychology. The question numbers link each topic to coded evidence in the full connection matrix and original answer appendices. Shared themes do not establish a cause or a preference.'),table);
+ }
+ const profiles=[...root.querySelectorAll('article.report-interest')];
+ for(const card of profiles){
+  const item=(d.interests||[]).find(x=>x.id===card.dataset.reportInterest);
+  if(!item)continue;
+  // Theme explanations are already printed in the theme dictionary, not repeated in every card.
+  const lenses=card.querySelector('.report-lenses');
+  if(lenses){const labels=[...lenses.querySelectorAll('li strong')].map(x=>x.textContent.replace(/:\s*$/,''));if(labels.length)lenses.replaceWith(make('p','report-muted','Related themes: '+labels.join(' · ')+'. See the theme explanations and evidence index.'));}
+  const references=[];
+  for(const list of card.querySelectorAll('.report-evidence')){
+   const prev=list.previousElementSibling;const title=prev?.textContent||'';
+   const refs=[...new Set([...list.textContent.matchAll(/Q(\d+)/g)].map(x=>Number(x[1])))].sort((a,b)=>a-b);
+   if(!refs.length)continue;
+   const kind=/psychology/i.test(title)?'B':/sexual|preference/i.test(title)?'A':'Question';
+   references.push(kind+': '+refs.join(', '));
+   list.replaceWith(make('p','report-muted','Evidence references — '+kind+': '+refs.join(', ')+'. Full wording appears in the answer appendices.'));
+  }
+  // Generic partner prompts repeat across profiles; keep the topic-specific opener,
+  // specific interpretation, options, related topics and explicit safety limits.
+  for(const p of card.querySelectorAll(':scope > p')){
+   if(/^If both people want to explore anything in real life, agree on a low-pressure option/.test(p.textContent))p.remove();
+  }
+  if(!chosen(item)){
+   const title=card.querySelector('h3')?.textContent||item.name;
+   const intro=card.querySelector('.report-lead')?.textContent||item.description||'';
+   const unique=item.psych||'';
+   const simple=make('article','report-reference-card');simple.dataset.reportInterest=item.id;
+   add(simple,'h4','',title);add(simple,'p','report-muted','Unconfirmed suggestion — not a stated preference');
+   if(intro)add(simple,'p','',intro);
+   if(unique&&unique!==intro)add(simple,'p','',unique);
+   add(simple,'p','report-muted','Themes: '+(item.themeTags||[]).map(t=>label(d,t)).join(' · '));
+   if(references.length)add(simple,'p','report-muted','Evidence: '+references.join(' | '));
+   card.replaceWith(simple);
+  }
+ }
+ // Consolidate repeated activity evidence by retaining the actual original selections
+ // in the appendices and the theme links in a compact index.
+ const activities=[...root.querySelectorAll(':scope > section')].find(x=>x.querySelector('h2')?.textContent.startsWith('Your selected activities and how they intersect'));
+ if(activities){
+  const cards=[...activities.querySelectorAll('article.report-answer')];
+  for(const card of cards){const heading=card.querySelector('h3,h4,strong')?.textContent;const theme=[...card.querySelectorAll('p')].find(p=>/^Themes:/.test(p.textContent));if(heading&&theme){const line=make('div','report-reference-card');add(line,'strong','',heading);add(line,'p','',theme.textContent);card.replaceWith(line);}}
+ }
+}
+function editorialFlow(root,mode){
+ if(mode==='full')return;
+ // The whole-person section, discovery summary and main visual map carry the
+ // integrated story. Avoid printing the second map and repeated activity catalogs.
+ root.querySelectorAll('.unwrapped-web-section').forEach(x=>x.remove());
+ if(mode==='highlights'){
+  const sections=[...root.querySelectorAll(':scope > section')];
+  const comm=sections.find(x=>x.querySelector('h2')?.textContent.startsWith('06 ·'));
+  // Whole-person retains the conversation script and practical week.
+  if(comm&&root.querySelector('.report-person-communication'))comm.remove();
+  root.querySelectorAll('.report-visual-dashboard .report-connection-map').forEach(x=>x.remove());
+ }else{
+  const matrix=root.querySelector('.report-deep-connections .report-cross-matrix');
+  if(matrix){
+   // Preserve the counts, theme and explicit evidence references in the Detailed edition.
+   for(const box of matrix.querySelectorAll('.report-cross-evidence')){
+    const responses=[...box.querySelectorAll('.report-cross-response')];
+    if(responses.length>1)responses.slice(1).forEach(x=>x.remove());
+   }
+  }
+  // The duplicated theme comparison appears in the discovery summary and connection matrix.
+  const extra=[...root.querySelectorAll(':scope > section')].find(x=>x.querySelector('h2')?.textContent.startsWith('03 ·'));
+  if(extra&&matrix)extra.remove();
+ }
+}
 function edition(root,mode='readable'){
  if(!root)return root;
  const title=root.querySelector('.report-cover h1'),roadmap=root.querySelector('.report-roadmap');
@@ -381,7 +471,7 @@ function edition(root,mode='readable'){
   root.querySelectorAll('.report-appendix').forEach(x=>x.remove());
   root.querySelectorAll('.report-visual-dashboard .unwrapped-web').forEach(x=>x.remove());
  }else if(mode==='full'){
-  root.classList.add('report-comprehensive-edition');consolidateFull(root);
+  root.classList.add('report-comprehensive-edition');consolidateFull(root);editorialReference(root,window.AfterDarkCanonicalReport?.buildData?.());
   if(title)title.textContent='My Comprehensive Personal Report';
  }else{
   compactReport(root);
@@ -412,6 +502,7 @@ function edition(root,mode='readable'){
    [...root.querySelectorAll('.report-whole-person .report-person-weave')].slice(1).forEach(x=>x.remove());
   }
  }
+ editorialFlow(root,mode);
  const toc=make('nav','report-linked-contents');toc.setAttribute('aria-label','Report contents');
  add(toc,'h3','','Find your way through this report');
  const list=add(toc,'ol','');

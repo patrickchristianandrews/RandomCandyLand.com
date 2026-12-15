@@ -132,6 +132,10 @@ function preparePrintableReport(mode='readable'){
  if(!report.querySelector('.report-whole-person')||!report.querySelector('.report-visual-dashboard')||!report.querySelector('.report-linked-contents'))throw Error('Edition omitted core synthesis, visuals or contents: '+mode);
  if(mode!=='full'&&(report.querySelector('.report-appendix')||report.textContent.length>=before))throw Error('Short edition retained raw answer appendix or failed to reduce content');
  if(mode==='full'&&(report.querySelectorAll('.report-appendix').length!==2||report.querySelectorAll('.report-appendix .report-answer').length!==101))throw Error('Comprehensive report omitted original answer records');
+ if(mode==='full'&&!report.querySelector('.report-editorial-index'))throw Error('Comprehensive evidence index missing');
+ if(mode==='full'&&report.querySelectorAll('.report-editorial-index tbody tr').length!==(window.AfterDarkCanonicalReport.buildData().interests||[]).filter(x=>x.directSelection>0||x.specificSelected).length)throw Error('Selected-topic index does not match named profiles');
+ if(mode!=='full'&&report.querySelector('.unwrapped-web-section'))throw Error('Redundant second visual map still present');
+ console.log('✓ Editorial report '+mode+': '+report.textContent.length+' characters, '+report.querySelectorAll('.report-appendix .report-answer').length+' original answers in appendix');
  if(!report.querySelector('.report-discovery-card .report-discovery-evidence'))throw Error('Answer-linked discovery cards missing');
  const main=document.createElement('main');main.id='print-document';main.append(report);
  const style=document.createElement('style');
