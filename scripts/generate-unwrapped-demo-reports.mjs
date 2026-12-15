@@ -394,15 +394,6 @@ async function uploadAndCompare(aText,bText){
   await comparing.evaluate("document.querySelector('#enter')?.click();true");
   const merged=await comparing.evaluate('('+uploadAndCompare.toString()+')('+JSON.stringify(selectedFiles[0])+','+JSON.stringify(selectedFiles[1])+')');
   if(merged.matchedPsychologyAnswers<6||merged.matchedPsychologyAnswers>32||merged.sharedPsychologyThemes<1)throw Error('Combined report failed to compare consent-selected psychology answers and shared themes');
-  // Test and render the one-file partner report as well as the two-person one.
-  const soloPage=await navigate(site+'/after-dark/');
-  await soloPage.evaluate("document.querySelector('#enter')?.click();true");
-  const soloData=await soloPage.evaluate("(async()=>{const input=document.querySelector('#uc-a');const transfer=new DataTransfer();transfer.items.add(new File(["+JSON.stringify(selectedFiles[0])+"],'rowan-share.json',{type:'application/json'}));input.files=transfer.files;input.dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#uc-partner').click();for(let i=0;i<80;i++){await new Promise(r=>setTimeout(r,50));const out=document.querySelector('#uc-results');if(out?.textContent.includes('A little more about'))return out.textContent.length;}throw Error('Single-file partner report did not render');})()");
-  if(soloData<1000)throw Error('Single-file report incomplete');
-  const soloPrint=await openIsolatedPrint(soloPage,'#uc-results','print-unwrapped-comparison print-unwrapped-solo ad-entered');
-  const soloPDF=await soloPrint.command('Page.printToPDF',{printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false,landscape:false,transferMode:'ReturnAsBase64'});
-  const soloBytes=Buffer.from(soloPDF.data||'','base64');if(soloBytes.length<6000||soloBytes.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid single-file PDF');
-  fs.writeFileSync(path.join(outputDir,'complete-rowan-imported-partner-report.pdf'),soloBytes);
   const comparisonQA=await comparing.evaluate("(()=>{const root=document.querySelector('#uc-results');return{plan:root.querySelectorAll('.uc-week-day').length,rawLabel:root.textContent.includes('uc-lookouts-intro'),intro:!!root.querySelector('.uc-lookouts-intro')}})()");
   if(comparisonQA.plan!==7||comparisonQA.rawLabel||!comparisonQA.intro)throw Error('Comparison council corrections missing '+JSON.stringify(comparisonQA));
   const compareImage=await comparing.command('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
@@ -414,6 +405,15 @@ async function uploadAndCompare(aText,bText){
   if(mergedBytes.length<6000||mergedBytes.subarray(0,5).toString()!=='%PDF-')
     throw Error('The real merged report did not produce a valid downloadable PDF');
   fs.writeFileSync(path.join(outputDir,'complete-rowan-ellis-comparison.pdf'),mergedBytes);
+  // Test and render the one-file partner report as well as the two-person one.
+  const soloPage=await navigate(site+'/after-dark/');
+  await soloPage.evaluate("document.querySelector('#enter')?.click();true");
+  const soloData=await soloPage.evaluate("(async()=>{const input=document.querySelector('#uc-a');const transfer=new DataTransfer();transfer.items.add(new File(["+JSON.stringify(selectedFiles[0])+"],'rowan-share.json',{type:'application/json'}));input.files=transfer.files;input.dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#uc-partner').click();for(let i=0;i<80;i++){await new Promise(r=>setTimeout(r,50));const out=document.querySelector('#uc-results');if(out?.textContent.includes('A little more about'))return out.textContent.length;}throw Error('Single-file partner report did not render');})()");
+  if(soloData<1000)throw Error('Single-file report incomplete');
+  const soloPrint=await openIsolatedPrint(soloPage,'#uc-results','print-unwrapped-comparison print-unwrapped-solo ad-entered');
+  const soloPDF=await soloPrint.command('Page.printToPDF',{printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false,landscape:false,transferMode:'ReturnAsBase64'});
+  const soloBytes=Buffer.from(soloPDF.data||'','base64');if(soloBytes.length<6000||soloBytes.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid single-file PDF');
+  fs.writeFileSync(path.join(outputDir,'complete-rowan-imported-partner-report.pdf'),soloBytes);
   if(testErrors.length)throw Error('Headless browser exceptions: '+testErrors.slice(-8).join(' | '));
   fs.writeFileSync(path.join(outputDir,'fictional-browser-journey-evidence.json'),JSON.stringify({
     generated:new Date().toISOString(),case:'Two actual 69+32 fictional quiz completions, exports/imports, selective partner upload, and combined report PDF',
