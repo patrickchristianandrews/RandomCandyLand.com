@@ -1,473 +1,153 @@
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Cast, Compass, GraduationCap, Headphones, Image, Search, Sparkles, Ticket } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { RandomNonsenseGenerator } from '../components/RandomNonsenseGenerator';
 import '../workshop.css';
-import '../mascot-motion.css';
 
-function NewsDigestPreview() {
-  type Story = {title:string;source:string;category:string;published:string;url:string;summary:string};
-  const [stories,setStories] = useState<Story[]>([]);
-  const [updated,setUpdated] = useState('');
-  const [failed,setFailed] = useState(false);
+type Destination = { name: string; href: string; description: string; icon: LucideIcon };
+const studios: Destination[] = [
+  { name: 'Random AI', href: '/studio/', description: 'Chat, explore models, and find one that fits your device.', icon: Sparkles },
+  { name: 'Image Studio', href: '/image-studio/', description: 'Turn a prompt into an image you can save.', icon: Image },
+  { name: 'AI Academy', href: '/ai-academy/', description: 'Build better prompts with short, hands-on lessons.', icon: GraduationCap },
+];
+const music: Destination[] = [
+  { name: 'Liquid Wave', href: '/liquid-wave/', description: 'Build a song on the eight-track music sequencer.', icon: AudioLines },
+  { name: 'LM Pastel', href: '/lm-pastel/', description: 'Open your local music library and visualizer.', icon: Headphones },
+  { name: 'Liquid Cast', href: '/liquid-cast/', description: 'Find streaming titles and cast supported media.', icon: Cast },
+];
+const research: Destination[] = [
+  { name: 'TRACE', href: '/osint-academy/', description: 'Find public records, explore camera directories, and keep research notes.', icon: Compass },
+  { name: 'Executive Directory', href: '/executive-directory/', description: 'Find the right contact to escalate a customer service issue.', icon: BookOpen },
+  { name: 'Sherlock', href: '/sherlock/', description: 'Look up a public username across websites.', icon: Search },
+];
+const shoppingLinks = [
+  ['All deals', '/deals/all/'], ['Fire Deals', '/deals/community/'], ['Retailer ads', '/deals/ad-scans/'],
+  ['Amazon Deal Hunter', '/amazon-deal-hunter/'], ['Bonuses & Savings', '/bonuses/'], ['Add a deal', '/deals/add/'],
+];
+const sections = [['Deals & outings', '#finds'], ['News & discovery', '#discovery'], ['Creative tools', '#tools'], ['Research', '#research']];
+const installs = [['Random AI', '/studio/'], ['Image Studio', '/image-studio/'], ['AI Academy', '/ai-academy/'], ['TRACE', '/osint-academy/']];
+
+function DestinationGrid({items}: {items: Destination[]}) {
+  return <div className="directory-grid">{items.map(({name, href, description, icon: Icon}) =>
+    <a className="directory-card" href={href} key={href}>
+      <span className="card-symbol"><Icon size={23} aria-hidden="true" /></span>
+      <span><strong>{name}</strong><small>{description}</small></span>
+      <ArrowUpRight className="card-arrow" size={16} aria-hidden="true" />
+    </a>)}</div>;
+}
+
+type Story = { title: string; source: string; category: string; url: string };
+function NewsPreview() {
+  const [stories, setStories] = useState<Story[]>([]);
+  const [status, setStatus] = useState('Loading headlines…');
   useEffect(() => {
-    let active=true;
-    const load=async()=>{
+    const controller = new AbortController();
+    async function refresh() {
       try {
-        const res=await fetch('/news/digest.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'});
-        if(!res.ok) throw Error('Unavailable');
-        const data=await res.json();
-        if(!Array.isArray(data.articles)||!Number.isFinite(Date.parse(data.updatedAt))) throw Error('Invalid digest');
-        if(active){setStories(data.articles.filter((a:Story)=>typeof a.url==='string'&&a.url.startsWith('https://')).slice(0,3));setUpdated(data.updatedAt);setFailed(false);}
-      } catch {if(active)setFailed(true);}
+        const res = await fetch('/news/digest.json', {cache: 'no-store', signal: controller.signal});
+        if (!res.ok) throw Error();
+        const data = await res.json();
+        if (!Array.isArray(data.articles)) throw Error();
+        const selected = data.articles.filter((a: Story) => a?.title && /^https:\/\//i.test(a.url)).slice(0,3);
+        setStories(selected);
+        setStatus(selected.length === 0 ? 'No headlines are available yet.' : '');
+      } catch { if (!controller.signal.aborted) setStatus('Headlines could not be refreshed.'); }
+    }
+    void refresh();
+    const timer = window.setInterval(refresh, 300000);
+    return () => { controller.abort(); window.clearInterval(timer); };
+  }, []);
+  return <article className="news-panel">
+    <div className="panel-heading"><h3><a href="/news/">News in a Nutshell</a></h3><a href="/news/" aria-label="Browse all news"><ArrowUpRight /></a></div>
+    <p>Catch up on the stories behind the headlines.</p>
+    {status && <small role="status">{status}</small>}
+    <ul>{stories.map(story => <li key={story.url}><small>{[story.category,story.source].filter(Boolean).join(' · ')}</small><a href={story.url} target="_blank" rel="noopener noreferrer">{story.title}</a></li>)}</ul>
+    <a className="text-link" href="/news/">Read the digest <ArrowRight /></a>
+  </article>;
+}
+
+function DealPreview() {
+  const frame = useRef<HTMLIFrameElement>(null);
+  const setHeight = (height: number) => {
+    if (frame.current && Number.isFinite(height) && height >= 65 && height <= 1600) frame.current.style.height = Math.ceil(height) + 'px';
+  };
+  useEffect(() => {
+    const resize = (event: MessageEvent) => {
+      if (event.origin === location.origin && event.source === frame.current?.contentWindow && event.data?.type === 'rcl-holiday-embed-height') setHeight(event.data.height);
     };
-    void load();
-    const timer=window.setInterval(load,300000);
-    return ()=>{active=false;window.clearInterval(timer);};
-  },[]);
-  return <section id="rcl-real-news" aria-labelledby="rcl-real-news-title" style={{margin:'24px auto',padding:'20px',width:'min(100%, 1100px)',border:'1px solid #76579a',borderRadius:20,background:'#211a32',color:'#fff',boxSizing:'border-box'}}>
-    <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>REAL NEWS · BEYOND THE HEADLINE</div>
-    <h2 id="rcl-real-news-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>News in a Nutshell</h2>
-    <p style={{color:'#e2d7ef',margin:'6px 0 12px'}}>Understand the big stories in under a minute each — the facts, context and why they matter.</p>
-    <p role="status" style={{fontSize:12,color:'#d4c5e6'}}>{failed?'Refresh unavailable. ':''}{updated?((Date.now()-Date.parse(updated)>97200000?'Update delayed · ':'Last verified ')+new Date(updated).toLocaleString()):'Loading news…'}</p>
-    <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,250px),1fr))',gap:12}}>
-      {stories.map(a=><article key={a.url} style={{padding:14,borderRadius:12,border:'1px solid #59466f',background:'#302342'}}>
-        <div style={{fontSize:12,color:'#e4b9ff'}}>{a.category} · {a.source} · {a.published}</div>
-        <h3 style={{fontSize:17,lineHeight:1.3,margin:'7px 0'}}><a href={a.url} target="_blank" rel="noopener noreferrer" style={{color:'#fff',textDecoration:'underline'}}>{a.title}</a></h3>
-        <p style={{fontSize:14,lineHeight:1.55,color:'#f1e9fa'}}>{a.summary}</p>
-        <a href={a.url} target="_blank" rel="noopener noreferrer" style={{color:'#ffd47c',fontSize:13,fontWeight:700}}>Read original article ↗</a>
-      </article>)}
-    </div>
-    <a href="/news/" style={{display:'inline-block',marginTop:16,padding:'10px 18px',borderRadius:12,background:'#e6b6ff',color:'#29123b',fontWeight:800,textDecoration:'none'}}>Browse all news ↗</a>
+    window.addEventListener('message',resize);
+    return () => window.removeEventListener('message',resize);
+  }, []);
+  return <section className="home-section" aria-labelledby="cart-title">
+    <div className="section-head"><h2 id="cart-title">Candy Cart</h2><a className="text-link" href="/deals/">Visit Candy Cart <ArrowRight /></a></div>
+    <nav className="category-links" aria-label="Candy Cart and savings">{shoppingLinks.map(([label,url]) => <a key={url} href={url}>{label}</a>)}</nav>
+    <iframe ref={frame} className="deal-preview" src="/deals/?embed=featured" title="Four featured Candy Cart deals" loading="lazy" onLoad={() => {
+      const section = frame.current?.contentDocument?.querySelector('.hot-section');
+      if (section) setHeight(section.getBoundingClientRect().bottom + 8);
+    }} />
   </section>;
 }
 
-interface RandomCandyLandHomeProps {
-  onNavigateToTrump: () => void;
+function InstallApps() {
+  const [copied,setCopied] = useState('');
+  async function copy(url: string) {
+    const address = new URL(url,location.origin).href;
+    try { await navigator.clipboard.writeText(address); setCopied(url); }
+    catch { window.prompt('Copy this link to open in your browser',address); }
+  }
+  return <details className="candyland-install-apps" id="install-apps"><summary>Install Candy Land apps</summary>
+    <p>On Android, open an app in Chrome and choose Install. On iPhone, open it in Safari and choose Share, then Add to Home Screen.</p>
+    <ul>{installs.map(([name,url])=><li key={url}><a href={url+'?install=1'} target="_blank" rel="noopener noreferrer">{name} <ArrowUpRight /></a><button type="button" onClick={()=>copy(url)} aria-label={'Copy '+name+' link'}>{copied===url?'Copied':'Copy link'}</button></li>)}</ul>
+  </details>;
 }
 
-type Category = 'all' | 'multiplayer' | 'quick' | 'ongoing' | 'story' | 'learning' | 'discovery' | 'research';
-
-type Portal = {
-  icon: string;
-  title: string;
-  blurb: string;
-  kind: Exclude<Category, 'all'>;
-  label: string;
-  href?: string;
-  palette: string;
-  oldPet?: boolean;
-  duration?: string;
-  multiplayer?: 'online' | 'same-screen';
-};
-
-// The current app can detect when it is launched from its installed home-screen
-// icon (Android/desktop display-mode and iOS Safari navigator.standalone).
-// A regular browser tab cannot reliably inspect all OS-installed apps.
-function isRunningInstalledCandyLand(): boolean {
-  if (typeof window === 'undefined') return false;
-  return window.matchMedia('(display-mode: standalone)').matches ||
-    (window.navigator as Navigator & { standalone?: boolean }).standalone === true;
+function Mascot({name, image}: {name: string; image: string}) {
+  return <figure className={'hero-mascot '+image}><img src={'/mascots/'+image+'-original.svg'} width="136" height="136" alt="" /><figcaption>{name}</figcaption></figure>;
 }
 
-// These routes each have a separate web-app manifest and start URL.
-const INSTALL_CHOICES = [
-  {icon:'/icon.svg',name:'Full Candy Land',url:'/'},
-  {icon:'/tool-icons/trumpagotchi-2.svg',name:'Trumpagotchi OG',url:'/trump/'},
-  {icon:'/trumpagotchi-fm1/pixel-icon.svg',name:'FM-1 Trumpagotchi',url:'/trumpagotchi-fm1/'},
-  {icon:'/tool-icons/goo-rush.svg',name:'Goo Rush',url:'/goo-rush/'},
-  {icon:'/tool-icons/casino.svg',name:'Candy Land Poker',url:'/candy-casino/'},
-  {icon:'/tool-icons/simon.svg',name:'Candy Simon Says',url:'/candy-simon/'},
-  {icon:'/tool-icons/candy-match.svg',name:'Candy Match',url:'/candy-match/'},
-  {icon:'/tool-icons/osint-academy.svg',name:'Trace Public Sources Dictionary',url:'/osint-academy/'},
-  {icon:'/tool-icons/the-corridors.svg',name:'The Corridors',url:'/the-corridors/'},
-  {icon:'/tool-icons/the-docket.svg',name:'The Docket',url:'/the-docket/'},
-  {icon:'/tool-icons/candy-studio.svg',name:'Random AI',url:'/studio/'},
-  {icon:'/tool-icons/image-studio.svg',name:'Image Studio',url:'/image-studio/'},
-  {icon:'/tool-icons/ai-academy.svg',name:'AI Academy',url:'/ai-academy/'},
-  {icon:'/tool-icons/wonder-index.svg',name:'The Wonder Index',url:'/curiosity/'},
-] as const;
-
-const TOOL_MENU_NAMES = ['Trumpagotchi OG','FM-1 Trumpagotchi','Goo Rush','Candy Poker','Simon Says','Candy Match','Trace Public Sources','The Corridors','The Docket','Random AI','AI Academy','The Wonder Index'] as const;
-const TOOL_MENU_ICONS = [
-  '/tool-icons/trumpagotchi-2.svg',
-  '/trumpagotchi-fm1/pixel-icon.svg',
-  '/tool-icons/goo-rush.svg',
-  '/tool-icons/casino.svg',
-  '/tool-icons/simon.svg',
-  '/tool-icons/candy-match.svg',
-  '/tool-icons/osint-academy.svg',
-  '/tool-icons/the-corridors.svg',
-  '/tool-icons/the-docket.svg',
-  '/tool-icons/candy-studio.svg',
-  '/tool-icons/ai-academy.svg',
-  '/tool-icons/wonder-index.svg'
-] as const;
-
-const PORTALS: Portal[] = [
-  {icon:TOOL_MENU_ICONS[0],title:'Trumpagotchi OG',blurb:"The original talking Trumpagotchi: care for him, play mini-games, and hear complete recorded reactions.",kind:'ongoing',label:'RETRO DIGIPET',palette:'peach',oldPet:true},
-  {icon:TOOL_MENU_ICONS[1],title:'FM-1 Trumpagotchi',blurb:"A playful pixel-art digital pet with food, praise, cleaning, naps, news and music. Keep your tiny pet happy.",kind:'ongoing',label:'NOW PLAYABLE · PIXEL PET',palette:'pink',href:'/trumpagotchi-fm1/'},
-  {icon:TOOL_MENU_ICONS[2],title:'GOO RUSH! — Candy Arcade',blurb:"A lightning-fast candy-hunting game with combos, fever bonuses, same-screen 2-player duels, daily puzzles, and friend challenges.",kind:'multiplayer',label:'NEW · SOLO & MULTIPLAYER',palette:'pink',href:'/goo-rush/',multiplayer:'same-screen',duration:'5–15 MIN'},
-  {icon:TOOL_MENU_ICONS[3],title:'Candy Land Poker',blurb:'Play five-card draw poker against Candybot or invite a friend. Exchange up to three cards, compete across five rounds, and see exactly why each winning hand wins. Virtual chips only.',kind:'multiplayer',label:'FIVE-CARD DRAW · SOLO OR ONLINE FRIEND',palette:'purple',href:'/candy-casino/',multiplayer:'online',duration:'5–30 MIN'},
-  {icon:TOOL_MENU_ICONS[4],title:'Candy Simon Says!',blurb:"Watch four adorable musical gummies light up, then repeat the candy pattern to win stars and reach the next level.",kind:'quick',label:'NEW · MUSIC MEMORY',palette:'peach',href:'/candy-simon/'},
-  {icon:TOOL_MENU_ICONS[5],title:'Candy Match!',blurb:"Flip colorful mystery cards, find two of the same candy, build your memory and beat your best score.",kind:'multiplayer',label:'NEW · MATCHING PAIRS',palette:'purple',href:'/candy-match/',multiplayer:'same-screen',duration:'5–15 MIN'},
-  {icon:TOOL_MENU_ICONS[6],title:'Trace Public Sources Dictionary',blurb:'Search public records, verify sources, find live camera networks, and organize your findings.',kind:'research',label:'RESEARCH REFERENCE',palette:'blue',href:'/osint-academy/'},
-  {icon:'/tool-icons/osint-academy.svg',title:'Executive Directory',blurb:'Find customer escalation teams, executive business emails, and support numbers.',kind:'research',label:'CUSTOMER ESCALATIONS',palette:'blue',href:'/executive-directory/',duration:'FIND A CONTACT ↗'},
-  {icon:TOOL_MENU_ICONS[7],title:'The Corridors: Rise to Power',blurb:'Enter seven chapters of shifting political alliances. Negotiate with factions and uncover the decisions behind closed doors.',kind:'story',label:'INTERACTIVE POLITICAL STORY',palette:'blue',href:'/the-corridors/',duration:'30–60 MIN'},
-  {icon:TOOL_MENU_ICONS[8],title:'The Docket',blurb:'Enter the courtroom. Review evidence, question witnesses, build a case and navigate five investigations, verdicts, and appeals.',kind:'story',label:'LEGAL INVESTIGATION SIMULATION',palette:'peach',href:'/the-docket/',duration:'30–60 MIN'},
-  {icon:'/tool-icons/image-studio.svg',title:'Image Studio',blurb:'Create AI images from an idea, choose a shape and model, then download or save your art.',kind:'learning',label:'AI IMAGE MAKER',palette:'pink',href:'/image-studio/'},
-  {icon:TOOL_MENU_ICONS[10],title:'AI Academy',blurb:'Stop guessing what to type. Master prompting with 13 illustrated lessons, hands-on challenges, interactive quizzes and a live Prompt Builder.',kind:'learning',label:'FREE LEARNING LAB · 13 LESSONS',palette:'blue',href:'/ai-academy/',duration:'SELF-PACED COURSE'},
-];
-
-const COLLECTIONS = [
-  {id:'research',title:'Public Research',description:'Find public records and learn how to check them.',symbol:'🔎',time:'REFERENCE'},
-  {id:'multiplayer',title:'Multiplayer & Play Together',description:'Play with other people. Online rooms and same-screen modes are clearly marked.',symbol:'👥',time:'PLAY TOGETHER'},
-  {id:'quick',title:'Quick Games',description:'Jump in for a round, puzzle or friendly challenge. No long commitment.',symbol:'⚡',time:'2–15 MIN'},
-  {id:'ongoing',title:'Ongoing Worlds & Pets',description:'Build, nurture and return. Your evolving worlds and pets wait for you.',symbol:'🌱',time:'PLAY ANYTIME'},
-  {id:'story',title:'Story Adventures',description:'Deeper narratives, decisions and case missions that reward a longer session.',symbol:'🎭',time:'30–60 MIN'},
-  {id:'learning',title:'Courses & Training',description:'Create AI artwork or learn practical prompting through guided tools and lessons.',symbol:'🎨',time:'CREATE · LEARN'},
-] as const;
-
-const MAP_STOPS = [
-  {name: 'Candy Arcade', detail: 'Play a quick round or challenge a friend.', art: '/world-scenes/arcade.webp', target: '#shelf-multiplayer', action: 'Find a game', color: 'rose'},
-  {name: 'Story District', detail: 'Navigate political alliances or build a case in court.', art: '/world-scenes/stories.webp', target: '#shelf-story', action: 'Browse stories', color: 'violet'},
-  {name: 'Pet Park', detail: 'Feed, play with, and check in on your tiny companions.', art: '/world-scenes/pets.webp', target: '#shelf-ongoing', action: 'Meet the pets', color: 'mint'},
-  {name: 'Wonder Index', detail: 'Follow curious ideas, new research, and strange correlations.', art: '/world-scenes/wonder.webp', target: '#curiosity-spotlight-title', action: 'Explore the index', color: 'blue'},
-  {name: 'Image Studio', detail: 'Create AI images from your own prompts, styles, shapes and models.', art: '/world-scenes/wonder.webp', target: '/image-studio/', action: 'Make an image', color: 'violet'},
-  {name: 'Research Library', detail: 'Find public records, verify sources, or look up a customer escalation contact.', art: '/world-scenes/research.webp', target: '#shelf-research', action: 'Browse research tools', color: 'blue'},
-] as const;
-
-const wrapStop = (index: number) => (index + MAP_STOPS.length) % MAP_STOPS.length;
-
-export function RandomCandyLandHome({ onNavigateToTrump }: RandomCandyLandHomeProps) {
-  const [activeStop, setActiveStop] = useState(0);
-  const swipeStart = useRef<{x: number; y: number} | null>(null);
-  const holidayFrameRef = useRef<HTMLIFrameElement | null>(null);
-  // Trust only height reports from our own holiday preview iframe.
-  useEffect(() => {
-    const handleHolidayHeight = (event: MessageEvent) => {
-      if (event.origin !== window.location.origin || event.source !== holidayFrameRef.current?.contentWindow) return;
-      const message = event.data as {type?: string; height?: number} | null;
-      if (message?.type !== 'rcl-holiday-embed-height' || typeof message.height !== 'number' || !Number.isFinite(message.height)) return;
-      const frame = holidayFrameRef.current;
-      if (frame) frame.style.height = Math.max(65, Math.min(1600, Math.ceil(message.height))) + 'px';
-    };
-    window.addEventListener('message', handleHolidayHeight);
-    return () => window.removeEventListener('message', handleHolidayHeight);
-  }, []);
-
-  const moveWorld = (direction: number) => setActiveStop(index => wrapStop(index + direction));
-  const [copiedUrl,setCopiedUrl] = useState('');
-  const [candyLandInstalled, setCandyLandInstalled] = useState(isRunningInstalledCandyLand);
-  // Hide the full-site install CTA when the current PWA is installed, and
-  // immediately after an Android/desktop install completes in this tab.
-  useEffect(() => {
-    const media = window.matchMedia('(display-mode: standalone)');
-    const syncInstalled = () => {
-      if (isRunningInstalledCandyLand()) setCandyLandInstalled(true);
-    };
-    const installed = () => setCandyLandInstalled(true);
-    media.addEventListener?.('change', syncInstalled);
-    window.addEventListener('pageshow', syncInstalled);
-    window.addEventListener('appinstalled', installed);
-    return () => {
-      media.removeEventListener?.('change', syncInstalled);
-      window.removeEventListener('pageshow', syncInstalled);
-      window.removeEventListener('appinstalled', installed);
-    };
-  }, []);
-  const installChoices = candyLandInstalled ? INSTALL_CHOICES.filter(item => item.url !== '/') : INSTALL_CHOICES;
-  const copyAppLink = async (path:string) => {
-    const url = new URL(path, window.location.origin).href;
-    try {
-      await navigator.clipboard.writeText(url);
-      setCopiedUrl(path);
-    } catch {
-      window.prompt('Copy this address and open it in Safari or Chrome:', url);
-    }
-  };
-
-  return (
-    <main id="top" className="candyland-next rcl-workshop">
-      <header className="rcl-workshop-header" aria-label="Random Candy Land site navigation">
-        <nav className="rcl-workshop-nav" aria-label="Main navigation">
-          <a href="#top" className="rcl-nav-home">Home</a>
-          <a href="#rcl-explore">Tools</a>
-          <a href="#shelf-quick">Play</a>
-          <a href="/image-studio/">Create</a>
-          <a href="/curiosity/">Discover</a>
-          <a href="#rcl-whats-new">What's New</a>
-          <a href="#rcl-about">About</a>
+export function RandomCandyLandHome() {
+  return <div className="candy-home" id="top">
+    <a className="skip-link" href="#finds">Skip to content</a>
+    <header className="masthead home-wrap">
+      <a className="wordmark" href="/" aria-label="Random Candy Land home">Random <b>Candy Land</b><img src="/random-candy-land-art.webp" alt="" width="38" height="38" /></a>
+      <nav className="main-nav" aria-label="Main navigation">{sections.map(([name,url])=><a href={url} key={url}>{name}</a>)}</nav>
+    </header>
+    <main className="home-wrap">
+      <section id="finds" className="finds-hero" aria-labelledby="finds-title">
+        <div className="hero-copy"><span className="feature-label"><Ticket size={16} />Things and Fun</span>
+          <h1 id="finds-title">Free finds &amp;<br /><em>local outings.</em></h1>
+          <p>Find a comedy night, a movie screening, or a new place to explore. Looking for something to take home? Browse freebies and deals.</p>
+          <div className="hero-buttons"><a className="button-primary" href="/freebies/?view=experiences">Find an experience <ArrowRight /></a><a className="button-secondary" href="/freebies/?view=things">Browse free things <ArrowUpRight /></a></div>
+        </div>
+        <div className="hero-art" aria-label="Tidbit and Sugarfoot, the Random Candy Land mascots">
+          <span className="sky-sun" aria-hidden="true" /><span className="sky-cloud" aria-hidden="true" /><span className="sky-cloud small" aria-hidden="true" />
+          <span className="hill far" aria-hidden="true" /><span className="hill near" aria-hidden="true" /><span className="hill bottom" aria-hidden="true" />
+          <div className="mascot-pair"><Mascot name="Tidbit" image="tidbit" /><Mascot name="Sugarfoot" image="sugarfoot" /></div>
+        </div>
+      </section>
+      <DealPreview />
+      <section className="home-section" id="discovery" aria-labelledby="discovery-title">
+        <div className="section-head"><h2 id="discovery-title">News &amp; discovery</h2></div>
+        <div className="discovery-grid"><NewsPreview />
+          <a href="/curiosity/" className="wonder-panel"><img src="/world-scenes/wonder.webp" alt="" width="508" height="508" loading="lazy" /><div><h3>The Wonder Index</h3><p>Explore curious ideas, psychology research, and surprising patterns in real data.</p><span className="text-link">Explore the index <ArrowRight /></span></div></a>
+        </div>
+        <RandomNonsenseGenerator />
+      </section>
+      <section className="home-section creative" id="tools" aria-labelledby="tools-title"><div className="section-head"><h2 id="tools-title">Creative tools</h2></div>
+        <h3 className="group-label">AI &amp; design</h3><DestinationGrid items={studios} />
+        <h3 className="group-label">Music &amp; media</h3><DestinationGrid items={music} />
+        <nav className="music-links" aria-label="Music sequencer and firmware">
+          <a className="text-link" href="/liquid-wave/install/">FM-1 firmware &amp; installer <ArrowRight /></a>
+          <a className="text-link" href="/liquid-wave/neon-tides-install/">Neon Tides firmware <ArrowRight /></a>
+          <a className="text-link" href="/pocket-wave/">Pocket Wave song generator <ArrowRight /></a>
         </nav>
-        <a className="rcl-workshop-wordmark" href="#top" aria-label="Random Candy Land — top of homepage">
-          <span>Random <strong>Candy Land</strong></span>
-          <img src="/icon.svg" width={50} height={50} alt="Original Random Candy Land logo" />
-        </a>
-      </header>
-
-      <section className="rcl-workshop-hero" aria-labelledby="rcl-welcome-title">
-        <div className="rcl-hero-confetti" aria-hidden="true">✦　✧　✦　✧　✦</div>
-        <div className="rcl-mascot rcl-mascot-tidbit" aria-label="Tidbit, one of the Random Candy Land mascots">
-          <img className="rcl-mascot-original" src="/mascots/tidbit-original.svg" alt="Tidbit, the original black-and-tan dog mascot" width={220} height={220} />
-          <span className="rcl-mascot-pose rcl-mascot-pose-tidbit" aria-hidden="true" />
-          <span className="rcl-mascot-name">Tidbit ♡</span>
-        </div>
-        <div className="rcl-hero-center">
-          <span className="rcl-hero-eyebrow">A PLACE FOR THE FUN, USEFUL &amp; UNEXPECTED</span>
-          <h1 id="rcl-welcome-title">Welcome to <em>Random Candy Land</em></h1>
-          <p>Games to play. Things to make. Curiosities to chase.<br className="rcl-wide-only" /> And a few very good deals along the way.</p>
-          <div className="rcl-hero-actions">
-            <a className="rcl-hero-cta" href="#rcl-explore">Start exploring <span aria-hidden="true">→</span></a>
-            <a className="rcl-hero-outline" href="#rcl-holiday">See hot deals</a>
-          </div>
-        </div>
-        <div className="rcl-mascot rcl-mascot-sugarfoot" aria-label="Sugarfoot, one of the Random Candy Land mascots">
-          <img className="rcl-mascot-original" src="/mascots/sugarfoot-original.svg" alt="Sugarfoot, the original black-and-tan dog mascot" width={220} height={220} />
-          <span className="rcl-mascot-pose rcl-mascot-pose-sugarfoot" aria-hidden="true" />
-          <span className="rcl-mascot-name">Sugarfoot ♡</span>
-        </div>
-        <div className="rcl-candy-ribbon" aria-hidden="true"></div>
       </section>
-
-      <section className="candyland-world" aria-labelledby="candyland-map">
-        <div className="candyland-world-header">
-          <h2 id="candyland-map">Explore Candy Land</h2>
-          <div className="candyland-world-controls">
-            <button type="button" aria-label="Previous destination" aria-controls="candyland-world-rail" onClick={() => moveWorld(-1)}>←</button>
-            <button type="button" aria-label="Next destination" aria-controls="candyland-world-rail" onClick={() => moveWorld(1)}>→</button>
-          </div>
-        </div>
-        <div id="candyland-world-rail" className="candyland-world-stage"
-          onKeyDown={event => {
-            if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-            event.preventDefault();
-            moveWorld(event.key === 'ArrowLeft' ? -1 : 1);
-          }}
-          onTouchStart={event => {
-            const touch = event.touches[0];
-            swipeStart.current = event.touches.length === 1 ? {x: touch.clientX, y: touch.clientY} : null;
-          }}
-          onTouchCancel={() => { swipeStart.current = null; }}
-          onTouchEnd={event => {
-            const start = swipeStart.current;
-            swipeStart.current = null;
-            if (!start) return;
-            const touch = event.changedTouches[0];
-            const dx = touch.clientX - start.x;
-            const dy = touch.clientY - start.y;
-            if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.4) moveWorld(dx < 0 ? 1 : -1);
-          }}>
-          {MAP_STOPS.map((stop, index) => {
-            const active = index === activeStop;
-            const side = active ? 'center' : index === wrapStop(activeStop - 1) ? 'left' : index === wrapStop(activeStop + 1) ? 'right' : 'away';
-            return (
-              <article key={stop.name} className="candyland-world-card" data-side={side} data-color={stop.color} hidden={side === 'away'}>
-                <div className="candyland-world-art" aria-hidden="true"><img src={stop.art} width={508} height={508} alt="" draggable={false} loading={side === 'away' ? 'lazy' : 'eager'} /></div>
-                <div className="candyland-world-copy">
-                  <h3>{stop.name}</h3>
-                  {active && <><p>{stop.detail}</p><a href={stop.target}>{stop.action} <span aria-hidden="true">↗</span></a></>}
-                </div>
-                {!active && side !== 'away' && <button className="candyland-world-peek" type="button" tabIndex={-1} aria-label={'Preview '+stop.name} onClick={() => setActiveStop(index)} />}
-              </article>
-            );
-          })}
-        </div>
-        <div className="candyland-world-dots" aria-label="Choose a destination">
-          {MAP_STOPS.map((stop, index) => <button key={stop.name} type="button" aria-label={stop.name} aria-pressed={activeStop === index} onClick={() => setActiveStop(index)} />)}
-        </div>
-        <div className="sr-only" role="status">{MAP_STOPS[activeStop].name}, {activeStop + 1} of {MAP_STOPS.length}</div>
+      <section className="home-section research" id="research" aria-labelledby="research-title"><div className="section-head"><h2 id="research-title">Research &amp; directories</h2></div><DestinationGrid items={research} /></section>
+      <InstallApps />
+      <section id="absurder-report-destination" className="report-reader" tabIndex={-1} aria-labelledby="report-title">
+        <div className="reader-heading"><p className="group-label">Fictional satire</p><h2 id="report-title">The Absurdity Report</h2></div>
       </section>
-
-      <section className="candy-home-holiday" id="rcl-holiday" aria-labelledby="home-holiday-deals">
-        <div className="candy-home-holiday-heading">
-          <div className="candy-home-holiday-copy">
-            <span className="candy-home-holiday-kicker">Candy Cart</span>
-            <h2 id="home-holiday-deals">🔥 4 Hot Deals</h2>
-            <p>Clear item details · Tap ♡ to save your favorites · Recent deal reports</p>
-          </div>
-          <a className="candy-home-holiday-link" href="/deals/#hot-deals">Shop Candy Cart ↗</a>
-        </div>
-        <iframe
-          ref={holidayFrameRef}
-          className="candy-home-hot-deals-frame"
-          src="/deals/?embed=featured"
-          title="Four hot deal previews; click any deal to open all 24 hot deals"
-          loading="lazy"
-          scrolling="no"
-          onLoad={() => {
-            const frame=holidayFrameRef.current;
-            try {
-              const section=frame?.contentDocument?.querySelector('.hot-section');
-              const h=section?Math.ceil(section.getBoundingClientRect().bottom+8):0;
-              if(frame&&h>=65&&h<=1600)frame.style.height=h+'px';
-            } catch { /* Same-origin frame is expected; leave CSS fallback if unavailable. */ }
-          }}
-        />
-      </section>
-
-
-      <section id="rcl-freebies" aria-labelledby="rcl-freebies-title" style={{margin:'24px auto',padding:'20px',width:'min(100%, 1100px)',border:'1px solid #76579a',borderRadius:20,background:'#211a32',color:'#fff',boxSizing:'border-box'}}>
-        <div style={{color:'#f4a9df',fontWeight:800,fontSize:12,letterSpacing:'.08em'}}>FREE THINGS · MEMORABLE EVENTS · REAL DEALS</div>
-        <h2 id="rcl-freebies-title" style={{fontSize:'clamp(1.4rem,4vw,2rem)',margin:'6px 0',color:'#fff'}}>🎁 Things and Fun</h2>
-        <p>Discover free things, unique experiences, worthwhile events, tickets, promo codes and high-value deals. Search by category and check the conditions before claiming.</p>
-        <a href="/freebies/" style={{display:'inline-block',marginTop:8,padding:'10px 18px',borderRadius:12,background:'#e6b6ff',color:'#29123b',fontWeight:800,textDecoration:'none'}}>Explore Things and Fun ↗</a>
-      </section>
-      <NewsDigestPreview />
-
-      <section className="rcl-home-whats-new" id="rcl-whats-new" aria-labelledby="rcl-whats-new-title">
-        <h2 id="rcl-whats-new-title">What's New <span aria-hidden="true">✦</span></h2>
-        <div className="rcl-update-list">
-          <a href="/deals/#hot-deals"><span aria-hidden="true">♥</span><strong>Candy Cart</strong><small>Readable deal cards and hearts for saving favorites.</small></a>
-          <a href="/deals/all/?view=upcoming"><span aria-hidden="true">◷</span><strong>Upcoming sale previews</strong><small>Upcoming retailer sales and current deals.</small></a>
-          <a href="/bonuses/"><span aria-hidden="true">★</span><strong>Bonuses &amp; Savings</strong><small>Credit card rewards, bank bonuses, APYs and churning tips.</small></a>
-          <a href="/image-studio/"><span aria-hidden="true">✎</span><strong>Make something</strong><small>Open Image Studio and explore creative tools.</small></a>
-        </div>
-      </section>
-      <section className="candy-home-amazon" aria-labelledby="home-amazon-title">
-        <a className="candy-home-amazon-link" href="/amazon-deal-hunter/" aria-labelledby="home-amazon-title">
-          <span className="candy-home-amazon-icon" aria-hidden="true">🏷️</span>
-          <div className="candy-home-amazon-copy">
-            <span className="candy-home-amazon-kicker">✦ SHOPPING TOOLS · FREE · YEAR-ROUND</span>
-            <h2 id="home-amazon-title">Amazon <em>Deal Hunter</em></h2>
-            <p>Find Amazon discounts by product, price, category and markdown percentage. Check actual savings and final prices before purchasing.</p>
-          </div>
-          <span className="candy-home-amazon-arrow" aria-hidden="true">↗</span>
-        </a>
-      </section>
-
-      
-
-      {/* The Nonsense Dispatch is a small fictional-news ticker at the top. */}
-      <RandomNonsenseGenerator />
-      <section className="candyland-curiosity-spotlight" aria-labelledby="curiosity-spotlight-title">
-        <div className="candyland-curiosity-copy">
-          <span className="candyland-curiosity-kicker">✦ DAILY IDEAS · FRESH RESEARCH · REAL DATA</span>
-          <h2 id="curiosity-spotlight-title">The <em>Wonder Index.</em></h2>
-          <p>One surprising idea at a time, new research headlines, and strange correlations made from real statistics.</p>
-          <div className="candyland-curiosity-actions">
-            <a href="/curiosity/">Explore the Wonder Index ↗</a>
-            <a href="/curiosity/correlations/">Try the correlation generator ↗</a>
-          </div>
-        </div>
-        <img className="candyland-curiosity-icon" src="/tool-icons/wonder-index.svg" width={96} height={96} alt="" loading="lazy" />
-      </section>
-      
-
-
-      <div className="candyland-play-shelves" aria-label="Games and tools organized by experience">
-            {COLLECTIONS.map(group => {
-              const games = PORTALS.filter(portal => portal.kind === group.id);
-              return (<>
-                <section className={'candyland-play-shelf candyland-play-shelf-'+group.id} key={group.id} aria-labelledby={'shelf-'+group.id}>
-                  <div className="candyland-play-shelf-heading">
-                    <div className="candyland-play-shelf-lead">
-                      <span className="candyland-play-shelf-emoji" aria-hidden="true">{group.symbol}</span>
-                      <div>
-                        <h2 id={'shelf-'+group.id}>{group.title}</h2>
-                        <p>{group.description}</p>
-                      </div>
-                    </div>
-                    <span className="candyland-play-shelf-time">{group.time} · {games.length} {games.length===1 ? 'experience' : 'experiences'}</span>
-                  </div>
-                  <nav className="candyland-hero-tools" data-count={games.length} aria-label={group.title}>
-                    {games.map(portal => {
-                      const content = <>
-                        <span className="candyland-hero-tool-image">
-                          <img src={portal.icon} width={120} height={120} alt="" loading="lazy" />
-
-                        </span>
-                        <span className="candyland-hero-tool-info">
-                          <>
-                              <span className="candyland-hero-tool-name">{portal.title}</span>
-                              <span className="candyland-hero-tool-blurb">{portal.blurb}</span>
-                              <span className="candyland-hero-tool-duration">{portal.kind === 'research' ? (portal.duration || 'OPEN DICTIONARY ↗') : portal.duration || (group.id === 'quick' ? '5–15 MIN' : group.id === 'ongoing' ? 'DROP IN ANYTIME' : 'EXPLORE')}</span>
-                              {portal.kind !== 'research' && <span className={'candyland-multiplayer-tag '+(portal.multiplayer||'single')}>{portal.multiplayer==='online'?'🌐 Online friends · relay required':portal.multiplayer==='same-screen'?'👥 Same-screen multiplayer':'👤 Single-player / solo'}</span>}
-                            </>
-                        </span>
-                      </>;
-                      return portal.oldPet
-                        ? <button key={portal.title} type="button" onClick={onNavigateToTrump} className="candyland-hero-tool-link" aria-label={'Open '+portal.title}>{content}</button>
-                        : <a key={portal.title} href={portal.href} className="candyland-hero-tool-link" aria-label={'Open '+portal.title}>{content}</a>;
-                    })}
-                  </nav>
-                </section>
-                  {group.id === 'quick' && (
-                    <section className="candyland-liquid-spotlight" aria-labelledby="liquid-wave-title">
-                      <style>{`
-.candyland-next .candyland-liquid-spotlight{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:22px;align-items:center;max-width:1180px;margin:16px auto 32px;padding:clamp(19px,3vw,30px);border:2px solid #ffc2e2;border-radius:22px;background:linear-gradient(120deg,#4c166e 5%,#a3246f 60%,#d9542c);color:#fff;overflow:hidden;box-shadow:0 11px 25px #4c166e55}
-.candyland-next .candyland-liquid-kicker{display:block;font:900 10px/1.6 system-ui;letter-spacing:.13em;color:#ffe9a8}
-.candyland-next .candyland-liquid-spotlight h2{margin:4px 0 6px}
-.candyland-next .candyland-liquid-spotlight em{font-style:normal;color:#ffe9a8}
-.candyland-next .candyland-liquid-spotlight p{margin:0 0 8px}
-.candyland-next .candyland-liquid-note{font-size:13px;opacity:.92}
-.candyland-next .candyland-liquid-spotlight a{display:inline-block;margin:4px 8px 4px 0;padding:10px 16px;border-radius:999px;background:#fff;color:#7a1c52;font-weight:800;text-decoration:none}
-.candyland-next .candyland-liquid-spotlight a:hover{background:#ffe9a8}
-.candyland-next .candyland-liquid-spotlight img{justify-self:center}
-@media (max-width:640px){.candyland-next .candyland-liquid-spotlight{grid-template-columns:1fr}.candyland-next .candyland-liquid-spotlight img{order:-1;width:96px;height:96px}}
-                      `}</style>
-                      <div>
-                        <span className="candyland-liquid-kicker">✦ NEW · MUSIC TOY · FM-1 INSTALLER</span>
-                        <h2 id="liquid-wave-title">Liquid <em>Wave.</em></h2>
-                        <p>Press Generate and eight cute band members float around, overlap and perform a freshly written song. Own an M-VAVE FM-1? Install the experimental firmware right from here.</p>
-                        <p className="candyland-liquid-note">The FM-1 firmware is experimental and has not been tested on a real device. Back up first.</p>
-                        <div>
-                          <a href="/liquid-wave/">Play Liquid Wave ↗</a>
-                          <a href="/liquid-wave/install/">Install on an FM-1 ↗</a>
-                        </div>
-                      </div>
-                      <img src="/tool-icons/liquid-wave.svg" width={120} height={120} alt="" loading="lazy" />
-                    </section>
-                  )}
-              </>);
-            })}
-          </div>
-
-      <details className="candyland-install-apps" id="install-apps" aria-label="Install individual Candy Land apps on Android or iPhone">
-        <summary>📲 Install your favorites <span>Optional</span></summary>
-        <div className="candyland-section-heading">
-          <span>📲 MAKE IT YOUR OWN</span>
-          <h2>Install your <em>favorites.</em></h2>
-          <p>Already have Candy Land on your home screen? You can still add each game or tool separately.</p>
-        </div>
-        <p className="candyland-install-help">
-          <strong>Android:</strong> Open the selected game in Chrome and choose ⋮ → Install app or Add to Home screen.
-          <strong> iPhone:</strong> Open it in Safari and choose Share → Add to Home Screen.
-          If a link opens inside your installed Candy Land app, tap <strong>Copy link</strong> and paste it into Chrome or Safari.
-        </p>
-        <div className="candyland-install-grid">
-          {installChoices.map(item => (
-            <article className="candyland-install-card" key={item.url}>
-              <div className="candyland-install-card-name"><img src={item.icon} width={45} height={45} alt="" loading="lazy" /><strong>{item.name}</strong></div>
-              <div className="candyland-install-card-actions">
-                <a href={item.url + (item.url.includes('?') ? '&' : '?') + 'install=1'} target="_blank" rel="noopener noreferrer" aria-label={'Open '+item.name+' installation page'}>
-                  📲 Install to Home Screen
-                </a>
-                <button type="button" onClick={() => copyAppLink(item.url)} aria-label={'Copy '+item.name+' link'}>
-                  {copiedUrl===item.url?'✓ Copied':'📋 Copy link'}
-                </button>
-              </div>
-            </article>
-          ))}
-        </div>
-        <p className="candyland-install-footnote">These are individually installable web apps, not Apple App Store or Google Play downloads. Installation options vary by browser and device.</p>
-      </details>
-
-      <section id="absurder-report-destination" className="candyland-report-destination nonsense-newsroom" tabIndex={-1} aria-label="The Absurdity Report full news story">
-        <div className="candyland-report-destination-head">
-          <span className="candyland-report-destination-kicker">FICTIONAL SATIRE · THE FULL STORY</span>
-          <h2>THE ABSURDITY REPORT</h2>
-          <p>All the news that never happened. The latest fictional story stays open here; choose a headline above or select Next Story for another.</p>
-        </div>
-      </section>
-
-
-      <section className="rcl-about-note" id="rcl-about" aria-labelledby="rcl-about-title">
-        <h2 id="rcl-about-title">Made for curious minds.</h2>
-        <p>Random Candy Land brings together free browser games, useful tools, creative projects and unexpected discoveries. Tidbit and Sugarfoot are here for the whole adventure.</p>
-        <a href="#rcl-explore">Find something fun ↗</a>
-      </section>
-      <footer className="candyland-footer">
-        <span>© RANDOM CANDY LAND · MADE OF A LITTLE MAGIC AND A LOT OF SUGAR</span>
-        <a href="#top">Back to the candy castle ↑</a>
-      </footer>
     </main>
-  );
+    <footer className="home-wrap home-footer"><span>Random Candy Land</span><a href="#top">Back to top ↑</a></footer>
+  </div>;
 }

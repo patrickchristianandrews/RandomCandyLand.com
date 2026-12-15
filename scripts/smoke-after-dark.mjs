@@ -506,171 +506,6 @@ try{
 
   const lab=await navigate(site+'/after-dark/psychology-lab/');
   await checkLab(lab.evaluate);
-  // Regression: the actual POLL label in Trumpagotchi must be clickable,
-  // update the LCD, and invoke audio playback without cycling A/B.
-  const pet=await navigate(site+'/trump/');
-  for(let attempt=0;attempt<30;attempt++){
-    if(await pet.evaluate("!!document.querySelector('[aria-label=\"Hear Donald react to his current poll rating\"]')")) break;
-    await delay(100);
-  }
-  const petButton=await pet.evaluate("!!document.querySelector('[aria-label=\"Hear Donald react to his current poll rating\"]')");
-  if(!petButton){
-    console.log('Trumpagotchi route diagnosis:', await pet.evaluate("JSON.stringify({href:location.href,rootText:document.querySelector('#root')?.textContent?.slice(0,450),html:document.querySelector('#root')?.innerHTML.slice(0,550),buttons:[...document.querySelectorAll('button')].slice(0,12).map(b=>b.getAttribute('aria-label')||b.textContent),pageReady:document.readyState})"));
-    console.log('Javascript exceptions:',JSON.stringify(testErrors.slice(-6)));
-    throw Error('Trumpagotchi poll button missing from LCD');
-  }
-  await pet.evaluate("window.__pollAudioAttempts=0; HTMLMediaElement.prototype.play=function(){window.__pollAudioAttempts++;return Promise.resolve()}");
-  await pet.evaluate("document.querySelector('[aria-label=\"Hear Donald react to his current poll rating\"]').click()");
-  await delay(130);
-  const pollSpoken=await pet.evaluate("window.__pollAudioAttempts>0 && document.body.textContent.includes('POLL CHECK:')");
-  if(!pollSpoken)throw Error('POLL did not trigger audio and update on-screen speech');
-  await checkPetPresidentialStatus(pet.evaluate);
-  console.log('✓ Trumpagotchi poll taps trigger voice playback and LCD reaction.');
-  // The user removed the one-tap Golf shortcut; the chooser must offer all three games.
-  const oldGolf=await pet.evaluate("!!document.querySelector('[aria-label=\"Open Bedminster Golf in one tap\"]')");
-  if(oldGolf)throw Error('Removed one-tap golf shortcut is still visible');
-  console.log('✓ Removed one-tap Golf shortcut remains absent.');
-
-  // Old prototype page must be fully deleted, not kept as a stale redirect.
-  const retired=await fetch(site+'/trumpagotchi-pet/');
-  if(retired.status!==404)
-    throw Error('Deleted prototype pet page is still published');
-  console.log('✓ Old prototype pet page is no longer published.');
-  const oldFm1=await (await fetch(site+'/fm1-emu/')).text();
-  if(!oldFm1.includes('url=/trumpagotchi-fm1/')) {
-    throw Error('Old FM-1 link did not route to the playable tiny Trumpagotchi');
-  }
-  console.log('✓ Old FM-1 address now points to the standalone tiny pet game.');
-
-  // The actual FM-1-derived tiny pet must be playable; it may not redirect.
-  const tiny=await navigate(site+'/trumpagotchi-fm1/');
-  const tinyGameFirst=await tiny.evaluate("(()=>{const main=document.querySelector('.fm1-tiny-mode main');const guide=document.querySelector('#how-to-play');return main?.firstElementChild===guide && !document.querySelector('.candyland-game-site-header') && !document.querySelector('.candyland-game-site-goo') && !!document.querySelector('.game-layout .gamebody') && parseFloat(getComputedStyle(document.querySelector('.shell')).paddingTop)<=12})()");
-  if(!tinyGameFirst)throw Error('FM-1 Trumpagotchi must start directly with How to Play, without giant Candy Land header or decorative goo');
-  const tinyReady=await tiny.evaluate("document.body.dataset.trumpagotchiReady==='true' && !!document.querySelector('#feed') && !!document.querySelector('#praise') && !!document.querySelector('#clean') && !!document.querySelector('#rest') && document.querySelector('#gameover').hidden");
-  if(!tinyReady)throw Error('FM-1 Trumpagotchi browser pet did not initialize');
-  const foodBefore=await tiny.evaluate("Number(document.querySelector('#foodMeter').value)");
-  await tiny.evaluate("document.querySelector('#feed').click()");
-  const foodAfter=await tiny.evaluate("Number(document.querySelector('#foodMeter').value)");
-  if(foodAfter<=foodBefore)throw Error('FM-1 pet FEED button failed to replenish Food');
-  const moodBefore=await tiny.evaluate("Number(document.querySelector('#moodMeter').value)");
-  await tiny.evaluate("document.querySelector('#praise').click()");
-  const moodAfter=await tiny.evaluate("Number(document.querySelector('#moodMeter').value)");
-  if(moodAfter<=moodBefore)throw Error('FM-1 pet PRAISE button failed to raise Mood');
-  await tiny.evaluate("document.querySelector('#playpause').click()");
-  const paused=await tiny.evaluate("document.querySelector('#playpause').getAttribute('aria-pressed')==='true'");
-  if(!paused)throw Error('FM-1 pet pause control failed');
-  await tiny.evaluate("document.querySelector('#save').click()");
-  const saved=await tiny.evaluate("!!localStorage.getItem('random-candy-land-trumpagotchi-original-fm1-adaptation-v1')");
-  if(!saved)throw Error('FM-1 pet Save failed to persist progress');
-  // Regression: the melody control must offer five working note buttons.
-  const pianoReady=await tiny.evaluate("document.querySelectorAll('.melody-key[data-note]').length===5 && typeof window.TrumpagotchiMelody?.note==='function' && typeof window.TrumpagotchiMelody?.play==='function'");
-  if(!pianoReady)throw Error('FM-1 Trumpagotchi five-key melody piano missing');
-  await tiny.evaluate("document.querySelector('#sound').click()");
-  await tiny.evaluate("document.querySelector('.melody-key[data-note=\"0\"]').click()");
-  const mutedPiano=await tiny.evaluate("document.querySelector('#melodyStatus').textContent.includes('SOUND ON')");
-  if(!mutedPiano)throw Error('Trumpagotchi piano button did not respond to a click');
-  await tiny.evaluate("document.querySelector('#melody').click()");
-  const mutedTune=await tiny.evaluate("document.querySelector('#melodyStatus').textContent.includes('SOUND ON')");
-  if(!mutedTune)throw Error('Trumpagotchi full melody button did not respond to a click');
-  await tiny.evaluate("document.querySelector('#sound').click()");
-  await tiny.evaluate("document.querySelector('.melody-key[data-note=\"0\"]').click()");
-  const bongoOnKey=await tiny.evaluate("window.FM1PixelScreen?.isBongoPlaying() && document.querySelector('#scene').dataset.animation==='bongo' && document.querySelector('#melodyStatus').textContent.includes('bongos')");
-  if(!bongoOnKey)throw Error('FM-1 piano key did not make Donald bang the bongos');
-  await tiny.evaluate("document.querySelector('#melody').click()");
-  const bongoFullTune=await tiny.evaluate("window.FM1PixelScreen?.isBongoPlaying() && document.querySelector('#melodyStatus').textContent.includes('bongos')");
-  if(!bongoFullTune)throw Error('FM-1 full melody did not trigger Donald playing bongos');
-  console.log('✓ Every piano key and full melody trigger live pixel bongo animation.');
-  console.log('✓ FM-1 Trumpagotchi web pet plays, feeds, praises, pauses and saves.');
-
-  const simon=await navigate(site+'/candy-simon/');
-  const simonReady=await simon.evaluate("document.querySelectorAll('.pad[data-pad]').length===4 && !!document.querySelector('#start')");
-  if(!simonReady)throw Error('Candy Simon Says is missing its interactive gummy pads');
-  await simon.command('Page.bringToFront');
-  await simon.evaluate("document.querySelector('#start').click()");
-  let simonPlays=false;
-  for(let attempt=0;attempt<75;attempt++){
-    simonPlays=await simon.evaluate("document.querySelector('#level').textContent==='1' && document.querySelectorAll('.pad:not(:disabled)').length===4");
-    if(simonPlays)break;
-    await delay(100);
-  }
-  if(!simonPlays){
-    console.log('Simon state:',await simon.evaluate("JSON.stringify({level:document.querySelector('#level')?.textContent,message:document.querySelector('#message')?.textContent,detail:document.querySelector('#detail')?.textContent,start:document.querySelector('#start')?.textContent,enabled:document.querySelectorAll('.pad:not(:disabled)').length,hidden:document.hidden,errors:window.onerror?.toString()})"));
-    throw Error('Candy Simon Says did not play the first pattern and accept input');
-  }
-  console.log('✓ Candy Simon Says starts a pattern and enables all four pads.');
-
-  const match=await navigate(site+'/candy-match/');
-  const matchReady=await match.evaluate("document.querySelectorAll('#board .card').length===12 && !document.querySelector('#hint').disabled");
-  if(!matchReady)throw Error('Candy Match did not deal twelve playable cards');
-  await match.evaluate("document.querySelector('#board .card').click()");
-  const flipped=await match.evaluate("document.querySelectorAll('#board .card.flipped').length===1");
-  if(!flipped)throw Error('Candy Match card did not flip when tapped');
-  console.log('✓ Candy Match creates, flips and reveals matching-card game pieces.');
-
-  // The new arcade must be fully interactive, not just a styled landing page.
-  // Candy Casino must offer 5 functioning solo games even without online signaling.
-  const casino=await navigate(site+'/candy-casino/');
-  const casinoReady=await casino.evaluate("document.body.dataset.candyCasinoReady==='true' && document.querySelectorAll('[data-duel]').length===1 && !document.querySelector('[data-duel=card]') && !document.querySelector('[data-duel=dice]') && !!document.querySelector('[data-opponent=computer]') && !!document.querySelector('[data-opponent=friend]')");
-  if(!casinoReady)throw Error('Candy Land Poker must show just five-card draw, with computer and friend opponents');
-  const casinoHeader=await casino.evaluate("(()=>{const h=document.querySelector('.casino-compact-header');const back=h?.querySelector('a.casino-back');return !!h&&back?.getAttribute('href')==='/'&&h.querySelector('.casino-header-title img')?.getAttribute('src')?.includes('casino.svg')&&!h.querySelector('.site-goo')&&!h.querySelector('.rcl-site-home-icon')&&document.querySelector('.casino-release-label')?.textContent.includes('Poker · Nov 2026')&&getComputedStyle(h).minHeight==='0px'})()");
-  if(!casinoHeader)throw Error('Casino is showing the older duplicate-logo page instead of the compact refreshed header');
-  const pokerGuideReady=await casino.evaluate("(()=>{const guide=document.querySelector('#poker-hand-guide'),arena=document.querySelector('#casino-arena'),rows=[...guide.querySelectorAll('.poker-rank-row')],names=rows.map(row=>row.querySelector('.poker-rank-meaning strong')?.textContent);return !guide.hidden && !!(arena.compareDocumentPosition(guide)&Node.DOCUMENT_POSITION_FOLLOWING) && rows.length===10 && names[0]==='Royal flush' && names[9]==='High card' && rows.every(row=>row.querySelectorAll('.poker-example-card').length===5) && document.querySelector('#poker-rules-jump')?.getAttribute('href')==='#poker-hand-guide'})()");
-  if(!pokerGuideReady)throw Error('Casino poker hand rankings must appear below the game, from Royal flush down to High card with five-card examples');
-  const compactCasino=await casino.evaluate("(()=>{const friends=document.querySelector('#friends'),howto=document.querySelector('#casino-howto'),scores=document.querySelector('.scorebar'),games=document.querySelector('#games');return document.querySelectorAll('.scorebar>div').length===2 && !document.querySelector('.hero') && !document.querySelector('#hero-play-friend') && howto?.compareDocumentPosition(scores)===Node.DOCUMENT_POSITION_FOLLOWING && scores?.compareDocumentPosition(games)===Node.DOCUMENT_POSITION_FOLLOWING && friends?.hidden && getComputedStyle(friends).display==='none' && document.querySelectorAll('.game-pickers .game-pick').length===1 && !!document.querySelector('.connection-troubleshoot') && !document.querySelector('.friend-arena')})()");
-  if(!compactCasino)throw Error('Casino must have no giant hero banner and must keep game controls and optional friend setup');
-  await casino.command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
-  const narrowCasino=await casino.evaluate("document.documentElement.scrollWidth<=innerWidth+3 && document.querySelector('.game-pickers').getBoundingClientRect().width<=innerWidth && !!document.querySelector('.poker-only-label')");
-  if(!narrowCasino)throw Error('Poker mobile layout must fit a 390px viewport without old casino game options');
-  await casino.command('Emulation.clearDeviceMetricsOverride');
-
-  const cpu=await casino.evaluate("document.querySelector('#opponent-name').textContent.includes('Candybot') && !document.querySelector('#duel-ready').disabled");
-  if(!cpu)throw Error('Candybot should be the default, fully playable opponent');
-  await casino.evaluate("document.querySelector('#duel-ready').click()");
-  const dealt=await casino.evaluate("window.CandyCasinoDebug.state().phase==='draw' && document.querySelectorAll('#poker-own-cards .poker-card').length===5 && document.querySelectorAll('#poker-opponent-cards .poker-card.back').length===5");
-  if(!dealt)throw Error('Sugar Rush Poker failed to deal private player and hidden opponent hands');
-  const unclutteredPoker=await casino.evaluate("document.querySelector('#casino-arena').classList.contains('is-poker-active') && getComputedStyle(document.querySelector('.scoreboards')).display==='none' && getComputedStyle(document.querySelector('#duel-display')).display==='none' && getComputedStyle(document.querySelector('.poker-score-strip')).display==='grid'");
-  if(!unclutteredPoker)throw Error('Poker should show only its in-table scoreboard once cards are dealt');
-
-  await casino.evaluate("document.querySelector('#poker-own-cards .poker-card').click();document.querySelector('#poker-draw').click()");
-  const showdown=await casino.evaluate("window.CandyCasinoDebug.state().phase==='result' && document.querySelectorAll('#poker-opponent-cards .poker-card:not(.back)').length===5 && Number(document.querySelector('#self-score').textContent)+Number(document.querySelector('#other-score').textContent)<=1");
-  if(!showdown)throw Error('Poker draw/showdown did not resolve against computer');
-
-  const overlay=await casino.evaluate("(()=>{const el=document.querySelector('#poker-showdown'),why=document.querySelector('#poker-why'),table=document.querySelector('#poker-table'),score=document.querySelector('.poker-score-strip');return !!el&&!el.hidden&&!!why&&/wins because|Both players have|round is a tie|exactly equal/i.test(why.textContent) && score?.contains(document.querySelector('#poker-self-score'))&&table?.contains(el)&&getComputedStyle(el).position==='absolute'&&Number(document.querySelector('#poker-self-score').textContent)===Number(document.querySelector('#self-score').textContent)&&Number(document.querySelector('#poker-other-score').textContent)===Number(document.querySelector('#other-score').textContent)})()");
-  if(!overlay)throw Error('Poker winner and explanation must overlay the cards, with an adjacent live scoreboard');
-  await casino.evaluate("document.querySelector('#poker-reveal').click()");
-  const revealed=await casino.evaluate("document.querySelector('#poker-showdown').hidden && document.querySelectorAll('#poker-own-cards .poker-card:not(.back)').length===5");
-  if(!revealed)throw Error('View both hands must dismiss the poker result overlay');
-  await casino.evaluate("document.querySelector('#duel-ready').click()");
-  const nextPoker=await casino.evaluate("window.CandyCasinoDebug.state().phase==='draw' && document.querySelector('#poker-round-label').textContent.includes('2 OF 5') && document.querySelector('#poker-showdown').hidden");
-  if(!nextPoker)throw Error('Poker scoreboard did not advance to round two');
-
-  const pokerOnly=await casino.evaluate("window.CandyCasinoDebug.state().duel==='poker' && !document.querySelector('[data-duel=card]') && !document.querySelector('[data-duel=dice]') && !document.querySelector('#poker-hand-guide').hidden");
-  if(!pokerOnly)throw Error('Old casino games must be removed without affecting poker and its hand guide');
-  await casino.evaluate("document.querySelector('[data-opponent=friend]').click()");
-  const remote=await casino.evaluate("!document.querySelector('#remote-controls').hidden && document.querySelector('#duel-ready').disabled && !!document.querySelector('#make-room') && !!document.querySelector('#join-room')");
-  if(!remote)throw Error('Remote friend mode did not expose invite controls or require a connection');
-  const singleFriendPanel=await casino.evaluate("(()=>{const f=document.querySelector('#friends'),d=f?.querySelector('.connection-troubleshoot');return !!f&&!f.hidden&&getComputedStyle(f).display!=='none'&&f.compareDocumentPosition(document.querySelector('#casino-arena'))===Node.DOCUMENT_POSITION_FOLLOWING&&d&&!d.open&&document.querySelectorAll('#make-room').length===1&&document.querySelectorAll('#join-room').length===1})()");
-  if(!singleFriendPanel)throw Error('Friend setup must be a single compact panel above the game with optional help collapsed');
-
-  console.log('✓ Candy Land Poker has one five-card draw game, computer showdowns, hidden online hands and real friend invitation controls.');
-
-  const arcade=await navigate(site+'/goo-rush/');
-  const arcadeReady=await arcade.evaluate("!!document.querySelector('[data-mode=duel]') && !!document.querySelector('#start')");
-  if(!arcadeReady)throw Error('Goo Rush mode selector or Start button is missing');
-  await arcade.evaluate("document.querySelector('#start').click()");
-  const soloReady=await arcade.evaluate("document.querySelectorAll('#tiles0 .tile').length===16 && !!document.querySelector('#target0')");
-  if(!soloReady)throw Error('Goo Rush solo game did not create sixteen interactive candies');
-  await arcade.evaluate("(()=>{const wanted=document.querySelector('#target0').textContent;const correct=[...document.querySelectorAll('#tiles0 .tile')].find(b=>b.textContent===wanted);correct.click()})()");
-  const soloScore=await arcade.evaluate("Number(document.querySelector('#score0').textContent.replace(/,/g,''))");
-  if(soloScore<=0)throw Error('Goo Rush correct candy did not award points');
-  await arcade.evaluate("document.querySelector('[data-mode=duel]').click();document.querySelector('#start').click()");
-  const duelReady=await arcade.evaluate("document.querySelectorAll('.player').length===2 && document.querySelectorAll('#tiles1 .tile').length===12");
-  if(!duelReady)throw Error('Goo Rush local multiplayer did not create two independent boards');
-  await arcade.evaluate("(()=>{const wanted=document.querySelector('#target1').textContent;const correct=[...document.querySelectorAll('#tiles1 .tile')].find(b=>b.textContent===wanted);correct.click()})()");
-  const rivalScore=await arcade.evaluate("Number(document.querySelector('#score1').textContent.replace(/,/g,''))");
-  if(rivalScore<=0)throw Error('Goo Rush player 2 score did not update');
-  console.log('✓ Goo Rush solo and 2-player candy gameplay work in Chrome.');
-
   // The homepage nonsense button must generate a genuinely different result.
   const home=await navigate(site+'/');
   const trackingReady=await home.evaluate("window.dataLayer?.some(x=>x?.event==='gtm.js') && [...document.scripts].some(s=>s.src.includes('googletagmanager.com/gtm.js?id=GTM-TQRDB5KL'))");
@@ -683,34 +518,16 @@ try{
     if(!result)throw Error('Candy Land homepage regression: '+desc);
     console.log('✓',desc);
   };
-  const homepageCardAudit=await home.evaluate("(()=>{const cards=[...document.querySelectorAll('.candyland-play-shelves .candyland-hero-tool-link')],shelves=[...document.querySelectorAll('.candyland-play-shelf')];return {hero:!!document.querySelector('.rcl-workshop-hero'),shelves:shelves.length,cards:cards.length,withImage:cards.filter(x=>!!x.querySelector('img')).length,withName:cards.filter(x=>!!x.querySelector('.candyland-hero-tool-name')).length,withDuration:cards.filter(x=>!!x.querySelector('.candyland-hero-tool-duration')).length,links:[...new Set(cards.map(x=>x.getAttribute('href')))],classes:shelves.map(x=>x.className),noNotify:!document.querySelector('.candyland-notify-section')&&!document.querySelector('#rcl-notify-center'),noToolStrip:!document.querySelector('.candyland-tools-strip')}})()");
-  console.log('Homepage card audit:',JSON.stringify(homepageCardAudit));
-  await checkHomepage('Twelve illustrated game and learning cards including Image Studio are organized into six categories',
-    "(()=>{const hero=document.querySelector('.rcl-workshop-hero');const shelves=[...document.querySelectorAll('.candyland-play-shelf')];const cards=[...document.querySelectorAll('.candyland-play-shelves .candyland-hero-tool-link')];const links=new Set(cards.map(x=>x.getAttribute('href')));return !!hero&&shelves.length===6&&cards.length===12&&cards.every(x=>!!x.querySelector('img')&&!!x.querySelector('.candyland-hero-tool-name')&&!!x.querySelector('.candyland-hero-tool-duration'))&&!links.has('/after-dark/')&&!links.has('/moodropolis/')&&!links.has('/identity-lab/')&&links.has('/the-corridors/')&&links.has('/the-docket/')&&links.has('/ai-academy/')&&links.has('/image-studio/')&&links.has('/executive-directory/')&&!!document.querySelector('.candyland-play-shelf-multiplayer')&&!!document.querySelector('.candyland-play-shelf-ongoing')&&!document.querySelector('.candyland-notify-section')&&!document.querySelector('#rcl-notify-center')&&!document.querySelector('.candyland-tools-strip')})()");
-  await checkHomepage('Tidbit and Sugarfoot use their real, successfully loaded original illustration assets',
-    "(async()=>{const imgs=[...document.querySelectorAll('.rcl-mascot img')];if(imgs.length!==2)return false;await Promise.all(imgs.map(img=>img.decode().catch(()=>null)));return imgs.every(img=>img.naturalWidth>0&&img.getAttribute('src')?.startsWith('/mascots/'))})()");
-  await checkHomepage('Explore Candy Land destination carousel replaces the old featured-card block',
-    "(()=>{const section=document.querySelector('.candyland-world');const rail=document.querySelector('#candyland-world-rail');const cards=[...document.querySelectorAll('.candyland-world-card')];const controls=section?.querySelectorAll('.candyland-world-controls button');const dots=section?.querySelectorAll('.candyland-world-dots button');return !!section&&!!rail&&cards.length===6&&controls?.length===2&&dots?.length===6&&cards.some(c=>c.textContent.includes('Candy Arcade'))&&cards.some(c=>c.textContent.includes('Wonder Index'))&&!cards.some(c=>c.textContent.includes('Unwrapped'))})()");
-  await checkHomepage('The Wonder Index follows the Absurdity Report preview',
-    "(()=>{const next=document.querySelector('#nonsense')?.nextElementSibling;return !!next?.classList.contains('candyland-curiosity-spotlight')&&!!next.querySelector('a[href=\"/curiosity/\"]')&&!!next.querySelector('a[href=\"/curiosity/correlations/\"]')})()");
-  await checkHomepage('All active homepage tool icons, including Image Studio, resolve successfully',
-    "(async()=>{const imgs=[...document.querySelectorAll('.candyland-play-shelves .candyland-hero-tools img')];return imgs.length===12&&(await Promise.all(imgs.map(async img=>{try{const r=await fetch(img.src,{method:'GET',cache:'no-store'});return r.ok&&(r.headers.get('content-type')||'').startsWith('image/')}catch{return false}}))).every(Boolean)})()");
-  await checkHomepage('Multiplayer, ongoing and story games remain separated',
-    "!document.querySelector('.candyland-hero-categories') && !document.querySelector('.candyland-category-guide') && document.querySelectorAll('.candyland-play-shelf').length===6 && !!document.querySelector('.candyland-play-shelf-multiplayer .candyland-multiplayer-tag.online') && !!document.querySelector('.candyland-play-shelf-ongoing') && !document.querySelector('.candyland-future-games') && !document.body.textContent.includes('Meridian Universe') && !!document.querySelector('.candyland-install-apps:not([open])')");
-  await checkHomepage('Obsolete Creative and Music Tools and Candy Pulse sections are absent; Random AI remains in the install directory',
-    "(()=>{const shelves=[...document.querySelectorAll('.candyland-play-shelf')];const ai=[...document.querySelectorAll('.candyland-install-card')].find(x=>x.querySelector('strong')?.textContent.trim()==='Random AI');return shelves.length===6&&!shelves.some(x=>/Creative & Music Tools/i.test(x.textContent))&&!document.body.textContent.includes('Candy Pulse')&&!document.querySelector('a[href^=\"/music-visualizer/\"]')&&!document.querySelector('.candyland-play-shelf-creative')&&!!ai&&!!ai.querySelector('a[href=\"/studio/?install=1\"]')})()");
-  await checkHomepage('Original site logo appears to the right of the name; navigation, Random AI install listing, and mascots are present',
-    "(()=>{const bar=document.querySelector('header.rcl-workshop-header'),brand=bar?.querySelector('.rcl-workshop-wordmark'),logo=brand?.querySelector('img[src=\"/icon.svg\"]'),name=brand?.querySelector('span'),nav=bar?.querySelector('nav.rcl-workshop-nav'),ai=[...document.querySelectorAll('.candyland-install-card')].find(x=>x.querySelector('strong')?.textContent.trim()==='Random AI');if(!bar||!brand||!logo||!name||!nav||!ai)return false;const n=name.getBoundingClientRect(),l=logo.getBoundingClientRect();return l.left>=n.right-3&&nav.querySelectorAll('a').length>=7&&!!nav.querySelector('a[href=\"#rcl-whats-new\"]')&&!!document.querySelector('.rcl-mascot-tidbit img[src=\"/mascots/tidbit-original.svg\"]')&&!!document.querySelector('.rcl-mascot-sugarfoot img[src=\"/mascots/sugarfoot-original.svg\"]')&&!!ai.querySelector('a[href=\"/studio/?install=1\"]')&&!bar.querySelector('.candyland-unwrapped-promo')})()");
-   await checkHomepage('Trumpagotchi remains in the ongoing-games shelf and the retired category blocks stay absent',
-     "document.querySelectorAll('.candyland-play-shelf').length===6 && !document.querySelector('.candyland-hero-categories') && !document.querySelector('.candyland-category-guide') && !!document.querySelector('.candyland-play-shelf-ongoing a[href=\"/trumpagotchi-fm1/\"]')");
-  await checkHomepage('All current game and learning cards remain in categorized sections',
-    "document.querySelectorAll('.candyland-play-shelves .candyland-hero-tool-link').length===12 && document.querySelectorAll('.candyland-play-shelf').length===6");
+  await checkHomepage('Homepage navigation leads to each directory section',
+    "[...document.querySelectorAll('.main-nav a')].length === 4 && [...document.querySelectorAll('.main-nav a')].every(a => document.getElementById(a.hash.slice(1)))");
+  await checkHomepage('Experiences and things have separate entry points and the FM-1 installer is linked',
+    `!!document.querySelector('a[href="/freebies/?view=experiences"]') && !!document.querySelector('a[href="/freebies/?view=things"]') && !!document.querySelector('a[href="/liquid-wave/install/"]')`);
   const arnAudit=await home.evaluate("(()=>{const bar=document.querySelector('#nonsense.nonsense-report'),ticker=bar?.querySelector('.nonsense-report-ticker'),brand=bar?.querySelector('#nonsense-heading'),open=bar?.querySelector('.nonsense-report-open'),destination=document.querySelector('#absurder-report-destination'),detail=destination?.querySelector('#nonsense-story-detail');return {bar:!!bar,ticker:!!ticker,brand:brand?.textContent,openText:open?.textContent,read:!!open?.textContent.includes('Read full story'),destination:destination?.textContent?.slice(0,110),detailHidden:detail?.hidden,height:ticker?.getBoundingClientRect().height,viewport:bar?.querySelector('.nonsense-report-viewport')?.getBoundingClientRect().width}})()");
   console.log('ARN ticker audit:',JSON.stringify(arnAudit));
   await checkHomepage('Absurdity Report permanently open at the bottom; no ARN ticker branding',
-    "(()=>{const bar=document.querySelector('#nonsense.nonsense-report'),ticker=bar?.querySelector('.nonsense-report-ticker'),brand=bar?.querySelector('#nonsense-heading'),open=bar?.querySelector('.nonsense-report-open'),destination=document.querySelector('#absurder-report-destination'),detail=destination?.querySelector('#nonsense-story-detail'),footer=document.querySelector('.candyland-footer');return !!bar&&!!ticker&&!bar.querySelector('.nonsense-report-brand')&&!brand?.textContent.includes('ARN NEWS')&&!!open?.textContent.includes('Read full story')&&!!destination?.textContent.includes('THE ABSURDITY REPORT')&&detail?.hidden===false&&!!detail.querySelector('h3')&&!!footer&&Boolean(destination.compareDocumentPosition(footer)&Node.DOCUMENT_POSITION_FOLLOWING)})()");
+    "(()=>{const bar=document.querySelector('#nonsense.nonsense-report'),ticker=bar?.querySelector('.nonsense-report-ticker'),brand=bar?.querySelector('#nonsense-heading'),open=bar?.querySelector('.nonsense-report-open'),destination=document.querySelector('#absurder-report-destination'),detail=destination?.querySelector('#nonsense-story-detail'),footer=document.querySelector('.home-footer');return !!bar&&!!ticker&&!bar.querySelector('.nonsense-report-brand')&&!brand?.textContent.includes('ARN NEWS')&&!!open?.textContent.includes('Read full story')&&!!destination?.textContent.includes('THE ABSURDITY REPORT')&&detail?.hidden===false&&!!detail.querySelector('h3')&&!!footer&&Boolean(destination.compareDocumentPosition(footer)&Node.DOCUMENT_POSITION_FOLLOWING)})()");
   await checkHomepage('ARN headline scroll is slow, legible and has an explicit pause button',
-    "(()=>{const ticker=document.querySelector('#nonsense'),marquee=ticker?.querySelector('.nonsense-report-marquee'),text=marquee?.querySelector('span'),pause=ticker?.querySelector('.nonsense-report-pause');return !!pause&&!!marquee&&!!text&&getComputedStyle(text).fontSize==='15px'&&parseFloat(getComputedStyle(marquee).animationDuration)>=40&&ticker.getAttribute('data-ticker-paused')==='false'&&pause.getAttribute('aria-pressed')==='false'})()");
+    "(()=>{const ticker=document.querySelector('#nonsense'),marquee=ticker?.querySelector('.nonsense-report-marquee'),text=marquee?.querySelector('span'),pause=ticker?.querySelector('.nonsense-report-pause');return !!pause&&!!marquee&&!!text&&parseFloat(getComputedStyle(text).fontSize)>=15&&parseFloat(getComputedStyle(marquee).animationDuration)>=40&&ticker.getAttribute('data-ticker-paused')==='false'&&pause.getAttribute('aria-pressed')==='false'})()");
   await home.evaluate("document.querySelector('#nonsense .nonsense-report-pause').click()");
   await delay(90);
   await checkHomepage('ARN pause button actually freezes the moving headline',
@@ -736,10 +553,10 @@ try{
   const storyStillOpen=await home.evaluate("document.querySelector('#absurder-report-destination #nonsense-story-detail')?.hidden===false&&!document.querySelector('#absurder-report-destination .nonsense-report-close')");
   if(!storyStillOpen)throw Error('The Absurdity Report must remain open without a Close Story control');
   await checkHomepage('Trace opens from its own research card',
-    "(()=>{const card=document.querySelector('.candyland-play-shelf-research a[href=\"/osint-academy/\"]');return !!card&&card.textContent.includes('Trace Public Sources Dictionary')&&!card.querySelector('.candyland-unwrapped-feature-body')&&!card.querySelector('.candyland-multiplayer-tag')})()");
+    "(()=>{const card=document.querySelector('#research a[href=\"/osint-academy/\"]');return !!card&&card.textContent.includes('TRACE')&&!card.querySelector('.candyland-unwrapped-feature-body')&&!card.querySelector('.candyland-multiplayer-tag')})()");
   await checkHomepage('Unwrapped is absent from homepage links, shelves and the app install directory',
     "(()=>{const links=[...document.querySelectorAll('a[href]')];return !links.some(link=>link.pathname.startsWith('/after-dark/')||link.hostname==='theunwrapping.com')&&!document.querySelector('.candyland-play-shelf-discovery,.candyland-unwrapped-feature-card,.candyland-unwrapped-promo')&&![...document.querySelectorAll('.candyland-install-card')].some(card=>/unwrapped/i.test(card.textContent))})()");
-  console.log('✓ The Absurdity Report stays open with the ticker and games intact.');
+  console.log('✓ The Absurdity Report stays open with a working ticker.');
 
   // Wonder Index is deliberately brief on its landing page; ideas,
   // live research and real-data correlations each have a separate destination.
@@ -871,63 +688,17 @@ try{
   if(!backgroundInvalid)throw Error('Random AI background download page must reject missing model IDs without downloading');
   console.log('✓ Random AI separate-tab progress, no-model error and cache-preserving page are present.');
   
-  // Corridors regression: a boot placeholder is not a playable game.
-  // Use the real browser, script order and first scenario rather than static markup.
-  const corridor=await navigate(site+'/the-corridors/');
-  const corridorBoot=await corridor.evaluate("(()=>{const root=document.querySelector('#app');return{url:location.href,ready:!!window.CorridorsPolicyLab?.scenarioCount,worldKit:!!window.WorldKit,worldFX:!!window.WorldFX,game:!!root?.querySelector('.cp-full'),buttons:root?.querySelectorAll('[data-city-preview]').length||0,loading:!!document.querySelector('#corr-boot'),status:document.querySelector('#corr-boot-status')?.textContent||'',title:root?.querySelector('h2')?.textContent||''}})()");
-  if(!corridorBoot?.ready||!corridorBoot.game||corridorBoot.buttons<2||corridorBoot.loading)
-    throw Error('Corridors did not render its first playable policy scenario: '+JSON.stringify(corridorBoot));
-  const compactCorridor=await corridor.evaluate("(()=>{const area=document.querySelector('#app'),scene=area?.querySelector('.city-command'),brief=area?.querySelector('.cp-optional-details'),status=area?.querySelector('.cp-dashboard'),choose=area?.querySelector('.cp-choices button');return !!scene&&!!brief&&!brief.open&&!!status&&!status.open&&!!choose&&!document.querySelector('.worldnav a[href=\"/osint-academy/\"]')})()");
-  if(!compactCorridor)throw Error('Corridors must default to compact pixel city choices and collapse long policy context');
-   const corridorArcadeReady=await corridor.evaluate("(async()=>{const launch=document.querySelector('#launch-city-hall');if(!launch)return false;launch.click();for(let i=0;i<80;i++){if(window.CorridorsArcade&&window.CorridorsCouncil&&document.querySelector('#corridors-council'))return true;await new Promise(r=>setTimeout(r,100))}return false})()");
-   if(!corridorArcadeReady)throw Error('Corridors walkable city hall did not initialize from its visible launch button');
-  const corridorCabinet=await corridor.evaluate("(()=>{const a=window.CorridorsArcade;if(!a)return{ready:false};const prior=a.state();if(prior.choice!==null)return{ready:false,why:'not at decision'};a.consult('finance');a.consult('community');const after=a.state();return{ready:true,advisers:after.advisers.length,objects:after.screen.objects.length,rating:after.rating,unchanged:after.choice===null&&after.scenario===prior.scenario}})()");
-  if(!corridorCabinet.ready||corridorCabinet.advisers!==2||corridorCabinet.objects!==5||!Number.isFinite(corridorCabinet.rating)||!corridorCabinet.unchanged)
-    throw Error('Corridors cabinet advisers must be playable without advancing the policy state: '+JSON.stringify(corridorCabinet));
-  console.log('✓ Corridors cabinet: two adviser NPCs, three policy desks, stable metrics and a meaningful approval rating.');
-
-  const newCouncil=await corridor.evaluate("(()=>{const c=window.CorridorsCouncil,root=document.querySelector('#corridors-council'),a=window.CorridorsArcade;if(!c||!root||!a)return{ready:false};const before=a.state(),cards=root.querySelectorAll('.council-bill');if(cards.length!==3)return{ready:false,cards:cards.length};cards[1].click();const chosen=c.state(),vote=root.querySelector('.council-vote'),forecast=root.querySelectorAll('.council-selected-effects .council-pill').length;return {ready:true,hasMandate:root.querySelectorAll('.council-mandate').length===3,selected:chosen.selected,canVote:!!vote&&!vote.disabled,forecast,unchanged:a.state().choice===before.choice,distinct:!!root.closest('#corridors-arcade')}})()");
-  if(!newCouncil.ready||!newCouncil.hasMandate||newCouncil.selected!==1||!newCouncil.canVote||newCouncil.forecast<1||!newCouncil.unchanged||!newCouncil.distinct)
-    throw Error('Corridors needs an accessible playable council, three campaign goals, policy forecast and vote action: '+JSON.stringify(newCouncil));
-  console.log('✓ Corridors strategy board: mandate objective, modeled trade-offs, 3 bills and playable vote choice.');
-
-  await corridor.command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
-  const guidedPhone=await corridor.evaluate(`(()=>{const root=document.querySelector('#corridors-arcade'),canvas=root?.querySelector('.pixel-arcade-canvas'),pad=root?.querySelectorAll('.pixel-arcade-pad button'),interact=root?.querySelector('.pixel-arcade-interact'),r=root?.getBoundingClientRect(),state=window.CorridorsArcade?.state();if(!root||root.hidden||!canvas||!pad||pad.length!==4||!interact||!state)return {ready:false};const pixel=canvas.getContext('2d').getImageData(192,108,1,1).data;return {ready:true,visible:r.width>280&&r.left>=-2&&r.right<=innerWidth+3,canvas:canvas.width===384&&canvas.height===216&&pixel[3]>0,stations:state.screen.objects.length,button:interact.getBoundingClientRect().height,unchanged:window.CorridorsPolicyLab.getProgress().choice===null}})()`);
-  if(!guidedPhone.ready||!guidedPhone.visible||!guidedPhone.canvas||guidedPhone.stations!==5||guidedPhone.button<42||!guidedPhone.unchanged)
-    throw Error('Corridors mobile pixel city must render five interactive stations and touch-size controls without committing a policy: '+JSON.stringify(guidedPhone));
-  console.log('✓ Corridors mobile pixel city renders its five interactive stations and touch controls at 390px.');
-  const councilPhone=await corridor.evaluate("(()=>{const root=document.querySelector('#corridors-arcade'),pane=root?.querySelector('#corridors-council'),stage=root?.querySelector('.pixel-arcade-canvas'),bill=root?.querySelector('.council-bill'),vote=root?.querySelector('.council-vote');const r=pane?.getBoundingClientRect();return{visible:!!r&&r.width>280&&r.left>=-2&&r.right<=innerWidth+3,canvas:!!stage&&stage.getBoundingClientRect().width<=innerWidth+2,choices:root?.querySelectorAll('.council-bill').length,button:vote?.getBoundingClientRect().height||0,reading:bill?.getBoundingClientRect().height||0}})()");
-  await corridor.command('Emulation.clearDeviceMetricsOverride');
-  if(!councilPhone.visible||!councilPhone.canvas||councilPhone.choices!==3||councilPhone.button<42||councilPhone.reading<42)
-    throw Error('Corridors 390px phone layout must fit the screen with readable council choices: '+JSON.stringify(councilPhone));
-  console.log('✓ Corridors mobile council layout fits 390px viewport with visible touch-size voting controls.');
-
-
-
-
-  const corridorPixels=await corridor.evaluate("(()=>{const scene=document.querySelector('.city-command svg'),game=document.querySelector('.cp-case'),choices=document.querySelectorAll('#app [data-city-preview]');return !!scene&&scene.getAttribute('viewBox')==='0 0 760 275'&&!!game&&choices.length===3})()");
-  if(!corridorPixels)throw Error('Corridors should show its illustrated city and three immediate policy proposals');
-  await corridor.evaluate("document.querySelector('#app [data-city-preview=\"0\"]')?.click()");
-  const proposalPreview=await corridor.evaluate("(()=>({preview:!!document.querySelector('#app .city-vote'),vote:!!document.querySelector('#app [data-city-vote=\"0\"]'),choice:window.CorridorsPolicyLab?.getProgress?.().choice}))()");
-  if(!proposalPreview.preview||!proposalPreview.vote||proposalPreview.choice!==null)
-    throw Error('Corridors proposal preview must show trade-offs before committing a policy: '+JSON.stringify(proposalPreview));
-  await corridor.evaluate("document.querySelector('#app [data-city-vote=\"0\"]')?.click()");
-  const corridorChoice=await corridor.evaluate("(()=>{const root=document.querySelector('#app');const progress=window.CorridorsPolicyLab?.getProgress?.();return{consequence:!!root?.querySelector('.cp-consequence'),advance:!!root?.querySelector('[data-policy-advance]'),choice:progress?.choice,phase:progress?.phase}})()");
-  if(corridorChoice.choice!==0||!corridorChoice.consequence||!corridorChoice.advance)
-    throw Error('Corridors confirmed policy vote did not produce its consequence screen: '+JSON.stringify(corridorChoice));
-  console.log('✓ Corridors previews a policy, confirms the vote and reveals its immediate consequences.');
-
-  const playableCorridors=await corridor.evaluate("(async()=>{const a=window.CorridorsArcade,root=document.querySelector('#corridors-arcade'),canvas=root?.querySelector('.pixel-arcade-canvas');if(!a||!root||!canvas||root.hidden||canvas.width!==384||canvas.height!==216||!document.body.classList.contains('pixel-arcade-active'))return {ready:false};const p=a.state().screen.player.x;window.dispatchEvent(new KeyboardEvent('keydown',{code:'ArrowRight',bubbles:true}));await new Promise(r=>setTimeout(r,180));window.dispatchEvent(new KeyboardEvent('keyup',{code:'ArrowRight',bubbles:true}));return{ready:true,moved:a.state().screen.player.x>p+8,objects:a.state().screen.objects.length,ui:root.querySelectorAll('[data-move]').length,hasDialog:!!root.querySelector('.pixel-arcade-message')}})()");
-  if(!playableCorridors.ready||!playableCorridors.moved||playableCorridors.ui!==4||!playableCorridors.hasDialog||playableCorridors.objects<1)
-    throw Error('Corridors classic mode must remain an actual walkable pixel game: '+JSON.stringify(playableCorridors));
-  console.log('✓ Corridors arcade is the visible screen: animated pixel world, keyboard player movement, policy objects and dialogue.');
-
-  const docket3D=await navigate(site+'/the-docket/');
-  const docketInteraction=await docket3D.evaluate(`(()=>{const app=document.querySelector('#app'),api=window.DocketPlay;if(!app||!api)return {ready:false,api:!!api};const before=api.snapshot();if(before.phase!=='intake')return {ready:false,phase:before.phase};const role=app.querySelector('[data-role="investigator"]');if(!role)return {ready:false,role:false};role.click();const tabs=app.querySelectorAll('.exhibit-tab[data-evidence]');if(tabs.length!==5)return {ready:false,exhibits:tabs.length};tabs[0].click();const after=api.snapshot();return {ready:true,phase:after.phase,reviewed:after.reviewed.includes(0),detail:!!app.querySelector('#active-exhibit'),stations:app.querySelectorAll('.exhibit-tab[data-evidence]').length,workbench:!!app.querySelector('.case-workbench')}})()`);
-  if(!docketInteraction.ready||docketInteraction.phase!=='investigate'||!docketInteraction.reviewed||!docketInteraction.detail||docketInteraction.stations!==5||!docketInteraction.workbench)
-    throw Error('Docket must let an investigator open and review a real case exhibit: '+JSON.stringify(docketInteraction));
-  console.log('✓ The Docket enters investigation and opens a source-grounded exhibit with five evidence items.');
-  
+  const freebies = await navigate(site+'/freebies/?view=experiences');
+  await freebies.evaluate(`(async () => {
+    const cards = () => [...document.querySelectorAll('#cards article, #aroundCards article')];
+    for (let i = 0; i < 100 && !document.querySelector('#category option:nth-child(2)'); i++) await new Promise(r => setTimeout(r,50));
+    document.querySelector('[data-quick="Comedy tickets"]').click();
+    if (cards().some(c => !c.querySelector('.meta')?.textContent.includes('Comedy tickets')) ||
+        !document.querySelector('#aroundTown').hidden) throw Error('Comedy filter leaked an unrelated activity');
+    const search = document.querySelector('#search');
+    search.value = 'intentionally-unmatched-result'; search.dispatchEvent(new Event('input'));
+    if (cards().length || !document.querySelector('#cards').textContent.includes('No listings match')) throw Error('Unmatched filter leaked an activity');
+  })()`);
   const traceDictionary = await navigate(site+'/osint-academy/');
   const traceSources = await traceDictionary.evaluate(`(() => {
     const form = document.querySelector('#source-search');

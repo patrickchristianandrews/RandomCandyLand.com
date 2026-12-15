@@ -5,35 +5,11 @@ Repository: https://github.com/patrickchristianandrews/RandomCandyLand.com
 
 This is the **current source repository**, not a bundle of historic deployments. Edit source files and let CI build the production site. Do not restore retired homepage snapshots, old ZIP exports, or duplicate compiled assets.
 
-## Start here
+## Site entry points
 
-| Need | Canonical file or folder |
-|---|---|
-| Vite/React homepage HTML entry | `index.html` — **one** source HTML entry, not a generated compiled page |
-| Current colorful homepage + attraction cards | `src/pages/RandomCandyLandHome.tsx` |
-| Current styling, dripping goo and animated planet | `src/index.css`, `src/components/CandyGoo.tsx` |
-| React app routing | `src/App.tsx` |
-| Original larger talking Pocket Pet | `src/pages/TrumpGotchaPage.tsx` and related `src/components`, `src/hooks`, `src/utils`, `src/types` |
-| Pixel-art Trumpagotchi Tiny Pet | `public/trumpagotchi-fm1/index.html`, `game.js`, `fm1-pixel-screen.js`, `melody.js`, `game.css` |
-| Standalone attractions | `public/goo-rush/`, `public/candy-simon/`, `public/candy-match/` |
-| The Other Drawer and psychology lab | `public/after-dark/` including `psychology-lab/` |
-| Shared public sound files | `public/audio/trump/` — do not recreate root `audio/` |
-| Site image, logos, icon master files | `public/random-candy-land-art.webp`, `public/icon*`, `public/apple-touch-icon.png` |
-| Mobile install script, service worker and manifests | `public/install-app.js`, `public/sw.js`, `public/manifest.json`, `public/app-manifests/` |
-| Standalone **native Pixel Watch** Android project | `wear-os/trumpagotchi/` |
-| Optional Node server/API | `server.ts`, `src/server/` |
-| Build / production validation | `scripts/build-standalone.mjs`, `scripts/check-public-pages.mjs`, `scripts/smoke-after-dark.mjs` |
-| Static site deployment | `.github/workflows/deploy.yml` |
-| Wear OS APK build | `.github/workflows/build-trumpagotchi-watch.yml` |
+The homepage lives in `src/pages/RandomCandyLandHome.tsx` with styles in `src/workshop.css`. Free & Cheap Things and Experiences share `public/freebies/index.html` and its offers catalog. Other sections include Candy Cart, News in a Nutshell, the Wonder Index, AI tools and public research directories.
 
-## Active site routes
-
-- `/` — current Random Candy Land homepage; includes the Nonsense Generator and attraction catalog.
-- `/trump/` — original larger talking Pocket Pet with extra mini-games, accessed from the homepage.
-- `/trumpagotchi-fm1/` — standalone pixel-art Tiny Pet; Feed, Praise, Clean, Rest, Watch News (walk to chair and watch TV), Cheer, Play Him a Melody.
-- `/goo-rush/`, `/candy-simon/`, `/candy-match/` — separate games/tools.
-- `/after-dark/`, `/after-dark/psychology-lab/` — education and private self-reflection tools.
-- `/fm1-emu/` — **intentional backwards-compatible redirect** to the tiny pet. Leave it in place unless redirect tests and external links are migrated.
+Liquid Wave at `/liquid-wave/` is the music sequencer. The build packages the FM-1 installers and firmware via `scripts/install-liquid-wave.py`. The native Pixel Watch project under `wear-os/` has its own build and license.
 
 ## Development and deployment
 
@@ -46,7 +22,7 @@ bun run build
 node scripts/check-public-pages.mjs
 ```
 
-The build writes `dist/` from **root `index.html`** and the entire `public/` tree. It then inlines the React assets into the produced homepage, `dist/trump/index.html`, and `dist/404.html`. Do **not** commit these built files or a second root HTML snapshot. The development server uses `server.ts` and Vite middleware. Only the GitHub Pages workflow is used for site publishing; the previous external-host deployment configuration has been removed.
+The build writes `dist/` from **root `index.html`** and the entire `public/` tree. It then inlines the React assets into the produced homepage and publishes a separate 404 page. Do **not** commit these built files or a second root HTML snapshot. The development server uses `server.ts` and Vite middleware. Only the GitHub Pages workflow is used for site publishing; the previous external-host deployment configuration has been removed.
 
 ### Live production
 
@@ -56,7 +32,7 @@ Both root `CNAME` (required by the legacy branch-source GitHub Pages publisher) 
 
 ### Android / iPhone installs
 
-The site and each standalone attraction offer their own **Add to Home Screen** web app install via `public/install-app.js` and scoped web manifests under `public/app-manifests/`. Install by visiting the intended attraction and tapping **Install**; on Android Chrome can show the native install prompt, while on iPhone Safari offers **Share → Add to Home Screen**. These are **PWAs, not signed iOS IPA files or store-distributed Android APKs**. The service worker provides network-first caching with limited offline fallback, not guaranteed offline availability for every feature. User records and personal voice packs are stored locally by their respective app code.
+The site and each standalone attraction offer their own **Add to Home Screen** web app install via `public/install-app.js` and scoped web manifests under `public/app-manifests/`. Install by visiting the intended attraction and tapping **Install**; on Android Chrome can show the native install prompt, while on iPhone Safari offers **Share → Add to Home Screen**. These are **PWAs, not signed iOS IPA files or store-distributed Android APKs**. The service worker provides network-first caching with limited offline fallback, not guaranteed offline availability for every feature. User records are stored locally by their respective app code.
 
 ### Pixel Watch
 
@@ -76,6 +52,6 @@ To download a prebuilt, test-signed APK without a computer, open **GitHub Action
 - **Preserve all active pages and assets**. Do not reintroduce the old luxury-resort homepage or retired pop-culture crown-battle/second pet prototypes.
 - **One canonical source**: root `index.html`, `src/` for React, `public/` for static sites/assets, `wear-os/` for watch app; GitHub Actions publishes generated `dist/`.
 - **No duplicate exports**: removed stale root `assets/`, root `audio/`, compiled HTML snapshots, `.aistudio` scratch artifacts, and three large published ZIP archives.
-- Keep the original GPL-3.0-only attribution and source notices for the adapted Tiny Pet and watch game. Original project: https://github.com/adamcharleswilsonmusic-code/Trumpagotchi v1.0.0. The source and license remain available in `public/trumpagotchi-fm1/`.
+- Keep the original GPL-3.0-only attribution and source notices for the independent watch app. Original project: https://github.com/adamcharleswilsonmusic-code/Trumpagotchi v1.0.0. The retained native project includes its license in `wear-os/trumpagotchi/LICENSE`.
 - Do not expose secrets, publish unrestricted paid model endpoints, or commit personal keys. `.env.example` provides a template.
 - Verify GitHub Actions after edits and check actual live behavior; do not interpret a successful commit as a successful deployment.

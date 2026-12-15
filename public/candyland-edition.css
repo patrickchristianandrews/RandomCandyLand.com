@@ -68,11 +68,7 @@ html[data-candyland-edition="after-dark"]:root {
  --base:#120d21; --panel:#211630; --panel2:#302041; --pink:#ffc2df;
  --lilac:#dfb9ff; --border:#775886;
 }
-html:is([data-candyland-edition="curiosity"],[data-candyland-edition="candy-match"],[data-candyland-edition="candy-simon"],[data-candyland-edition="candy-casino"],[data-candyland-edition="goo-rush"]) body { background:var(--candy-ambient); }
-body.world.corridors .hero {
- background:linear-gradient(90deg,#181124 25%,#181124b0 65%,#18112430),url('/world-scenes/stories.webp') right 44% / min(62%,520px) auto no-repeat,#181124;
- border-color:var(--candy-edge);
-}
+html[data-candyland-edition="curiosity"] body { background:var(--candy-ambient); }
 html[data-candyland-edition="executive-directory"] .hero {
  background:linear-gradient(90deg,#161222 25%,#161222c9 68%,#16122273),url('/world-scenes/research.webp') right center / min(60%,480px) auto no-repeat,#161222;
  color:var(--candy-white); border-color:var(--candy-edge);

@@ -2,13 +2,19 @@
  * Do not cache API responses, media, uploads, or cross-origin resources.
  * Never delete caches belonging to WebLLM, models, or other browser runtimes.
  */
-const CACHE='random-candy-land-public-v18-deals';
+const CACHE='random-candy-land-public-v19-directory';
 const SHELL=['/','/index.html','/manifest.json','/icon-192.png','/icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
-  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('random-candy-land-public-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(k=>k.startsWith('random-candy-land-public-') && k !== CACHE).map(k => caches.delete(k)));
+    // This root registration previously subscribed visitors to game reminders.
+    try { const sub = await self.registration.pushManager?.getSubscription(); if (sub) await sub.unsubscribe(); } catch {}
+    await self.clients.claim();
+  })());
 });
 self.addEventListener('fetch',event=>{
   const req=event.request;
@@ -33,43 +39,11 @@ self.addEventListener('fetch',event=>{
     }
     return resp;
   }).catch(async()=>{
-    const cached=await caches.match(req);
+    const cache=await caches.open(CACHE);
+    const cached=await cache.match(req);
     if(cached)return cached;
-    if(req.mode==='navigate')return (await caches.match('/index.html'))||Response.error();
+    if(req.mode==='navigate' && (url.pathname==='/'||url.pathname==='/index.html'))return (await cache.match('/index.html'))||Response.error();
+    if(req.mode==='navigate')return new Response('This page is unavailable offline.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
     return Response.error();
   }));
-});
-
-/* iOS and Android installed app Web Push. A visible notification is always
- * displayed; Apple disables silent web pushes. No arbitrary external links.
- */
-const GAME_PUSH_PATHS=new Set(['/','/the-corridors/','/the-docket/','/osint-academy/','/trumpagotchi-fm1/','/trump/']);
-self.addEventListener('push',event=>{
- let data={title:'Random Candy Land',body:'Your next adventure is waiting.',url:'/',tag:'rcl-game-reminder'};
- try{const incoming=event.data?.json();if(incoming&&typeof incoming==='object')data={...data,...incoming}}catch{}
- const title=String(data.title||'Random Candy Land').slice(0,90);
- const body=String(data.body||'Your next adventure is waiting.').slice(0,160);
- const url=GAME_PUSH_PATHS.has(data.url)?data.url:'/';
- const tag=String(data.tag||'rcl-game-reminder').slice(0,60);
- event.waitUntil(self.registration.showNotification(title,{
-  body,icon:'/icon-192.png',badge:'/icon-192.png',tag,
-  renotify:false,data:{url},timestamp:Date.now()
- }));
-});
-self.addEventListener('notificationclick',event=>{
- event.notification.close();
- const path=GAME_PUSH_PATHS.has(event.notification.data?.url)?event.notification.data.url:'/';
- event.waitUntil((async()=>{
-  const destination=new URL(path,self.location.origin).href;
-  const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true});
-  for(const client of windows){
-   try{
-    const open=new URL(client.url);
-    if(open.origin===self.location.origin&&open.pathname===path){
-     await client.focus();return;
-    }
-   }catch{}
-  }
-  if(self.clients.openWindow)await self.clients.openWindow(destination);
- })());
 });

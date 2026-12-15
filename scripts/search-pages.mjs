@@ -3,73 +3,24 @@ import path from 'node:path';
 export const pages = [
   [
     "/",
-    "Random Candy Land | Free Browser Games & Interactive Play",
-    "Find your next browser game at Random Candy Land: quick memory challenges, multiplayer rounds, virtual pets and interactive stories, with creative tools to explore.",
-    "Free browser games and interactive play",
-    "Pick a quick memory challenge, play with a friend, care for a virtual pet, or settle into an interactive story. Explore AI tools and learning activities when you want to try something different."
+    "Random Candy Land | Deals, Outings & Discovery",
+    "Find free local outings, Candy Cart deals, news, creative tools, and public research resources.",
+    "Deals, outings and discovery",
+    "Explore local experiences, shop recent offers, read the news or open a creative tool."
   ],
   [
-    "/trump/",
-    "Trumpagotchi OG | Talking Virtual Pet Game",
-    "Care for Trumpagotchi, play mini-games and hear recorded reactions in this satirical virtual pet game. Check in on your pet and keep his needs balanced.",
-    "Trumpagotchi OG: a talking virtual pet",
-    "Feed and care for your cartoon companion, balance his needs, and play mini-games between check-ins. Recorded reactions are part of this fictional political parody."
+    "/freebies/",
+    "Things and Fun | Free Things & Local Experiences",
+    "Browse free and cheap things to do, comedy tickets, movie screenings, samples and offers. Narrow listings by category, town, date and cost.",
+    "Find things to do and offers to claim",
+    "Choose Things or Experiences, then pick a category for matching listings."
   ],
   [
-    "/candy-match/",
-    "Candy Match | Candy Matching Pairs Memory Game",
-    "Flip candy cards, remember their positions and find matching pairs. Play Candy Match in your browser and use hints when you need a peek.",
-    "Find matching candy pairs",
-    "Flip cards to find two identical candies and remember where each picture appeared. Use a hint for a peek at a pair; the cards shuffle for each new game."
-  ],
-  [
-    "/candy-simon/",
-    "Candy Simon Says | Musical Pattern Memory Game",
-    "Watch the musical gummies light up and repeat their sequence. Play Candy Simon Says with taps or keyboard controls and beat your saved high score.",
-    "Repeat the musical candy pattern",
-    "Watch and listen to the four gummies, then repeat their sequence in order. Tap the colors or use keys 1–4; replay the pattern once per level when you need help."
-  ],
-  [
-    "/goo-rush/",
-    "Goo Rush | Fast Candy Search & Multiplayer Arcade Game",
-    "Spot the target candy, build combos and race the clock in Goo Rush. Play solo, challenge a friend or compete in a same-screen candy-hunting duel.",
-    "Find the candy before time runs out",
-    "Match the target candy to the grid as quickly as you can. Correct picks build multipliers, while wrong picks cost points. Choose solo practice, a duel or a shared friend challenge."
-  ],
-  [
-    "/candy-casino/",
-    "Candy Land Poker | Five-Card Draw with Friends",
-    "Play five-card draw against Candybot or invite a friend online. Exchange cards, compare poker hands and play five rounds using virtual chips only.",
-    "Learn five-card draw by playing",
-    "Receive five cards and exchange up to three before the showdown. Play Candybot or share a room link with a friend, then compare hands across five rounds. Chips have no cash value."
-  ],
-  [
-    "/the-corridors/",
-    "The Corridors | Political Decisions & Consequences Game",
-    "Make policy decisions in a fictional city and explore their effects over time. Play The Corridors to weigh political choices, tradeoffs and consequences.",
-    "Make a policy choice and follow its consequences",
-    "Choose a response to a fictional political scenario, then compare its immediate effects with outcomes six months and two years later. Try the next decision to see how your choices interact."
-  ],
-  [
-    "/the-docket/",
-    "The Docket | Courtroom Investigation Story Game",
-    "Investigate fictional legal cases, examine evidence and question witnesses in The Docket. Explore verdicts, appeals and due process through interactive play.",
-    "Build a case from the evidence",
-    "Review evidence, question witnesses and decide what supports your case. Follow fictional investigations through verdicts and appeals while exploring due process and the limits of each clue."
-  ],
-  [
-    "/keys-to-life/",
-    "The Keys to Life | Seven-Realm Puzzle Adventure",
-    "Explore seven magical realms, solve interactive puzzles and collect keys in The Keys to Life. Follow daily miniature quests and keep a personal journey journal.",
-    "Solve puzzles across seven magical realms",
-    "Each realm offers its own story, hands-on challenge and practical reflection. Collect seven keys, try a daily miniature quest and revisit your discoveries in the Lantern Journal."
-  ],
-  [
-    "/trumpagotchi-fm1/",
-    "FM-1 Trumpagotchi | Pixel Art Virtual Pet",
-    "Feed, praise, clean and rest your pixel-art Trumpagotchi. Balance food, mood, energy and cleanliness in this browser-based cartoon pet game.",
-    "Care for a pixel-art Trumpagotchi",
-    "Watch Food, Mood, Energy and Cleanliness, then choose the care action your pet needs. Feeding, praise, cleaning and rest each affect a different part of his wellbeing."
+    "/news/",
+    "News in a Nutshell | Random Candy Land",
+    "Read grouped news stories, compare coverage and explore the sources behind the headlines.",
+    "Catch up on the news",
+    "Open a story to read the coverage and compare perspectives."
   ],
   [
     "/studio/",
@@ -150,15 +101,15 @@ export const pages = [
   ],
   [
     "/deals/all/",
-    "November 2026 Deal Catalog | Search by Category",
+    "Candy Cart Deal Catalog | Search by Category",
     "Search the Candy Cart deal catalog by product or category. Filter reported offers, save favorites and compare upcoming sales.",
     "Search the complete holiday deal catalog",
     "Filter cataloged offers by product and category, save favorites and compare upcoming sale windows. Reported deal prices can change; follow the source and retailer links for current terms."
   ],
   [
     "/deals/ad-scans/",
-    "November 2026 Ad Scans & Retailer Circulars",
-    "Find November 2026 ad previews, retailer circulars and official sale pages. Search by store and follow publisher links to check offers and dates.",
+    "Retailer Ads & Circulars",
+    "Find retailer ad previews, retailer circulars and official sale pages. Search by store and follow publisher links to check offers and dates.",
     "Find a retailer's holiday ad or sale preview",
     "Search by store and distinguish published ad scans from weekly circulars and official sale pages. Open the original source to inspect offer dates, exclusions and availability."
   ],
@@ -190,10 +141,10 @@ export function pageHtml(html, page) {
  + '<meta property="og:url" content="'+origin+route+'">\n<meta property="og:type" content="website">';
  html=html.replace(/<\/head>/i,metadata+'\n</head>');
  const intro='<section class="page-purpose" aria-label="About this activity" style="max-width:70rem;margin:1.5rem auto;padding:1rem 1.25rem;font:inherit;line-height:1.6"><h2>'+esc(heading)+'</h2><p>'+esc(copy)+'</p></section>';
- if(route==='/' || route==='/trump/') {
-  const links=route==='/'?'<nav aria-label="Explore Random Candy Land">'+pages.filter(p=>!['/','/pocket-wave/','/keys-to-life/','/liquid-wave/'].includes(p[0])).map(p=>'<p><a href="'+p[0]+'">'+esc(p[1].split(' | ')[0])+'</a> — '+esc(p[2])+'</p>').join('')+'</nav>':'<p><a href="/">Explore more browser games</a></p>';
-  html=html.replace('<div id="root"></div>','<div id="root"><main style="max-width:70rem;margin:auto;padding:2rem"><h1>'+esc(route==='/'?'Random Candy Land: '+heading:heading)+'</h1><p>'+esc(copy)+'</p>'+links+'</main></div>');
- } else {
+ if(route==='/') {
+  const links='<nav aria-label="Explore Random Candy Land">'+pages.filter(p=>p[0]!=='/').map(p=>'<p><a href="'+p[0]+'">'+esc(p[1].split(' | ')[0])+'</a> — '+esc(p[2])+'</p>').join('')+'</nav>';
+  html=html.replace('<div id="root"></div>','<div id="root"><main style="max-width:70rem;margin:auto;padding:2rem"><h1>'+esc('Random Candy Land · '+heading)+'</h1><p>'+esc(copy)+'</p>'+links+'</main></div>');
+ } else if (!['/news/','/freebies/'].includes(route)) {
   html=html.replace(/<\/body>/i,intro+'\n</body>');
  }
  if(route==='/') {
@@ -201,7 +152,7 @@ export function pageHtml(html, page) {
   const graph={'@context':'https://schema.org','@graph':[
    {'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'Random Candy Land',description,inLanguage:'en'},
    {'@type':'CollectionPage','@id':origin+'/#webpage',url:origin+'/',name:title,description,isPartOf:{'@id':origin+'/#website'},mainEntity:{'@id':origin+'/#features'}},
-   {'@type':'ItemList','@id':origin+'/#features',name:'Explore Random Candy Land',itemListElement:pages.filter(p=>!['/','/pocket-wave/','/keys-to-life/','/liquid-wave/'].includes(p[0])).map((p,i)=>({'@type':'ListItem',position:i+1,name:p[1].split(' | ')[0],url:origin+p[0]}))}
+   {'@type':'ItemList','@id':origin+'/#features',name:'Explore Random Candy Land',itemListElement:pages.filter(p=>p[0]!=='/').map((p,i)=>({'@type':'ListItem',position:i+1,name:p[1].split(' | ')[0],url:origin+p[0]}))}
   ]};
   html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(graph).replaceAll('<','\\u003c')+'</script>\n</head>');
  }
@@ -213,7 +164,7 @@ export function publishSearchPages(distDir) {
   if(!fs.existsSync(file)) throw new Error('Missing indexable page: '+file);
   fs.writeFileSync(file,pageHtml(fs.readFileSync(file,'utf8'),page));
  }
- const aliases={'fm1-emu/index.html':'/trumpagotchi-fm1/','studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/','deals/amazon-discount-finder/index.html':'/amazon-deal-hunter/'};
+ const aliases={'studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/','deals/amazon-discount-finder/index.html':'/amazon-deal-hunter/'};
  for(const [file,route] of Object.entries(aliases)){
   const target=path.join(distDir,file);
   let html=fs.readFileSync(target,'utf8').replace(/<link\b(?=[^>]*rel=["']canonical["'])[^>]*>/gi,'').replace(/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/gi,'');

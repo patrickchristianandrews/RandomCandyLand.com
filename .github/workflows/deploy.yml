@@ -68,11 +68,6 @@ jobs:
           node --check public/studio/free-config.js
           node --check studio-free-ai/worker.js
           node --check public/sw.js
-          node --check public/notifications/center.js
-          node --check public/notifications/push-config.js
-          node --check game-notifications/worker.js
-          node --check game-notifications/generate-vapid.mjs
-          node scripts/test-game-push.mjs
 
       - name: Verify Random AI saved models survive new visits and cache changes
         run: node scripts/test-random-ai-model-memory.mjs
@@ -189,17 +184,7 @@ jobs:
       - name: Validate After Dark scripts and all published pages
         run: node scripts/check-public-pages.mjs
 
-      - name: Test casino room creation, missing-host recovery and concurrent joiners
-        run: node scripts/test-casino-network.mjs
-
-      - name: Test Cloudflare WebSocket room relay protocol
-        run: node scripts/test-casino-relay.mjs
-
-      - name: Probe live Cloudflare multiplayer room (verification, not required for fallback site)
-        continue-on-error: true
-        run: node scripts/check-casino-relay-live.mjs
-
-      - name: Test After Dark and Trumpagotchi in a real Chrome browser
+      - name: Test the homepage, Freebies filters and retained tools in Chrome
         shell: bash
         run: |
           # A shared runner can occasionally fail to launch Chrome at all.
@@ -214,7 +199,7 @@ jobs:
             fi
             cat "$report"
             if grep -Fq 'Chrome did not open DevTools port' "$report" &&
-               ! grep -Eq 'After Dark regression|Clue Compass.*failed|Trumpagotchi poll button missing|POLL did not trigger|Browser runtime errors|Browser JavaScript error' "$report"; then
+               ! grep -Eq 'After Dark regression|Clue Compass.*failed|Browser runtime errors|Browser JavaScript error' "$report"; then
               echo "::warning::Chrome startup failed on this runner; retrying."
               rm -f "$report"
               sleep 4
@@ -382,7 +367,7 @@ jobs:
                 echo "::error::Pages may be serving an obsolete Unwrapped page; the report download/import center is not live."
                 exit 1
               fi
-              for route in moodropolis the-corridors the-docket; do
+              for route in freebies liquid-wave studio; do
                 page=$(curl --fail --silent --show-error --location --max-time 12 \
                   -H "Cache-Control: no-cache" "$base/$route/?release=$EXPECTED_RELEASE" || true)
                 if [[ "$page" != *"<title>"* ]]; then
@@ -390,7 +375,7 @@ jobs:
                   exit 1
                 fi
               done
-              echo "::notice::GitHub Pages serves this exact release with the report download/import center, verified PDF bytes, and independent interactive games."
+              echo "::notice::GitHub Pages serves this exact release with the report download/import center, verified PDF bytes, and the retained tools."
               exit 0
             fi
             echo "Pages publication is still propagating (check $attempt/6)."

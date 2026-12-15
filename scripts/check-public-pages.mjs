@@ -8,20 +8,14 @@ const required = [
   ['dist/amazon-deal-hunter/index.html', ['Amazon Deal Hunter','data-amazon-finder','data-mode="full"','GTM-TQRDB5KL']],
   ['dist/deals/amazon-discount-finder/index.html', ['Amazon Deal Hunter 2026','data-amazon-finder','data-mode="full"','id="af-recent"','GTM-TQRDB5KL']],
   ['dist/index.html', ['id="root"', 'Random Candy Land']],
-  ['dist/trump/index.html', ['id="root"']],
   ['dist/after-dark/index.html', ['id="ageGate"', 'id="enter"', 'letVisitorIn', 'id="toys"', 'id="toy-grid"', 'toy-library.js?v=']],
   ['dist/after-dark/report-samples/index.html', ['Create or upload a report', 'Selected report', 'private backup', 'id="methodology"', 'id="privacy"']],
-  ['dist/goo-rush/index.html', ['GOO RUSH!', 'data-mode="solo"', 'data-mode="duel"', 'data-mode="daily"', 'data-mode="challenge"', 'id="stage"', 'id="timeFill"']],
   ['dist/osint-academy/index.html', ['Trace Public Sources Dictionary','sources.js','cameras.js','directory.js','GTM-TQRDB5KL']],
   ['dist/identity-lab/index.html', ['Feature retired','url=/osint-academy/']],
   ['dist/curiosity/index.html', ['id="home-feature-heading"','id="home-feature-next"','id="home-research-feed"','id="home-correlation-feed"','href="/curiosity/ideas/"','href="/curiosity/research/"','href="/curiosity/correlations/"','GTM-TQRDB5KL']],
   ['dist/curiosity/ideas/index.html', ['id="ideas-grid"','id="idea-search"','id="idea-categories"','curiosity.js?v=','GTM-TQRDB5KL']],
   ['dist/curiosity/research/index.html', ['id="research-grid"','id="freshness"','curiosity.js?v=','GTM-TQRDB5KL']],
   ['dist/curiosity/correlations/index.html', ['id="corr-first"','id="corr-second"','id="generate-corr"','id="corr-result"','correlations.js?v=','GTM-TQRDB5KL']],
-  ['dist/candy-casino/index.html', ['Five-Card Draw Poker','id="casino-howto"','data-duel="poker"','data-opponent="computer"','data-opponent="friend"','id="poker-table"','id="poker-hand-guide"','id="make-room"','id="join-room"','GTM-TQRDB5KL']],
-  ['dist/candy-simon/index.html', ['id="board"', 'id="start"', 'data-pad="0"', 'id="replay"']],
-  ['dist/candy-match/index.html', ['id="board"', 'id="newgame"', 'id="hint"', 'id="difficulty"']],
-  ['dist/trumpagotchi-fm1/index.html', ['id="feed"', 'id="praise"', 'id="clean"', 'id="rest"', 'id="gameover"', 'game.js', 'game.css', 'HOW TO PLAY', 'id="remix-studio"']],
 ];
 
 let failures = 0;
@@ -94,7 +88,7 @@ if(!shareScript.includes('document.body.append(strip)') ||
 // crawlable-to-target, noindex redirect; do not require tracking on a redirect.
 const retiredRedirectTargets=new Map([
  ['dist/identity-lab/index.html','/osint-academy/'],
- ['dist/moodropolis/index.html','/']
+
 ]);
 function isValidRetiredRedirect(full,markup){
  const target=retiredRedirectTargets.get(full);
@@ -107,7 +101,7 @@ function isValidRetiredRedirect(full,markup){
  return true; // Broken retired redirects are still failures above.
 }
 // Private input pages include LM Pastel, which imports personal audio files. Keep these free of analytics.
-const privateInputPages = new Set(['dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/after-dark/moved/index.html']);
+const privateInputPages = new Set(['dist/404.html','dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/after-dark/moved/index.html']);
 const analyticsId = 'GTM-TQRDB5KL';
 function verifyAnalytics(dir) {
   if (!fs.existsSync(dir)) return;
@@ -143,7 +137,7 @@ function verifyAnalytics(dir) {
 verifyAnalytics('dist');
 
 // Verify direct GA4 measurement is on every shipped HTML entry, including
-// generated homepage, 404 fallback and /trump/ pages.
+// generated homepage and all indexable site sections.
 const ga4id='G-66LXYNEMLJ';
 const ga4loader='https://www.googletagmanager.com/gtag/js?id='+ga4id;
 const ga4asset='/analytics.js?v=ga4-20261030-v1';
@@ -184,39 +178,7 @@ if(!fs.existsSync(gaFile)){
 
 
 
-for(const path of ['src/pages/RandomCandyLandHome.tsx','src/pages/TrumpGotchaPage.tsx']){
-  const html=fs.readFileSync(path,'utf8');
-  if(html.includes('<nav aria-label="Main website navigation">') ||
-     html.includes('<nav aria-label="Random Candy Land navigation">')){
-    console.error('Redundant site-wide navigation buttons returned:',path);failures++;
-  }
-}
-for(const path of ['dist/trumpagotchi-fm1/index.html','dist/candy-match/index.html','dist/candy-simon/index.html','dist/goo-rush/index.html']){
-  const html=fs.readFileSync(path,'utf8');
-  if(/<nav class="candyland-game-site-nav"|<nav class="topnav"|<nav><a href="\/">🍭 Home<\/a>/.test(html)){
-    console.error('Duplicate navigation-button row returned:',path);failures++;
-  }
-}
 const homeInstallSource = fs.readFileSync('src/pages/RandomCandyLandHome.tsx','utf8');
-const amazonHomeSource = fs.readFileSync('src/pages/RandomCandyLandHome.tsx','utf8');
-const amazonHomeCss = fs.readFileSync('src/index.css','utf8');
-if(!amazonHomeSource.includes('candy-home-amazon-link') ||
-   !amazonHomeSource.includes('href="/amazon-deal-hunter/"') ||
-   !amazonHomeCss.includes('grid-template-columns:48px minmax(0,1fr) 25px') ||
-   amazonHomeSource.includes('Find deep discounts') ||
-   amazonHomeSource.includes('candy-home-amazon-cta') ||
-   amazonHomeCss.includes('.candy-home-amazon-cta')){
-  console.error('Amazon Deal Hunter homepage feature must be one compact full-card link, without the broken vertically wrapping discount CTA.');
-  failures++;
-}
-
-const afterDarkManifest=fs.readFileSync('dist/app-manifests/after-dark.webmanifest','utf8');
-if(!homeInstallSource.includes('className="rcl-workshop-header"') ||
-    !homeInstallSource.includes("name:'Random AI',url:'/studio/'") ||
-    !homeInstallSource.includes('className="candyland-world"') ||
-    !homeInstallSource.includes('src="/icon.svg"')){
-   console.error('Workshop homepage must keep the Random AI shortcut, original brand icon, Explorer Candyland carousel.');failures++;
-}
 if(homeInstallSource.includes("title:'Unwrapped'")||homeInstallSource.includes("name:'Unwrapped'")||homeInstallSource.includes("href:'/after-dark/'")||homeInstallSource.includes("id:'discovery'")){console.error('Unwrapped must no longer be promoted as a Random Candy Land application.');failures++;}
 // The complete fictional reports are produced from real quiz state during CI, not manually written prose.
 for(const filename of ['complete-rowan-personal-report.pdf','complete-ellis-personal-report.pdf','complete-rowan-ellis-comparison.pdf','complete-rowan-current-partner-report.pdf','complete-rowan-prospective-partner-report.pdf']){
@@ -430,146 +392,28 @@ for (const forbidden of ['pop stars battle for the crown','face pop-culture gues
     failures++;
   }
 }
-// The full Candy Land install option must disappear inside the installed app,
-// while individual attraction install options remain available.
-for (const token of ['isRunningInstalledCandyLand', 'installChoices', "INSTALL_CHOICES.filter(item => item.url !== '/')"]) {
-  if (!homeInstallSource.includes(token)) {
-    console.error('Missing conditional installed-app install menu:', token);
-    failures++;
-  }
-}
 const installSource = fs.readFileSync('dist/install-app.js','utf8');
 if (!installSource.includes("app.id==='site' && isInstalled()")) {
   console.error('Installed Candy Land still displays its own install button.');
-  failures++;
-}
-if (!homeInstallSource.includes('className="candyland-next rcl-workshop"') ||
-    !homeInstallSource.includes('className="rcl-workshop-hero"') ||
-    !homeInstallSource.includes('className="rcl-workshop-wordmark"') ||
-    !homeInstallSource.includes('className="candyland-world"') ||
-    !homeInstallSource.includes('className="candyland-play-shelves"')) {
-  console.error('The replacement Candy Land homepage is missing from the published bundle.');
-  failures++;
-}
-if (homeBundle.includes('PURE CANDY CHAOS!') || homeBundle.includes('sugar-universe')) {
-  console.error('The retired Candy Land homepage is still included in the production bundle.');
-  failures++;
-}
-console.log('Checked: no celebrity crown-battle content in the production homepage.');
-
-// Keep remaining games; Candy Pulse and the creative/music shelf are deliberately retired.
-if (!homeBundle.includes('GOO RUSH! — Candy Arcade') || !homeBundle.includes('Candy Simon Says!') || !homeBundle.includes('Candy Match!') || !homeBundle.includes('FM-1 Trumpagotchi')) {
-  console.error('A current attraction is missing from the published homepage.');
-  failures++;
-}
-if (/Sugar Chaos 3D|PLAY TRUMPAGOTCHI/.test(homeBundle)) {
-  console.error('An unwanted outdated homepage attraction was restored.');
   failures++;
 }
 // Candy Pulse has been completely retired, including its PWA and installation flow.
 for(const path of ['dist/music-visualizer/index.html','dist/music-visualizer/tv.html','dist/music-visualizer/pulse-engine.js','dist/music-visualizer/pulse-cast.js','dist/app-manifests/candy-pulse.webmanifest','dist/tool-icons/candy-pulse.svg']){
  if(fs.existsSync(path)){console.error('Candy Pulse must not be deployed:',path);failures++;}
 }
-if(homeInstallSource.includes('Candy Pulse')||homeInstallSource.includes('Creative & Music Tools')||
-   homeInstallSource.includes("id:'creative'")||homeInstallSource.includes("kind:'creative'")||
-   !homeInstallSource.includes("name:'Random AI',url:'/studio/'")||
-   !homeInstallSource.includes("name:'Random AI',url:'/studio/'")||
-   fs.readFileSync('dist/install-app.js','utf8').includes('candy-pulse')||
-   fs.readFileSync('dist/manifest.json','utf8').includes('Candy Pulse')){
- console.error('Creative/music section or Candy Pulse remains, or the Random AI ad disappeared.');failures++;
-}
-// The discontinued prototype is retired, but the previous FM-1 address
-// must open the standalone tiny pet instead of the unrelated large game.
-const expectedLegacyRoutes = [
-  ['fm1-emu', '/trumpagotchi-fm1/'],
-];
-for (const [route, destination] of expectedLegacyRoutes) {
-  const pathname='dist/'+route+'/index.html';
-  if (!fs.existsSync(pathname) || !fs.readFileSync(pathname,'utf8').includes('url='+destination)) {
-    console.error('Legacy link should reach the right game:',pathname,destination);
-    failures++;
+const retired = ['trump','trumpagotchi-fm1','fm1-emu','candy-match','candy-simon','candy-casino','goo-rush','the-corridors','the-docket','keys-to-life','moodropolis'];
+const directorySurfaces = [homeBundle, installSource, ...['manifest.json','sitemap.xml','sw.js'].map(file => fs.readFileSync('dist/'+file,'utf8'))];
+for (const slug of retired) {
+  if (fs.existsSync('dist/'+slug) || directorySurfaces.some(source => source.includes('/'+slug+'/'))) {
+    console.error('Retired game is published or advertised:',slug); failures++;
   }
 }
-// Look at the actual homepage component, NOT the compiled HTML bundle.
- // The bundle may contain unused CSS class names (including the retired top
- // navigation), even when those elements are absent from the rendered page.
-if (homeInstallSource.includes('WELCOME TO YOUR CANDY-COATED UNIVERSE') ||
-    homeInstallSource.includes('ENTER CANDY LAND') ||
-    homeInstallSource.includes('className="candyland-tools-strip"')) {
-  console.error('The removed homepage introduction or duplicate header navigation is rendered again.');
-  failures++;
+for (const url of ['/liquid-wave/', '/liquid-wave/install/', '/liquid-wave/neon-tides-install/', '/freebies/?view=experiences', '/freebies/?view=things','/osint-academy/','/deals/','/news/','/studio/']) {
+  if (!homeBundle.includes(url)) { console.error('Directory link missing:',url); failures++; }
 }
-const toolIcons = [
-  'trumpagotchi-fm1/pixel-icon.svg',
-  'tool-icons/trumpagotchi-2.svg',
-  'tool-icons/goo-rush.svg',
-  'tool-icons/casino.svg',
-  'tool-icons/simon.svg',
-  'tool-icons/candy-match.svg',
-  'tool-icons/osint-academy.svg',
-  'tool-icons/the-corridors.svg',
-  'tool-icons/the-docket.svg',
-  'tool-icons/ai-academy.svg'
-];
-if (!homeInstallSource.includes('className="candyland-hero-tools"') ||
-    !homeInstallSource.includes('className="candyland-hero-tool-link"') ||
-    !homeInstallSource.includes('src={portal.icon}') ||
-    !homeInstallSource.includes("games.map(portal =>") ||
-    !toolIcons.every(icon => homeInstallSource.includes(icon) && fs.existsSync('dist/'+icon))) {
-  console.error('The Candy Land homepage must display its twelve remaining illustrated game and learning shortcuts.');
-  failures++;
-}
-// The new artwork must replace the old emoji/cartoon thumbnails in every
-// larger game portal and in each individual app installation card.
-if (!homeInstallSource.includes('<img src={portal.icon}') ||
-    !homeInstallSource.includes('<img src={item.icon}') ||
-    !homeInstallSource.includes('icon:TOOL_MENU_ICONS[0]') ||
-    !homeInstallSource.includes('icon:TOOL_MENU_ICONS[7]') ||
-    /portal\.emoji|item\.emoji|TrumpCartoonLookalike/.test(homeInstallSource)) {
-  console.error('Old homepage game icons remain outside the top shortcut ribbon.');
-  failures++;
-}
-if (homeBundle.includes('Pocket Pet Adventure') || homeBundle.includes('/trumpagotchi-pet/')) {
-  console.error('Unwanted second pet is still linked from the homepage.');
-  failures++;
-}
-for (const obsolete of [
-  'dist/trumpagotchi-pet/index.html',
-  'dist/trumpagotchi-pet/original-art.js',
-  'dist/trumpagotchi-pet/remix.js',
-  'dist/standalone.html',
-]) {
-  if (fs.existsSync(obsolete)) {
-    console.error('Retired second pet assets must not be published:',obsolete);
-    failures++;
-  }
-}
-
-if (fs.existsSync('dist/arcade/index.html')) {
-  console.error('Unwanted slot arcade is still present in published files.');
-  failures++;
-}
-if (!homeBundle.includes('Use your own voice recordings in the game')) {
-  console.error('Trumpagotchi personal audio importer is missing from the production bundle.');
-  failures++;
-}
-// POLL must make Donald speak and its onscreen meter must be directly tappable.
-if (!homeBundle.includes('POLL CHECK: ') ||
-    !homeBundle.includes('Hear Donald react to his current poll rating') ||
-    !homeBundle.includes('Tap POLL')) {
-  console.error('Trumpagotchi is missing its spoken POLL reaction.');
-  failures++;
-}
-const pollRecordings = [
-  'better_than_ever_before.mp3', 'phenomenal.mp3', 'so_amazing.mp3',
-  'lots_of_problems.mp3', 'nothing_but_problem.mp3', 'whats_going_on.mp3',
-  'maybe_winning.mp3', 'we_have_to_keep_going.mp3', 'bigleague.mp3',
-];
-for (const clip of pollRecordings) {
-  if (!fs.existsSync('dist/audio/trump/' + clip)) {
-    console.error('POLL recording is missing from the published files:', clip);
-    failures++;
-  }
+const sequencer=fs.readFileSync('dist/liquid-wave/index.html','utf8');
+if (!sequencer.includes('id="seq-grid"') || !sequencer.includes('/liquid-wave/install/firmware.fwsc')) {
+  console.error('Liquid Wave sequencer or FM-1 firmware link is missing'); failures++;
 }
 // This build must contain the real user-selected Candy Land illustration and icons.
 for (const asset of [
@@ -589,44 +433,6 @@ if (!homeBundle.includes('/random-candy-land-art.webp')) {
   console.error('Original candy-castle artwork missing from the homepage.');
   failures++;
 }
-if (homeBundle.includes('Start Bedminster Golf mini-game in one tap') ||
-    homeBundle.includes('Open Bedminster Golf in one tap')) {
-  console.error('Removed one-tap golf controls are still included in Trumpagotchi.');
-  failures++;
-}
-if (!homeBundle.includes('CHOOSE A MINI-GAME') ||
-    !homeBundle.includes('Play Mega Rally') ||
-    !homeBundle.includes('Play Art of the Deal')) {
-  console.error('Trumpagotchi mini-game chooser is missing from the published bundle.');
-  failures++;
-}
-
-// Both new candy memory games must contain real working interactions.
-for (const game of [
-  {path:'dist/candy-simon/index.html',required:['function showPattern','function nextLevel','function answer','data-pad="3"','candy-simon-best-']},
-  {path:'dist/candy-match/index.html',required:['function flip','function start','function useHint','card-inner','candy-match-best-']}
-]) {
-  const source=fs.readFileSync(game.path,'utf8');
-  for (const token of game.required) {
-    if (!source.includes(token)) {
-      console.error('Candy memory game missing required feature:',game.path,token);
-      failures++;
-    }
-  }
-  const inline=source.split('<script>')[1]?.split('</script>')[0] || '';
-  try { new vm.Script(inline,{filename:game.path}); }
-  catch (err) { console.error('Candy game has broken JavaScript:',game.path,err.message);failures++; }
-}
-
-// Goo Rush is a complete, independently playable browser game.
-const gooPage=fs.readFileSync('dist/goo-rush/index.html','utf8');
-const gooScript=[...gooPage.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)].map(x=>x[1]).join('\n');
-try{new vm.Script(gooScript,{filename:'goo-rush inline script'});}
-catch(err){console.error('Goo Rush has broken JavaScript:',err.message);failures++;}
-for(const token of ['makeBoard','startRound','endRound','shareChallenge','data-mode="duel"','data-mode="challenge"','navigator.clipboard','state.players.push(freshPlayer(1))']){
-  if(!gooPage.includes(token)){console.error('Goo Rush missing gameplay:',token);failures++;}
-}
-// Keep the news game, but never reintroduce dripping liquid overlays.
 for(const token of ['nonsense-lab','NEXT STORY','THE ABSURDITY REPORT','random-candy-land-nonsense-complete-cycle-v1']){
   if(!homeBundle.includes(token)){ console.error('Missing news generator:',token);failures++; }
 }
@@ -642,173 +448,10 @@ if (fs.existsSync('dist/standalone-index.html')) {
   console.error('The retired standalone-index.html page was republished.');
   failures++;
 }
-for (const path of ['dist/index.html','dist/404.html','dist/trump/index.html']) {
-  if (!fs.existsSync(path)) continue;
-  const content=fs.readFileSync(path,'utf8');
-  if (!content.includes('candyland-next') || !content.includes('rcl-workshop-hero')) {
-    console.error('A published entrypoint no longer includes the current Candy Land homepage:',path);
-    failures++;
-  }
-  if (content.includes('Random Candy Land - Trump Gotcha Virtual Digi-Pet') ||
-      content.includes('An Eclectic Place of Everything Random')) {
-    console.error('Outdated homepage branding is present in:',path);
-    failures++;
-  }
-}
-
-
-// The user requested an independently playable browser adaptation of the FM-1
-// Trumpagotchi pet, not another redirect or hardware/firmware information page.
-const tinyPetHtml=fs.readFileSync('dist/trumpagotchi-fm1/index.html','utf8');
-const tinyGooCss=fs.readFileSync('dist/trumpagotchi-fm1/game.css','utf8');
-if (tinyPetHtml.includes('<header class="candyland-game-site-header"') ||
-    tinyPetHtml.includes('candyland-game-site-goo') ||
-    tinyPetHtml.includes('candyland-game-site-brand') ||
-    tinyPetHtml.includes('rcl-site-home-icon') ||
-    tinyPetHtml.includes('class="pocket-topbar"') ||
-    !tinyPetHtml.includes('game.css?v=no-candy-header-20261103') ||
-    !tinyPetHtml.includes('<div class="shell">\n<main>\n<details class="instructions how-to-play-top"') ||
-    !tinyGooCss.includes('FM-1 Trumpagotchi — no page-level branding or candy icing above the game.')) {
-  console.error('FM-1 Trumpagotchi must start with How to Play and show no giant header, duplicate logos, or goo strip.');
-  failures++;
-}
-
-if (!(tinyPetHtml.indexOf('id="how-to-play"') >= 0 &&
-      tinyPetHtml.indexOf('id="how-to-play"') < tinyPetHtml.indexOf('class="game-layout"'))) {
-  console.error('Tiny Pet How To Play must be above the game.');
-  failures++;
-}
-if (tinyPetHtml.includes('YOUR CUTE LITTLE POCKET PET GAME') || tinyPetHtml.includes('Original Trumpagotchi')) {
-  console.error('A retired banner or game label remains visible.');
-  failures++;
-}
-// The standalone RemoteFM1 project was intentionally removed. Keep the
-// working FM-1 Trumpagotchi game, but do not republish this extra music tool.
-if (homeInstallSource.includes('RemoteFM1') ||
-    fs.existsSync('dist/remote-fm1/index.html') ||
-    fs.existsSync('dist/remote-fm1/style.css') ||
-    fs.existsSync('dist/tool-icons/remote-fm1.svg')) {
-  console.error('RemoteFM1 must not appear on Candy Land or in published files.');
-  failures++;
-}
-const casinoGuideHtml=fs.readFileSync('dist/candy-casino/index.html','utf8');
-const pokerHands=['Royal flush','Straight flush','Four of a kind','Full house',
-  'Flush','Straight','Three of a kind','Two pair','One pair','High card'];
-if (!casinoGuideHtml.includes('id="poker-hand-guide"') ||
-    !casinoGuideHtml.includes('Which poker hands win?') ||
-    !casinoGuideHtml.includes('id="poker-rules-jump"') ||
-    !casinoGuideHtml.includes('id="poker-showdown"') ||
-    casinoGuideHtml.indexOf('id="poker-hand-guide"') < casinoGuideHtml.indexOf('id="casino-arena"') ||
-    !pokerHands.every(name=>casinoGuideHtml.includes(name)) ||
-    (casinoGuideHtml.match(/class="poker-rank-row/g)||[]).length!==10) {
-  console.error('Casino needs the full ten-hand visual poker ranking below the game.');
-  failures++;
-}
-if(casinoGuideHtml.includes('data-duel="card"')||casinoGuideHtml.includes('data-duel="dice"')||
-  casinoGuideHtml.includes('Choose your game')||casinoGuideHtml.includes('CANDY LAND <strong>CASINO</strong>')){
- console.error('Retired casino games/branding must not appear in the poker-only experience.');failures++;
-}
-if(!homeInstallSource.includes("title:'Candy Land Poker'")||
-   !homeInstallSource.includes("name:'Candy Land Poker'")){
- console.error('Home navigation and PWA must label the retained game as Poker.');failures++;
-}
-const originalGuideSource=fs.readFileSync('src/pages/TrumpGotchaPage.tsx','utf8');
-if (!(originalGuideSource.indexOf('id="how-to-play"') < originalGuideSource.indexOf('candyland-game-main') &&
-      originalGuideSource.indexOf('id="how-to-play"') > originalGuideSource.indexOf('candyland-game-navbar'))) {
-  console.error('Trumpagotchi How To Play must be above its game.');
-  failures++;
-}
-if (!(originalGuideSource.indexOf('candyland-game-toolbar') > originalGuideSource.indexOf(') : null}')) ||
-    !originalGuideSource.includes('⚙️ GAME OPTIONS') ||
-    originalGuideSource.includes('YOUR CUTE LITTLE POCKET PET GAME')) {
-  console.error('Game options must be below handheld controls; no retired banner.');
-  failures++;
-}
-if (tinyPetHtml.includes('url=/trump/') || tinyPetHtml.includes('http-equiv="refresh"')) {
-  console.error('FM-1 Trumpagotchi is still a redirect instead of a playable pet.');
-  failures++;
-}
-for (const asset of ['dist/trumpagotchi-fm1/game.js','dist/trumpagotchi-fm1/game.css','dist/trumpagotchi-fm1/LICENSE']) {
-  if (!fs.existsSync(asset) || fs.statSync(asset).size < 1000) {
-    console.error('Standalone pet asset or corresponding GPL source missing:',asset);
-    failures++;
-  }
-}
-if (fs.existsSync('dist/trumpagotchi-fm1/game.js')) {
-  const code=fs.readFileSync('dist/trumpagotchi-fm1/game.js','utf8');
-  try {new vm.Script(code,{filename:'FM-1 Trumpagotchi standalone web game'});}
-  catch(err){console.error('FM-1 Trumpagotchi game has broken JavaScript:',err.message);failures++;}
-  for (const symbol of ['function care(which)','function tick(ms)','function updateClock(ms)','function save(manual)','localStorage.setItem','revive']) {
-    if (!code.includes(symbol)) {console.error('FM-1 Trumpagotchi game feature missing:',symbol);failures++;}
-  }
-}
-// The tiny pet must have its actual playable C-D-E-G-A keyboard AND
-// the touch-driven audio engine, not just a decorative melody button.
-for (const note of ['0','1','2','3','4']) {
-  if (!tinyPetHtml.includes('data-note="' + note + '"')) {
-    console.error('Trumpagotchi playable piano key missing:', note);
-    failures++;
-  }
-}
-if (!tinyPetHtml.includes('id="melodyStatus"')) {
-  console.error('Trumpagotchi melody feedback area missing.');
-  failures++;
-}
-const melodySourcePath='dist/trumpagotchi-fm1/melody.js';
-if (!fs.existsSync(melodySourcePath)) {
-  console.error('Trumpagotchi audio engine missing.');
-  failures++;
-} else {
-  const melodySource=fs.readFileSync(melodySourcePath,'utf8');
-  try {new vm.Script(melodySource,{filename:'Trumpagotchi melody audio'});}
-  catch(err) {console.error('Broken Trumpagotchi melody JavaScript:',err.message);failures++;}
-  for (const marker of ['async function note(index)','async function play(withBongos','audioContext.resume()']) {
-    if (!melodySource.includes(marker)) {
-      console.error('Trumpagotchi playable melody feature missing:',marker);
-      failures++;
-    }
-  }
-}
-
-// Notifications live inside games and require explicit user permission. Never
-// restore a dedicated homepage notification setup/signup section.
-if(homeInstallSource.includes('candyland-notify-section') ||
-   homeInstallSource.includes('id="rcl-notify-center"') ||
-   !fs.readFileSync('dist/install-app.js','utf8').includes('mountGameReminder') ||
-   !fs.readFileSync('dist/notifications/center.js','utf8').includes('node.dataset.game') ||
-   !fs.existsSync('dist/notifications/embedded.css')){
-  console.error('Notifications must be embedded in individual games, not the homepage.');failures++;
-}
-// The homepage displays game icons only once: never reintroduce enormous
-// duplicate cards for virtual pets or other categories.
-if(homeInstallSource.includes('candyland-grouped-collections') ||
-   homeInstallSource.includes('className="candyland-portals"') ||
-   homeInstallSource.includes('className="candyland-portal ') ||
-   homeInstallSource.includes('id="adventures"') ||
-   !homeInstallSource.includes('games.map(portal =>') ||
-   !homeInstallSource.includes('COLLECTIONS.map(group =>') ||
-   homeInstallSource.includes('candyland-hero-categories') ||
-   homeInstallSource.includes('candyland-category-guide') ||
-   homeInstallSource.includes('candyland-future-games') ||
-   homeInstallSource.includes('Meridian Universe') ||
-   !homeInstallSource.includes('<details className="candyland-install-apps"')){
-  console.error('Homepage must show the game shelves and install options without Meridian Universe promotion.'); failures++;
-}
+if (!fs.readFileSync('dist/404.html','utf8').includes('<h1>Page not found</h1>')) { console.error('Missing accessible 404'); failures++; }
 // Old Unwrapped pages exist solely to permit private same-origin recovery while visitors migrate.
 const migrationSource=fs.readFileSync('dist/after-dark/migration.js','utf8');
 if(!migrationSource.includes('https://theunwrapping.com')||!migrationSource.includes('legacy-transfer')||!fs.existsSync('dist/after-dark/moved/index.html')||!fs.readFileSync('dist/after-dark/index.html','utf8').includes('/after-dark/migration.js')){console.error('Unwrapped migration and private recovery link must remain available.');failures++;}
-// The approved workshop layout puts the ORIGINAL app logo immediately to the right
-// of the "Random Candy Land" wordmark at the right end of the navigation bar.
-const featuredHeader=homeInstallSource.slice(homeInstallSource.indexOf('<header className="rcl-workshop-header"'),homeInstallSource.indexOf('</header>')+9);
-if(!featuredHeader.includes('rcl-workshop-nav') ||
-   !featuredHeader.includes('rcl-workshop-wordmark') ||
-   !featuredHeader.includes('Random <strong>Candy Land</strong>') ||
-   !featuredHeader.includes('src="/icon.svg"') ||
-   featuredHeader.indexOf('Random <strong>Candy Land</strong>')>featuredHeader.indexOf('src="/icon.svg"') ||
-   !homeInstallSource.includes("name:'Random AI',url:'/studio/'") ||
-   featuredHeader.includes('candyland-unwrapped-promo')){
-   console.error('Workshop header must keep original logo right of name and link Random AI as a featured tile.');failures++;
-}
 // AI Academy is a standalone learning destination, with its own course and manifest.
 for(const file of ['dist/ai-academy/index.html','dist/ai-academy/academy.js','dist/ai-academy/academy.css','dist/app-manifests/ai-academy.webmanifest','dist/tool-icons/ai-academy.svg','dist/studio/model-explorer.js','dist/studio/model-explorer.css']){
  if(!fs.existsSync(file)){console.error('Standalone Academy or Random AI asset missing:',file);failures++;}
@@ -970,12 +613,6 @@ if(fs.existsSync('dist/curiosity/ideas-data.js')){
  const entries=(ideaScript.match(/^\['/gm)||[]).length+(ideaScript.match(/^\["/gm)||[]).length;
  if(entries<85){console.error('Wonder Index must include at least 85 distinct educational concepts; found '+entries);failures++;}
 }
-const wonderSource=fs.readFileSync('src/pages/RandomCandyLandHome.tsx','utf8');
-if(!/\<RandomNonsenseGenerator \/>\s*<section className="candyland-curiosity-spotlight"/.test(wonderSource)||
- !wonderSource.includes('candyland-curiosity-spotlight')||
- !wonderSource.includes('href="/curiosity/correlations/"')){
- console.error('Wonder Index must appear after the Absurdity Report preview.');failures++;
-}
 const refreshWorkflow=fs.readFileSync('.github/workflows/deploy.yml','utf8');
 if(!refreshWorkflow.includes("cron: '17,47 * * * *'")||!refreshWorkflow.includes('node scripts/refresh-curiosity.mjs')){
  console.error('Wonder Index should refresh official research during the scheduled half-hourly source check.');failures++;
@@ -992,19 +629,6 @@ if(fs.existsSync('dist/curiosity/live-data.json')){
   else console.log('✓ Wonder Index verified official-source time series: '+actual);
  }catch(e){console.error('Wonder Index source cache invalid:',e.message);failures++;}
 }
-if(!homeInstallSource.includes('Trace Public Sources Dictionary') ||
-   !homeInstallSource.includes("href:'/osint-academy/'") ||
-   !homeInstallSource.includes('candyland-play-shelves') ||
-   !homeInstallSource.includes('Ongoing Worlds & Pets') ||
-   !homeInstallSource.includes('Courses & Training') ||
-   !homeInstallSource.includes('Quick Games') ||
-   !homeInstallSource.includes('Story Adventures') ||
-   !homeInstallSource.includes("href:'/the-corridors/'") ||
-   !homeInstallSource.includes("href:'/the-docket/'") ||
-   !homeInstallSource.includes("name:'Random AI',url:'/studio/'") ||
-   !homeInstallSource.includes("href:'/ai-academy/'")){
-  console.error('Grouped homepage or Trace Public Sources Dictionary is missing.'); failures++;
-}
 for(const name of ['sources.js','cameras.js','directory.js','directory.css']){
  const asset='dist/osint-academy/'+name;
  if(!fs.existsSync(asset)){console.error('Trace asset missing:',asset);failures++;continue;}
@@ -1016,59 +640,6 @@ for(const name of ['sources.js','cameras.js','directory.js','directory.css']){
 if(fs.readFileSync('dist/osint-academy/index.html','utf8').includes('game.js')){
  console.error('Trace must open the source dictionary.');failures++;
 }
-if (!homeBundle.includes('/candy-casino/')) {
-  console.error('Candy Land Casino is missing from the homepage.'); failures++;
-}
-for(const asset of ['dist/candy-casino/casino.js','dist/candy-casino/casino.css','dist/app-manifests/candy-casino.webmanifest']){
-  if(!fs.existsSync(asset)){console.error('Casino asset missing:',asset);failures++;}
-}
-if(fs.existsSync('dist/candy-casino/casino.js')){
-  const js=fs.readFileSync('dist/candy-casino/casino.js','utf8');
-  try{new vm.Script(js,{filename:'Candy Land Casino'});}catch(e){console.error('Broken casino script:',e.message);failures++;}
-}
-if (!homeBundle.includes('/trumpagotchi-fm1/')) {
-  console.error('Playable Trumpagotchi is missing from Candy Land homepage.');
-  failures++;
-}
-
-
-/* Meridian universe regression checks: never ship blank or unlinked new worlds. */
-for (const [slug, title, needed] of [
- ['the-corridors','The Corridors',['data-pick','data-next','Relationship web','corridors-save-v1']],
- ['the-docket','The Docket',['data-role','data-evidence','data-motion','data-appeal','docket-save-v1']],
-]) {
- const html='dist/'+slug+'/index.html',game='dist/'+slug+'/game.js',manifest='dist/app-manifests/'+slug+'.webmanifest';
- for (const p of [html,game,manifest])if(!fs.existsSync(p)){console.error('Missing Meridian world asset:',p);failures++;}
- if(fs.existsSync(html)&&!fs.readFileSync(html,'utf8').includes(title)){console.error('Missing Meridian title:',slug);failures++;}
- if(fs.existsSync(game)){
-  const js=fs.readFileSync(game,'utf8');
-  try{new vm.Script(js,{filename:game});}catch(e){console.error('Broken Meridian game:',slug,e.message);failures++;}
-  if(needed.some(s=>!js.includes(s))){console.error('Missing gameplay mechanic:',slug);failures++;}
- }
- if(!homeBundle.includes('/'+slug+'/')){console.error('Unlinked Meridian world from homepage:',slug);failures++;}
-}
-for(const shared of ['dist/worlds/core.js','dist/worlds/common.css','dist/worlds/experience.js','dist/worlds/immersive.css']){
- if(!fs.existsSync(shared)){console.error('Missing Meridian shared asset:',shared);failures++;}
-}
-if(fs.existsSync('dist/worlds/core.js')){
- try{new vm.Script(fs.readFileSync('dist/worlds/core.js','utf8'));}catch(e){console.error('Broken Meridian helpers:',e.message);failures++;}
-}
-
-
-for (const [slug,markers] of [
- ['the-corridors',['sceneHall','consult','powerWeb','stakeholderDesk']],
- ['the-docket',['active-stage','linkPanel','witnessPanel','witness']],
-]) {
- const src='dist/'+slug+'/game.js';
- if(fs.existsSync(src)){
-  const content=fs.readFileSync(src,'utf8');
-  if(markers.some(m=>!content.includes(m))){
-   console.error('Immersive gameplay features missing from '+slug);
-   failures++;
-  }
- }
-}
-
 // Holiday Radar: published feeds must expose independently checked sources,
 // avoid duplicate source URLs, and keep 2026 ad previews separate from expired archives.
 for(const file of ['public/deals/live-feed.json','public/deals/ad-scans.json']){

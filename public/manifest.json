@@ -1,13 +1,13 @@
 {
-  "name": "Random Candy Land — Play & Discovery",
+  "name": "Random Candy Land",
   "short_name": "RandomCandyLand",
-  "description": "Explore Random Candy Land: playful games, interactive stories, curiosity, learning and personal discovery.",
+  "description": "Find free outings, shop Candy Cart deals, catch up on the news, and explore creative and research tools.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#7426a9",
-  "theme_color": "#f96db8",
+  "background_color": "#fffaf1",
+  "theme_color": "#fffaf1",
   "icons": [
     {
       "src": "/icon-192.png?v=candy-logo-no-white-3",
@@ -25,29 +25,20 @@
   "id": "/",
   "shortcuts": [
     {
-      "name": "Tiny Pet",
-      "url": "/trumpagotchi-fm1/",
-      "description": "Trumpagotchi Tiny Pet"
+      "name": "Free & Cheap Experiences",
+      "url": "/freebies/?view=experiences"
     },
     {
-      "name": "Pocket Pet",
-      "url": "/trump/",
-      "description": "Donald’s Pocket Pet"
+      "name": "Free & Cheap Things",
+      "url": "/freebies/?view=things"
     },
     {
-      "name": "Goo Rush",
-      "url": "/goo-rush/",
-      "description": "Goo Rush Candy Arcade"
+      "name": "Candy Cart",
+      "url": "/deals/"
     },
     {
-      "name": "Candy Simon",
-      "url": "/candy-simon/",
-      "description": "Candy Simon Says"
-    },
-    {
-      "name": "Candy Match",
-      "url": "/candy-match/",
-      "description": "Candy Match"
+      "name": "News in a Nutshell",
+      "url": "/news/"
     }
   ]
 }
