@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:58:56Z",
+  "updatedAt": "2026-12-16T12:56:36Z",
   "offers": [
     {
       "id": "dc-folger-holiday-films-202612",
@@ -233,27 +233,6 @@
       "terms": "Free admission; no passes needed. Parking and optional purchases not included. Closed December 25; no special guided tour claimed.",
       "eventStart": "2026-04-18",
       "eventEnd": "2028-11-26",
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-hotbed-new-material-dec14-15-2026",
-      "title": "Free All New stand-up comedy at Hotbed",
-      "category": "Comedy tickets",
-      "brand": "Hotbed",
-      "description": "December 14 and 15, 2026, 8 p.m. ET, 2477 18th St NW, Washington, DC. Local stand-up comics try out fresh material.",
-      "url": "https://www.hotbedcomedydc.com/events",
-      "sourceUrl": "https://www.hotbedcomedydc.com/events",
-      "source": "Hotbed official event calendar",
-      "costType": "Eligibility required",
-      "region": "Washington, DC",
-      "expiration": "2026-12-15",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "Free show; age 21+ with physical ID. First-come seating, standing room after seats fill. Bar opens 7 p.m.; showroom doors about 20 minutes before show. Registration link on venue calendar; capacity, end time, parking and drink minimum not specified. Optional drinks cost extra.",
-      "eventDates": [
-        "2026-12-14",
-        "2026-12-15"
-      ],
       "setting": "indoor"
     },
     {
