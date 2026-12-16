@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Cast, Compass, GraduationCap, Headphones, Image, ChevronLeft, ChevronRight, Pause, Play, ShoppingBag, Sparkles, Ticket } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Compass, GraduationCap, Headphones, Image, ChevronLeft, ChevronRight, Pause, Play, ShoppingBag, Sparkles, Ticket } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { RandomNonsenseGenerator } from '../components/RandomNonsenseGenerator';
 import '../workshop.css';
@@ -13,7 +13,6 @@ const studios: Destination[] = [
 const music: Destination[] = [
   { name: 'Liquid Wave', href: '/liquid-wave/', description: 'Build a song on the eight-track music sequencer.', icon: AudioLines },
   { name: 'LM Pastel', href: '/lm-pastel/', description: 'Open your local music library and visualizer.', icon: Headphones },
-  { name: 'Liquid Cast', href: '/liquid-cast/', description: 'Find streaming titles and cast supported media.', icon: Cast },
 ];
 const research: Destination[] = [
   { name: 'TRACE', href: '/osint-academy/', description: 'Find public records, explore camera directories, and keep research notes.', icon: Compass },

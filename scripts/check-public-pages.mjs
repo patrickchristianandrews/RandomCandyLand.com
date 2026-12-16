@@ -101,7 +101,7 @@ function isValidRetiredRedirect(full,markup){
  return true; // Broken retired redirects are still failures above.
 }
 // Private input pages include LM Pastel, which imports personal audio files. Keep these free of analytics.
-const privateInputPages = new Set(['dist/404.html','dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/after-dark/moved/index.html']);
+const privateInputPages = new Set(['dist/404.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/after-dark/moved/index.html']);
 const analyticsId = 'GTM-TQRDB5KL';
 function verifyAnalytics(dir) {
   if (!fs.existsSync(dir)) return;
