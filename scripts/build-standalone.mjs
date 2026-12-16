@@ -41,6 +41,7 @@ function installSitePresentation(dir) {
    if(position<0)throw Error('Cannot add sharing to HTML without body: '+file);
    html=html.slice(0,position)+'<script src="/share-page.js?v=sitewide-2" defer></script>'+html.slice(position);
   }
+  html=html.replace(/<\/body\s*>/i,'<script src="/mascot-visits.js" defer></script>$&');
   fs.writeFileSync(file,html,'utf8');
  }
 }

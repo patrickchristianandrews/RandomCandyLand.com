@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Cast, Compass, GraduationCap, Headphones, Image, Search, Sparkles, Ticket } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Cast, Compass, GraduationCap, Headphones, Image, ChevronLeft, ChevronRight, Pause, Play, ShoppingBag, Sparkles, Ticket } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { RandomNonsenseGenerator } from '../components/RandomNonsenseGenerator';
 import '../workshop.css';
@@ -18,7 +18,6 @@ const music: Destination[] = [
 const research: Destination[] = [
   { name: 'TRACE', href: '/osint-academy/', description: 'Find public records, explore camera directories, and keep research notes.', icon: Compass },
   { name: 'Executive Directory', href: '/executive-directory/', description: 'Find the right contact to escalate a customer service issue.', icon: BookOpen },
-  { name: 'Sherlock', href: '/sherlock/', description: 'Look up a public username across websites.', icon: Search },
 ];
 const shoppingLinks = [
   ['All deals', '/deals/all/'], ['Fire Deals', '/deals/community/'], ['Retailer ads', '/deals/ad-scans/'],
@@ -101,8 +100,65 @@ function InstallApps() {
   </details>;
 }
 
-function Mascot({name, image}: {name: string; image: string}) {
-  return <figure className={'hero-mascot '+image}><img src={'/mascots/'+image+'-original.svg'} width="136" height="136" alt="" /><figcaption>{name}</figcaption></figure>;
+const features = [
+  { label:'Things and Fun', icon:Ticket, title:'Free finds &', accent:'local outings.', color:'#f9e9da',
+    copy:'Find a comedy night, a movie screening, or a new place to explore. Browse freebies to take home, too.',
+    links:[['Experiences','/freebies/?view=experiences'],['Free things','/freebies/?view=things']] },
+  { label:'Candy Cart', icon:ShoppingBag, title:'Hot deals &', accent:'weekly ads.', color:'#fae1e3',
+    copy:'See which deals shoppers are excited about, then flip through the latest retailer ads.',
+    links:[['Fire Deals','/deals/community/'],['Browse ads','/deals/ad-scans/']] },
+  { label:'News & discovery', icon:BookOpen, title:'Big stories,', accent:'curious finds.', color:'#e3eee6',
+    copy:'Catch up on the headlines or explore surprising connections in psychology and everyday life.',
+    links:[['Read news','/news/'],['Wonder Index','/curiosity/']] },
+  { label:'Music & media', icon:AudioLines, title:'Make beats,', accent:'play music.', color:'#e5e7f9',
+    copy:'Layer eight tracks in Liquid Wave or bring your own music to life with the LM Pastel visualizer.',
+    links:[['Liquid Wave','/liquid-wave/'],['LM Pastel','/lm-pastel/']] },
+  { label:'Creative tools', icon:Sparkles, title:'Start a chat,', accent:'make art.', color:'#f4e3f5',
+    copy:'Brainstorm with Random AI, then turn your favorite idea into a picture in Image Studio.',
+    links:[['Chat with AI','/studio/'],['Image Studio','/image-studio/']] },
+  { label:'Research', icon:Compass, title:'Find records', accent:'& contacts.', color:'#f6edce',
+    copy:'Explore public records with TRACE or find someone who can help resolve a customer service issue.',
+    links:[['Open TRACE','/osint-academy/'],['Find a contact','/executive-directory/']] },
+];
+
+function FeaturedLinks() {
+  const [current, setCurrent] = useState(0);
+  const [playing, setPlaying] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [hover, setHover] = useState(false);
+  useEffect(() => {
+    if (!playing || hover) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden) setCurrent(i => (i+1) % features.length);
+    }, 7000);
+    return () => clearInterval(timer);
+  }, [playing, hover]);
+  function step(direction: number) {
+    setPlaying(false);
+    setCurrent(i => (i+direction+features.length) % features.length);
+  }
+  return <section id="finds" className="finds-hero" aria-label="Featured destinations" aria-roledescription="carousel"
+    style={{backgroundColor:features[current].color}} onFocus={e => {
+      if (e.target.matches(':focus-visible') && !e.currentTarget.contains(e.relatedTarget)) setPlaying(false);
+    }}>
+    <div className="feature-controls">
+      <button type="button" aria-label={playing?'Pause rotation':'Start rotation'} onClick={()=>setPlaying(!playing)}>{playing?<Pause />:<Play />}</button>
+      <button type="button" aria-label="Previous feature" onClick={()=>step(-1)}><ChevronLeft /></button>
+      <span>{current+1} / {features.length}</span>
+      <button type="button" aria-label="Next feature" onClick={()=>step(1)}><ChevronRight /></button>
+    </div>
+    <div className="feature-stack" aria-live={playing?'off':'polite'}
+      onPointerEnter={e=>setHover(e.pointerType==='mouse')} onPointerLeave={()=>setHover(false)}
+      onPointerDown={()=>setPlaying(false)} onFocus={()=>setPlaying(false)}>
+      {features.map(({label,icon:Icon,title,accent,copy,links},i)=>
+        <div className="hero-copy" key={label} aria-hidden={i!==current}>
+          <span className="feature-label"><Icon size={16} />{label}</span>
+          <h1>{title}<br /><em>{accent}</em></h1>
+          <p>{copy}</p>
+          <div className="hero-buttons">{links.map(([caption,url],j)=>
+            <a key={url} className={j?'button-secondary':'button-primary'} href={url}>{caption}{j?<ArrowUpRight />:<ArrowRight />}</a>)}</div>
+        </div>)}
+    </div>
+  </section>;
 }
 
 export function RandomCandyLandHome() {
@@ -113,18 +169,7 @@ export function RandomCandyLandHome() {
       <nav className="main-nav" aria-label="Main navigation">{sections.map(([name,url])=><a href={url} key={url}>{name}</a>)}</nav>
     </header>
     <main className="home-wrap">
-      <section id="finds" className="finds-hero" aria-labelledby="finds-title">
-        <div className="hero-copy"><span className="feature-label"><Ticket size={16} />Things and Fun</span>
-          <h1 id="finds-title">Free finds &amp;<br /><em>local outings.</em></h1>
-          <p>Find a comedy night, a movie screening, or a new place to explore. Looking for something to take home? Browse freebies and deals.</p>
-          <div className="hero-buttons"><a className="button-primary" href="/freebies/?view=experiences">Find an experience <ArrowRight /></a><a className="button-secondary" href="/freebies/?view=things">Browse free things <ArrowUpRight /></a></div>
-        </div>
-        <div className="hero-art" aria-label="Tidbit and Sugarfoot, the Random Candy Land mascots">
-          <span className="sky-sun" aria-hidden="true" /><span className="sky-cloud" aria-hidden="true" /><span className="sky-cloud small" aria-hidden="true" />
-          <span className="hill far" aria-hidden="true" /><span className="hill near" aria-hidden="true" /><span className="hill bottom" aria-hidden="true" />
-          <div className="mascot-pair"><Mascot name="Tidbit" image="tidbit" /><Mascot name="Sugarfoot" image="sugarfoot" /></div>
-        </div>
-      </section>
+      <FeaturedLinks />
       <DealPreview />
       <section className="home-section" id="discovery" aria-labelledby="discovery-title">
         <div className="section-head"><h2 id="discovery-title">News &amp; discovery</h2></div>

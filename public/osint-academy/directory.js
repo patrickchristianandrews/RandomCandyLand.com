@@ -12,7 +12,6 @@ const tools=[
  ['Seekr','Discovery','Self-hosted','seekr-osint/seekr','Multi-purpose OSINT toolkit with a web interface.'],
  ['OSINT Framework','Discovery','Web','lockfale/OSINT-Framework','Browse tools by research category.'],
  ['OSINT tools catalog','Discovery','Directory','HowToFind-bot/osint-tools','Open-source tools grouped by research task.'],
- ['Sherlock','Accounts','CLI','sherlock-project/sherlock','Check whether a public username appears on supported platforms.'],
  ['Maigret','Accounts','CLI','soxoj/maigret','Find potential public username matches for manual verification.'],
  ['Namechecker list','Accounts','Directory','soxoj/osint-namecheckers-list','Compare username lookup tools and services.'],
  ['xurlfind3r','Domains','CLI','hueristiq/xurlfind3r','Discover indexed URLs for a domain using passive sources.'],
@@ -112,7 +111,7 @@ function catalogPage(){
  const categories=['All',...new Set(tools.map(t=>t[1]))];
  const items=[...tools,...state.catalog].filter(t=>(state.filter==='All'||t[1]===state.filter)&&t.join(' ').toLowerCase().includes(state.search.toLowerCase()));
  return heading('Tool Directory','Find browser tools and open-source projects by category. CLI and self-hosted tools run separately.')+
- `<section class="card"><div class="row spread"><h2>Browse tools</h2>${button('GitHub OSINT topic','https://github.com/topics/osint-tools')}</div><form id="tool-search"><label>Search directory<input name="search" value="${attr(state.search)}" placeholder="e.g. archives, domains, or Sherlock"></label><button>Filter directory</button> <button type="button" data-refresh>Fetch GitHub topic projects</button></form><div class="chips">${categories.map(c=>`<button class="chip" data-category="${c}" aria-pressed="${state.filter===c}">${c}</button>`).join('')}</div>${statusHTML()}</section>
+ `<section class="card"><div class="row spread"><h2>Browse tools</h2>${button('GitHub OSINT topic','https://github.com/topics/osint-tools')}</div><form id="tool-search"><label>Search directory<input name="search" value="${attr(state.search)}" placeholder="e.g. archives or domains"></label><button>Filter directory</button> <button type="button" data-refresh>Fetch GitHub topic projects</button></form><div class="chips">${categories.map(c=>`<button class="chip" data-category="${c}" aria-pressed="${state.filter===c}">${c}</button>`).join('')}</div>${statusHTML()}</section>
  <div class="tiles section">${items.map(([name,category,type,url,description])=>`<article class="card"><span class="tag">${esc(category)} · ${esc(type)}</span><h3>${esc(name)}</h3><p>${esc(description)}</p><div class="row section">${button('Open project',url.startsWith('https://')?url:'https://github.com/'+url)}</div></article>`).join('')||'<p>No matching tools.</p>'}</div>`;
 }
 function casesPage(){
@@ -201,7 +200,7 @@ async function refreshCatalog(){
   if(!response.ok)throw Error('GitHub returned HTTP '+response.status+'.');
   const data=await response.json();
   const known=new Set(tools.map(t=>t[3].toLowerCase()));
-  state.catalog=(data.items||[]).filter(i=>/^[\w.-]+\/[\w.-]+$/.test(i.full_name)&&!known.has(i.full_name.toLowerCase())).map(i=>[i.full_name,'Discovery','GitHub',i.full_name,i.description||'Open-source OSINT project.']);
+  state.catalog=(data.items||[]).filter(i=>/^[\w.-]+\/[\w.-]+$/.test(i.full_name)&&!/[/]sherlock$/i.test(i.full_name)&&!known.has(i.full_name.toLowerCase())).map(i=>[i.full_name,'Discovery','GitHub',i.full_name,i.description||'Open-source OSINT project.']);
   status('Loaded '+state.catalog.length+' additional projects.');render();
  }catch(error){status((error.message||'GitHub is unavailable.')+' The curated directory is available.');}
 }
