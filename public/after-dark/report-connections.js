@@ -275,11 +275,18 @@ function highlightsReport(root){
 // Remove duplicate general guidance, while retaining every original answer in the appendices
 // and every topic's own specific meaning, evidence links and boundary information.
 function consolidateFull(root){
- const repeated=/^(Some possibilities include sensation, attention, trust, novelty|An interest can be part of healthy adult sexuality|Partner responses are independent\.|Reconsider or seek professional support if it involves pressure)/;
+ const repeated=/^(Some possibilities include sensation, attention, trust, novelty|An interest can be part of healthy adult sexuality|Partner responses are independent\.|Reconsider or seek professional support if it involves pressure|This interest was specifically named in an answer you selected|These are optional, named possibilities inspired by the interest)/;
  for(const card of root.querySelectorAll('article.report-interest')){
   for(const p of card.querySelectorAll(':scope > p'))if(repeated.test(p.textContent)){
    const heading=p.previousElementSibling;if(heading?.tagName==='H4'&&/Possible origins|Comfort, safety and limits/.test(heading.textContent)&&p.nextElementSibling?.tagName!=='P')heading.remove();
    p.remove();
+  }
+  // These general questions and the generic opener are shared by all profiles.
+  // Keep the topic-specific reflection question, meaningful theme-specific prompts,
+  // and individual safety / fantasy-only guidance on each card.
+  for(const sentence of card.querySelectorAll(':scope > .report-script'))if(/I learned about .*I don.t expect you/.test(sentence.textContent))sentence.remove();
+  for(const li of card.querySelectorAll(':scope > ul:not(.report-evidence):not(.report-lenses):not(.report-related):not(.report-idea-list) > li')){
+   if(/^(What would help you feel safe saying yes|Would this be enjoyable only as imagination|What is an unambiguous no)/.test(li.textContent))li.remove();
   }
   for(const list of card.querySelectorAll('.report-evidence')){
    const entries=[...list.querySelectorAll(':scope > li')];if(entries.length<3)continue;
@@ -312,7 +319,10 @@ function consolidateFull(root){
   }
  }
  const limits=[...root.querySelectorAll(':scope > section')].find(x=>x.querySelector(':scope > h2')?.textContent.startsWith('07 ·'));
- if(limits)add(limits,'p','report-muted','Common guidance applies to every profile: possible influences are not verified causes. Respect freely given consent, safety, boundaries and fantasy-only choices; seek qualified support for distress, impairment or risk. All saved answers remain in the appendices.');
+ if(limits){
+  add(limits,'p','report-muted','Common guidance applies to every profile: a directly named choice is stronger evidence than broad theme matching, but neither choice establishes willingness to act. Ideas are optional. Possible influences are not verified causes. Respect freely given consent, safety, boundaries and fantasy-only choices; seek qualified support for distress, impairment or risk. All saved answers remain in the appendices.');
+  add(limits,'p','report-muted','For any topic you want to discuss, try: “I’m reflecting on this topic. I don’t expect you to agree or participate. Would you be comfortable talking about it?” Ask what would help both people say yes, maybe, or no without pressure; what belongs only in imagination; and what information is needed before deciding anything.');
+ }
 }
 // Evidence cards are built exclusively from saved selections, not inferred traits.
 function discovery(d,interactive=false){
@@ -400,7 +410,7 @@ function editorialReference(root,d){
   if(!chosen(item)){
    const title=card.querySelector('h3')?.textContent||item.name;
    const intro=card.querySelector('.report-lead')?.textContent||item.description||'';
-   const unique=item.psych||'';
+   const unique=item.psychology||item.psych||'';
    const simple=make('article','report-reference-card');simple.dataset.reportInterest=item.id;
    add(simple,'h4','',title);add(simple,'p','report-muted','Unconfirmed suggestion — not a stated preference');
    if(intro)add(simple,'p','',intro);
@@ -409,6 +419,28 @@ function editorialReference(root,d){
    if(references.length)add(simple,'p','report-muted','Evidence: '+references.join(' | '));
    card.replaceWith(simple);
   }
+ }
+ // The matrix preserves every question reference and one concrete answer per cell.
+ // Avoid printing identical full response sentences in several rows; the original
+ // selected answer text, notes and stated intentions remain in the appendices.
+ for(const box of root.querySelectorAll('.report-cross-matrix .report-cross-evidence')){
+  const details=box.querySelector('.report-cross-more');
+  const answers=[...box.querySelectorAll('.report-cross-response')];
+  const all=[...answers,...(details?.querySelectorAll('li')||[])];
+  const refs=[...new Set(all.map(x=>x.textContent.match(/^Q(\d+)/)?.[1]).filter(Boolean).map(Number))].sort((a,b)=>a-b);
+  if(!refs.length)continue;
+  answers.slice(1).forEach(x=>x.remove());details?.remove();
+  add(box,'p','report-cross-small','Question references: '+refs.join(', ')+'. See the corresponding answer appendix.');
+ }
+ const matrixIntro=root.querySelector('.report-cross-matrix > p.report-muted');
+ if(matrixIntro)matrixIntro.textContent='Every supported theme appears below. Each cell retains one answer example and all contributing question numbers. Full answer wording appears in the matching appendices.';
+ // The separate optional-topic module has names, specific descriptions and thematic
+ // explanations. Its repeated raw answer quotes and repeated disclaimers are
+ // already carried by the connection matrix and module introduction.
+ for(const card of root.querySelectorAll('.report-discover-card')){
+  card.querySelectorAll('.report-discover-answer,.report-discover-eyebrow').forEach(x=>x.remove());
+  for(const p of card.querySelectorAll('p.report-muted'))if(p.textContent.startsWith('Why explore it?'))p.remove();
+  card.classList.add('report-discover-compact');
  }
  // Consolidate repeated activity evidence by retaining the actual original selections
  // in the appendices and the theme links in a compact index.

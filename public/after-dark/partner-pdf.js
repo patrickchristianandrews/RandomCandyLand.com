@@ -38,7 +38,7 @@ function topic(root,title,label,description){
  if(description)add(c,'p',description);
  root.append(c);return c;
 }
-function identified(d){return(d.interests||[]).filter(x=>x.directSelection||x.specificSelected)}
+function identified(d){return(d.interests||[]).filter(x=>x.directSelection>0||x.specificSelected)}
 function build(){
  const d=data();if(!d||(!d.direct?.answered&&!d.psych?.answered))throw Error('Answer at least one quiz question first.');
  if(!selected.size)throw Error('Choose at least one section to share.');
@@ -85,7 +85,7 @@ function build(){
      const preferences=(d.direct.specificSelections||[]).filter(x=>x.context!=='Adult media watched / imagined'&&(x.interests||[]).includes(item.name));
      const chosen=[...new Set(preferences.map(x=>x.intentLabel).filter(x=>x&&x!=='Not specified'))];
      if(chosen.length)add(c,'p','How I described my interest: '+chosen.join(' / '),'partner-report-status');
-     if(selected.has('themes')&&item.psych)add(c,'p','Optional interpretation I chose to share: '+item.psych,'partner-pdf-muted');
+     if(selected.has('themes')&&(item.psychology||item.psych))add(c,'p','Possible meaning to discuss: '+(item.psychology||item.psych),'partner-pdf-muted');
      // Common conversation guidance appears once in the conversation section below.
    }
   }
@@ -153,9 +153,10 @@ function build(){
   const s=section(root,'Things we could chat about','There is nothing we have to decide after reading this.');
   // Avoid revealing named interests through conversation prompts when the interests section is excluded.
   const identifiedItems=selected.has('interests')?identified(d).slice(0,8):[];
-  for(const x of identifiedItems){
-   const c=topic(s,x.name,'A conversation starter');
-   bullets(c,['What about this topic interests or puzzles us?', 'Would either of us prefer it to stay a fantasy or just an idea?']);
+  if(identifiedItems.length){
+   add(s,'p','Pick one of these topics only if we both want to talk about it:');
+   bullets(s,identifiedItems.map(x=>x.name));
+   add(s,'p','For whichever topic we choose, ask once: What about it interests or puzzles us? Would either person rather keep it as fantasy, an idea, or a private topic?');
   }
   bullets(s,['What makes each of us feel comfortable and heard?','What topics would we rather skip?','How can we talk openly without pressure or assumptions?']);
  }

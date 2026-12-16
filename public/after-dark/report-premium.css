@@ -196,3 +196,26 @@
 /* Editorial pass: preserve body text size; reduce decorative padding and redundant borders. */
 .report-editorial-index th small{display:block;font-size:10px;font-weight:500;margin-top:4px}.report-reference-card{padding:9px 12px;border-bottom:1px solid #dfcddd}.report-reference-card h4{margin:0 0 5px}.report-reference-card p{margin:3px 0 5px}
 @media print{body.print-notebook.print-detailed-report #print-document .report-section{margin:4mm 0 5mm!important}body.print-notebook.print-detailed-report #print-document .report-section>h2{margin:2mm 0 3mm!important}body.print-notebook.print-detailed-report #print-document .report-interest{padding:3mm 4mm!important;margin:3mm 0!important}body.print-notebook.print-detailed-report #print-document .report-interest h4{padding:1mm 2mm!important;margin:2.5mm 0 1mm!important}body.print-notebook.print-detailed-report #print-document .report-discovery-card{padding:2mm 3mm!important;margin:1.5mm 0!important}body.print-notebook.print-detailed-report #print-document .report-reference-card{padding:2mm 1mm!important;margin:1mm 0!important;break-inside:avoid!important}body.print-notebook.print-detailed-report #print-document .report-reference-card p{margin:1mm 0!important}body.print-notebook.print-detailed-report #print-document .report-editorial-index td p{margin:0 0 1mm!important}body.print-notebook.print-detailed-report #print-document .report-editorial-index th small{font-size:8pt!important}body.print-notebook.print-detailed-report #print-document .partner-report-section{padding:3mm 5mm!important}body.print-notebook.print-detailed-report #print-document .partner-report-card{padding:2mm 3mm!important;margin:2mm 0!important}body.print-notebook.print-detailed-report #print-document .partner-report-cover{padding:5mm 6mm!important}}
+
+
+/* Council editorial pass: keep typography intact, remove repeated framing space.
+   Compact evidence still carries a complete answer record and original topic details. */
+.report-discover-card.report-discover-compact{padding:9px 12px;margin:7px 0}
+.report-discover-compact h5{margin:0 0 4px}
+.report-discover-compact p{margin:3px 0}
+@media print{
+ body.print-notebook.print-detailed-report #print-document .report-highlights-edition .report-section{margin:2.5mm 0 3mm!important;padding:2.5mm 4mm!important}
+ body.print-notebook.print-detailed-report #print-document .report-highlights-edition .report-footer{margin-top:2mm!important;padding:1.5mm 0!important}
+ body.print-notebook.print-detailed-report #print-document .report-highlights-edition .report-section>h2{break-after:avoid!important;page-break-after:avoid!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-section{margin:3mm 0 3mm!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-interest-compact{padding:2.5mm 3mm!important;margin:2mm 0!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-interest h4{margin:1.8mm 0 .8mm!important;padding:.75mm 1.5mm!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-interest .report-related,
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-interest .report-idea-list{padding:1.5mm 2mm 1.5mm 6mm!important;margin:1mm 0 2mm!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-interest .report-idea-list li{margin:1mm 0!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-discover-card.report-discover-compact{padding:2mm 3mm!important;margin:1.5mm 0!important;break-inside:avoid!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-discover-card.report-discover-compact p{margin:1mm 0!important}
+ body.print-notebook.print-detailed-report #print-document .report-comprehensive-edition .report-reference-card{padding:1mm .5mm!important;margin:.6mm 0!important}
+ body.print-notebook.print-detailed-report #print-document .partner-pdf-report .partner-report-section{padding:2.5mm 4mm!important}
+ body.print-notebook.print-detailed-report #print-document .partner-pdf-report .partner-report-list li{margin:1mm 0!important}
+}

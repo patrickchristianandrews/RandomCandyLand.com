@@ -130,13 +130,13 @@ function renderInterest(parent,item,index,data){
  add(article,'p','INTEREST PROFILE '+(index+1)+' · '+item.category,'report-kicker');
  add(article,'h3',item.name);
  const status=add(article,'p',item.confidenceType+' · '+item.illustrativeFit+'% illustrative exploration fit','report-status');
- if(item.directSelection===0)status.append(document.createTextNode(' · Not a declared preference'));
+ if(!(item.directSelection>0||item.specificSelected))status.append(document.createTextNode(' · Not a declared preference'));
  add(article,'p',item.description,'report-lead');
  add(article,'h4','1. What the results actually indicate');
  add(article,'p',interestReason(item,data,Boolean(data.psychSuggestions.find(q=>q.id===item.id))));
  add(article,'p','Why it appears in this report: '+item.source+'. '+connectionParagraph(item,data,data.direct.answered>0,data.psych.answered>0));
  add(article,'h4','2. The psychology tied to this specific interest');
- if(item.psych)add(article,'p',item.psych);
+ if(item.psychology||item.psych)add(article,'p',item.psychology||item.psych);
  const related=item.themeTags.filter(tag=>data.lenses[tag]).sort((a,b)=>(data.axes.combined[b]||0)-(data.axes.combined[a]||0)).slice(0,4);
  const explanations=el('ul','', 'report-lenses');
  for(const t of related){
@@ -211,13 +211,16 @@ function build(){
  add(cover,'p','A closer look at what interests you, the themes behind your answers, and the questions worth exploring further. Your choices stay yours.','report-lead');
  add(cover,'p','Prepared '+new Date(data.created).toLocaleDateString()+' · Private / for personal reflection','report-muted');
  const coverStats=el('div',undefined,'report-cover-stats');
- for(const [value,label] of [[data.direct.answered+'/'+data.direct.questions.length,'Direct answers'],[data.psych.answered+'/32','Psychology answers'],[data.interests.length,'Named interest profiles']]){
+ const namedCount=(data.interests||[]).filter(x=>x.directSelection>0||x.specificSelected).length;
+ const suggestedCount=(data.interests||[]).filter(x=>!(x.directSelection>0||x.specificSelected)).length;
+ for(const [value,label] of [[data.direct.answered+'/'+data.direct.questions.length,'Direct answers'],[data.psych.answered+'/32','Psychology answers'],[namedCount,'Directly named interests']]){
   const box=el('div',undefined,'report-cover-stat');
   add(box,'strong',value);
   add(box,'span',label);
   coverStats.append(box);
  }
  cover.append(coverStats);
+ add(cover,'p',suggestedCount+' additional profiles are unconfirmed reading suggestions, not named interests.','report-muted');
  const roadmap=el('div',undefined,'report-roadmap');
  add(roadmap,'strong','INSIDE YOUR REPORT');
  add(roadmap,'p','Your Answers, Unwrapped · Whole-person synthesis across everyday life and intimacy · Multiple psychological perspectives · Theme interplay and apparent contradictions · Evidence-linked connection matrix · Communication scripts and practical experiments · Interest and boundary profiles · Conversation guides · Original 101-question answer records · Explanation and limitations');
@@ -339,8 +342,8 @@ for(const [label,description,tags] of pathways){
 }
 const declared=section(doc,'Confirmed selections, unconfirmed suggestions and fantasy-only boundaries',
  'Direct choices have priority. Never confuse a suggestion with something you told us you want.');
-const chosen=(data.interests||[]).filter(x=>x.directSelection||x.specificSelected);
-const unconfirmed=(data.interests||[]).filter(x=>!x.directSelection&&!x.specificSelected);
+const chosen=(data.interests||[]).filter(x=>x.directSelection>0||x.specificSelected);
+const unconfirmed=(data.interests||[]).filter(x=>!(x.directSelection>0||x.specificSelected));
 add(declared,'h3','Topics named or directly selected ('+chosen.length+')');
 if(chosen.length)list(declared,chosen.map(x=>x.name+' - '+(x.directSelection===2?'Interested':x.directSelection===1?'Curious':'Specifically selected')));else add(declared,'p','No directly named topics yet.');
 add(declared,'h3','Suggestions for reading, not confirmed preferences ('+unconfirmed.length+')');

@@ -7,10 +7,43 @@ const btn=(label,cb,cls='btn')=>{const b=make('button',label,cls);b.type='button
 const selectedPsych=new Set(),selectedSex=new Set(),knownPsych=new Set();
 let showPsych=true,showSex=false,showToys=false,panel=null,preview=null,message=null,reviewedText=null;
 let refreshQuizChoices=()=>{};
+let autoSelectPsych=true;
 function summaryData(){return window.AfterDarkCanonicalReport?.buildData?.()||null;}
 function selectedQuestions(data){return(data?.psych?.questions||[]).filter(q=>q.selected?.length).map(q=>({
- id:'p'+q.number,heading:q.question,answer:q.selected.map(x=>x.text).join(' / ').slice(0,320),axes:[...new Set(q.selected.flatMap(x=>x.axes))],number:q.number
+ id:'p'+q.number,heading:q.question,answer:q.selected.map(x=>x.text).join(' / ').slice(0,320),axes:[...new Set(q.selected.flatMap(x=>x.axes))],number:q.number,options:q.selected
  }));}
+// Use explicit, topic-relevant answers from different shared questions. A catch-all
+// option is still shown in the selected-answer record, but cannot support a positive inference.
+const vague=/^(?:none of these|neither\b|all three|no particular\b|either, depending|something less intense|a calm or different kind of energy|i would rather skip)/i;
+const strongest={
+ trust:[19,28,29,6,2,27,32],attachment:[20,25,23,9,24,3],
+ affirmation:[3,7,12,15,17,23,24,31],anticipation:[5,6,32,27,4,18,31],
+ sensation:[9,10,13,20,25,27,31],control:[2,16,4,7,19,28],
+ novelty:[26,6,32,2,16,17],narrative:[27,19,7,21,26,29],
+ aesthetics:[12,23,4],ritual:[4,28,23,24,32]
+};
+function evidenceChoices(permitted, themes, limit=4){
+ const ranked=Object.keys(themes).map(axis=>{
+  const priorities=strongest[axis]||[];
+  const choices=permitted.flatMap(q=>{
+   const evidence=(q.options||[]).filter(x=>x.axes?.includes(axis)&&!vague.test(x.text.trim()));
+   if(!evidence.length)return [];
+   const priority=priorities.indexOf(q.number);
+   // Prefer questions actually asking about this topic, rather than broad incidental co-tags.
+   const score=(priority<0?0:100-priority*8)+Math.min(3,evidence.length);
+   return [{axis,q,evidence,score}];
+  }).sort((a,b)=>b.score-a.score||a.q.number-b.q.number);
+  return {axis,choices,quality:choices[0]?.score||0,count:choices.length};
+ }).filter(x=>x.count).sort((a,b)=>b.quality-a.quality||b.count-a.count||a.axis.localeCompare(b.axis));
+ const used=new Set(),picked=[];
+ for(const theme of ranked){
+  const match=theme.choices.find(x=>!used.has(x.q.number));
+  if(!match)continue;
+  used.add(match.q.number);picked.push({...match,count:theme.count});
+  if(picked.length===limit)break;
+ }
+ return picked;
+}
 function sexualInterests(data){
  // Only preferences explicitly named by the direct quiz may appear as optional partner disclosures.
  // A separate Curiosity Cabinet mark is never treated as a quiz answer.
@@ -20,13 +53,13 @@ function sexualInterests(data){
   description:t.description||''
  })).sort((a,b)=>a.title.localeCompare(b.title));
 }
-function choiceList(parent,items,which){
+function choiceList(parent,items,which,onChange=()=>{}){
  parent.replaceChildren();
- if(!items.length){add(parent,'p','Complete the corresponding quiz or mark interests in the Curiosity Cabinet to see choices here.','new-partner-muted');return;}
+ if(!items.length){add(parent,'p','Complete the corresponding quiz to see choices here.','new-partner-muted');return;}
  for(const item of items){
   const line=make('label',undefined,'new-partner-choice');
   const input=document.createElement('input');input.type='checkbox';input.checked=which.has(item.id);
-  input.addEventListener('change',()=>{if(input.checked)which.add(item.id);else which.delete(item.id);if(preview)preview.hidden=true;});
+  input.addEventListener('change',()=>{if(input.checked)which.add(item.id);else which.delete(item.id);onChange();if(preview)preview.hidden=true;});
   const label=make('span');add(label,'strong',item.title||item.heading);
   add(label,'small',item.label||item.answer);
   line.append(input,label);parent.append(line);
@@ -51,17 +84,7 @@ function content(){
   const s=make('section',undefined,'partner-report-section');add(s,'h2',title);
   if(subtitle)add(s,'p',subtitle,'partner-pdf-muted');root.append(s);return s;
  };
- const everyday=section('01 · A few things worth knowing','A brief introduction based on actual nonsexual quiz answers, not an additional profile or a personality diagnosis.');
- const highlights=selectedQuestions(data).filter(x=>showPsych&&selectedPsych.has(x.id)).slice(0,3);
- for(const q of highlights.slice(0,2)){
-  const card=make('article',undefined,'partner-report-card');
-  add(card,'h3',q.heading);
-  add(card,'p','My answer: '+q.answer);
-  const themes=q.axes.filter(x=>data?.lenses?.[x]?.label).slice(0,2).map(x=>data.lenses[x].label);
-  if(themes.length)add(card,'p','A possible conversation connection: '+themes.join(' and ')+'. These themes are exploratory, not certain descriptions of me.','partner-pdf-muted');
-  everyday.append(card);included++;
- }
- if(!highlights.length)add(everyday,'p','I have not chosen a psychology answer to include in this copy.','partner-pdf-muted');
+ if(!answered.length){const everyday=section('A few things worth knowing');add(everyday,'p','I have not chosen a psychology answer to include in this copy.','partner-pdf-muted');}
  // A short, answer-linked, practical opener before the detailed questions.
  // Nothing in this section reads undisclosed responses.
  if(showPsych&&selectedPsych.size){
@@ -78,18 +101,19 @@ function content(){
    aesthetics:['Atmosphere & preferences','Attention to surroundings may help us choose experiences we both enjoy.','Ask what kind of setting feels most inviting.'],
    ritual:['Small meaningful habits','Simple routines can become opportunities for connection when both want them.','Ask which everyday gesture would feel worth repeating.']
   };
-  const witnesses=new Map();
-  for(const q of permitted)for(const axis of q.axes)if(byTheme[axis]&&!witnesses.has(axis))witnesses.set(axis,q);
-  if(witnesses.size){
+  const witnesses=evidenceChoices(permitted,byTheme);
+  if(witnesses.length){
    const overview=section('The quick guide to getting to know me','A few starting points drawn only from the answers I chose to share. They are possible conversation themes, not claims about my hidden personality.');
    const grid=make('div',undefined,'new-partner-insight-grid');
-   for(const [axis,q] of [...witnesses.entries()].slice(0,4)){
+   for(const {axis,q,evidence,count} of witnesses){
     const [title,implication,question]=byTheme[axis],card=make('article',undefined,'partner-report-card new-partner-insight');
     add(card,'h3',title);
     add(card,'p',implication);
     add(card,'strong','Something we could try');
     add(card,'p',question);
-    add(card,'small','Why it appears: psychology question '+q.number+' — '+q.answer.slice(0,140),'partner-pdf-muted');
+    add(card,'small','Why it appears: psychology question '+q.number+' · '+q.heading,'partner-pdf-muted');
+    add(card,'p','My relevant answer: '+evidence.map(x=>x.text).join(' / '));
+    add(card,'small',count+' shared question'+(count===1?'':'s')+' with this coded theme. These are conversation cues, not a strength score.','partner-pdf-muted');
     grid.append(card);
    }
    overview.append(grid);
@@ -97,7 +121,7 @@ function content(){
    add(nuance,'h3','What these answers cannot tell you');
    add(nuance,'p','My answers are a starting point, not a compatibility score. Asking, listening, noticing context, and respecting a different answer matter more than matching a label.');
    overview.append(nuance);
-   root.insertBefore(overview,everyday);
+
   }
  }
  if(showPsych&&selectedPsych.size){
@@ -107,35 +131,9 @@ function content(){
    const c=make('article',undefined,'partner-report-card');
    add(c,'h3',q.heading);add(c,'p',q.answer);psy.append(c);included++;
   }
-  // Non-intimate suggestions use only specific psychology answers selected for sharing.
-  // Neither private intimate answers nor unselected psychology responses are read.
-  const scripts={
-   trust:'Could we make our expectations clear and allow either person to change their mind?',
-   attachment:'When one of us needs closeness or quiet time, how can we reconnect afterward?',
-   affirmation:'What kind of specific appreciation helps each of us feel noticed?',
-   anticipation:'Would we prefer planning ahead or choosing together in the moment?',
-   sensation:'Would changing the environment help us talk and relax more comfortably?',
-   control:'Do we like taking turns deciding, choosing together or delegating sometimes?',
-   novelty:'What small new experience feels fun while keeping important things familiar?',
-   narrative:'Can we share hypothetical ideas as stories without treating them as requests?',
-   aesthetics:'What kind of atmosphere or style helps us feel at home together?',
-   ritual:'Would a small repeated gesture feel meaningful without becoming obligatory?'
-  };
-  const tags=[...new Set(permitted.flatMap(q=>q.axes))].filter(k=>scripts[k]).slice(0,4);
-  if(tags.length){
-   const insight=make('article',undefined,'partner-report-card');
-   add(insight,'h3','How to talk about these everyday patterns');
-   add(insight,'p','These conversation ideas use only the individual answers I chose to share. They are not a diagnosis, or a disclosure of any unselected preferences.');
-   for(const tag of tags){
-    const witness=permitted.find(q=>q.axes.includes(tag));
-    const card=make('div',undefined,'new-partner-conversation-topic');
-    add(card,'strong',(data?.lenses?.[tag]?.label||tag)+' · psychology Q'+witness.number);
-    add(card,'p','My answer: '+witness.answer);
-    add(card,'p','Conversation starter: '+scripts[tag]);
-    insight.append(card);
-   }
-   psy.append(insight);included++;
-  }
+  // The quick guide already contains grounded conversation starters; the answer
+  // record is preserved directly below it without repeating those same prompts.
+
  }
  if(showSex){
   const selected=sexualInterests(data).filter(x=>selectedSex.has(x.id));
@@ -215,9 +213,20 @@ function mount(){
  add(psy,'summary','Included automatically · everyday personality and communication (tap to customize)');
  const togglePsych=make('label',undefined,'new-partner-toggle');
  const pc=document.createElement('input');pc.type='checkbox';pc.checked=true;
- pc.addEventListener('change',()=>{showPsych=pc.checked;if(preview)preview.hidden=true;});
+ pc.addEventListener('change',()=>{showPsych=pc.checked;updateCount();if(preview)preview.hidden=true;});
  togglePsych.append(pc,make('span','Include the nonsexual quiz answers I select below'));psy.append(togglePsych);
  add(psy,'p','Answers are preselected so the report is ready automatically. Uncheck anything you prefer not to share.','new-partner-muted');
+ const tools=make('div',undefined,'new-partner-actions new-partner-quick-select');
+ const selectedCount=make('p',undefined,'new-partner-status');
+ selectedCount.setAttribute('role','status');selectedCount.setAttribute('aria-live','polite');
+ function selectEveryday(all){
+  autoSelectPsych=false;
+  selectedPsych.clear();
+  if(all)for(const item of selectedQuestions(summaryData()))selectedPsych.add(item.id);
+  refreshChoices();preview.hidden=true;
+ }
+ tools.append(btn('Select all everyday answers',()=>selectEveryday(true),'btn alt'),btn('Select none',()=>selectEveryday(false),'btn alt'));
+ psy.append(tools,selectedCount);
  const ps=make('div',undefined,'new-partner-choices');psy.append(ps);panel.append(psy);
  const sexual=make('details',undefined,'new-partner-options');
  add(sexual,'summary','Optional · Include specific intimate quiz results');
@@ -245,10 +254,16 @@ function mount(){
  message=make('p','No manual report writing. Nonsexual responses preselected; intimate topics and toys off by default.','new-partner-status');
  message.setAttribute('role','status');panel.append(message);
  preview=make('div',undefined,'new-partner-preview');preview.hidden=true;panel.append(preview);host.append(panel);
+ function updateCount(){
+  const available=selectedQuestions(summaryData()),count=available.filter(q=>selectedPsych.has(q.id)).length;
+  selectedCount.textContent=count+' of '+available.length+' everyday answers selected'+(!showPsych?' · everyday section off':'')+'.';
+ }
  function refreshChoices(){
-  const data=summaryData(),available=selectedQuestions(data);
-  for(const q of available){if(!knownPsych.has(q.id)){selectedPsych.add(q.id);knownPsych.add(q.id)}}
-  choiceList(ps,available,selectedPsych);
+  const data=summaryData(),available=selectedQuestions(data),availableIds=new Set(available.map(q=>q.id));
+  for(const id of [...selectedPsych])if(!availableIds.has(id))selectedPsych.delete(id);
+  for(const q of available){if(!knownPsych.has(q.id)){if(autoSelectPsych)selectedPsych.add(q.id);knownPsych.add(q.id)}}
+  choiceList(ps,available,selectedPsych,()=>{autoSelectPsych=false;updateCount()});
+  updateCount();
   choiceList(st,sexualInterests(data),selectedSex);
  }
  refreshQuizChoices=refreshChoices;
