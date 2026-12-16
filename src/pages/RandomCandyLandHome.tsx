@@ -34,33 +34,73 @@ function DestinationGrid({items}: {items: Destination[]}) {
     </a>)}</div>;
 }
 
-type Story = { title: string; source: string; category: string; url: string };
+type Angle = {source:string; articleUrl:string; emphasis:string};
+type NewsGroup = {
+  id:string; title:string; category:string; articleUrls:string[];
+  analysis?:{sharedFacts?:string; summary?:string};
+  sourcePerspectives?:Angle[];
+};
+type Comparison = {id:string; title:string; category:string; date:string; facts:string; angles:Angle[]; count:number};
+
+function comparisons(groups:NewsGroup[], articles:{url:string; published:string}[]) {
+  const dates = new Map(articles.map(a=>[a.url,a.published]));
+  const previews:Comparison[] = [];
+  const used = new Set<string>();
+  for (const group of groups) {
+    const urls = new Set(group.articleUrls?.filter(url=>dates.has(url) && !used.has(url)));
+    urls.forEach(url=>used.add(url));
+    if (!group.id || !group.title || !group.analysis?.summary || !group.analysis.sharedFacts || urls.size<2) continue;
+    const outlets = new Map<string,Angle>();
+    for (const angle of group.sourcePerspectives || []) {
+      const key = angle.source?.trim().toLowerCase();
+      if (key && angle.emphasis && urls.has(angle.articleUrl) && !outlets.has(key)) outlets.set(key,angle);
+    }
+    if (outlets.size<2) continue;
+    const latest = Math.max(...[...urls].map(u=>Date.parse(dates.get(u)!)).filter(Number.isFinite));
+    const date = Number.isFinite(latest) ? new Date(latest).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}) : '';
+    previews.push({id:group.id,title:group.title,category:group.category,date,
+      facts:group.analysis.sharedFacts,angles:[...outlets.values()].slice(0,2),count:urls.size});
+  }
+  return previews;
+}
+
 function NewsPreview() {
-  const [stories, setStories] = useState<Story[]>([]);
-  const [status, setStatus] = useState('Loading headlines…');
+  const [stories,setStories] = useState<Comparison[]>([]);
+  const [index,setIndex] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
+    async function read(file:string) {
+      const res = await fetch('/news/'+file+'.json',{cache:'no-store',signal:controller.signal});
+      if (!res.ok) throw Error();
+      return res.json();
+    }
     async function refresh() {
       try {
-        const res = await fetch('/news/digest.json', {cache: 'no-store', signal: controller.signal});
-        if (!res.ok) throw Error();
-        const data = await res.json();
-        if (!Array.isArray(data.articles)) throw Error();
-        const selected = data.articles.filter((a: Story) => a?.title && /^https:\/\//i.test(a.url)).slice(0,3);
-        setStories(selected);
-        setStatus(selected.length === 0 ? 'No headlines are available yet.' : '');
-      } catch { if (!controller.signal.aborted) setStatus('Headlines could not be refreshed.'); }
+        const [feed,analysis] = await Promise.all([read('digest'),read('perspectives')]);
+        const next = comparisons(analysis.groups,feed.articles);
+        if (!controller.signal.aborted) setStories(next);
+      } catch { /* Keep the section introduction and link available offline. */ }
     }
     void refresh();
-    const timer = window.setInterval(refresh, 300000);
-    return () => { controller.abort(); window.clearInterval(timer); };
-  }, []);
+    const timer = window.setInterval(refresh,300000);
+    return ()=>{controller.abort();window.clearInterval(timer)};
+  },[]);
+  const story = stories[index] ?? stories[0];
   return <article className="news-panel">
-    <div className="panel-heading"><h3><a href="/news/">News in a Nutshell</a></h3><a href="/news/" aria-label="Browse all news"><ArrowUpRight /></a></div>
-    <p>Catch up on the stories behind the headlines.</p>
-    {status && <small role="status">{status}</small>}
-    <ul>{stories.map(story => <li key={story.url}><small>{[story.category,story.source].filter(Boolean).join(' · ')}</small><a href={story.url} target="_blank" rel="noopener noreferrer">{story.title}</a></li>)}</ul>
-    <a className="text-link" href="/news/">Read the digest <ArrowRight /></a>
+    <div className="panel-heading"><h3><a href="/news/">News in a Nutshell</a></h3>
+      <a className="text-link" href="/news/" aria-label="Browse all news">All stories <ArrowUpRight /></a></div>
+    <p>Compare coverage of one story. AI highlights shared facts, different angles and open questions. Check the original reports yourself.</p>
+    {story && <div className="coverage-sample" aria-live="polite" aria-atomic="true">
+      <div className="coverage-meta">{[story.category,story.count+' reports',story.date].filter(Boolean).join(' · ')}</div>
+      <h4>{story.title}</h4>
+      <p><strong>Where they agree</strong> {story.facts}</p>
+      <div className="coverage-angles">{story.angles.map(angle=>
+        <div key={angle.articleUrl}><strong>{angle.source}</strong>{angle.emphasis}</div>)}</div>
+    </div>}
+    <div className="coverage-actions">
+      {story && <a className="button-primary" href={'/news/?story='+encodeURIComponent(story.id)}>Full comparison <ArrowRight size={16}/></a>}
+      {stories.length>1 && <button type="button" onClick={()=>setIndex((index+1)%stories.length)}>Next story <ChevronRight size={16}/></button>}
+    </div>
   </article>;
 }
 
@@ -106,9 +146,9 @@ const features = [
   { label:'Candy Cart', icon:ShoppingBag, title:'Hot deals &', accent:'weekly ads.', color:'#fae1e3',
     copy:'See which deals shoppers are excited about, then flip through the latest retailer ads.',
     links:[['Fire Deals','/deals/community/'],['Browse ads','/deals/ad-scans/']] },
-  { label:'News & discovery', icon:BookOpen, title:'Big stories,', accent:'curious finds.', color:'#e3eee6',
-    copy:'Catch up on the headlines or explore surprising connections in psychology and everyday life.',
-    links:[['Read news','/news/'],['Wonder Index','/curiosity/']] },
+  { label:'News & discovery', icon:BookOpen, title:'One story,', accent:'many angles.', color:'#e3eee6',
+    copy:'Compare how news outlets cover the same event, or explore surprising connections in the Wonder Index.',
+    links:[['Compare news','/news/'],['Wonder Index','/curiosity/']] },
   { label:'Music & media', icon:AudioLines, title:'Make beats,', accent:'play music.', color:'#e5e7f9',
     copy:'Layer eight tracks in Liquid Wave or bring your own music to life with the LM Pastel visualizer.',
     links:[['Liquid Wave','/liquid-wave/'],['LM Pastel','/lm-pastel/']] },

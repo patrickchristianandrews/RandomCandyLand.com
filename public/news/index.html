@@ -97,6 +97,8 @@ function render(){
  const analyzed=sourceGroups.filter(g=>g.analysis?.summary).length;
  q('status').textContent=(stale?'Update delayed · last verified ':'Last verified ')+date.toLocaleString()+(perspectives?.editionDate?' · Edition '+perspectives.editionDate:' · Previous edition')+' · '+sourceGroups.reduce((n,g)=>n+g.items.length,0)+' reports · '+sourceGroups.length+' grouped stories · '+analyzed+' AI analyses';
 }
+// Open a comparison once, so a periodic refresh never reopens a dismissed story.
+let requestedStory=new URLSearchParams(location.search).get('story');
 async function load(){
  if(busy)return;busy=true;q('refresh').disabled=true;
  try{
@@ -105,6 +107,11 @@ async function load(){
   if(!Array.isArray(next.articles)||!Number.isFinite(Date.parse(next.updatedAt)))throw Error('Invalid digest');data=next;
   if(prs?.ok){const p=await prs.json();perspectives=Array.isArray(p.groups)?p:{groups:[]}}else perspectives={groups:[]};
   if(category!=='All'&&!data.articles.some(a=>a.category===category))category='All';render();
+  if(requestedStory && prs?.ok){
+   const match=assembleGroups().find(g=>g.id===requestedStory);
+   requestedStory=null;
+   if(match)openPerspective(match);
+  }
  }catch{q('status').textContent=data?'Refresh unavailable; showing last loaded edition.':'News temporarily unavailable. Please try Refresh.'}
  finally{busy=false;q('refresh').disabled=false}
 }
