@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-16T12:56:36Z",
+  "updatedAt": "2026-12-17T09:04:37Z",
   "offers": [
+    {
+      "id": "orlando-oma-access-for-all-20261217",
+      "title": "Free Orlando Museum of Art: Access for All",
+      "category": "Unique experiences",
+      "brand": "Orlando Museum of Art",
+      "description": "December 17, 10 am–8 pm ET, 2416 N. Mills Ave., Orlando. See Florida wildlife photography, gallery talks and sketching; highlights tour at 7 pm.",
+      "url": "https://omart.org/news/the-wild-path-at-oma/",
+      "sourceUrl": "https://omart.org/news/the-wild-path-at-oma/",
+      "source": "Orlando Museum of Art",
+      "costType": "No purchase",
+      "region": "Orlando, FL",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "status": "Listed by provider",
+      "terms": "Free admission and museum lot parking. Individual program registration and capacity not confirmed.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-saam-eye-popping-art-20261217",
+      "title": "Free colorblind-accessible art tour",
+      "category": "Unique experiences",
+      "brand": "Smithsonian American Art Museum",
+      "description": "December 17 at 5:30 pm ET, meet in the F Street lobby, Washington, DC. Guided collection tour using museum-provided colorblind-correcting glasses.",
+      "url": "https://americanart.si.edu/events/eye-popping-art-tours-people-colorblindness-december-17-2026",
+      "sourceUrl": "https://americanart.si.edu/events/eye-popping-art-tours-people-colorblindness-december-17-2026",
+      "source": "Smithsonian American Art Museum",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "status": "Listed by provider",
+      "terms": "Free; registration required via organizer event page. Remaining places, end time and parking costs not confirmed.",
+      "eventDates": [
+        "2026-12-17"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-folger-holiday-films-202612",
       "title": "Free holiday movies in Folger’s Elizabethan-style theatre",
@@ -154,26 +194,6 @@
         "2027-01-02",
         "2027-01-03"
       ]
-    },
-    {
-      "id": "dc-jingle-yards-silent-disco-20261216",
-      "title": "Free Jingle Yards Silent Disco",
-      "category": "Unique experiences",
-      "brand": "The Yards",
-      "description": "December 16, 2026, 6–8 p.m. ET, The Yards Sundeck, 355 Water St SE, Washington, DC. Dance with wireless headphones among illuminated oversized candy canes at the outdoor holiday light installation.",
-      "url": "https://theyardsdc.com/events/2026/12/jingle-yards-silent-disco/",
-      "sourceUrl": "https://theyardsdc.com/events/2026/12/jingle-yards-silent-disco/",
-      "source": "The Yards official event calendar; Navy Yard DC event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-16",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "Free admission; advance registration required through organizer page. Capacity, remaining tickets and parking fees not confirmed. Organizer welcomes everyone.",
-      "eventDates": [
-        "2026-12-16"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "rva-artworks-winter-20270116",
@@ -458,22 +478,6 @@
         "2026-12-23"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "dennys-entree-bogo-20261216",
-      "title": "Denny's buy one entrée, get one free — Dec. 16",
-      "category": "BOGO",
-      "brand": "Denny's",
-      "description": "Join free Denny's Rewards, open the daily offer in your rewards wallet on December 16 and buy an eligible entrée to receive another of equal or lower price free. Two equally priced entrées save 50% before tax and tip; unequal prices save less.",
-      "url": "https://dennys.com/12-days-of-dennys",
-      "sourceUrl": "https://dennys.com/12-days-of-dennys",
-      "source": "Denny's official holiday promotion terms",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-16",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "December 16 only through 11:59 p.m. PST; participating US restaurants, dine-in or direct online orders; one redemption per rewards member. No third-party delivery, stacking, value or combo meals; other reward and discount exclusions apply. Taxes and tips extra. No public code required; not checkout-tested."
     },
     {
       "id": "krispy-kreme-holiday-sweater-20261218",
@@ -897,25 +901,6 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "setting": "outdoor"
-    },
-    {
-      "id": "vb-sanctuary-20261216",
-      "title": "Free Where Wonder Grows: Sanctuary immersive kinetic art",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach Public Art",
-      "description": "Mount Trashmore Park, 310 Edwin Drive, beyond Shelter 3. More than 4,000 art elements including moving flowers, birds and illuminated sculptures. October 17–December 16, during regular park hours; Fridays and Saturdays until 8 p.m. Eastern.",
-      "url": "https://vbpublicart.org/blog/sanctuary-where-wonder-grows",
-      "sourceUrl": "https://vbpublicart.org/blog/sanctuary-where-wonder-grows",
-      "source": "Virginia Beach Public Art",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-16",
-      "checkedAt": "2026-12-05",
-      "status": "Provider listing",
-      "terms": "Free admission. No reservation stated; parking costs and capacity not confirmed. Outdoor installation; check park hours.",
-      "eventStart": "2026-10-17",
-      "eventEnd": "2026-12-16",
       "setting": "outdoor"
     },
     {
