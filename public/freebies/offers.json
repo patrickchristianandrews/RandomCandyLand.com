@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-20T19:03:02Z",
+  "updatedAt": "2026-12-20T19:56:25Z",
   "offers": [
+    {
+      "id": "denver-city-county-holiday-light-music-2026",
+      "title": "Free Denver City and County Building holiday light and music show",
+      "category": "Unique experiences",
+      "brand": "VISIT DENVER",
+      "description": "Denver City and County Building, Denver, CO. Synchronized festive lights and music at 5:45 and 6:45 p.m. Mountain time Tuesday–Sunday through January 24, 2027. Mondays have static lighting only, except December 21 when the building is dark.",
+      "url": "https://visitdenver.com/milehighholidays/holiday-weekends/parade-of-lights/",
+      "sourceUrl": "https://visitdenver.com/milehighholidays/holiday-weekends/parade-of-lights/",
+      "source": "VISIT DENVER official tourism calendar",
+      "costType": "No purchase",
+      "region": "Denver, CO",
+      "expiration": "2027-01-24",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Free public viewing; parking, capacity and reservation conditions not specified.",
+      "eventStart": "2026-11-20",
+      "eventEnd": "2027-01-24",
+      "eventWeekdays": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "dc-hirshhorn-highlights-20261221",
       "title": "Free Hirshhorn Highlights guided modern art tour",
