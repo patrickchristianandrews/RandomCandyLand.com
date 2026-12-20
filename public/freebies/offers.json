@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-20T02:55:48Z",
+  "updatedAt": "2026-12-20T13:00:00Z",
   "offers": [
+    {
+      "id": "az-sparkling-surprise-20261227",
+      "title": "Free Sparkling Surprise lakeside holiday lights",
+      "category": "Unique experiences",
+      "brand": "City of Surprise",
+      "description": "Walk around illuminated Surprise Community Park lake, with holiday displays and photo opportunities. December 4–27, 2026, nightly 5:30–10 p.m. MST, 16089 N. Bullard Ave., Surprise, AZ.",
+      "url": "https://surpriseaz.gov/sparkling-surprise?contentId=9360c5cc-87c1-4847-9f03-d0edc9d5a43c",
+      "sourceUrl": "https://surpriseaz.gov/sparkling-surprise?contentId=9360c5cc-87c1-4847-9f03-d0edc9d5a43c",
+      "source": "City of Surprise Parks & Recreation",
+      "costType": "No purchase",
+      "region": "Surprise, AZ",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-20",
+      "status": "active",
+      "terms": "Free attraction; parking, capacity and reservation details not specified by organizer.",
+      "eventStart": "2026-12-04",
+      "eventEnd": "2026-12-27",
+      "setting": "outdoor"
+    },
     {
       "checkedAt": "2026-12-19",
       "status": "Listed by provider",
