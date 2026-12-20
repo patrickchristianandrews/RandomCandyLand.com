@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-20T13:00:00Z",
+  "updatedAt": "2026-12-20T15:00:35Z",
   "offers": [
+    {
+      "id": "orlando-eola-wonderland-tree-2026",
+      "title": "Free Eola Wonderland synchronized Christmas tree show",
+      "category": "Unique experiences",
+      "brand": "City of Orlando",
+      "description": "December 20–23, 2026 at 5:45, 6:45, 7:45, 8:45 and 9:45 p.m. ET. Synchronized lights and music at Lake Eola Park, 195 N Rosalind Ave, near East Washington Street, Orlando.",
+      "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
+      "sourceUrl": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
+      "source": "City of Orlando official event calendar",
+      "costType": "No purchase",
+      "region": "Orlando, FL",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Free admission confirmed by city. Reservation, capacity and parking charges not specified.",
+      "eventDates": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "az-sparkling-surprise-20261227",
       "title": "Free Sparkling Surprise lakeside holiday lights",
