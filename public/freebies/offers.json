@@ -1,45 +1,94 @@
 {
-  "updatedAt": "2026-12-17T09:04:37Z",
+  "updatedAt": "2026-12-20T01:59:56Z",
   "offers": [
     {
-      "id": "orlando-oma-access-for-all-20261217",
-      "title": "Free Orlando Museum of Art: Access for All",
-      "category": "Unique experiences",
-      "brand": "Orlando Museum of Art",
-      "description": "December 17, 10 am–8 pm ET, 2416 N. Mills Ave., Orlando. See Florida wildlife photography, gallery talks and sketching; highlights tour at 7 pm.",
-      "url": "https://omart.org/news/the-wild-path-at-oma/",
-      "sourceUrl": "https://omart.org/news/the-wild-path-at-oma/",
-      "source": "Orlando Museum of Art",
-      "costType": "No purchase",
-      "region": "Orlando, FL",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "status": "Listed by provider",
-      "terms": "Free admission and museum lot parking. Individual program registration and capacity not confirmed.",
-      "eventDates": [
-        "2026-12-17"
-      ],
-      "setting": "indoor"
+      "costType": "No purchase",
+      "id": "epic-1000xresist-20261220",
+      "title": "1000xRESIST — free PC game ($19.99 value)",
+      "category": "Digital games",
+      "brand": "Epic Games",
+      "description": "Claim the full narrative adventure for $0 before December 20 at 11 a.m. ET.",
+      "url": "https://store.epicgames.com/free-games?lang=en-US",
+      "source": "Epic Games Store",
+      "region": "US",
+      "expiration": "2026-12-20",
+      "terms": "Free Epic account required. Select 1000xRESIST, click Get and complete the $0 order. Keep the game after claiming. No checkout test performed.",
+      "sourceUrl": "https://store.epicgames.com/free-games?lang=en-US"
     },
     {
-      "id": "dc-saam-eye-popping-art-20261217",
-      "title": "Free colorblind-accessible art tour",
-      "category": "Unique experiences",
-      "brand": "Smithsonian American Art Museum",
-      "description": "December 17 at 5:30 pm ET, meet in the F Street lobby, Washington, DC. Guided collection tour using museum-provided colorblind-correcting glasses.",
-      "url": "https://americanart.si.edu/events/eye-popping-art-tours-people-colorblindness-december-17-2026",
-      "sourceUrl": "https://americanart.si.edu/events/eye-popping-art-tours-people-colorblindness-december-17-2026",
-      "source": "Smithsonian American Art Museum",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-19",
       "status": "Listed by provider",
-      "terms": "Free; registration required via organizer event page. Remaining places, end time and parking costs not confirmed.",
+      "costType": "No purchase",
+      "id": "ny-untermyer-illumination-20270103",
+      "title": "Free Grand Holiday Illumination at Untermyer Gardens",
+      "category": "Unique experiences",
+      "brand": "Untermyer Gardens Conservancy",
+      "description": "Yonkers, NY: 150,000 lights in the Walled Garden, complimentary hot chocolate and select live performances. 4:30–8 p.m. ET nightly through January 3; omit December 25 because organizer schedule conflicts.",
+      "url": "https://www.untermyergardens.org/grand-holiday-illumination.html",
+      "source": "Untermyer Gardens Conservancy",
+      "region": "Yonkers, NY",
+      "expiration": "2027-01-03",
+      "terms": "Free admission, no reservations, optional donations. Limited parking; weather cancellations possible. Organizer gives conflicting Christmas Day information; confirm before visiting that day.",
       "eventDates": [
-        "2026-12-17"
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
-      "setting": "indoor"
+      "setting": "outdoor",
+      "sourceUrl": "https://www.untermyergardens.org/grand-holiday-illumination.html"
+    },
+    {
+      "checkedAt": "2026-12-19",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "dc-temple-orchestra-20261220",
+      "title": "Free Washington Temple Orchestra Christmas concert",
+      "category": "Unique experiences",
+      "brand": "Washington DC Temple Visitors’ Center",
+      "description": "December 20, 5 p.m. or 6:30 p.m. ET, auditorium at 9900 Stoneybrook Drive, South Kensington, MD. Holiday and classical orchestral music.",
+      "url": "https://dctemplevisitorscenter.org/event/washington-temple-orchestra-dec-20-630-pm/",
+      "source": "Washington DC Temple Visitors’ Center",
+      "region": "Washington, DC",
+      "expiration": "2026-12-20",
+      "terms": "Free admission; free timed parking ticket required after 4:30 p.m. Reserve via organizer page. Remaining capacity not verified.",
+      "eventDates": [
+        "2026-12-20"
+      ],
+      "setting": "indoor",
+      "sourceUrl": "https://dctemplevisitorscenter.org/event/washington-temple-orchestra-dec-20-630-pm/"
+    },
+    {
+      "checkedAt": "2026-12-19",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "make-music-winter-20261221",
+      "title": "Free Make Music Winter participatory musical celebrations",
+      "category": "Unique experiences",
+      "brand": "Make Music Winter",
+      "description": "December 21: outdoor musical parades and participatory performances in multiple US cities. Local times and venues vary; select a city on the organizer page.",
+      "url": "https://makemusicday.org/winter/",
+      "source": "Make Music Winter",
+      "region": "US",
+      "expiration": "2026-12-21",
+      "terms": "Free public participation; consult individual event listings for local schedule, capacity and any registration.",
+      "eventDates": [
+        "2026-12-21"
+      ],
+      "setting": "outdoor",
+      "sourceUrl": "https://makemusicday.org/winter/"
     },
     {
       "id": "dc-folger-holiday-films-202612",
@@ -64,65 +113,6 @@
         "2026-12-30"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "nogravity-switchmas-20261217",
-      "title": "Switchmas: free Nintendo Switch games for eligible giveaway-chain owners",
-      "category": "Digital games",
-      "brand": "No Gravity Games",
-      "description": "Claim the daily game at $0 in the console Nintendo eShop if you own all preceding giveaway games. December 16 finale offers Good Night, Knight and another game for 48 hours.",
-      "url": "https://switchmas.nogravitygames.com/",
-      "sourceUrl": "https://switchmas.nogravitygames.com/",
-      "source": "No Gravity Games",
-      "costType": "Eligibility required",
-      "region": "US / Americas Nintendo accounts",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-14",
-      "status": "Listed by provider",
-      "terms": "Americas Nintendo account and ownership of all previous giveaway titles required. Daily unlock at midnight Pacific; claim within 24 hours except finale (48 hours). Free starter codes exhausted. Missed games cost $1.99 each to rejoin; not a no-purchase offer for users missing required titles. No code required. Checkout not tested."
-    },
-    {
-      "id": "dc-peacock-room-shutters-20261217",
-      "title": "Free Peacock Room shutters opening — see Whistler’s masterpiece in daylight",
-      "category": "Unique experiences",
-      "brand": "Smithsonian National Museum of Asian Art",
-      "description": "Thursday December 17, 2026, noon–5:30 p.m. ET, West Building Gallery 12, 1050 Independence Ave SW, Washington, DC. On the third Thursday of each month the museum opens the shutters to illuminate Whistler’s ornate painted room and Asian ceramics with natural daylight.",
-      "url": "https://asia.si.edu/whats-on/events/event-series/peacock-room-shutters-opening/",
-      "sourceUrl": "https://asia.si.edu/whats-on/events/event-series/peacock-room-shutters-opening/",
-      "source": "National Museum of Asian Art official event series",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-14",
-      "status": "Listed by provider",
-      "terms": "Museum and public program admission are free. See official schedule; event-specific reservation requirements, capacity and parking costs not confirmed. No checkout testing.",
-      "eventDates": [
-        "2026-12-17"
-      ],
-      "eventStart": "2026-12-17",
-      "eventEnd": "2026-12-17",
-      "setting": "indoor"
-    },
-    {
-      "id": "valentine-free-salsa-2026-12-17",
-      "title": "Free beginner salsa and bachata dance lessons at The Valentine",
-      "category": "Unique experiences",
-      "brand": "Mambo Bones Salsa Dance Studio",
-      "description": "December 17, 2026, 6–7 p.m. ET at The Valentine, 1015 E Clay St, Richmond, VA. Learn two social dance styles in a beginner-friendly class; come alone or with a partner.",
-      "url": "https://www.mambobones.com/event-details/free-salsa-at-the-valentine-museum-2026-12-17-18-00",
-      "sourceUrl": "https://www.mambobones.com/event-details/free-salsa-at-the-valentine-museum-2026-12-17-18-00",
-      "source": "Mambo Bones Salsa Dance Studio",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-14",
-      "status": "Active",
-      "terms": "Select free general admission ($0) and register on the organizer page. No experience or partner required. Remaining capacity, parking charges and age limits not confirmed. Checkout not tested.",
-      "eventDates": [
-        "2026-12-17"
-      ],
-      "eventStart": "2026-12-17",
-      "eventEnd": "2026-12-17"
     },
     {
       "id": "dc-downtown-holiday-market-20261223",
@@ -480,22 +470,6 @@
       "setting": "indoor"
     },
     {
-      "id": "krispy-kreme-holiday-sweater-20261218",
-      "title": "Free Krispy Kreme doughnut wearing a holiday sweater — Dec. 18",
-      "category": "Food",
-      "brand": "Krispy Kreme",
-      "description": "On Friday December 18, visit a participating US shop wearing a holiday sweater to receive one Original Glazed or Classic Assorted Ring doughnut free. No purchase or promo code required.",
-      "url": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
-      "sourceUrl": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
-      "source": "Krispy Kreme official press release, December 9",
-      "costType": "No purchase",
-      "region": "United States",
-      "expiration": "2026-12-18",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "December 18 only; participating US shops; wear a holiday sweater; one per guest while supplies last. No checkout testing."
-    },
-    {
       "id": "hrc-trans-rights-bumper-sticker",
       "title": "Free HRC trans rights bumper sticker",
       "category": "Free samples",
@@ -531,22 +505,6 @@
         "2026-12-19"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "epic-skull-bones-deluxe-2026-12-17",
-      "title": "Free Skull and Bones Deluxe Edition PC game",
-      "category": "Digital games",
-      "brand": "Epic Games Store",
-      "description": "Claim Skull and Bones Deluxe Edition for $0 on the Epic Games Store before December 17, 2026 at 11 a.m. ET.",
-      "url": "https://store.epicgames.com/free-Games",
-      "sourceUrl": "https://store.epicgames.com/free-Games",
-      "source": "Epic Games Store official free games promotion",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Sign in to an Epic account, select Skull and Bones Deluxe Edition in the free games promotion and complete the $0 claim. PC requirements and regional availability apply; checkout not tested."
     },
     {
       "checkedAt": "2026-12-11",
@@ -815,26 +773,6 @@
         "2027-01-03"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "vb-fleet-forces-holiday-20261217",
-      "title": "Free U.S. Fleet Forces Band holiday concert",
-      "category": "Unique experiences",
-      "brand": "Sandler Center",
-      "description": "December 17, 7 p.m. Eastern, 201 Market Street, Virginia Beach. Holiday classics in jazz, classical and pop styles; doors at 6 p.m.",
-      "url": "https://www.sandlercenter.org/events/detail/fleetforcesband/",
-      "sourceUrl": "https://www.sandlercenter.org/events/detail/fleetforcesband/",
-      "source": "Sandler Center",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-07",
-      "status": "Active",
-      "terms": "Reserve free tickets; arrive by 6:45 p.m. or seats may be released to standby guests. Subject to capacity; parking costs and end time not specified.",
-      "eventDates": [
-        "2026-12-17"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "crystal-bridges-winter-lights-2026",
@@ -1575,26 +1513,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Join free Inner Circle rewards and play in Circle K app once daily. Not guaranteed; FAQ states 3 days to redeem offers and 5 for car washes; follow actual prize expiration."
-    },
-    {
-      "id": "funnybone-tampa-mic-20261217",
-      "title": "Funny Bone — free Mic Nite comedy admission",
-      "category": "Comedy tickets",
-      "brand": "Funny Bone",
-      "description": "December 17 at 8 p.m. on the bar stage.",
-      "url": "https://tampa.funnybone.com/event/mic-nite-131/tampa-funny-bone/",
-      "sourceUrl": "https://tampa.funnybone.com/event/mic-nite-131/tampa-funny-bone/",
-      "source": "Tampa Funny Bone",
-      "costType": "No purchase",
-      "region": "Tampa, FL",
-      "expiration": "2026-12-17",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Age 21+; no ticket required. Food and drinks available separately. Performer sign-up at 7 p.m.",
-      "eventDates": [
-        "2026-12-17"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "subway-subclub-fourth-footlong",
