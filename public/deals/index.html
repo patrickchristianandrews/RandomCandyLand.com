@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Candy Cart | Random Candy Land</title>
-<meta name="description" content="Year-round shopping deals and holiday sales: a quick selection of recently reported hot deals, upcoming dates and a full searchable deals catalog.">
+<meta name="description" content="Year-round shopping deals: a quick selection of recently reported hot deals, upcoming dates and a full searchable deals catalog.">
 <meta name="theme-color" content="#171023"><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/candyland-edition.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-66LXYNEMLJ"></script><script src="/analytics.js?v=ga4-20261030-v1"></script>
 <!-- Google Tag Manager -->
@@ -371,7 +371,7 @@ html[data-embed] #hot-list .deal-share {
 <main>
 <header><a href="/"><img src="/icon.svg" alt="">Random Candy Land</a></header>
 
-<section class="hot-section" id="hot-deals" aria-labelledby="live-hot-title"><nav class="quick-nav" aria-label="Holiday shopping"><a href="#hot-deals" aria-current="page">Hot Deals</a><a href="/deals/add/">＋ Add a deal</a><a href="/deals/all/#catalog">All Deals</a><a href="/deals/ad-scans/">Ad Scans</a><a href="/deals/all/#gifts">Gift Finder</a><a href="/deals/all/?view=upcoming#catalog">Upcoming</a></nav><div class="section-head"><div><h2 id="live-hot-title">🛒 Candy Cart · 24 Hot Picks</h2><p>Select a product to shop at the retailer. Open Prices &amp; details to compare.</p></div><div class="scout-actions"><button type="button" id="show-saved-hot" class="hot-saved-toggle" aria-pressed="false">♡ Saved (0)</button><button type="button" id="watch-scouts" aria-label="Watch Tidbit and Sugarfoot meet">🐾 Watch the scouts</button><a class="all-deals-header-link" href="/deals/all/#catalog">All Deals</a></div></div><div class="hot-grid" id="hot-list"><p>Loading the latest reported deals…</p></div></section>
+<section class="hot-section" id="hot-deals" aria-labelledby="live-hot-title"><nav class="quick-nav" aria-label="Shopping"><a href="#hot-deals" aria-current="page">Hot Deals</a><a href="/deals/add/">＋ Add a deal</a><a href="/deals/all/#catalog">All Deals</a><a href="/deals/ad-scans/">Ad Scans</a><a href="/deals/all/#gifts">Gift Finder</a><a href="/deals/all/?view=upcoming#catalog">Upcoming</a></nav><div class="section-head"><div><h2 id="live-hot-title">🛒 Candy Cart · 24 Hot Picks</h2><p>Select a product to shop at the retailer. Open Prices &amp; details to compare.</p></div><div class="scout-actions"><button type="button" id="show-saved-hot" class="hot-saved-toggle" aria-pressed="false">♡ Saved (0)</button><button type="button" id="watch-scouts" aria-label="Watch Tidbit and Sugarfoot meet">🐾 Watch the scouts</button><a class="all-deals-header-link" href="/deals/all/#catalog">All Deals</a></div></div><div class="hot-grid" id="hot-list"><p>Loading the latest reported deals…</p></div></section>
 <a id="all-deals-jump" class="black-friday-sticker all-deals-jump" href="/deals/all/#catalog">All Deals <span aria-hidden="true">↗</span></a>
 
 
@@ -381,7 +381,7 @@ html[data-embed] #hot-list .deal-share {
 
 <a id="ad-scans" class="ad-scan-promo" href="/deals/ad-scans/" aria-label="Explore the dedicated searchable Candy Cart ad scan library">
 <span class="ad-scan-promo-icon" aria-hidden="true">📰</span>
-<span class="ad-scan-promo-copy"><strong>2026 Holiday Ad Scans &amp; Previews</strong><small id="ad-scan-count">Browse store flyers, circulars and sale previews · refreshed as available</small></span>
+<span class="ad-scan-promo-copy"><strong>Ad Scans &amp; Previews</strong><small id="ad-scan-count">Browse store flyers, circulars and sale previews · refreshed as available</small></span>
 <span class="ad-scan-promo-action" aria-hidden="true">Explore ad scans ↗</span>
 </a><section class="cat-panel"><h2>Shop deals by category</h2>
 <p><a href="/deals/all/?view=community#catalog">Fire Deals</a></p><p>Open the full catalog to search, filter, save favorites, see upcoming offers and sort by popularity.</p><nav class="category-list" id="categories" aria-label="Deal categories"><a href="/deals/all/">All categories ↗</a></nav></section>
@@ -647,7 +647,7 @@ function shareMessage(d){return 'Candy Cart: '+d.name+' — '+money(d.price)+' (
 async function shareDeal(d){
  if(!d||!/^https:\/\//.test(d.source||''))return;
  const message=shareMessage(d);
- if(navigator.share){try{await navigator.share({title:d.name+' · 2026 Holiday Deals',text:message});return;}catch(e){if(e.name==='AbortError')return;}}
+ if(navigator.share){try{await navigator.share({title:d.name+' · Candy Cart',text:message});return;}catch(e){if(e.name==='AbortError')return;}}
  try{await navigator.clipboard.writeText(message);showShareFeedback('Deal copied — ready to share');}
  catch{window.prompt('Copy and share this deal:',message);}
 }
