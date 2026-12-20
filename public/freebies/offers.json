@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-20T01:59:56Z",
+  "updatedAt": "2026-12-20T02:55:48Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-19",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "category": "Unique experiences",
+      "id": "suffolk-festival-lights-20261230",
+      "title": "Free drive-through Festival of Lights at Sleepy Hole Park",
+      "brand": "Suffolk Parks & Recreation",
+      "description": "Drive through the seventh annual holiday light display at 4616 Sleepy Hole Park Road, Suffolk, VA, 5–9 p.m. ET on Dec 20–23 and 26–30.",
+      "url": "https://www.suffolkva.us/1526/Special-Events",
+      "sourceUrl": "https://www.suffolkva.us/1526/Special-Events",
+      "source": "City of Suffolk",
+      "region": "Suffolk, VA",
+      "expiration": "2026-12-30",
+      "terms": "Free for all ages; optional donations on select nights. Closed Dec 24–25. No reservation requirement stated.",
+      "eventDates": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "checkedAt": "2026-12-19",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "category": "Unique experiences",
+      "id": "rva-conex-winter-wonderland-20270103",
+      "title": "Free admission to Conex RVA Winter Wonderland",
+      "brand": "Conex RVA",
+      "description": "Holiday lights and festive displays at 900 Axtell Street, Richmond, VA, through Jan 3. Regular hours ET: Wed–Thu 4–10 pm, Fri 4–11 pm, Sat 11:30 am–11 pm, Sun 11:30 am–9 pm.",
+      "url": "https://www.conexrva.com/blogs/news/winter-wonderland-at-conex-rva-a-holiday-experience-like-no-other-in-richmond",
+      "sourceUrl": "https://www.conexrva.com/blogs/news/winter-wonderland-at-conex-rva-a-holiday-experience-like-no-other-in-richmond",
+      "source": "Conex RVA",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-03",
+      "terms": "Free entry for all ages. Closed Mon–Tue; holiday hours may vary. Skating $15 with rental or $10 with own skates; food, select attractions and igloos cost extra. Check organizer for special entertainment dates.",
+      "eventStart": "2026-12-02",
+      "eventEnd": "2027-01-03",
+      "eventWeekdays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
     {
       "checkedAt": "2026-12-19",
       "status": "Listed by provider",
@@ -486,27 +539,6 @@
       "terms": "No payment requested on the form. Name, email and mailing address requested; email updates apply and can be unsubscribed from. Providing a mobile number constitutes consent to calls and texts. Availability and fulfillment not tested."
     },
     {
-      "id": "national-theatre-fizz-fox-dec-2026",
-      "title": "Free Fizz the Fox holiday puppet performance",
-      "category": "Unique experiences",
-      "brand": "The National Theatre Foundation",
-      "description": "December 12 and 19 at 10 a.m. ET, Helen Hayes Gallery, The National Theatre, 1321 Pennsylvania Avenue NW, Washington, DC. Interactive holiday puppet show about choosing gifts for animal friends.",
-      "url": "https://www.nationaltheatre.org/saturday-morning-live/",
-      "sourceUrl": "https://www.nationaltheatre.org/saturday-morning-live/",
-      "source": "The National Theatre Foundation",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-19",
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "terms": "Free preregistration through organizer's Eventbrite link; walk-ins subject to space. Best for ages 3–6; all welcome. Remaining seats, end time and parking costs not verified.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-19"
-      ],
-      "setting": "indoor"
-    },
-    {
       "checkedAt": "2026-12-11",
       "status": "active",
       "id": "7brew-giftcard-drink-20261224",
@@ -655,27 +687,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dc-holiday-hype-20261212-19",
-      "title": "Free Holiday Hype — holiday music, cocoa, crafts and Santa",
-      "category": "Events/Attractions",
-      "brand": "DC Department of Parks and Recreation",
-      "description": "December 12 and 19, 2026, 1–5 p.m. Eastern, outside Martin Luther King Jr. Memorial Library, 901 G St NW, Washington, DC. Enjoy music, seasonal treats, crafts, games and Santa photos.",
-      "url": "https://www.downtowndc.org/events/holiday-hype-2026/",
-      "sourceUrl": "https://www.downtowndc.org/events/holiday-hype-2026/",
-      "source": "DowntownDC BID",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-19",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free admission, all ages welcome. Free RSVP linked on event page; capacity and parking costs not specified. Metro: Gallery Place-Chinatown.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-19"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "id": "denver-mile-high-drone-shows-2026",
       "title": "Free Mile High Drone Shows — 600 drones nightly",
       "category": "Unique experiences",
@@ -730,48 +741,6 @@
       "terms": "Free admission for all visitors. Up to 140 guests inside the tree at once; paid campus parking available. No reservation requirement stated; check organizer for changes.",
       "eventStart": "2026-11-21",
       "eventEnd": "2026-12-31",
-      "setting": "outdoor"
-    },
-    {
-      "id": "yonkers-untermyer-illumination-202612",
-      "title": "Grand Holiday Illumination — free garden light show",
-      "category": "Unique experiences",
-      "brand": "Untermyer Gardens Conservancy",
-      "description": "Yonkers, NY: outdoor garden illumination, opening ceremony December 11 at 5:30 p.m. Eastern; December 12–January 3, 4:30–8 p.m. Eastern nightly except December 25. Select evenings feature local choruses; Sundays feature a glow-in-the-dark craft.",
-      "url": "https://www.untermyergardens.org/grand-holiday-illumination.html",
-      "sourceUrl": "https://www.untermyergardens.org/grand-holiday-illumination.html",
-      "source": "Untermyer Gardens Conservancy",
-      "costType": "No purchase",
-      "region": "Yonkers, NY",
-      "expiration": "2027-01-03",
-      "checkedAt": "2026-12-08",
-      "status": "active",
-      "terms": "Free admission; no reservations required. Complimentary hot chocolate except December 14, 16 and 25. Check organizer for weather cancellations. Parking fees and capacity not verified.",
-      "eventDates": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03"
-      ],
       "setting": "outdoor"
     },
     {
@@ -891,22 +860,6 @@
       "setting": "outdoor"
     },
     {
-      "checkedAt": "2026-12-04",
-      "status": "active",
-      "costType": "No purchase",
-      "brand": "Natural Grocers",
-      "source": "Natural Grocers",
-      "region": "US",
-      "url": "https://www.naturalgrocers.com/holly-deals",
-      "sourceUrl": "https://www.naturalgrocers.com/holly-deals",
-      "id": "natural-grocers-holiday-samples-20261219",
-      "title": "Free holiday treats and popcorn at Natural Grocers",
-      "category": "Samples",
-      "expiration": "2026-12-19",
-      "description": "December 19, noon–2 p.m. local time: sample holiday sweets and freshly popped popcorn at participating stores.",
-      "terms": "While supplies last; in-store sampling. No purchase stated."
-    },
-    {
       "checkedAt": "2026-12-14",
       "status": "Listed by provider",
       "costType": "No purchase",
@@ -999,27 +952,6 @@
         "2026-12-27"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "vb-seaside-cinema-dec2026",
-      "title": "Free Santa’s Seaside Cinema and holiday entertainment",
-      "brand": "Beach Events Virginia Beach",
-      "region": "Virginia Beach, VA",
-      "description": "December 12 and 19, noon–4 p.m. EST at 31st Street Park; outdoor movies start at 1:30 p.m. Holiday entertainment, Santa visits and family activities.",
-      "url": "https://beacheventsvb.com/events/category/santas-seaside-cinema/",
-      "sourceUrl": "https://beacheventsvb.com/events/category/santas-seaside-cinema/",
-      "source": "Beach Events Virginia Beach",
-      "terms": "Free public admission on both dates; shopping and refreshments may cost extra. Registration, capacity and parking charges not specified; check organizer updates and weather.",
-      "eventDates": [
-        "2026-12-12",
-        "2026-12-19"
-      ],
-      "setting": "outdoor",
-      "category": "Movie tickets",
-      "costType": "No purchase",
-      "expiration": "2026-12-19",
-      "checkedAt": "2026-12-06",
-      "status": "Listed by provider"
     },
     {
       "id": "dc-nga-art",
