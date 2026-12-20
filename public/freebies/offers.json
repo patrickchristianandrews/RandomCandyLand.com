@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-20T15:00:35Z",
+  "updatedAt": "2026-12-20T19:03:02Z",
   "offers": [
+    {
+      "id": "dc-hirshhorn-highlights-20261221",
+      "title": "Free Hirshhorn Highlights guided modern art tour",
+      "category": "Unique experiences",
+      "brand": "Hirshhorn Museum",
+      "description": "December 21, 2:30–3:30 p.m. ET, Hirshhorn Museum, Independence Avenue SW and 7th Street SW. Guided exploration and discussion of modern and contemporary art.",
+      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-21/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-21/",
+      "source": "Smithsonian official event calendar",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-21",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Free; no registration required. Meet guide in lobby. Groups of 10 or more should request a separate tour. Capacity and parking costs not specified.",
+      "eventDates": [
+        "2026-12-21"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "macon-christmas-light-extravaganza-20270103",
+      "title": "Free Macon Christmas Light Extravaganza",
+      "category": "Unique experiences",
+      "brand": "Macon Christmas Light Extravaganza",
+      "description": "Nightly through January 3, 2027, downtown Macon median parks on Poplar Street and Third Street. Synchronized shows at 6, 7, 8 and 9 p.m. ET; static lights 10–11 p.m.",
+      "url": "https://maconchristmaslightextravaganza.com/frequently-asked-questions",
+      "sourceUrl": "https://maconchristmaslightextravaganza.com/frequently-asked-questions",
+      "source": "Official event FAQ",
+      "costType": "No purchase",
+      "region": "Macon, GA",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Open and free to the public; donations optional. Leashed dogs allowed. Parking fees and capacity not specified.",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2027-01-03",
+      "setting": "outdoor"
+    },
     {
       "id": "orlando-eola-wonderland-tree-2026",
       "title": "Free Eola Wonderland synchronized Christmas tree show",
@@ -95,22 +134,6 @@
         5,
         6
       ]
-    },
-    {
-      "checkedAt": "2026-12-19",
-      "status": "Listed by provider",
-      "costType": "No purchase",
-      "id": "epic-1000xresist-20261220",
-      "title": "1000xRESIST — free PC game ($19.99 value)",
-      "category": "Digital games",
-      "brand": "Epic Games",
-      "description": "Claim the full narrative adventure for $0 before December 20 at 11 a.m. ET.",
-      "url": "https://store.epicgames.com/free-games?lang=en-US",
-      "source": "Epic Games Store",
-      "region": "US",
-      "expiration": "2026-12-20",
-      "terms": "Free Epic account required. Select 1000xRESIST, click Get and complete the $0 order. Keep the game after claiming. No checkout test performed.",
-      "sourceUrl": "https://store.epicgames.com/free-games?lang=en-US"
     },
     {
       "checkedAt": "2026-12-19",
