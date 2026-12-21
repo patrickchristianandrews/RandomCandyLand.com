@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-21T03:59:12.269Z",
+  "updatedAt": "2026-12-21T04:59:09.594Z",
   "offers": [
+    {
+      "id": "epic-graveyard-keeper-20261221",
+      "title": "Free $19.99 PC game: Graveyard Keeper",
+      "category": "Digital games",
+      "brand": "Epic Games Store",
+      "description": "Claim the Windows medieval cemetery management simulation for $0 before December 21 at 11 a.m. ET (16:00 UTC).",
+      "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=en-US",
+      "sourceUrl": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=en-US",
+      "source": "Epic Games Store",
+      "costType": "No purchase",
+      "region": "USA",
+      "expiration": "2026-12-21",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Sign in to a free Epic account, select Get and complete the $0 order before the deadline. Base game only; optional paid DLC excluded. Checkout not tested."
+    },
+    {
+      "id": "cincinnati-cam-holiday-lights-20270108",
+      "title": "Free Charley Harper Wild Wonderland projection show",
+      "category": "Unique experiences",
+      "brand": "Cincinnati Art Museum",
+      "description": "Animated wildlife art and music projected onto three courtyard walls at 953 Eden Park Drive, Cincinnati. Four-minute show loops 5–8:45 p.m. ET; museum open until 9 p.m. on Dec 23, 30 and Jan 1, 6, 7, 8.",
+      "url": "https://www.cincinnatiartmuseum.org/visit/cam-nights-holiday-lights/",
+      "sourceUrl": "https://www.cincinnatiartmuseum.org/visit/cam-nights-holiday-lights/",
+      "source": "Cincinnati Art Museum",
+      "costType": "No purchase",
+      "region": "Cincinnati, OH",
+      "expiration": "2027-01-08",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Free projection show, general museum admission and parking. Optional café purchases; special Harper retrospective is ticketed Wednesday and Friday evenings and free Thursday evening. Capacity and reservation requirements for the projection not specified.",
+      "eventDates": [
+        "2026-12-23",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "pittsburgh-highmark-winter-glow-20270110",
       "title": "Free Highmark Winter Glow immersive light experience",
