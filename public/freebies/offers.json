@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-21T12:04:52.583Z",
+  "updatedAt": "2026-12-21T14:02:32Z",
   "offers": [
+    {
+      "id": "portland-winter-light-20270213",
+      "title": "Free Portland Winter Light Festival — nine nights of illuminated art",
+      "category": "Unique experiences",
+      "brand": "Portland Winter Light Festival",
+      "description": "Portland, Oregon, February 5–13, 2027, 6–10 p.m. PT. Free light installations in storefronts, plazas and public spaces. Major performance sites open February 5–6 and 12–13 at Pioneer Courthouse Square, World Trade Center and Electric Blocks.",
+      "url": "https://pdxwlf.com/plan-your-visit/",
+      "sourceUrl": "https://pdxwlf.com/plan-your-visit/",
+      "source": "Portland Winter Light Festival",
+      "costType": "No purchase",
+      "region": "Portland, OR",
+      "expiration": "2027-02-13",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "All installations free. Optional food and drinks at Glow Bar; parking costs, capacity and individual installation hours may vary or remain unconfirmed. Check organizer program before visiting.",
+      "eventStart": "2027-02-05",
+      "eventEnd": "2027-02-13",
+      "setting": "mixed"
+    },
     {
       "id": "napa-lighted-art-20270214",
       "title": "Free Napa Lighted Art Festival — illuminated art and building projections",
