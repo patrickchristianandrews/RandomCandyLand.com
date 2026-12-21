@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T19:56:25Z",
+  "updatedAt": "2026-12-21T01:04:23Z",
   "offers": [
+    {
+      "id": "dc-willard-caroling-20261223",
+      "title": "Free holiday choral performances at the Willard",
+      "category": "Unique experiences",
+      "brand": "Willard InterContinental",
+      "description": "Willard hotel lobby, 1401 Pennsylvania Ave NW, Washington, DC. December 21: The City Singers; December 22: Voices In Praise; December 23: Philomela. Two sets nightly, 6–6:45 and 7:15–8 p.m. ET. A longstanding holiday choral tradition.",
+      "url": "https://www.downtowndc.org/events/holiday-nightly-caroling-program/",
+      "sourceUrl": "https://www.downtowndc.org/events/holiday-nightly-caroling-program/",
+      "source": "DowntownDC BID event calendar",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-20",
+      "status": "Listed by provider",
+      "terms": "Free performances; optional bar purchases. Reservation, capacity and parking conditions not specified.",
+      "eventDates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "denver-city-county-holiday-light-music-2026",
       "title": "Free Denver City and County Building holiday light and music show",
