@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-21T04:59:09.594Z",
+  "updatedAt": "2026-12-21T10:02:14.838Z",
   "offers": [
+    {
+      "id": "seattle-longest-night-20261221",
+      "title": "Free LONGEST NIGHT immersive winter solstice arts party",
+      "category": "Unique experiences",
+      "brand": "Seattle Office of Arts & Culture",
+      "description": "December 21, 6–10 p.m. PT, ARTS at King Street Station, Seattle. A solstice celebration with ambient soundscapes, participatory activities, guided movement, illuminated sculpture and vintage-film projections.",
+      "url": "https://www.seattle.gov/arts/longest-night",
+      "sourceUrl": "https://www.seattle.gov/arts/longest-night",
+      "source": "Seattle Office of Arts & Culture official indexed event listing",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2026-12-21",
+      "checkedAt": "2026-12-21",
+      "status": "Listed by provider",
+      "terms": "Official indexed listing states free admission and provides an RSVP link. RSVP availability, capacity, age restrictions and parking fees not confirmed; direct page could not be opened.",
+      "eventDates": [
+        "2026-12-21"
+      ]
+    },
     {
       "id": "epic-graveyard-keeper-20261221",
       "title": "Free $19.99 PC game: Graveyard Keeper",
