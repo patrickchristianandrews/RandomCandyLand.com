@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-21T16:02:20Z",
+  "updatedAt": "2026-12-21T18:00:52Z",
   "offers": [
+    {
+      "id": "shake-shack-ourtreat-bogo-20261221",
+      "title": "Shake Shack BOGO Single ShackBurger — OURTREAT",
+      "category": "BOGO",
+      "brand": "Shake Shack",
+      "description": "Add two Single ShackBurgers and apply OURTREAT in uppercase at checkout for one free burger. Fulfill today, December 21, via participating in-store kiosk, official app or website pickup/delivery.",
+      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack",
+      "costType": "Purchase required",
+      "region": "Contiguous United States",
+      "expiration": "2026-12-21",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "One free burger per order, maximum $9.99 discount; 50% of two equal-priced qualifying burgers if cap does not bind. Taxes, fees and paid extras excluded. No drive-thru, third-party delivery or stacking. Most special venues excluded. While supplies last."
+    },
+    {
+      "id": "smithsonian-haydn-marathon-20270110",
+      "title": "Free Haydn Quartet Academy Marathon",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of American History",
+      "description": "January 10, 2027, 1–5 p.m. ET, Nicholas and Eugenia Taubman Hall of Music, third floor west. Faculty and fellows perform eight Haydn quartets; attend one or stay for all four hours.",
+      "url": "https://americanhistory.si.edu/press/releases/January-2027-calendar",
+      "sourceUrl": "https://americanhistory.si.edu/press/releases/January-2027-calendar",
+      "source": "Smithsonian National Museum of American History",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-10",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "Free admission according to museum calendar. Reservation, capacity and parking details not specified; availability not guaranteed.",
+      "eventDates": [
+        "2027-01-10"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "virginia-beach-gingerbread-gratitude-20261229",
       "title": "Free Gingerbread & Gratitude holiday art exhibition",
