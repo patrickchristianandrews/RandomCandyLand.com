@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-21T10:02:14.838Z",
+  "updatedAt": "2026-12-21T12:04:52.583Z",
   "offers": [
+    {
+      "id": "napa-lighted-art-20270214",
+      "title": "Free Napa Lighted Art Festival — illuminated art and building projections",
+      "category": "Unique experiences",
+      "brand": "City of Napa",
+      "description": "Downtown Napa, California, January 16–February 14, 2027. Walkable illuminated artworks; projections on three buildings January 16–24. Interactive Project Flashlight on January 16, 23, 30 and February 6, 13.",
+      "url": "https://www.cityofnapa.org/1437/Napa-Lighted-Art-Festival-2027",
+      "sourceUrl": "https://www.cityofnapa.org/1437/Napa-Lighted-Art-Festival-2027",
+      "source": "City of Napa",
+      "costType": "No purchase",
+      "region": "Napa, CA",
+      "expiration": "2027-02-14",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "Free public festival. Sunday–Thursday 6–9 p.m.; Friday–Saturday 6–10 p.m. Pacific time. Project Flashlight Saturdays 6–10 p.m. Parking costs and capacity not confirmed.",
+      "eventStart": "2027-01-16",
+      "eventEnd": "2027-02-14",
+      "setting": "outdoor"
+    },
     {
       "id": "seattle-longest-night-20261221",
       "title": "Free LONGEST NIGHT immersive winter solstice arts party",
