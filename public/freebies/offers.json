@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-21T14:02:32Z",
+  "updatedAt": "2026-12-21T14:56:09Z",
   "offers": [
+    {
+      "id": "grand-rapids-world-of-winter-20270228",
+      "title": "Free World of Winter Festival — interactive illuminated outdoor art",
+      "category": "Unique experiences",
+      "brand": "World of Winter",
+      "description": "Downtown Grand Rapids, Michigan, January 8–February 28, 2027. International outdoor sculptures, projections, interactive sound and light installations. Opens January 8 at 6 p.m. ET; installations generally open daily 8 a.m.–11 p.m. ET thereafter. The Tunnel opens January 15.",
+      "url": "https://worldofwintergr.com/art/",
+      "sourceUrl": "https://worldofwintergr.com/frequently-asked-questions/",
+      "source": "World of Winter official organizer",
+      "costType": "No purchase",
+      "region": "Grand Rapids, MI",
+      "expiration": "2027-02-28",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "Free public outdoor art for all ages. Some optional activities may cost extra. Parking fees, individual event registration and capacity vary or are not confirmed. Check individual installation hours and weather-related organizer updates.",
+      "eventStart": "2027-01-08",
+      "eventEnd": "2027-02-28",
+      "setting": "outdoor"
+    },
     {
       "id": "portland-winter-light-20270213",
       "title": "Free Portland Winter Light Festival — nine nights of illuminated art",
