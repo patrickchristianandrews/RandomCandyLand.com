@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-21T14:56:09Z",
+  "updatedAt": "2026-12-21T16:02:20Z",
   "offers": [
+    {
+      "id": "virginia-beach-gingerbread-gratitude-20261229",
+      "title": "Free Gingerbread & Gratitude holiday art exhibition",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach Restaurant Association",
+      "description": "See creative gingerbread houses and vote for your favorites at the Atlantic Wildfowl Heritage Museum, 1113 Atlantic Avenue, Virginia Beach. Remaining scheduled dates Dec 23 and 26–27, 10 a.m.–5 p.m. ET; closed Dec 24–25 and Mondays/Tuesdays.",
+      "url": "https://www.dineinvb.com/events/gingerbread-house/",
+      "sourceUrl": "https://www.dineinvb.com/events/gingerbread-house/",
+      "source": "Virginia Beach Restaurant Association",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "Free admission; holiday hours may vary, call 757-437-8432 before visiting. Limited on-site parking; other parking may cost extra. Reservation, age and capacity requirements not specified.",
+      "eventDates": [
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "grand-rapids-world-of-winter-20270228",
       "title": "Free World of Winter Festival — interactive illuminated outdoor art",
@@ -76,22 +98,6 @@
       "eventDates": [
         "2026-12-21"
       ]
-    },
-    {
-      "id": "epic-graveyard-keeper-20261221",
-      "title": "Free $19.99 PC game: Graveyard Keeper",
-      "category": "Digital games",
-      "brand": "Epic Games Store",
-      "description": "Claim the Windows medieval cemetery management simulation for $0 before December 21 at 11 a.m. ET (16:00 UTC).",
-      "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/graveyard-keeper-fa5116?lang=en-US",
-      "source": "Epic Games Store",
-      "costType": "No purchase",
-      "region": "USA",
-      "expiration": "2026-12-21",
-      "checkedAt": "2026-12-20",
-      "status": "Listed by provider",
-      "terms": "Sign in to a free Epic account, select Get and complete the $0 order before the deadline. Base game only; optional paid DLC excluded. Checkout not tested."
     },
     {
       "id": "cincinnati-cam-holiday-lights-20270108",
