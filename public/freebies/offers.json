@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-21T20:02:42Z",
+  "updatedAt": "2026-12-21T23:00:26Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-21",
+      "status": "Listed by provider",
+      "id": "breckenridge-snow-sculpture-20270202",
+      "title": "Free International Snow Sculpture Championships",
+      "brand": "Breckenridge Tourism Office",
+      "description": "Riverwalk Center, 150 West Adams Avenue, Breckenridge, CO. International teams carve giant snow blocks by hand Jan 23–27, starting Jan 23 at 10 a.m. MT and ending Jan 27 at 9 a.m.; viewing Jan 27–Feb 2, including colorful nighttime lighting.",
+      "url": "https://gobreck.com/event/international-snow-sculpture-championships/",
+      "sourceUrl": "https://gobreck.com/event/international-snow-sculpture-championships/",
+      "source": "Breckenridge Tourism Office",
+      "region": "Breckenridge, CO",
+      "expiration": "2027-02-02",
+      "terms": "Free public event; weather dependent. Separate free Jan 27 concert requires tickets. Viewing hours and parking costs not confirmed.",
+      "eventStart": "2027-01-23",
+      "eventEnd": "2027-02-02",
+      "setting": "outdoor"
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-21",
+      "status": "Listed by provider",
+      "id": "sarasota-glass-art-fair-20270214",
+      "title": "Free Sarasota Glass Art Fair",
+      "brand": "Habatat",
+      "description": "Ringling College of Art + Design, Sound Stage A, 1330 Dr. Martin Luther King Way, Sarasota, FL. Contemporary glass artworks, artist talks Friday and films Sunday. Feb 11 after 3 p.m. auction; Feb 12–13 10 a.m.–4 p.m.; Feb 14 10 a.m.–3 p.m. ET.",
+      "url": "https://glassartfair.com/",
+      "sourceUrl": "https://glassartfair.com/",
+      "source": "Glass Art Fair",
+      "region": "Sarasota, FL",
+      "expiration": "2027-02-14",
+      "terms": "Free admission; organizer requests free ticket reservations. Art purchases optional; parking and capacity not specified.",
+      "eventDates": [
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ]
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-21",
+      "status": "Listed by provider",
+      "id": "dc-audra-mcdonald-20270113",
+      "title": "Free Audra McDonald concert at Library of Congress",
+      "brand": "Library of Congress",
+      "description": "Coolidge Auditorium, Thomas Jefferson Building, 10 1st Street SE, Washington, DC. Jan 13, 2027, 8–10 p.m. ET.",
+      "url": "https://www.loc.gov/item/event-421813/",
+      "sourceUrl": "https://www.loc.gov/item/event-421813/",
+      "source": "Library of Congress",
+      "region": "Washington, DC",
+      "expiration": "2027-01-13",
+      "terms": "Free tickets required via organizer event page; remaining availability, special restrictions and parking costs not verified.",
+      "eventDates": [
+        "2027-01-13"
+      ]
+    },
     {
       "id": "habit-charburger-bogo-20261222",
       "title": "Habit Burger — buy one Charburger, get one free",
