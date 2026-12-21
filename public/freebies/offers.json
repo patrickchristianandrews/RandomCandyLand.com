@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T18:00:52Z",
+  "updatedAt": "2026-12-21T20:02:42Z",
   "offers": [
+    {
+      "id": "habit-charburger-bogo-20261222",
+      "title": "Habit Burger — buy one Charburger, get one free",
+      "category": "BOGO",
+      "brand": "Habit Burger & Grill",
+      "description": "Sign in to MyHabit, select the holiday reward in My Offers or the app wallet, and add two individual Charburgers with or without cheese. The lower-priced burger is free through December 22.",
+      "url": "https://order.habitburger.com/",
+      "sourceUrl": "https://www.habitburger.com/holiday-offer-terms/",
+      "source": "Habit Burger & Grill",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-22",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "One redemption per MyHabit member with accepted payment on file. 50% savings on two equal-priced burgers before taxes, fees and extras. Meals excluded. Participating locations only; airport, university, casino and stadium locations excluded. Direct website/app, kiosk or scanned register including drive-thru; no third-party delivery, catering or stacking. While supplies last."
+    },
     {
       "id": "shake-shack-ourtreat-bogo-20261221",
       "title": "Shake Shack BOGO Single ShackBurger — OURTREAT",
