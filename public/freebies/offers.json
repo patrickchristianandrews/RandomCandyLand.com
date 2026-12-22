@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-22T21:59:50.209Z",
+  "updatedAt": "2026-12-22T23:00:08Z",
   "offers": [
+    {
+      "id": "rva-artworks-exhibits-20270220",
+      "title": "Richmond — January–February Art Works exhibitions",
+      "category": "Events/Attractions",
+      "brand": "Art Works",
+      "description": "January 23–February 20, 2027, Tuesday–Sunday 11 a.m.–5 p.m. ET at 320 Hull Street, Richmond. Explore photography, paintings and mixed-media exhibitions including Lifted by Legacy, honoring Richmond Black history.",
+      "url": "https://artworksrva.com/january-exhibits-art-works/",
+      "sourceUrl": "https://artworksrva.com/january-exhibits-art-works/",
+      "source": "Art Works official exhibition calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-02-20",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Free admission and parking. Closed Mondays. No purchase required; optional nearby dining is paid.",
+      "eventStart": "2027-01-23",
+      "eventEnd": "2027-02-20",
+      "eventWeekdays": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dennys-kids-eat-free-20261222",
       "title": "Denny’s — free kids’ entrée with adult entrée",
