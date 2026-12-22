@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-22T16:04:04.097Z",
+  "updatedAt": "2026-12-22T16:55:09Z",
   "offers": [
+    {
+      "id": "denver-art-museum-free-day-20270112",
+      "title": "Free Denver Art Museum campus admission — January 12",
+      "category": "Events",
+      "brand": "Denver Art Museum",
+      "description": "Denver Art Museum campus, Denver, CO. January 12, 2027, 10 a.m.–8 p.m. Mountain time. Explore the Hamilton Building, Martin Building and The Kirkland with free general admission.",
+      "url": "https://www.denverartmuseum.org/en/calendar/scfd-free-day-january",
+      "sourceUrl": "https://www.denverartmuseum.org/en/calendar/scfd-free-day-january",
+      "source": "Denver Art Museum",
+      "costType": "No purchase",
+      "region": "Denver, CO",
+      "expiration": "2027-01-12",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Free general admission; DIVA special exhibition excluded ($15 optional ticket on this date). Reservation, capacity and parking costs not specified.",
+      "eventDates": [
+        "2027-01-12"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "la-music-center-alluvials-20270307",
       "title": "Free The Alluvials immersive cinematic art experience",
