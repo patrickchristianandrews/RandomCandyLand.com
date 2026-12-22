@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-22T05:57:15Z",
+  "updatedAt": "2026-12-22T10:02:21Z",
   "offers": [
+    {
+      "id": "vb-vibe-guided-art-20270101",
+      "title": "Free First Friday guided art walking tour",
+      "category": "Unique experiences",
+      "brand": "ViBe Creative District",
+      "description": "January 1, 2027, 6–7:30 p.m. ET. Meet at the LOVE sign at 18th Street and Cypress Avenue for a guided mile-plus tour of public art and featured artist events.",
+      "url": "https://vibecreativedistrict.org/event/firstfriday-walking-tours/2027-01-01/",
+      "sourceUrl": "https://vibecreativedistrict.org/event/firstfriday-walking-tours/2027-01-01/",
+      "source": "ViBe Creative District",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-22",
+      "status": "active",
+      "terms": "Free; no registration required. Free parking on 18th Street. Donations and dining optional; bring a flashlight and warm clothing.",
+      "eventDates": [
+        "2027-01-01"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "dc-nmwa-community-20270103",
+      "title": "Free museum admission, art studio and guided tours",
+      "category": "Unique experiences",
+      "brand": "National Museum of Women in the Arts",
+      "description": "January 3, 2027, 10 a.m.–5 p.m. ET, 1250 New York Ave NW. Explore quilt art, sculpture and photography; drop-in art making 10 a.m.–4 p.m., guided tours at 11 a.m. and 2 p.m.",
+      "url": "https://nmwa.org/whats-on/calendar/free-community-day-2027-01-03/",
+      "sourceUrl": "https://nmwa.org/whats-on/calendar/free-community-day-2027-01-03/",
+      "source": "National Museum of Women in the Arts",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-22",
+      "status": "active",
+      "terms": "Free admission; registration recommended via event page. Children 12 and younger must have an adult for studio activities. Café purchases optional; parking and remaining reservation capacity not verified.",
+      "eventDates": [
+        "2027-01-03"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-nmwa-community-20270113",
+      "title": "Free museum admission and hands-on art studio",
+      "category": "Unique experiences",
+      "brand": "National Museum of Women in the Arts",
+      "description": "January 13, 2027, 10 a.m.–5 p.m. ET, 1250 New York Ave NW. Explore current exhibitions and join drop-in art making from 10 a.m.–4 p.m.",
+      "url": "https://nmwa.org/whats-on/calendar/free-community-day-2027-01-13/",
+      "sourceUrl": "https://nmwa.org/whats-on/calendar/free-community-day-2027-01-13/",
+      "source": "National Museum of Women in the Arts",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-13",
+      "checkedAt": "2026-12-22",
+      "status": "active",
+      "terms": "Free admission; registration recommended. Children 12 and younger must have an adult for studio activities. Parking and reservation capacity not verified.",
+      "eventDates": [
+        "2027-01-13"
+      ],
+      "setting": "indoor"
+    },
     {
       "category": "Unique experiences",
       "checkedAt": "2026-12-21",
