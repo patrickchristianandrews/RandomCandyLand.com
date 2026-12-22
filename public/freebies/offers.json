@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T23:00:26Z",
+  "updatedAt": "2026-12-22T01:04:36.069Z",
   "offers": [
+    {
+      "id": "images-art-festival-2027",
+      "title": "IMAGES Festival for the Arts — free juried art festival",
+      "category": "Unique experiences",
+      "brand": "IMAGES Festival for the Arts",
+      "description": "Explore work from more than 250 artists, live entertainment and children's creative activities in historic downtown New Smyrna Beach, Florida. January 22, 1–5 p.m.; January 23, 9 a.m.–5 p.m.; January 24, 10 a.m.–4 p.m. ET.",
+      "url": "https://imagesartfestival.org/",
+      "sourceUrl": "https://imagesartfestival.org/",
+      "source": "Official festival organizer",
+      "costType": "No purchase",
+      "region": "New Smyrna Beach, FL",
+      "expiration": "2027-01-24",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "terms": "Free public admission. Food and artwork purchases optional. Parking and reservation details not specified.",
+      "eventDates": [
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
+      ]
+    },
     {
       "category": "Unique experiences",
       "costType": "No purchase",
