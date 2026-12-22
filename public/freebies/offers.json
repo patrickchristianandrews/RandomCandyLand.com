@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T19:43:52.531Z",
+  "updatedAt": "2026-12-22T19:56:38Z",
   "offers": [
+    {
+      "id": "academy-poets-free-poster-2027",
+      "title": "Free 2027 National Poetry Month poster by mail",
+      "category": "Promotional gifts",
+      "brand": "Academy of American Poets",
+      "description": "Request a free printed poster featuring an excerpt by Anne Carson. Design reveal in January; mailing begins in March 2027.",
+      "url": "https://poets.org/national-poetry-month/get-official-poster",
+      "sourceUrl": "https://poets.org/national-poetry-month/get-official-poster",
+      "source": "Academy of American Poets",
+      "costType": "No purchase",
+      "region": "United States",
+      "expiration": "While supplies last",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Complete the official request form. U.S. mailing addresses only; free copies while supplies last. No purchase or shipping charge stated."
+    },
     {
       "id": "rva-cone-parade-20270101",
       "title": "Free New Year's Day Cone Parade in Carytown",
