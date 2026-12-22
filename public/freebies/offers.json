@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-22T18:55:25Z",
+  "updatedAt": "2026-12-22T19:43:52.531Z",
   "offers": [
+    {
+      "id": "rva-cone-parade-20270101",
+      "title": "Free New Year's Day Cone Parade in Carytown",
+      "brand": "Aquarian Bookshop",
+      "description": "January 1, noon–2 p.m. ET. Meet at 12 S. Thompson Street, Richmond, then parade through Carytown in colorful handmade cone hats. Cone contest for children and adults.",
+      "url": "https://www.aquarianbookshop.com/classes-events/19th-annual-cone-parade-2027",
+      "expiration": "2027-01-01",
+      "terms": "Free to attend. Registration and parking arrangements not specified. The separate cone-making workshop is paid.",
+      "eventDates": [
+        "2027-01-01"
+      ],
+      "setting": "outdoor",
+      "category": "Unique experiences",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-22",
+      "source": "Aquarian Bookshop",
+      "sourceUrl": "https://www.aquarianbookshop.com/classes-events/19th-annual-cone-parade-2027",
+      "costType": "No purchase",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "rva-ashland-light-up-the-tracks-20270101",
+      "title": "Free Light Up the Tracks in downtown Ashland",
+      "brand": "Downtown Ashland Association",
+      "description": "Nightly at dusk through Jan. 1, 2027, walk, cycle or drive along the historic trackside district in Ashland, VA, to see a mile of holiday lights.",
+      "url": "https://www.ashlandvirginia.com/light-up-the-tracks/",
+      "expiration": "2027-01-01",
+      "terms": "Free light display; shopping and dining are optional. No nightly closing time listed.",
+      "eventStart": "2026-11-21",
+      "eventEnd": "2027-01-01",
+      "setting": "outdoor",
+      "category": "Unique experiences",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-22",
+      "source": "Downtown Ashland Association",
+      "sourceUrl": "https://www.ashlandvirginia.com/light-up-the-tracks/",
+      "costType": "No purchase",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "rva-valentine-ai-government-20270211",
+      "title": "Free AI and Local Government panel at The Valentine",
+      "brand": "The Valentine",
+      "description": "Feb. 11, 2027, 6–7:30 p.m. ET at The Valentine, 1015 E. Clay Street, Richmond. Local experts and attendees discuss how AI is affecting regional government and civic life.",
+      "url": "https://thevalentine.org/event/controversy-history-ai-and-local-government/",
+      "expiration": "2027-02-11",
+      "terms": "Free admission; use the Register link on the event page. Limited parking at 407 N. 10th Street and overflow street parking.",
+      "eventDates": [
+        "2027-02-11"
+      ],
+      "setting": "indoor",
+      "category": "Unique experiences",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-22",
+      "source": "The Valentine",
+      "sourceUrl": "https://thevalentine.org/event/controversy-history-ai-and-local-government/",
+      "costType": "No purchase",
+      "status": "Listed by provider"
+    },
     {
       "checkedAt": "2026-12-22",
       "status": "Listed by provider",
