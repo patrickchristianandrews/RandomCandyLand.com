@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-22T18:00:15Z",
+  "updatedAt": "2026-12-22T18:55:25Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "swifdoo-christmas-pro-20261228",
+      "title": "Free 6-month SwifDoo PDF Pro license — m-swifdoo-xmas26",
+      "category": "Digital",
+      "brand": "SwifDoo PDF",
+      "description": "Download the Windows app, sign in, then choose Help > Activate License and enter m-swifdoo-xmas26 for six months of Pro access.",
+      "url": "https://www.swifdoo.com/campaign/2026-christmas",
+      "sourceUrl": "https://www.swifdoo.com/campaign/2026-christmas",
+      "source": "SwifDoo PDF",
+      "region": "Nationwide",
+      "expiration": "2026-12-28",
+      "terms": "No purchase; account required. Limited-term license, not lifetime. Automatic renewal and subsequent pricing not specified by provider."
+    },
+    {
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "rva-artworks-opening-20270122",
+      "title": "Free Fourth Friday art opening and live music",
+      "category": "Unique experiences",
+      "brand": "Art Works",
+      "description": "January 22, 2027, 6–8 p.m. ET at 320 Hull Street, Richmond. Meet artists and explore new photography, paintings and mixed-media exhibitions with live music.",
+      "url": "https://artworksrva.com/january-exhibits-art-works/",
+      "sourceUrl": "https://artworksrva.com/january-exhibits-art-works/",
+      "source": "Art Works",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-22",
+      "terms": "Free reception and parking; capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2027-01-22"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "dc-phillips-third-thursday-20270121",
+      "title": "Free Phillips Collection evening art and spotlight talks",
+      "category": "Unique experiences",
+      "brand": "The Phillips Collection",
+      "description": "January 21, 2027, 5–8 p.m. ET at 1600 21st Street NW, Washington DC. Explore the museum after hours with spotlight talks at 6 and 7 p.m.",
+      "url": "https://www.phillipscollection.org/event/2027-01-21-third-thursday",
+      "sourceUrl": "https://www.phillipscollection.org/event/2027-01-21-third-thursday",
+      "source": "The Phillips Collection",
+      "region": "Washington, DC",
+      "expiration": "2027-01-21",
+      "terms": "Free extended hours; cafe purchases optional. Capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2027-01-21"
+      ],
+      "setting": "indoor"
+    },
     {
       "checkedAt": "2026-12-22",
       "status": "Listed by provider",
