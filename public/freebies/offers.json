@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-22T01:04:36.069Z",
+  "updatedAt": "2026-12-22T01:57:35Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "costType": "No purchase",
+      "id": "dc-capitol-sketching-20270118",
+      "title": "Free architectural sketching workshop at the U.S. Capitol",
+      "brand": "U.S. Capitol Visitor Center",
+      "description": "Draw architectural details and a model of the Capitol dome with artist Brandon Royal in the Democracy Lab / Exhibition Hall on January 18, 2027, 1:30–3:30 p.m. ET. Materials provided.",
+      "url": "https://www.visitthecapitol.gov/event/sketching-workshop-capitol-featuring-visual-artist-brandon-royal",
+      "sourceUrl": "https://www.visitthecapitol.gov/event/sketching-workshop-capitol-featuring-visual-artist-brandon-royal",
+      "source": "Official Capitol Visitor Center",
+      "region": "Washington, DC",
+      "expiration": "2027-01-18",
+      "terms": "Free for adults of all skill levels; advance registration required, limited space. Availability and parking costs not verified.",
+      "eventDates": [
+        "2027-01-18"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "category": "Unique experiences",
+      "checkedAt": "2026-12-21",
+      "status": "active",
+      "costType": "No purchase",
+      "id": "sf-ybca-art-week-20270124",
+      "title": "San Francisco Art Week — free YBCA exhibitions and programs",
+      "brand": "Yerba Buena Center for the Arts",
+      "description": "January 16–24, 2027, San Francisco: free gallery admission, film screenings including Vertigo, artist talks, performances and curator tours. See organizer schedule for individual Pacific-time sessions.",
+      "url": "https://ybca.org/event/san-francisco-art-week-2027/",
+      "sourceUrl": "https://ybca.org/event/san-francisco-art-week-2027/",
+      "source": "Official YBCA calendar",
+      "region": "San Francisco, CA",
+      "expiration": "2027-01-24",
+      "terms": "Free gallery admission with registration; special programs require separate registration. Availability and parking costs not verified.",
+      "eventStart": "2027-01-16",
+      "eventEnd": "2027-01-24",
+      "setting": "indoor"
+    },
     {
       "id": "images-art-festival-2027",
       "title": "IMAGES Festival for the Arts — free juried art festival",
