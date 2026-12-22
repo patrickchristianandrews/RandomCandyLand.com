@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T20:59:56.498Z",
+  "updatedAt": "2026-12-22T21:59:50.209Z",
   "offers": [
+    {
+      "id": "dennys-kids-eat-free-20261222",
+      "title": "Denny’s — free kids’ entrée with adult entrée",
+      "category": "BOGO",
+      "brand": "Denny’s",
+      "description": "December 22 only through 11:59 p.m. PT: receive one free kids’ menu entrée per qualifying adult entrée at participating restaurants. Dine in and redeem the daily offer in your free Rewards wallet.",
+      "url": "https://dennys.com/12-days-of-dennys",
+      "sourceUrl": "https://dennys.com/12-days-of-dennys",
+      "source": "Denny’s official promotion",
+      "costType": "Purchase required",
+      "region": "US",
+      "expiration": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Maximum two free kids’ entrées per ticket, one per child. Adult entrée purchase required; value menu excluded. Dine-in only, no online orders. Taxes and gratuity may apply. No code specified; checkout not tested. Savings vary with entrée prices; not necessarily 50% of total bill."
+    },
     {
       "id": "epic-dungeon-clawler-20261223",
       "title": "Free PC game — Dungeon Clawler",
