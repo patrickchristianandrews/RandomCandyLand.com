@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:57:35Z",
+  "updatedAt": "2026-12-22T05:57:15Z",
   "offers": [
     {
       "category": "Unique experiences",
@@ -138,22 +138,6 @@
       "terms": "One redemption per MyHabit member with accepted payment on file. 50% savings on two equal-priced burgers before taxes, fees and extras. Meals excluded. Participating locations only; airport, university, casino and stadium locations excluded. Direct website/app, kiosk or scanned register including drive-thru; no third-party delivery, catering or stacking. While supplies last."
     },
     {
-      "id": "shake-shack-ourtreat-bogo-20261221",
-      "title": "Shake Shack BOGO Single ShackBurger — OURTREAT",
-      "category": "BOGO",
-      "brand": "Shake Shack",
-      "description": "Add two Single ShackBurgers and apply OURTREAT in uppercase at checkout for one free burger. Fulfill today, December 21, via participating in-store kiosk, official app or website pickup/delivery.",
-      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "sourceUrl": "https://shakeshack.com/national-regional-offers",
-      "source": "Shake Shack",
-      "costType": "Purchase required",
-      "region": "Contiguous United States",
-      "expiration": "2026-12-21",
-      "checkedAt": "2026-12-21",
-      "status": "active",
-      "terms": "One free burger per order, maximum $9.99 discount; 50% of two equal-priced qualifying burgers if cap does not bind. Taxes, fees and paid extras excluded. No drive-thru, third-party delivery or stacking. Most special venues excluded. While supplies last."
-    },
-    {
       "id": "smithsonian-haydn-marathon-20270110",
       "title": "Free Haydn Quartet Academy Marathon",
       "category": "Unique experiences",
@@ -251,25 +235,6 @@
       "eventStart": "2027-01-16",
       "eventEnd": "2027-02-14",
       "setting": "outdoor"
-    },
-    {
-      "id": "seattle-longest-night-20261221",
-      "title": "Free LONGEST NIGHT immersive winter solstice arts party",
-      "category": "Unique experiences",
-      "brand": "Seattle Office of Arts & Culture",
-      "description": "December 21, 6–10 p.m. PT, ARTS at King Street Station, Seattle. A solstice celebration with ambient soundscapes, participatory activities, guided movement, illuminated sculpture and vintage-film projections.",
-      "url": "https://www.seattle.gov/arts/longest-night",
-      "sourceUrl": "https://www.seattle.gov/arts/longest-night",
-      "source": "Seattle Office of Arts & Culture official indexed event listing",
-      "costType": "No purchase",
-      "region": "Seattle, WA",
-      "expiration": "2026-12-21",
-      "checkedAt": "2026-12-21",
-      "status": "Listed by provider",
-      "terms": "Official indexed listing states free admission and provides an RSVP link. RSVP availability, capacity, age restrictions and parking fees not confirmed; direct page could not be opened.",
-      "eventDates": [
-        "2026-12-21"
-      ]
     },
     {
       "id": "cincinnati-cam-holiday-lights-20270108",
@@ -429,26 +394,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "dc-hirshhorn-highlights-20261221",
-      "title": "Free Hirshhorn Highlights guided modern art tour",
-      "category": "Unique experiences",
-      "brand": "Hirshhorn Museum",
-      "description": "December 21, 2:30–3:30 p.m. ET, Hirshhorn Museum, Independence Avenue SW and 7th Street SW. Guided exploration and discussion of modern and contemporary art.",
-      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-21/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-21/",
-      "source": "Smithsonian official event calendar",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-21",
-      "checkedAt": "2026-12-20",
-      "status": "Listed by provider",
-      "terms": "Free; no registration required. Meet guide in lobby. Groups of 10 or more should request a separate tour. Capacity and parking costs not specified.",
-      "eventDates": [
-        "2026-12-21"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "macon-christmas-light-extravaganza-20270103",
       "title": "Free Macon Christmas Light Extravaganza",
       "category": "Unique experiences",
@@ -594,26 +539,6 @@
       ],
       "setting": "outdoor",
       "sourceUrl": "https://www.untermyergardens.org/grand-holiday-illumination.html"
-    },
-    {
-      "checkedAt": "2026-12-19",
-      "status": "Listed by provider",
-      "costType": "No purchase",
-      "id": "make-music-winter-20261221",
-      "title": "Free Make Music Winter participatory musical celebrations",
-      "category": "Unique experiences",
-      "brand": "Make Music Winter",
-      "description": "December 21: outdoor musical parades and participatory performances in multiple US cities. Local times and venues vary; select a city on the organizer page.",
-      "url": "https://makemusicday.org/winter/",
-      "source": "Make Music Winter",
-      "region": "US",
-      "expiration": "2026-12-21",
-      "terms": "Free public participation; consult individual event listings for local schedule, capacity and any registration.",
-      "eventDates": [
-        "2026-12-21"
-      ],
-      "setting": "outdoor",
-      "sourceUrl": "https://makemusicday.org/winter/"
     },
     {
       "id": "dc-folger-holiday-films-202612",
