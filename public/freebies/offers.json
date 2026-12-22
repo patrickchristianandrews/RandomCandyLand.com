@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-22T16:55:09Z",
+  "updatedAt": "2026-12-22T18:00:15Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "edible-free-cookie-20261231",
+      "title": "Free cookie at Edible Arrangements",
+      "category": "Food",
+      "brand": "Edible Arrangements",
+      "description": "Visit a participating shop and request one complimentary cookie of any variety. No purchase or public code specified.",
+      "url": "https://www.ediblearrangements.com/pages/promotion-terms-conditions",
+      "sourceUrl": "https://www.ediblearrangements.com/pages/promotion-terms-conditions",
+      "source": "Edible Arrangements",
+      "region": "Nationwide",
+      "expiration": "2026-12-31",
+      "terms": "In-store only, participating US and Canadian stores, one per customer per visit, while supplies last. No online, phone, delivery or shipping orders."
+    },
+    {
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "virginia-symphony-mlk-vb-20270116",
+      "title": "Free Virginia Symphony Orchestra MLK tribute",
+      "category": "Unique experiences",
+      "brand": "Virginia Symphony Orchestra",
+      "description": "January 16, 2027, 7:30 p.m. ET at Sandler Center for the Performing Arts, Virginia Beach. Orchestral tribute with conductor Naima Burrs and saxophonist Stephanie Sanders.",
+      "url": "https://virginiasymphony.org/event/mlk-vb/",
+      "sourceUrl": "https://virginiasymphony.org/event/mlk-vb/",
+      "source": "Virginia Symphony Orchestra",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-16",
+      "terms": "Free general admission; advance registration encouraged, seating first come first served. Parking costs and capacity not specified.",
+      "eventDates": [
+        "2027-01-16"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "denver-art-museum-free-day-20270112",
       "title": "Free Denver Art Museum campus admission — January 12",
