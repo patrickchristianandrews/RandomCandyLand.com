@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T08:02:05Z",
+  "updatedAt": "2026-12-23T09:03:00Z",
   "offers": [
+    {
+      "id": "habit-grilled-chicken-20261229",
+      "title": "Habit Burger — free grilled chicken sandwich with $8 purchase",
+      "category": "Food & drinks",
+      "brand": "Habit Burger & Grill",
+      "description": "December 23–29: sign in to MyHabit and select the sandwich reward in My Offers or the app wallet with a qualifying $8 subtotal.",
+      "url": "https://order.habitburger.com",
+      "sourceUrl": "https://www.habitburger.com/holiday-offer-terms/",
+      "source": "Habit Burger & Grill",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "One per member at participating US locations; Gotta Habit items excluded from qualifying subtotal. Taxes, fees and extras may apply. No third-party delivery, catering or group orders; airport, university, casino and stadium locations excluded. Payment method required; while supplies last. Basket discount varies; not verified as 50% overall."
+    },
     {
       "id": "dc-let-freedom-ring-20270118",
       "title": "Free Andra Day concert — Let Freedom Ring!",
