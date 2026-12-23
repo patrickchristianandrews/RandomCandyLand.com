@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-22T23:00:08Z",
+  "updatedAt": "2026-12-23T00:56:52Z",
   "offers": [
+    {
+      "id": "dc-jack-quartet-20270129",
+      "title": "Washington DC — JACK Quartet at the Library of Congress",
+      "category": "Unique experiences",
+      "brand": "Library of Congress",
+      "description": "January 29, 2027, 8–10:30 p.m. ET per venue calendar, with a 6:30 p.m. artist conversation. Coolidge Auditorium, 10 First Street SE. Award-winning contemporary string quartet performs music by Philip Glass and other composers.",
+      "url": "https://www.loc.gov/item/event-421707/jack-quartet/2027-01-29/",
+      "sourceUrl": "https://www.loc.gov/item/event-421707/jack-quartet/2027-01-29/",
+      "source": "Library of Congress",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-29",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Free ticket required; remaining ticket inventory not confirmed. Venue and artist calendars differ on end time; confirm before attending. Parking costs not specified.",
+      "eventDates": [
+        "2027-01-29"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "burlington-land-moves-you-20270207",
+      "title": "Burlington — The Land Moves You interactive light and sound installation",
+      "category": "Unique experiences",
+      "brand": "Burlington City Arts",
+      "description": "January 27–February 7, 2027, Wednesday–Saturday 4–8 p.m. and Sunday 3–6 p.m. ET, at 50 Church Street, Burlington. Motion sensors let visitors reshape projected landscapes and their soundtrack in real time.",
+      "url": "https://www.burlingtoncityarts.org/event/burlington-illuminated-land-moves-you",
+      "sourceUrl": "https://www.burlingtoncityarts.org/event/burlington-illuminated-land-moves-you",
+      "source": "Burlington City Arts; Hello Burlington tourism calendar",
+      "costType": "No purchase",
+      "region": "Burlington, VT",
+      "expiration": "2027-02-07",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Free admission confirmed by tourism calendar. Reservation, capacity and parking terms not specified. Use organizer address; tourism listing gives a different address.",
+      "eventDates": [
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31",
+        "2027-02-03",
+        "2027-02-04",
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07"
+      ]
+    },
     {
       "id": "rva-artworks-exhibits-20270220",
       "title": "Richmond — January–February Art Works exhibitions",
