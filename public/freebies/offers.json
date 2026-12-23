@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-23T05:00:03Z",
+  "updatedAt": "2026-12-23T07:00:47Z",
   "offers": [
+    {
+      "id": "chicago-navy-pier-nye-drone-fireworks-20261231",
+      "title": "Free Navy Pier New Year's Eve drone and fireworks show",
+      "category": "Unique experiences",
+      "brand": "Navy Pier",
+      "description": "December 31, 2026, 11:53 p.m. CT through the midnight countdown into January 1, 2027. Watch a free lakefront drone show followed by award-winning fireworks at Navy Pier, 600 E. Grand Ave., Chicago.",
+      "url": "https://navypier.org/pier-events/new-years-eve-fireworks/",
+      "sourceUrl": "https://navypier.org/pier-events/new-years-eve-fireworks/",
+      "source": "Navy Pier",
+      "costType": "No purchase",
+      "region": "Chicago, IL",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "Public outdoor viewing is free; arrive early. Tickets to the separate indoor televised Crystal Gardens celebration are fully claimed. Parking, dining and other attractions may cost extra; programming subject to change.",
+      "eventDates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "chicago-riverwalk-nye-fireworks-20261231",
+      "title": "Free Chicago River New Year's Eve fireworks",
+      "category": "Unique experiences",
+      "brand": "City of Chicago",
+      "description": "December 31, 2026 at midnight CT entering January 1, 2027. Watch fireworks launched from bridges spanning the Chicago River between Franklin Street and Columbus Drive, separate from Navy Pier's show.",
+      "url": "https://chicago.gov/NYE",
+      "sourceUrl": "https://chicago.gov/NYE",
+      "source": "City of Chicago",
+      "costType": "No purchase",
+      "region": "Chicago, IL",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "Free public viewing; no ticket required for river fireworks. Transportation and parking may cost extra. Check city updates for viewing locations and weather-related changes.",
+      "eventDates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "walgreens-decprint-20261225",
       "title": "Walgreens — free 8×10 photo print (DECPRINT)",
