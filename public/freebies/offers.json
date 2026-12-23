@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-23T03:56:49Z",
+  "updatedAt": "2026-12-23T05:00:03Z",
   "offers": [
+    {
+      "id": "walgreens-decprint-20261225",
+      "title": "Walgreens — free 8×10 photo print (DECPRINT)",
+      "category": "Promotional gifts",
+      "brand": "Walgreens",
+      "description": "Order one single-image 8×10 enlargement online or in the app, enter DECPRINT at checkout and select store pickup to avoid shipping.",
+      "url": "https://photo.walgreens.com/store/deals?tab=photo_EmptyCart",
+      "sourceUrl": "https://photo.walgreens.com/store/deals?tab=photo_EmptyCart",
+      "source": "Walgreens",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-25",
+      "terms": "Starts Dec 23 at 12:01 a.m. CT; ends Dec 25 at 11:59 p.m. CT. Registered photo account required; one per household/account. Taxes and shipping excluded; same-day pickup not guaranteed.",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "tacobell-quesarito-welcome-20270106",
+      "title": "Taco Bell — free Quesarito welcome reward",
+      "category": "Food",
+      "brand": "Taco Bell",
+      "description": "Join Taco Bell Rewards in the app by January 6 and choose the Quesarito as your welcome reward.",
+      "url": "https://www.tacobell.com/",
+      "sourceUrl": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "source": "Taco Bell",
+      "costType": "Eligibility required",
+      "region": "US",
+      "expiration": "2027-01-06",
+      "terms": "New members only; reward valid 14 days after issuance. App pickup or drive-thru at participating US stores, while supplies last. No delivery, substitutions or upgrades; taxes may apply.",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "red-cross-shirt-20270103",
+      "title": "Red Cross — long-sleeved shirt for presenting donors",
+      "category": "Promotional gifts",
+      "brand": "American Red Cross",
+      "description": "Schedule an eligible donation appointment and receive a long-sleeved shirt while supplies last.",
+      "url": "https://www.redcrossblood.org/donate-blood/dlp/gifts.html",
+      "sourceUrl": "https://www.redcrossblood.org/donate-blood/dlp/gifts.html",
+      "source": "American Red Cross",
+      "costType": "Eligibility required",
+      "region": "US",
+      "expiration": "2027-01-03",
+      "terms": "December 18–January 3; presenting donors only, limited sizes and local appointment availability. No cash redemption.",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "ali-center-community-day-20270118",
+      "title": "Free Muhammad Ali Center admission — MLK Day",
+      "category": "Unique experiences",
+      "brand": "Muhammad Ali Center",
+      "description": "Explore Muhammad Ali’s life and legacy in Louisville, KY, January 18, 2027, 10 a.m.–5 p.m. ET. Hear Dr. King’s speech on the half hour and attend a youth leadership panel at noon.",
+      "url": "https://alicenter.org/events/community-free-day-jan-2027/",
+      "sourceUrl": "https://alicenter.org/events/community-free-day-jan-2027/",
+      "source": "Muhammad Ali Center",
+      "costType": "No purchase",
+      "region": "Louisville, KY",
+      "expiration": "2027-01-18",
+      "terms": "Free public admission; advance free tickets encouraged. Parking costs and remaining capacity not confirmed.",
+      "eventDates": [
+        "2027-01-18"
+      ],
+      "setting": "indoor",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider"
+    },
     {
       "id": "nasa-dragonfly-name-20270115",
       "title": "NASA — send your name to Saturn’s moon Titan",
@@ -306,22 +374,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dennys-kids-eat-free-20261222",
-      "title": "Denny’s — free kids’ entrée with adult entrée",
-      "category": "BOGO",
-      "brand": "Denny’s",
-      "description": "December 22 only through 11:59 p.m. PT: receive one free kids’ menu entrée per qualifying adult entrée at participating restaurants. Dine in and redeem the daily offer in your free Rewards wallet.",
-      "url": "https://dennys.com/12-days-of-dennys",
-      "sourceUrl": "https://dennys.com/12-days-of-dennys",
-      "source": "Denny’s official promotion",
-      "costType": "Purchase required",
-      "region": "US",
-      "expiration": "2026-12-22",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider",
-      "terms": "Maximum two free kids’ entrées per ticket, one per child. Adult entrée purchase required; value menu excluded. Dine-in only, no online orders. Taxes and gratuity may apply. No code specified; checkout not tested. Savings vary with entrée prices; not necessarily 50% of total bill."
-    },
-    {
       "id": "epic-dungeon-clawler-20261223",
       "title": "Free PC game — Dungeon Clawler",
       "category": "Digital games",
@@ -336,38 +388,6 @@
       "checkedAt": "2026-12-22",
       "status": "Listed by provider",
       "terms": "Free Epic account required; verify the price is $0 before claiming. No code. Checkout not tested."
-    },
-    {
-      "id": "yesway-mamba-20261222",
-      "title": "Free Mamba fruit chews — December 22",
-      "category": "Food",
-      "brand": "Yesway / Allsup's",
-      "description": "Visit a participating store today and enter your rewards mobile number at checkout for one pack.",
-      "url": "https://yesway.com/12-happy-holidays/",
-      "sourceUrl": "https://yesway.com/press-release/yesway-brings-holiday-cheer-savings-and-friendly-competition-to-its-stores-this-holiday-season/",
-      "source": "Yesway / Allsup's",
-      "costType": "Eligibility required",
-      "region": "Participating US stores",
-      "expiration": "2026-12-22",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider",
-      "terms": "Rewards members only; one per member per day; no purchase stated."
-    },
-    {
-      "id": "quickchek-mentos-20261222",
-      "title": "Free Mentos roll — December 22",
-      "category": "Food",
-      "brand": "QuickChek",
-      "description": "Open QC Rewards in the app and redeem one Mentos roll, any variety, in store today.",
-      "url": "https://quickchek.com/31-days-31-freebies/",
-      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
-      "source": "QuickChek",
-      "costType": "Eligibility required",
-      "region": "Participating QuickChek stores, NJ/NY",
-      "expiration": "2026-12-22",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider",
-      "terms": "One per customer; while supplies last; cannot combine offers. No purchase stated."
     },
     {
       "id": "whichwich-welcome-drink",
@@ -812,22 +832,6 @@
       "eventDates": [
         "2027-01-13"
       ]
-    },
-    {
-      "id": "habit-charburger-bogo-20261222",
-      "title": "Habit Burger — buy one Charburger, get one free",
-      "category": "BOGO",
-      "brand": "Habit Burger & Grill",
-      "description": "Sign in to MyHabit, select the holiday reward in My Offers or the app wallet, and add two individual Charburgers with or without cheese. The lower-priced burger is free through December 22.",
-      "url": "https://order.habitburger.com/",
-      "sourceUrl": "https://www.habitburger.com/holiday-offer-terms/",
-      "source": "Habit Burger & Grill",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-22",
-      "checkedAt": "2026-12-21",
-      "status": "active",
-      "terms": "One redemption per MyHabit member with accepted payment on file. 50% savings on two equal-priced burgers before taxes, fees and extras. Meals excluded. Participating locations only; airport, university, casino and stadium locations excluded. Direct website/app, kiosk or scanned register including drive-thru; no third-party delivery, catering or stacking. While supplies last."
     },
     {
       "id": "smithsonian-haydn-marathon-20270110",
