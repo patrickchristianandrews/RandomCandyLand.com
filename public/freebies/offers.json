@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T11:01:32Z",
+  "updatedAt": "2026-12-23T12:57:05.980Z",
   "offers": [
+    {
+      "id": "shake-shack-ourtreat-dec-2026",
+      "title": "Shake Shack BOGO Single ShackBurger — OURTREAT",
+      "category": "BOGO",
+      "brand": "Shake Shack",
+      "description": "Add two Single ShackBurgers and enter OURTREAT in uppercase at checkout. Get one free, up to $9.99 savings; 50% off two equal-price burgers when within cap.",
+      "url": "https://shakeshack.com/",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack",
+      "costType": "Purchase required",
+      "region": "Contiguous US",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-23",
+      "status": "active",
+      "terms": "Participating locations; kiosk, official app or website pickup/delivery only. One free burger per order; $9.99 cap. No drive-thru or third-party delivery. Taxes, fees, tips and add-ons extra. Most airport, stadium, arena, travel plaza, museum and casino locations excluded. Cannot combine; while supplies last."
+    },
     {
       "id": "qdoba-full-moon-queso-20261223",
       "title": "QDOBA — free queso and chips with entrée",
