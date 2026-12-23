@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23T07:00:47Z",
+  "updatedAt": "2026-12-23T08:02:05Z",
   "offers": [
+    {
+      "id": "dc-let-freedom-ring-20270118",
+      "title": "Free Andra Day concert — Let Freedom Ring!",
+      "category": "Unique experiences",
+      "brand": "Georgetown University / Howard Theatre",
+      "description": "January 18, 2027, 6–9 p.m. ET (doors 5 p.m.), Howard Theatre, 620 T Street NW. Grammy-winning Andra Day headlines an MLK tribute.",
+      "url": "https://www.unionstagepresents.com/shows/let-freedom-ring-18-jan",
+      "sourceUrl": "https://www.georgetown.edu/news/georgetown-university-and-the-howard-theatre-to-present-the-23rd-annual-let-freedom-ring-celebration/",
+      "source": "Georgetown University / Union Stage Presents",
+      "region": "Washington, DC",
+      "expiration": "2027-01-18",
+      "terms": "Free ticket required; all ages. Remaining ticket inventory not verified. Optional purchases and parking may cost extra.",
+      "eventDates": [
+        "2027-01-18"
+      ],
+      "setting": "indoor",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider"
+    },
     {
       "id": "chicago-navy-pier-nye-drone-fireworks-20261231",
       "title": "Free Navy Pier New Year's Eve drone and fireworks show",
