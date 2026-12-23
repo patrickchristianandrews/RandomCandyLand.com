@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T19:42:02.536Z",
+  "updatedAt": "2026-12-23T21:57:55.352Z",
   "offers": [
+    {
+      "id": "simon-teen-25-reads-20261225",
+      "title": "Free full YA novel each day through Christmas",
+      "category": "Digital",
+      "brand": "Simon Teen",
+      "description": "Read a different full young-adult novel online each day through December 25. Sign in or register for a free account at Simon Teen and select the day's full read.",
+      "url": "https://simonteen.com/free-reads/",
+      "sourceUrl": "https://simonteen.com/p/25-reads-of-december-2026/",
+      "source": "Simon Teen",
+      "costType": "No purchase",
+      "region": "Nationwide",
+      "expiration": "2026-12-25",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "Free online reading, not a permanent ebook download. Daily selection changes; free account required. No purchase required."
+    },
     {
       "id": "rva-ica-tony-cokes-20270221",
       "title": "Free Tony Cokes video art exhibition at ICA at VCU",
