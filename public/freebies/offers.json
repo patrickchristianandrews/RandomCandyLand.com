@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T01:55:37Z",
+  "updatedAt": "2026-12-23T02:57:29Z",
   "offers": [
+    {
+      "id": "jacksons-christmas-coffee-20261225",
+      "title": "Jacksons — free coffee Christmas Eve and Christmas Day",
+      "category": "Food",
+      "brand": "Jacksons Food Stores",
+      "description": "Visit a participating store December 24 or 25 for complimentary coffee. No app or membership required.",
+      "url": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/",
+      "sourceUrl": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/",
+      "source": "Jacksons Food Stores",
+      "costType": "No purchase",
+      "region": "US — participating Jacksons and ExtraMile by Jacksons locations",
+      "expiration": "2026-12-25",
+      "checkedAt": "2026-12-22",
+      "status": "Listed by provider",
+      "terms": "Valid December 24–25 only; no purchase or code required. Size and per-person limits not specified."
+    },
     {
       "id": "mellow-mushroom-pretzel-welcome",
       "title": "Mellow Mushroom — free pretzel bites",
