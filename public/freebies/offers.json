@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T09:03:00Z",
+  "updatedAt": "2026-12-23T11:01:32Z",
   "offers": [
+    {
+      "id": "qdoba-full-moon-queso-20261223",
+      "title": "QDOBA — free queso and chips with entrée",
+      "category": "Food & drinks",
+      "brand": "QDOBA",
+      "description": "December 23 only: get a regular 4 oz queso and chips free with a full-size entrée. Sign in online or in the app, or scan your rewards QR code in store. No code needed.",
+      "url": "https://www.qdoba.com/full-moon-queso",
+      "sourceUrl": "https://www.qdoba.com/full-moon-queso",
+      "source": "QDOBA official terms",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-23",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "One per customer and transaction; new or existing Rewards members; participating locations. Order placed and fulfilled December 23. No stacking, catering or third-party delivery. Taxes and delivery excluded. Basket discount not verified as 50%."
+    },
     {
       "id": "habit-grilled-chicken-20261229",
       "title": "Habit Burger — free grilled chicken sandwich with $8 purchase",
