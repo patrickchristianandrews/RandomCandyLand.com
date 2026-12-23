@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:04:00Z",
+  "updatedAt": "2026-12-23T18:00:00Z",
   "offers": [
     {
       "id": "desert-open-studios-20270124",
@@ -503,22 +503,6 @@
         6
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "epic-dungeon-clawler-20261223",
-      "title": "Free PC game — Dungeon Clawler",
-      "category": "Digital games",
-      "brand": "Epic Games",
-      "description": "Claim the claw-machine roguelike from the official holiday free-games storefront before December 23 at 11 a.m. ET.",
-      "url": "https://store.epicgames.com/free-games?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/free-games?lang=en-US&uuid=Ro6B8Uj1HxWUPQCK0215",
-      "source": "Epic Games",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider",
-      "terms": "Free Epic account required; verify the price is $0 before claiming. No code. Checkout not tested."
     },
     {
       "id": "whichwich-welcome-drink",
