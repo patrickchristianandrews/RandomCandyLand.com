@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-23T21:57:55.352Z",
+  "updatedAt": "2026-12-23T23:02:12Z",
   "offers": [
+    {
+      "id": "redmond-lights-20261205",
+      "title": "Redmond Lights — free illuminated public art",
+      "category": "Unique experiences",
+      "brand": "City of Redmond",
+      "description": "Explore large-scale illuminated art at Downtown Park and Esterra Park in Redmond, WA, December 5 through January 4. The December 5 kickoff has ended; the outdoor installations remain on display.",
+      "url": "https://www.redmond.gov/1139/Redmond-Lights",
+      "sourceUrl": "https://www.redmond.gov/m/Newsflash/Home/Detail/3122",
+      "source": "City of Redmond",
+      "costType": "No purchase",
+      "region": "Redmond, WA",
+      "expiration": "2027-01-04",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "Free public display. Exact nightly illumination hours, parking costs and capacity limits not specified in the cited announcement. Local time Pacific; food and shopping are optional paid extras.",
+      "eventStart": "2026-12-05",
+      "eventEnd": "2027-01-04",
+      "setting": "outdoor"
+    },
     {
       "id": "simon-teen-25-reads-20261225",
       "title": "Free full YA novel each day through Christmas",
