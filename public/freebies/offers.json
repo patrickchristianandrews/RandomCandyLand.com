@@ -1,6 +1,59 @@
 {
-  "updatedAt": "2026-12-24T06:02:00Z",
+  "updatedAt": "2026-12-24T06:58:00Z",
   "offers": [
+    {
+      "id": "newton-winterfest-20270124",
+      "title": "Newton WinterFest: free ice carving, light art and live music",
+      "category": "Unique experiences",
+      "brand": "Spark Newton",
+      "description": "Free festival January 22–24, 2027 in Newton, Massachusetts. Friday kickoff 5:30–6:30 p.m. ET at Newton Centre Village Green features live ice carving, interactive light art and a cappella performances.",
+      "url": "https://sparknewton.org/winterfest/",
+      "sourceUrl": "https://sparknewton.org/winterfest/",
+      "source": "Spark Newton",
+      "costType": "No purchase",
+      "region": "Newton, MA",
+      "expiration": "2027-01-24",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "terms": "Organizer lists all scheduled events as free. See official schedule for individual venues and times; parking, capacity and optional purchases not confirmed.",
+      "eventDates": [
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
+      ]
+    },
+    {
+      "brand": "LA Metro",
+      "sourceUrl": "https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/",
+      "source": "LA Metro",
+      "costType": "No purchase",
+      "region": "Los Angeles, CA",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "id": "la-metro-holiday-free-rides-20261231",
+      "title": "Free LA Metro rides on Christmas Eve and New Year's Eve",
+      "category": "Transportation",
+      "description": "All Metro buses and trains are fare-free Dec 24 and Dec 31 from 4 a.m. to 3 a.m. the following day Pacific time.",
+      "url": "https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/",
+      "expiration": "2027-01-01",
+      "terms": "Fare gates open and validators do not deduct fares. Christmas Eve trains end around midnight; overnight Owl buses continue. New Year's Eve A, B, D and E trains run overnight."
+    },
+    {
+      "brand": "LA Metro",
+      "sourceUrl": "https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/",
+      "source": "LA Metro",
+      "costType": "No purchase",
+      "region": "Los Angeles, CA",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "id": "la-metro-micro-holiday-20261231",
+      "title": "Free Metro Micro rides on December 24 and 31",
+      "category": "Transportation",
+      "description": "Free on-demand rides in all eight service zones on both dates.",
+      "url": "https://ridemicro.metro.net",
+      "expiration": "2026-12-31",
+      "terms": "Book in LA Metro Micro app, online or call 323-GO-METRO option 5. Free fare applies automatically; availability subject to booking."
+    },
     {
       "id": "virginia-symphony-mlk-portsmouth-20270117",
       "title": "Free Virginia Symphony Orchestra MLK tribute — Portsmouth",
