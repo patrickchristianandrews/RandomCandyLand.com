@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T17:03:44Z",
+  "updatedAt": "2026-12-24T18:03:23Z",
   "offers": [
+    {
+      "id": "la-metro-bike-share-holiday-20261231",
+      "title": "LA Metro Bike Share — free 30-minute rides (122426 / 123126)",
+      "category": "Transportation",
+      "brand": "LA Metro",
+      "description": "Select 1-Ride at a kiosk, online or in the app. Enter 122426 on December 24 or 123126 on December 31, 2026 (Pacific time).",
+      "url": "https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/",
+      "sourceUrl": "https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/",
+      "source": "LA Metro",
+      "costType": "No purchase",
+      "region": "Los Angeles, CA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "terms": "Credit or debit card required. Codes reusable on the applicable day. Electric bike fees waived; each additional 30 minutes costs $1.75. Subject to bike availability; not checkout-tested."
+    },
     {
       "id": "epic-sea-of-stars-sunset-20261225",
       "title": "Sea of Stars: Sunset Edition — free PC game ($34.99 value)",
