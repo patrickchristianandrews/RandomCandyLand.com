@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:55:35.556Z",
+  "updatedAt": "2026-12-24T06:02:00Z",
   "offers": [
     {
       "id": "virginia-symphony-mlk-portsmouth-20270117",
@@ -177,22 +177,6 @@
       "checkedAt": "2026-12-23",
       "status": "active",
       "terms": "Participating locations; kiosk, official app or website pickup/delivery only. One free burger per order; $9.99 cap. No drive-thru or third-party delivery. Taxes, fees, tips and add-ons extra. Most airport, stadium, arena, travel plaza, museum and casino locations excluded. Cannot combine; while supplies last."
-    },
-    {
-      "id": "qdoba-full-moon-queso-20261223",
-      "title": "QDOBA — free queso and chips with entrée",
-      "category": "Food & drinks",
-      "brand": "QDOBA",
-      "description": "December 23 only: get a regular 4 oz queso and chips free with a full-size entrée. Sign in online or in the app, or scan your rewards QR code in store. No code needed.",
-      "url": "https://www.qdoba.com/full-moon-queso",
-      "sourceUrl": "https://www.qdoba.com/full-moon-queso",
-      "source": "QDOBA official terms",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-23",
-      "status": "Listed by provider",
-      "terms": "One per customer and transaction; new or existing Rewards members; participating locations. Order placed and fulfilled December 23. No stacking, catering or third-party delivery. Taxes and delivery excluded. Basket discount not verified as 50%."
     },
     {
       "id": "habit-grilled-chicken-20261229",
@@ -1296,28 +1280,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dc-willard-caroling-20261223",
-      "title": "Free holiday choral performances at the Willard",
-      "category": "Unique experiences",
-      "brand": "Willard InterContinental",
-      "description": "Willard hotel lobby, 1401 Pennsylvania Ave NW, Washington, DC. December 21: The City Singers; December 22: Voices In Praise; December 23: Philomela. Two sets nightly, 6–6:45 and 7:15–8 p.m. ET. A longstanding holiday choral tradition.",
-      "url": "https://www.downtowndc.org/events/holiday-nightly-caroling-program/",
-      "sourceUrl": "https://www.downtowndc.org/events/holiday-nightly-caroling-program/",
-      "source": "DowntownDC BID event calendar",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-20",
-      "status": "Listed by provider",
-      "terms": "Free performances; optional bar purchases. Reservation, capacity and parking conditions not specified.",
-      "eventDates": [
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "denver-city-county-holiday-light-music-2026",
       "title": "Free Denver City and County Building holiday light and music show",
       "category": "Unique experiences",
@@ -1361,29 +1323,6 @@
       "terms": "Open and free to the public; donations optional. Leashed dogs allowed. Parking fees and capacity not specified.",
       "eventStart": "2026-11-27",
       "eventEnd": "2027-01-03",
-      "setting": "outdoor"
-    },
-    {
-      "id": "orlando-eola-wonderland-tree-2026",
-      "title": "Free Eola Wonderland synchronized Christmas tree show",
-      "category": "Unique experiences",
-      "brand": "City of Orlando",
-      "description": "December 20–23, 2026 at 5:45, 6:45, 7:45, 8:45 and 9:45 p.m. ET. Synchronized lights and music at Lake Eola Park, 195 N Rosalind Ave, near East Washington Street, Orlando.",
-      "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
-      "sourceUrl": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
-      "source": "City of Orlando official event calendar",
-      "costType": "No purchase",
-      "region": "Orlando, FL",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-20",
-      "status": "Listed by provider",
-      "terms": "Free admission confirmed by city. Reservation, capacity and parking charges not specified.",
-      "eventDates": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
       "setting": "outdoor"
     },
     {
@@ -1514,25 +1453,6 @@
         "2026-12-30"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "dc-downtown-holiday-market-20261223",
-      "title": "Free DowntownDC Holiday Market and live entertainment",
-      "category": "Unique experiences",
-      "brand": "DowntownDC BID",
-      "description": "F Street NW between 7th and 9th Streets, Washington, DC. Through December 23, 2026: Monday–Thursday noon–8 p.m., Friday–Saturday 11 a.m.–9 p.m., Sunday 11 a.m.–8 p.m. ET. Open-air winter village with 121 vendors, holiday lights, children's play area and live stage entertainment Thursday–Sunday.",
-      "url": "https://www.downtowndc.org/holiday-market/",
-      "sourceUrl": "https://www.downtowndc.org/holiday-market/faq/",
-      "source": "DowntownDC BID",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-14",
-      "status": "Active",
-      "terms": "Free public admission; shopping, food and drinks optional and paid. Street closures and parking restrictions apply; Gallery Place–Chinatown Metro nearby. Capacity and parking prices not confirmed.",
-      "eventStart": "2026-11-27",
-      "eventEnd": "2026-12-23",
-      "setting": "outdoor"
     },
     {
       "id": "dc-usbg-holiday-trains-2026",
@@ -1832,26 +1752,6 @@
       "setting": "indoor"
     },
     {
-      "id": "vb-messiah-singalong-20261223",
-      "title": "Free Messiah Sing-Along with Symphonicity orchestra",
-      "category": "Unique experiences",
-      "brand": "Symphonicity / Sandler Center",
-      "description": "December 23 at 8 p.m. ET (doors 7 p.m.), Sandler Center, 201 Market Street, Virginia Beach. Join the audience chorus for Handel's Messiah alongside professional soloists.",
-      "url": "https://www.sandlercenter.org/events/detail/messiah2026",
-      "sourceUrl": "https://www.sandlercenter.org/events/detail/messiah2026",
-      "source": "Sandler Center official event listing",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "Free admission; no ticket required. First-come seating; optional donations. Free parking available near venue. Capacity and exact finish time not confirmed.",
-      "eventDates": [
-        "2026-12-23"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "hrc-trans-rights-bumper-sticker",
       "title": "Free HRC trans rights bumper sticker",
       "category": "Free samples",
@@ -1934,25 +1834,6 @@
         "2027-01-01"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "virginia-cliffe-carriage-house-christmas-2026",
-      "title": "Free Carriage House Christmas holiday market",
-      "category": "Unique experiences",
-      "brand": "Virginia Cliffe Inn",
-      "description": "Daily through December 23, 11 a.m.–5 p.m. Eastern, 2900 Mountain Road, Glen Allen. Explore the historic grounds and seasonal artisan market with rotating local makers.",
-      "url": "https://vacliffeinn.com/christmas-at-the-inn/",
-      "sourceUrl": "https://vacliffeinn.com/christmas-at-the-inn/",
-      "source": "Virginia Cliffe Inn",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-23",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "No entry fee. Shopping optional; tea service and Breakfast with Santa require separately purchased tickets. Main inn interior is reserved for overnight guests. Parking and capacity not verified.",
-      "eventStart": "2026-11-27",
-      "eventEnd": "2026-12-23",
-      "setting": "mixed"
     },
     {
       "id": "richmond-jazz-cafe-dec-2026",
@@ -2147,35 +2028,6 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27"
-      ],
-      "setting": "outdoor"
-    },
-    {
-      "checkedAt": "2026-12-14",
-      "status": "Listed by provider",
-      "costType": "No purchase",
-      "id": "vb-snowglobe-spectacular-2026",
-      "title": "Free Snowglobe Spectacular at Town Center",
-      "category": "Unique experiences",
-      "brand": "Town Center of Virginia Beach",
-      "description": "Fountain Plaza, Virginia Beach: December 4, 5, 11, 12, 18–23, 5–8 p.m. Eastern. Life-size snow globes, giant ornaments, Santa selfies and live dancers and musicians.",
-      "url": "https://www.towncentervb.com/snowglobe-spectacular-2026-2/",
-      "sourceUrl": "https://www.towncentervb.com/snowglobe-spectacular-2026-2/",
-      "source": "Town Center of Virginia Beach",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-23",
-      "terms": "Free public admission and garage parking; self-guided outdoor display, rain or shine. Capacity and reservation requirements not specified.",
-      "eventDates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
       ],
       "setting": "outdoor"
     },
