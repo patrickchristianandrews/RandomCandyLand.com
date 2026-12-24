@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T14:00:07Z",
+  "updatedAt": "2026-12-24T15:57:13Z",
   "offers": [
+    {
+      "id": "shake-shack-truffle-sauce-20261231",
+      "title": "Shake Shack free truffle sauce with purchase — TRUFFLE",
+      "category": "Food",
+      "brand": "Shake Shack",
+      "description": "Add a side of truffle sauce and another menu item, then apply uppercase TRUFFLE at checkout for the sauce at no charge.",
+      "url": "https://shakeshack.com/",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack",
+      "costType": "Purchase required",
+      "region": "Contiguous US",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-24",
+      "status": "active",
+      "terms": "One sauce per order; savings limited to sauce price. Participating kiosks and direct app/web orders only; no drive-through or third-party delivery. Most special venues excluded. Taxes and fees extra; no stacking; while supplies last."
+    },
     {
       "checkedAt": "2026-12-24",
       "status": "Listed by provider",
@@ -281,7 +297,7 @@
       "costType": "Purchase required",
       "region": "Contiguous US",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "status": "active",
       "terms": "Participating locations; kiosk, official app or website pickup/delivery only. One free burger per order; $9.99 cap. No drive-thru or third-party delivery. Taxes, fees, tips and add-ons extra. Most airport, stadium, arena, travel plaza, museum and casino locations excluded. Cannot combine; while supplies last."
     },
@@ -376,7 +392,7 @@
       "region": "US",
       "expiration": "2026-12-25",
       "terms": "Starts Dec 23 at 12:01 a.m. CT; ends Dec 25 at 11:59 p.m. CT. Registered photo account required; one per household/account. Taxes and shipping excluded; same-day pickup not guaranteed.",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "status": "Listed by provider"
     },
     {
