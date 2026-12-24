@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-24T15:57:13Z",
+  "updatedAt": "2026-12-24T17:03:44Z",
   "offers": [
+    {
+      "id": "epic-sea-of-stars-sunset-20261225",
+      "title": "Sea of Stars: Sunset Edition — free PC game ($34.99 value)",
+      "category": "Digital",
+      "brand": "Epic Games Store",
+      "description": "Claim the Windows RPG for $0 by signing in and selecting Get. Includes Throes of the Watchmaker DLC.",
+      "url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-25",
+      "terms": "Ends December 25 at 11 a.m. ET (16:00 UTC). Free Epic account required. No checkout test.",
+      "setting": "online",
+      "sourceUrl": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+      "source": "Epic Games Store",
+      "checkedAt": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "miami-icons-vice-city-20270122",
+      "title": "Miami Icons: Vice City — free symphony concert",
+      "category": "Unique experiences",
+      "brand": "Miami Design District",
+      "description": "January 22, 2027, 7–9 p.m. ET at Jungle Plaza. Miami Symphony Orchestra and guest artists perform an inaugural concert produced by Emilio Estefan.",
+      "url": "https://www.miamidesigndistrict.com/event/miami-icons-presents-vice-city-miso-at-miami-design-district/",
+      "costType": "No purchase",
+      "region": "Miami, FL",
+      "expiration": "2027-01-22",
+      "terms": "Free admission, first come first served; limited seating. Parking costs not verified.",
+      "eventDates": [
+        "2027-01-22"
+      ],
+      "sourceUrl": "https://www.miamidesigndistrict.com/event/miami-icons-presents-vice-city-miso-at-miami-design-district/",
+      "source": "Miami Design District",
+      "checkedAt": "2026-12-24",
+      "status": "active"
+    },
     {
       "id": "shake-shack-truffle-sauce-20261231",
       "title": "Shake Shack free truffle sauce with purchase — TRUFFLE",
