@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-24T19:49:03.034Z",
+  "updatedAt": "2026-12-24T20:58:02Z",
   "offers": [
+    {
+      "id": "virginia-beach-lego-shipbuilding-20270130",
+      "title": "Free Brick by Brick LEGO Shipbuilding festival",
+      "category": "Unique experiences",
+      "brand": "Hampton Roads Naval Museum",
+      "description": "January 30, 2027, 10 a.m.–4 p.m. ET at Virginia Beach Sports Center, 1045 19th Street. Build model ships, try robotics, see professional LEGO displays and enter a shipbuilding contest.",
+      "url": "https://www.eventbrite.com/e/brick-by-brick-lego-shipbuilding-tickets-2004657307972",
+      "sourceUrl": "https://www.history.navy.mil/content/history/museums/hrnm/about-us/brick-by-brick-shipbuilding.html",
+      "source": "Hampton Roads Naval Museum",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-30",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "terms": "Free admission and parking; reserve a free ticket for each attendee. All ages. Contest entries due by 2 p.m.; on-site registration available. Remaining ticket capacity not verified.",
+      "eventDates": [
+        "2027-01-30"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "rva-vcu-collections-care-20270121",
       "title": "Free behind-the-scenes collections-care lab tour at VCU",
