@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23T23:02:12Z",
+  "updatedAt": "2026-12-24T03:02:21Z",
   "offers": [
+    {
+      "id": "virginia-symphony-mlk-portsmouth-20270117",
+      "title": "Free Virginia Symphony Orchestra MLK tribute — Portsmouth",
+      "category": "Unique experiences",
+      "brand": "Virginia Symphony Orchestra",
+      "description": "January 17, 2027, 5 p.m. ET at Churchland High School, Portsmouth. Live orchestral performance with conductor Naima Burrs, saxophonist Stephanie Sanders and the I. Sherman Greene Chorale.",
+      "url": "https://tickets.virginiasymphony.org/honoringmlkjr2027",
+      "sourceUrl": "https://virginiasymphony.org/event/mlk-portsmouth/",
+      "source": "Virginia Symphony Orchestra",
+      "costType": "No purchase",
+      "region": "Portsmouth, VA",
+      "expiration": "2027-01-17",
+      "checkedAt": "2026-12-23",
+      "status": "Listed by provider",
+      "terms": "Free general admission. Select the Portsmouth performance and register in advance; ticketing page states registration required. Remaining capacity and parking costs not confirmed.",
+      "eventDates": [
+        "2027-01-17"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "redmond-lights-20261205",
       "title": "Redmond Lights — free illuminated public art",
