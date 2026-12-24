@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-24T10:56:11Z",
+  "updatedAt": "2026-12-24T14:00:07Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "costType": "No purchase",
+      "id": "vb-winter-wildlife-kickoff-20270123",
+      "title": "Free Winter Wildlife Festival kickoff",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach Parks & Recreation",
+      "description": "January 23, 2027, 10 am–3 pm ET, Princess Anne Recreation Center, 1400 Nimmo Parkway. Conservation exhibits, wildlife workshops and children's activities.",
+      "url": "https://parks.virginiabeach.gov/events-information/special-events/winter-wildlife-festival",
+      "sourceUrl": "https://parks.virginiabeach.gov/events-information/special-events/winter-wildlife-festival",
+      "source": "City of Virginia Beach",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-23",
+      "terms": "Free kickoff, no registration according to local event listing; separate excursions require registration and may cost extra. Food purchases optional; parking costs unverified.",
+      "eventDates": [
+        "2027-01-23"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "costType": "Eligibility required",
+      "id": "fortnite-winterfest-gifts-20270108",
+      "title": "Fortnite Winterfest — 14 free in-game gifts",
+      "category": "Digital games",
+      "brand": "Epic Games",
+      "description": "Log into Fortnite Battle Royale, select the snowflake in the lobby and open presents in Crackshot’s Cabin. Four presents unlock Snaffle and eight unlock Tanker.",
+      "url": "https://www.fortnite.com/",
+      "sourceUrl": "https://communities.epicgames.com/thread/v44-10-fortnite-battle-royale-update-notes/cnLF?lang=en-US",
+      "source": "Epic Games official community",
+      "region": "Nationwide",
+      "expiration": "2027-01-08",
+      "terms": "Free game account and login required. Event ends January 8 at 9 am ET; log in daily. No purchase required."
+    },
     {
       "id": "stew-yonkers-santa-20261224",
       "title": "Free Santa photo at Stew Leonard’s — Christmas Eve",
