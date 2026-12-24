@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-24T18:03:23Z",
+  "updatedAt": "2026-12-24T19:49:03.034Z",
   "offers": [
+    {
+      "id": "rva-vcu-collections-care-20270121",
+      "title": "Free behind-the-scenes collections-care lab tour at VCU",
+      "category": "Unique experiences",
+      "brand": "VCU Libraries / Virginia Conservation Association",
+      "description": "January 21, 2027, at James Branch Cabell Library, 901 Park Avenue, Richmond. Tour the conservation lab at 4:30 p.m. ET, followed by a 5 p.m. reception and short talks from conservation professionals at 6 p.m.",
+      "url": "https://library.vcu.edu/about/events/2026-2027/vca-meeting.html",
+      "terms": "Free and open to the public. See the organizer’s registration information; walk-in availability and parking costs are not confirmed.",
+      "eventDates": [
+        "2027-01-21"
+      ],
+      "expiration": "2027-01-21",
+      "source": "VCU Libraries / Virginia Conservation Association",
+      "sourceUrl": "https://library.vcu.edu/about/events/2026-2027/vca-meeting.html",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "setting": "indoor",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider"
+    },
+    {
+      "id": "rva-hull-st-family-flicks-20270108",
+      "title": "Free Family Flicks at Hull Street Library",
+      "category": "Movie tickets",
+      "brand": "Richmond Public Library",
+      "description": "January 8, 2027, 3:30–5:45 p.m. ET in the Hull Street Meeting Room, 1400 Hull Street, Richmond. Family-friendly movie screening; bring your own popcorn or light snacks.",
+      "url": "https://rvalibrary.libcal.com/event/17090279",
+      "terms": "Free screening for all ages. Movie title, capacity and reservation requirements not specified by organizer.",
+      "eventDates": [
+        "2027-01-08"
+      ],
+      "expiration": "2027-01-08",
+      "source": "Richmond Public Library",
+      "sourceUrl": "https://rvalibrary.libcal.com/event/17090279",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "setting": "indoor",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider"
+    },
     {
       "id": "la-metro-bike-share-holiday-20261231",
       "title": "LA Metro Bike Share — free 30-minute rides (122426 / 123126)",
