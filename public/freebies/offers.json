@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T20:58:02Z",
+  "updatedAt": "2026-12-24T22:04:02Z",
   "offers": [
+    {
+      "id": "great-american-cookies-cookie-week-20270108",
+      "title": "Free chocolate chip or sugar cookie — Cookie Week January 4–8",
+      "category": "Food",
+      "brand": "Great American Cookies",
+      "description": "January 4–8, 2027: join the free rewards program or open your existing account to redeem one Original Chocolate Chip or Sugar Cookie at participating stores.",
+      "url": "https://www.greatamericancookies.com/rewards/",
+      "sourceUrl": "https://www.greatamericancookies.com/rewards/",
+      "source": "Great American Cookies",
+      "costType": "Eligibility required",
+      "region": "US participating locations",
+      "expiration": "2027-01-08",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "terms": "One use per member; redeem in-store, online or in-app. No purchase stated; rewards membership required, individuals over age 13 eligible. Optional delivery fees may apply; checkout not tested."
+    },
     {
       "id": "virginia-beach-lego-shipbuilding-20270130",
       "title": "Free Brick by Brick LEGO Shipbuilding festival",
