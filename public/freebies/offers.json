@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-24T06:58:00Z",
+  "updatedAt": "2026-12-24T10:56:11Z",
   "offers": [
+    {
+      "id": "stew-yonkers-santa-20261224",
+      "title": "Free Santa photo at Stew Leonard’s — Christmas Eve",
+      "category": "Events",
+      "brand": "Stew Leonard’s",
+      "description": "Yonkers, NY, December 24, 10 a.m.–3 p.m. ET. Complimentary Santa photo in an interactive illuminated brick castle.",
+      "url": "https://stewleonards.com/press-releases/visual-composer-39733/",
+      "sourceUrl": "https://stewleonards.com/press-releases/visual-composer-39733/",
+      "source": "Stew Leonard’s",
+      "costType": "No purchase",
+      "region": "Yonkers, NY",
+      "expiration": "2026-12-24",
+      "checkedAt": "2026-12-24",
+      "status": "Listed by provider",
+      "terms": "Free photo; remaining capacity and reservation requirements not specified. Separate drive-through light display was cancelled.",
+      "eventDates": [
+        "2026-12-24"
+      ]
+    },
     {
       "id": "newton-winterfest-20270124",
       "title": "Newton WinterFest: free ice carving, light art and live music",
@@ -2693,7 +2712,7 @@
     {
       "id": "bww-thursday-boneless-bogo",
       "title": "Buffalo Wild Wings Thursday buy one get one free boneless wings",
-      "category": "Food",
+      "category": "BOGO",
       "brand": "Buffalo Wild Wings",
       "description": "Buy a regular-price boneless wing order and get an equal or lesser value order free on Thursdays; 50% savings on two equal-price orders before fees.",
       "url": "https://www.buffalowildwings.com/bogo-days/",
@@ -2702,7 +2721,7 @@
       "costType": "Purchase required",
       "region": "US participating locations",
       "expiration": "Not specified",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-24",
       "status": "Listed by provider",
       "terms": "Thursday only for a limited time; limit one, size exclusions apply. Dine-in or direct BWW web/app takeout or delivery; third-party delivery excluded. Cannot combine with other offers. Taxes and fees apply. Checkout not tested."
     },
