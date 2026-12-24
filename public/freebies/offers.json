@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:02:21Z",
+  "updatedAt": "2026-12-24T04:55:35.556Z",
   "offers": [
     {
       "id": "virginia-symphony-mlk-portsmouth-20270117",
@@ -844,7 +844,7 @@
       "terms": "In-store only, participating US and Canadian stores, one per customer per visit, while supplies last. No online, phone, delivery or shipping orders."
     },
     {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "status": "Listed by provider",
       "costType": "No purchase",
       "id": "virginia-symphony-mlk-vb-20270116",
@@ -852,12 +852,12 @@
       "category": "Unique experiences",
       "brand": "Virginia Symphony Orchestra",
       "description": "January 16, 2027, 7:30 p.m. ET at Sandler Center for the Performing Arts, Virginia Beach. Orchestral tribute with conductor Naima Burrs and saxophonist Stephanie Sanders.",
-      "url": "https://virginiasymphony.org/event/mlk-vb/",
+      "url": "https://tickets.virginiasymphony.org/honoringmlkjr2027",
       "sourceUrl": "https://virginiasymphony.org/event/mlk-vb/",
       "source": "Virginia Symphony Orchestra",
       "region": "Virginia Beach, VA",
       "expiration": "2027-01-16",
-      "terms": "Free general admission; advance registration encouraged, seating first come first served. Parking costs and capacity not specified.",
+      "terms": "Free general admission. Official ticketing page states registration required; select January 16 Virginia Beach performance. Seating first come first served. Parking costs and remaining capacity not confirmed.",
       "eventDates": [
         "2027-01-16"
       ],
