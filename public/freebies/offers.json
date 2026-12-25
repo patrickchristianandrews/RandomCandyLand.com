@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-25T05:02:57Z",
+  "updatedAt": "2026-12-25T05:57:14Z",
   "offers": [
+    {
+      "id": "dc-wharf-peoples-block-party-20270102",
+      "title": "Free People's Block Party at The Wharf",
+      "category": "Events/Attractions",
+      "brand": "The Wharf",
+      "description": "January 2, 2027, 1–6 p.m. ET, 101 District Square, Washington, DC. Public mayoral inauguration celebration featuring live music, local artists, DJs, cultural performances and interactive activities.",
+      "url": "https://www.wharfdc.com/upcoming-events/2027-01-02-the-peoples-block-party-at-the-wharf/",
+      "sourceUrl": "https://www.wharfdc.com/upcoming-events/2027-01-02-the-peoples-block-party-at-the-wharf/",
+      "source": "The Wharf official event calendar",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Free and open to the public, all ages. Includes the incoming mayor's inaugural address. Reservation requirements, capacity, parking costs and optional purchases are not specified.",
+      "eventDates": [
+        "2027-01-02"
+      ]
+    },
     {
       "id": "mercurial-blink-20261225",
       "title": "Mercurial Tones Blink — free audio-to-MIDI software",
