@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T10:04:09Z",
+  "updatedAt": "2026-12-25T10:59:00Z",
   "offers": [
+    {
+      "id": "richmond-virginia-war-memorial-free",
+      "title": "Free Virginia War Memorial exhibits and river views",
+      "category": "Unique experiences",
+      "brand": "Virginia War Memorial",
+      "description": "621 S. Belvidere St., Richmond, VA. Explore military history exhibits, documentary films and the James River skyline overlook. Monday–Saturday 9 a.m.–4 p.m., Sunday noon–4 p.m. ET; closed Christmas Day, New Year's Day, Easter and Thanksgiving.",
+      "url": "https://vawarmemorial.org/plan-your-visit/",
+      "sourceUrl": "https://vawarmemorial.org/plan-your-visit/",
+      "source": "Virginia War Memorial official visitor information",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Grounds and exhibits free unless otherwise noted; free guest parking. Special events may have separate terms. No reservation requirement stated for ordinary visits.",
+      "setting": "mixed",
+      "localSuggestion": true
+    },
     {
       "id": "coral-gables-beaux-arts-festival-20270116",
       "title": "Free 76th Annual Beaux Arts Festival of Art",
