@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-25T05:57:14Z",
+  "updatedAt": "2026-12-25T10:04:09Z",
   "offers": [
+    {
+      "id": "coral-gables-beaux-arts-festival-20270116",
+      "title": "Free 76th Annual Beaux Arts Festival of Art",
+      "category": "Unique experiences",
+      "brand": "Beaux Arts",
+      "description": "January 16–17, 2027, University of Miami campus, Coral Gables, FL. Explore a juried outdoor art festival with over 200 artists, live music and children's art activities. Daily hours not yet announced (ET).",
+      "url": "https://beauxartsmiami.org/pages/2027-festival-of-art",
+      "sourceUrl": "https://beauxartsmiami.org/pages/2027-festival-of-art",
+      "source": "Beaux Arts official festival page",
+      "costType": "No purchase",
+      "region": "Coral Gables, FL",
+      "expiration": "2027-01-17",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Free outdoor admission. Food and merchandise optional. Registration, parking charges, age restrictions and capacity limits not specified.",
+      "eventDates": [
+        "2027-01-16",
+        "2027-01-17"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "dc-wharf-peoples-block-party-20270102",
       "title": "Free People's Block Party at The Wharf",
