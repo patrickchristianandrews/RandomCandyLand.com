@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-25T16:57:05Z",
+  "updatedAt": "2026-12-25T19:43:24Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "setting": "indoor",
+      "id": "rva-virginia-randolph-cake-20270109",
+      "title": "See a 100-year-old celebration cake at the Virginia Randolph Museum",
+      "brand": "Henrico Recreation & Parks",
+      "description": "January 9, 2027, noon–2 p.m. ET, 2200 Mountain Road, Glen Allen, VA. See the preserved telegram-shaped cake presented to educator Virginia Randolph in 1927, related historical artifacts, remarks by historian Elvatrice Belsches, and museum tours.",
+      "url": "https://henrico.gov/calendar/a-slice-of-history/",
+      "sourceUrl": "https://henrico.gov/calendar/a-slice-of-history/",
+      "source": "Henrico County event calendar and winter program guide",
+      "expiration": "2027-01-09",
+      "terms": "Free for all ages; fresh cake is served separately. No registration requirement stated. Check the county event page for changes.",
+      "eventDates": [
+        "2027-01-09"
+      ]
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "setting": "indoor",
+      "id": "rva-crossroads-art-open-house-20270115",
+      "title": "Free January gallery open house at Crossroads Art Center",
+      "brand": "Crossroads Art Center",
+      "description": "January 15, 2027, 5–8 p.m. ET, 2016 Staples Mill Road, Richmond, VA. Explore member artwork, a South African art exhibition, and works by students celebrating Chinese culture.",
+      "url": "https://www.crossroadsartcenter.com/pages/exhibitions",
+      "sourceUrl": "https://www.crossroadsartcenter.com/pages/exhibitions",
+      "source": "Crossroads Art Center exhibition calendar",
+      "expiration": "2027-01-15",
+      "terms": "Free admission. Organizer RSVP page: https://www.eventbrite.com/e/january-2027-open-house-artist-reception-tickets-2006594343698 ; check capacity and event details before attending.",
+      "eventDates": [
+        "2027-01-15"
+      ]
+    },
     {
       "id": "slickdeals-amazon-draw-20261225",
       "title": "Enter to win a $500 Amazon eGift Card — Christmas Day",
