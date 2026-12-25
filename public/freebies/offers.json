@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T19:43:24Z",
+  "updatedAt": "2026-12-25T19:59:17Z",
   "offers": [
+    {
+      "id": "epic-deathloop-20261226",
+      "title": "DEATHLOOP — free PC game through December 26",
+      "category": "Digital",
+      "brand": "Epic Games",
+      "description": "Claim the PC game free to keep before December 26, 2026 at 11 a.m. ET. Normally $59.99 according to Neowin.",
+      "url": "https://store.epicgames.com/en-US/free-games",
+      "sourceUrl": "https://www.youtube.com/watch?v=g_u41swmHB8",
+      "source": "Epic Games official verified YouTube account",
+      "costType": "Eligibility required",
+      "region": "United States",
+      "expiration": "2026-12-26",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Sign in to a free Epic Games account, select DEATHLOOP and claim before 11 a.m. ET December 26. Official announcement confirms free offer; checkout not tested."
+    },
     {
       "category": "Unique experiences",
       "costType": "No purchase",
