@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T22:04:02Z",
+  "updatedAt": "2026-12-25T05:02:57Z",
   "offers": [
+    {
+      "id": "mercurial-blink-20261225",
+      "title": "Mercurial Tones Blink — free audio-to-MIDI software",
+      "category": "Digital",
+      "brand": "Mercurial Tones",
+      "description": "Claim the audio-to-MIDI plugin and standalone software free through December 25; serial and download links are emailed after checkout.",
+      "url": "https://shop.mercurialtones.com/products/blink",
+      "sourceUrl": "https://shop.mercurialtones.com/products/blink",
+      "source": "Mercurial Tones",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "2026-12-25",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Free to keep; regular price €49 after promotion. Windows 10+ 64-bit or macOS 11+. Install and activate with emailed serial. Exact cutoff time not stated; checkout not tested.",
+      "setting": "online"
+    },
     {
       "id": "great-american-cookies-cookie-week-20270108",
       "title": "Free chocolate chip or sugar cookie — Cookie Week January 4–8",
@@ -179,25 +196,6 @@
       "region": "Nationwide",
       "expiration": "2027-01-08",
       "terms": "Free game account and login required. Event ends January 8 at 9 am ET; log in daily. No purchase required."
-    },
-    {
-      "id": "stew-yonkers-santa-20261224",
-      "title": "Free Santa photo at Stew Leonard’s — Christmas Eve",
-      "category": "Events",
-      "brand": "Stew Leonard’s",
-      "description": "Yonkers, NY, December 24, 10 a.m.–3 p.m. ET. Complimentary Santa photo in an interactive illuminated brick castle.",
-      "url": "https://stewleonards.com/press-releases/visual-composer-39733/",
-      "sourceUrl": "https://stewleonards.com/press-releases/visual-composer-39733/",
-      "source": "Stew Leonard’s",
-      "costType": "No purchase",
-      "region": "Yonkers, NY",
-      "expiration": "2026-12-24",
-      "checkedAt": "2026-12-24",
-      "status": "Listed by provider",
-      "terms": "Free photo; remaining capacity and reservation requirements not specified. Separate drive-through light display was cancelled.",
-      "eventDates": [
-        "2026-12-24"
-      ]
     },
     {
       "id": "newton-winterfest-20270124",
@@ -605,22 +603,6 @@
       "region": "US — participating QuickChek stores",
       "expiration": "Ongoing",
       "terms": "New members only; rewards expire 30 days after enrollment. Cannot combine with other rewards or offers.",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider"
-    },
-    {
-      "id": "quickchek-holiday-20261224",
-      "title": "QuickChek — free 12 oz La Colombe coffee (Dec. 24)",
-      "category": "Food",
-      "brand": "QuickChek",
-      "description": "December 24 only: open QC Rewards and redeem one free 12 oz La Colombe coffee at a participating store.",
-      "url": "https://quickchek.com/31-days-31-freebies/",
-      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
-      "source": "QuickChek",
-      "costType": "Eligibility required",
-      "region": "US — participating QuickChek stores",
-      "expiration": "2026-12-24",
-      "terms": "Valid 2026-12-24 only; one per customer, while supplies last; cannot combine with other offers. No purchase specified.",
       "checkedAt": "2026-12-22",
       "status": "Listed by provider"
     },
@@ -2019,22 +2001,6 @@
       "terms": "No payment requested on the form. Name, email and mailing address requested; email updates apply and can be unsubscribed from. Providing a mobile number constitutes consent to calls and texts. Availability and fulfillment not tested."
     },
     {
-      "checkedAt": "2026-12-11",
-      "status": "active",
-      "id": "7brew-giftcard-drink-20261224",
-      "title": "7 Brew free medium drink reward per $25 gift card load",
-      "category": "Food",
-      "brand": "7 Brew",
-      "description": "Through December 24, receive one medium drink reward per $25 loaded on gift cards in a single transaction at participating stands.",
-      "url": "https://7brew.com/7daysof7brew",
-      "sourceUrl": "https://7brew.com/7daysof7brew",
-      "source": "7 Brew official terms",
-      "costType": "Purchase required",
-      "region": "Nationwide",
-      "expiration": "2026-12-24",
-      "terms": "Requires upfront gift card purchase or reload and rewards enrollment by 11:59 p.m. Central on purchase date. Identify account at purchase; reward arrives next day and expires January 31, 2027. Redeem in app or provide account phone number at stand."
-    },
-    {
       "id": "epic-fall-guys-snug-sundae-20270107",
       "title": "Free Fall Guys Snug Sundae costume",
       "category": "Digital games",
@@ -2951,23 +2917,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Name, email and mailing address required; provider says prices include shipping. Sample availability may change."
-    },
-    {
-      "id": "basspro-santa-2026",
-      "title": "Free Santa photo and holiday activities",
-      "category": "Events",
-      "brand": "Bass Pro Shops / Cabela's",
-      "description": "Free 4×6 Santa photo and shareable video through Christmas Eve.",
-      "url": "https://www.basspro.com/santa",
-      "sourceUrl": "https://about.basspro.com/newsroom/stories/santas-wonderland-at-bass-pro-shops-and-cabelas/",
-      "source": "Bass Pro Shops / Cabela's",
-      "costType": "No purchase",
-      "region": "US and Canada",
-      "expiration": "2026-12-24",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Reserve a free time slot; extra photo packages optional and paid. Activities vary by store.",
-      "setting": "indoor"
     },
     {
       "id": "open-door-tea-samples",
