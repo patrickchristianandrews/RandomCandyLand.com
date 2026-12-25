@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-25T10:59:00Z",
+  "updatedAt": "2026-12-25T14:57:06Z",
   "offers": [
+    {
+      "id": "vb-vibe-guided-bike-20270103",
+      "title": "Free guided ViBe public art bike tour",
+      "category": "Unique experiences",
+      "brand": "ViBe Creative District",
+      "description": "January 3, 2027, 2–4 p.m. ET, Virginia Beach, VA. Local guides lead a bicycle tour of public art including murals and painted sidewalks and crosswalks.",
+      "url": "https://vibecreativedistrict.org/events/2027-01-03/",
+      "sourceUrl": "https://vibecreativedistrict.org/events/2027-01-03/",
+      "source": "ViBe Creative District",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Free tour; donations optional. Confirm meeting point, bicycle requirements, registration and capacity with organizer before attending; these details were not confirmed.",
+      "eventDates": [
+        "2027-01-03"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "richmond-virginia-war-memorial-free",
       "title": "Free Virginia War Memorial exhibits and river views",
