@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-26T19:44:32Z",
+  "updatedAt": "2026-12-26T22:01:03.426Z",
   "offers": [
+    {
+      "id": "hudson-yards-vessel-light-show-2026",
+      "title": "Free Vessel exterior light shows at Hudson Yards",
+      "category": "Unique experiences",
+      "brand": "Hudson Yards",
+      "description": "Watch animated light across Vessel’s exterior in the Public Square and Gardens, New York City, every 30 minutes starting at 4 p.m. ET daily through January 7.",
+      "url": "https://www.hudsonyardsnewyork.com/events/vessel-light-show/",
+      "sourceUrl": "https://www.hudsonyardsnewyork.com/events/vessel-light-show/",
+      "source": "Hudson Yards",
+      "costType": "No purchase",
+      "region": "New York, NY",
+      "expiration": "2027-01-07",
+      "checkedAt": "2026-12-26",
+      "status": "Active",
+      "terms": "Exterior shows are free and open to the public. Interior Vessel experiences require tickets; professional photos are paid extras. Final nightly show time and parking costs not specified.",
+      "eventStart": "2026-12-14",
+      "eventEnd": "2027-01-07",
+      "setting": "outdoor"
+    },
+    {
+      "id": "grubhub-mcdonalds-mcds26",
+      "title": "McDonald's on Grubhub — $10 off $15 with MCDS26",
+      "category": "Food delivery",
+      "brand": "McDonald's / Grubhub",
+      "description": "First-time Grubhub diners get $10 off a qualifying McDonald's delivery subtotal of $15 or more with MCDS26, equivalent to 66.7% off at $15 before fees.",
+      "url": "https://www.grubhub.com/",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/food-delivery-near-me.html",
+      "source": "McDonald's",
+      "costType": "Purchase required",
+      "region": "US",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-26",
+      "status": "Active",
+      "terms": "Enter MCDS26 before ordering from participating McDonald's on Grubhub. One use for first-time Grubhub diners; expires December 31 at 11:59 p.m. local time. $10 maximum discount; at $20 subtotal discount is 50%, above $20 less than 50%. Taxes, tip, delivery and other fees extra; delivery menu prices may be higher. Not checkout-tested."
+    },
     {
       "category": "Unique experiences",
       "brand": "Henrico Recreation & Parks",
