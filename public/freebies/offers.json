@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-26T01:59:42Z",
+  "updatedAt": "2026-12-26T05:04:00Z",
   "offers": [
+    {
+      "id": "funky-ice-fest-2027",
+      "title": "Free Funky Ice Fest: Space Odyssey 2027",
+      "category": "Unique experiences",
+      "brand": "Adirondack Brewery",
+      "description": "January 22, 23, 29 and 30, 4–9 p.m. ET, 33 Canada Street. Illuminated ice sculptures, music and interactive frozen displays.",
+      "url": "https://adkbrewery.com/pub/events/",
+      "sourceUrl": "https://adkbrewery.com/pub/events/",
+      "source": "Adirondack Brewery",
+      "costType": "No purchase",
+      "region": "Lake George, NY",
+      "expiration": "2027-01-30",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free entry, family-friendly. Food and drinks optional and paid; parking and capacity not specified. Hours and theme confirmed by https://www.visitlakegeorge.com/event/funky-ice-fest-presents%3A-space-odyssey-2027/1192/.",
+      "eventDates": [
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "ice-on-state-media-2027",
+      "title": "Free Ice on State winter weekend",
+      "category": "Unique experiences",
+      "brand": "Media Business Authority / Visit Delco",
+      "description": "January 23–24 on State Street. Saturday live ice carving starts at noon at the Plum Street clock tower; listing shows noon–4 p.m. ET Saturday. Sunday features family activities and character appearances.",
+      "url": "https://visitmediapa.com/event/ice-on-state/",
+      "sourceUrl": "https://visitmediapa.com/event/ice-on-state/",
+      "source": "Media Business Authority / Visit Delco",
+      "costType": "No purchase",
+      "region": "Media, PA",
+      "expiration": "2027-01-24",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free public event. Sunday hours, parking and capacity not specified; street remains open.",
+      "eventDates": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "crocker-park-ice-festival-2027",
+      "title": "Free Crocker Park Ice Festival",
+      "category": "Unique experiences",
+      "brand": "Crocker Park",
+      "description": "January 29–31 at 189 Crocker Park Blvd. Outdoor 3D ice sculptures and interactive displays; live carving Saturday and Sunday at 12:30 and 2:30 p.m. ET.",
+      "url": "https://crockerpark.com/events/icefestival/",
+      "sourceUrl": "https://crockerpark.com/events/icefestival/",
+      "source": "Crocker Park",
+      "costType": "No purchase",
+      "region": "Westlake, OH",
+      "expiration": "2027-01-31",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free admission. Ice luge requires purchase; food optional, train ride price and parking not specified. Full daily festival hours not stated.",
+      "eventDates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "setting": "outdoor"
+    },
+    {
+      "id": "south-shore-teachers-winter-2026",
+      "title": "Free South Shore Line train rides for teachers",
+      "category": "Travel",
+      "brand": "South Shore Line",
+      "description": "December 26–January 3: educators ride free on off-peak weekday and all weekend or holiday trains between Chicago and northern Indiana.",
+      "url": "https://mysouthshoreline.com/south-shore-line-treats-teachers-to-free-rides-during-winter-break/",
+      "sourceUrl": "https://mysouthshoreline.com/south-shore-line-treats-teachers-to-free-rides-during-winter-break/",
+      "source": "South Shore Line",
+      "costType": "Eligibility required",
+      "region": "Chicago, IL / Northern Indiana",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Present valid school ID. Weekday trains arrive Millennium Station after 9:30 a.m. CT and depart before 3:30 p.m. or after 6:30 p.m. CT; Dec 31 and Jan 1 holiday schedule."
+    },
     {
       "id": "peddlers-village-fire-frost-2027",
       "title": "Free Fire & Frost Fun — live fire artistry and ice sculptures",
@@ -447,22 +529,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "simon-teen-25-reads-20261225",
-      "title": "Free full YA novel each day through Christmas",
-      "category": "Digital",
-      "brand": "Simon Teen",
-      "description": "Read a different full young-adult novel online each day through December 25. Sign in or register for a free account at Simon Teen and select the day's full read.",
-      "url": "https://simonteen.com/free-reads/",
-      "sourceUrl": "https://simonteen.com/p/25-reads-of-december-2026/",
-      "source": "Simon Teen",
-      "costType": "No purchase",
-      "region": "Nationwide",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-23",
-      "status": "Listed by provider",
-      "terms": "Free online reading, not a permanent ebook download. Daily selection changes; free account required. No purchase required."
-    },
-    {
       "id": "rva-ica-tony-cokes-20270221",
       "title": "Free Tony Cokes video art exhibition at ICA at VCU",
       "brand": "Institute for Contemporary Art at VCU",
@@ -878,22 +944,6 @@
       "setting": "outdoor",
       "checkedAt": "2026-12-22",
       "status": "Listed by provider"
-    },
-    {
-      "id": "jacksons-christmas-coffee-20261225",
-      "title": "Jacksons — free coffee Christmas Eve and Christmas Day",
-      "category": "Food",
-      "brand": "Jacksons Food Stores",
-      "description": "Visit a participating store December 24 or 25 for complimentary coffee. No app or membership required.",
-      "url": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/",
-      "sourceUrl": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/",
-      "source": "Jacksons Food Stores",
-      "costType": "No purchase",
-      "region": "US — participating Jacksons and ExtraMile by Jacksons locations",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider",
-      "terms": "Valid December 24–25 only; no purchase or code required. Size and per-person limits not specified."
     },
     {
       "id": "mellow-mushroom-pretzel-welcome",
@@ -2320,22 +2370,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "steam-wows-ishizuchi-20261225",
-      "title": "Free $24.20 World of Warships Ishizuchi starter pack",
-      "category": "Digital",
-      "brand": "Steam / Wargaming",
-      "description": "Claim the starter DLC for $0 on Steam using Add to Account before December 25. Includes a premium battleship and progression bonuses.",
-      "url": "https://store.steampowered.com/app/844890",
-      "sourceUrl": "https://store.steampowered.com/app/844890",
-      "source": "Steam official storefront",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-06",
-      "status": "active",
-      "terms": "Steam account and free-to-play World of Warships base game required. One claim per account; no compensation for already owned ships. Store displays deadline 10 a.m.; timezone not stated in retrieved page. No checkout testing."
-    },
-    {
       "id": "vb-last-night-town-20261231",
       "title": "Free Big Boi New Year's Eve concert — Last Night on the Town",
       "category": "Unique experiences",
@@ -2916,22 +2950,6 @@
       "terms": "New 7NOW customers only. Enter 711TREAT, 7-Eleven products only, cannot combine with other basket discounts. Taxes and delivery fees extra. Not checkout tested."
     },
     {
-      "id": "7now-advent-20261225",
-      "title": "7NOW — daily free item with $20 Gold Pass order",
-      "category": "Food delivery",
-      "brand": "7-Eleven",
-      "description": "Different complimentary snacks and drinks daily December 1–25.",
-      "url": "https://corp.7-eleven.com/corp-press-releases/-tis-the-season-at-7-eleven-inc-with-new-sips-and-savings-on-holiday-coffee-favorites",
-      "sourceUrl": "https://corp.7-eleven.com/corp-press-releases/-tis-the-season-at-7-eleven-inc-with-new-sips-and-savings-on-holiday-coffee-favorites",
-      "source": "7-Eleven",
-      "costType": "Purchase required",
-      "region": "US participating 7NOW delivery areas",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Gold Pass membership and $20 qualifying purchase required. Check 7NOW app for daily item, fees, and terms."
-    },
-    {
       "id": "bertuccis-tuesday-bogo",
       "title": "Bertucci’s — Tuesday pizza BOGO",
       "category": "BOGO",
@@ -3090,38 +3108,6 @@
       "checkedAt": "2026-12-01",
       "status": "Listed by provider",
       "terms": "Samples cost $0; official sample terms quote approximately $4 shipping for orders not over $35. General shipping page quotes a $40 threshold; confirm final checkout cost."
-    },
-    {
-      "id": "christmas-plus-advent-2026",
-      "title": "25 days of free Christmas movies",
-      "category": "Digital",
-      "brand": "Christmas Plus",
-      "description": "A new holiday movie unlocks each day through Christmas.",
-      "url": "https://christmasplus.tv/adventcalendar",
-      "sourceUrl": "https://christmasplus.tv/apps",
-      "source": "Christmas Plus",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "Free ad-supported app; no subscription or signup required."
-    },
-    {
-      "id": "starlite-holiday-2026",
-      "title": "Free holiday film and TV countdown",
-      "category": "Digital",
-      "brand": "Starlite TV",
-      "description": "Watch a daily selection of classic holiday films and television.",
-      "url": "https://starlitetv.com/christmas",
-      "sourceUrl": "https://starlitetv.com/christmas",
-      "source": "Starlite TV",
-      "costType": "No purchase",
-      "region": "Online; geographic restrictions not specified",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-01",
-      "status": "Listed by provider",
-      "terms": "No account required; selections available on demand."
     },
     {
       "id": "wayne-pet-calendar-2027",
