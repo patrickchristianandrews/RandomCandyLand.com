@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26T06:03:28Z",
+  "updatedAt": "2026-12-26T06:59:00Z",
   "offers": [
+    {
+      "id": "aaa-tow-to-go-holidays-20261224",
+      "title": "AAA Tow to Go — free emergency safe ride and vehicle tow",
+      "category": "Transportation",
+      "brand": "AAA",
+      "description": "Holiday last-resort service for impaired drivers without a safe ride: free transport of driver and vehicle to a safe location within 10 miles, through January 4 at 6 a.m. local time.",
+      "url": "https://www.acg.aaa.com/drivers-safety/tow-to-go.html",
+      "sourceUrl": "https://newsroom.acg.aaa.com/aaa-activates-tow-to-go-for-the-holiday-season/",
+      "source": "AAA official holiday announcement",
+      "costType": "Eligibility required",
+      "region": "FL, GA, IA, MI, NC, SC, ND, NE, TN, WI; select CO and IN cities",
+      "expiration": "2027-01-04",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Members and nonmembers eligible. Call 855-286-9246. No advance appointments; last resort only, not a planned ride. Rural areas and severe weather may limit service. CO: Denver, Boulder, Fort Collins, Colorado Springs; IN: Fort Wayne and South Bend. Arrange sober transportation in advance whenever possible."
+    },
     {
       "id": "gold-canyon-arts-festival-20270123",
       "title": "Gold Canyon Arts Festival — free juried art and live music",
@@ -746,22 +762,6 @@
         "2027-01-01"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "walgreens-decprint-20261225",
-      "title": "Walgreens — free 8×10 photo print (DECPRINT)",
-      "category": "Promotional gifts",
-      "brand": "Walgreens",
-      "description": "Order one single-image 8×10 enlargement online or in the app, enter DECPRINT at checkout and select store pickup to avoid shipping.",
-      "url": "https://photo.walgreens.com/store/deals?tab=photo_EmptyCart",
-      "sourceUrl": "https://photo.walgreens.com/store/deals?tab=photo_EmptyCart",
-      "source": "Walgreens",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-25",
-      "terms": "Starts Dec 23 at 12:01 a.m. CT; ends Dec 25 at 11:59 p.m. CT. Registered photo account required; one per household/account. Taxes and shipping excluded; same-day pickup not guaranteed.",
-      "checkedAt": "2026-12-24",
-      "status": "Listed by provider"
     },
     {
       "id": "tacobell-quesarito-welcome-20270106",
