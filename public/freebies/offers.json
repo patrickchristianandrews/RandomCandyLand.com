@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-26T08:55:25Z",
+  "updatedAt": "2026-12-26T10:00:58Z",
   "offers": [
+    {
+      "id": "warwick-curiosities-reception-20270107",
+      "title": "Curiosities — free unusual art exhibition opening reception",
+      "category": "Unique experiences",
+      "brand": "Warwick Center for the Arts",
+      "description": "January 7, 2027, 6:30–8 p.m. ET, 3259 Post Road, Warwick, Rhode Island. Juried exhibition of unusual creatures, relics and mysterious objects across artistic media; meet artists and celebrate award recipients.",
+      "url": "https://www.eventbrite.com/e/curiosities-exhibition-opening-reception-tickets-2006891146443",
+      "sourceUrl": "https://warwickcfa.org/past-exhibits/",
+      "source": "Warwick Center for the Arts and organizer Eventbrite listing",
+      "costType": "No purchase",
+      "region": "Warwick, RI",
+      "expiration": "2027-01-07",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free public reception, all ages welcome, free parking per organizer listing. Remaining capacity and reservation requirement not confirmed; consult event page.",
+      "eventDates": [
+        "2027-01-07"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "aaa-tow-to-go-holidays-20261224",
       "title": "AAA Tow to Go — free emergency safe ride and vehicle tow",
