@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26T12:02:09Z",
+  "updatedAt": "2026-12-26T16:56:45Z",
   "offers": [
+    {
+      "id": "epic-unbeatable-20261227",
+      "title": "UNBEATABLE — free $27.99 PC game",
+      "category": "Digital",
+      "brand": "Epic Games",
+      "description": "Claim the Windows rhythm adventure base game for $0 (100% off $27.99) before December 27, 2026 at 11 a.m. ET.",
+      "url": "https://store.epicgames.com/p/unbeatable-e0ea49",
+      "sourceUrl": "https://store.epicgames.com/p/unbeatable-e0ea49",
+      "source": "Epic Games Store",
+      "costType": "Eligibility required",
+      "region": "United States",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Sign in with a free Epic account, select Get and claim the base game before 16:00 UTC December 27. Optional DLC costs extra. Windows only; checkout not tested."
+    },
     {
       "id": "huron-watershed-calendar-2027",
       "title": "Free 2027 Huron River nature photography calendar",
@@ -192,22 +208,6 @@
         "2027-01-16"
       ],
       "setting": "outdoor"
-    },
-    {
-      "id": "epic-deathloop-20261226",
-      "title": "DEATHLOOP — free PC game through December 26",
-      "category": "Digital",
-      "brand": "Epic Games",
-      "description": "Claim the PC game free to keep before December 26, 2026 at 11 a.m. ET. Normally $59.99 according to Neowin.",
-      "url": "https://store.epicgames.com/en-US/free-games",
-      "sourceUrl": "https://www.youtube.com/watch?v=g_u41swmHB8",
-      "source": "Epic Games official verified YouTube account",
-      "costType": "Eligibility required",
-      "region": "United States",
-      "expiration": "2026-12-26",
-      "checkedAt": "2026-12-25",
-      "status": "Listed by provider",
-      "terms": "Sign in to a free Epic Games account, select DEATHLOOP and claim before 11 a.m. ET December 26. Official announcement confirms free offer; checkout not tested."
     },
     {
       "category": "Unique experiences",
@@ -1305,7 +1305,7 @@
       "terms": "In-store only, participating US and Canadian stores, one per customer per visit, while supplies last. No online, phone, delivery or shipping orders."
     },
     {
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-26",
       "status": "Listed by provider",
       "costType": "No purchase",
       "id": "virginia-symphony-mlk-vb-20270116",
@@ -1313,8 +1313,8 @@
       "category": "Unique experiences",
       "brand": "Virginia Symphony Orchestra",
       "description": "January 16, 2027, 7:30 p.m. ET at Sandler Center for the Performing Arts, Virginia Beach. Orchestral tribute with conductor Naima Burrs and saxophonist Stephanie Sanders.",
-      "url": "https://tickets.virginiasymphony.org/honoringmlkjr2027",
-      "sourceUrl": "https://virginiasymphony.org/event/mlk-vb/",
+      "url": "https://tickets.virginiasymphony.org/honoringmlkjr2027/virginiabeach",
+      "sourceUrl": "https://tickets.virginiasymphony.org/honoringmlkjr2027/virginiabeach",
       "source": "Virginia Symphony Orchestra",
       "region": "Virginia Beach, VA",
       "expiration": "2027-01-16",
