@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-25T19:59:17Z",
+  "updatedAt": "2026-12-26T01:59:42Z",
   "offers": [
+    {
+      "id": "peddlers-village-fire-frost-2027",
+      "title": "Free Fire & Frost Fun — live fire artistry and ice sculptures",
+      "category": "Unique experiences",
+      "brand": "Peddler's Village",
+      "description": "January 8, 9, 15 and 16, 2027, 4–8 p.m. ET at Peddler's Village, 2400 Street Road, New Hope, PA. Live circus fire performances, ice carving, holiday lights, DJ and scavenger hunt.",
+      "url": "https://peddlersvillage.com/event/fire-frost-fun-7/",
+      "sourceUrl": "https://peddlersvillage.com/event/fire-frost-fun-7/",
+      "source": "Peddler's Village",
+      "costType": "No purchase",
+      "region": "New Hope, PA",
+      "expiration": "2027-01-16",
+      "checkedAt": "2026-12-25",
+      "status": "Listed by provider",
+      "terms": "Free admission and parking. Food, drinks and shopping optional and paid. Capacity and reservation requirements not stated by organizer.",
+      "eventDates": [
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "epic-deathloop-20261226",
       "title": "DEATHLOOP — free PC game through December 26",
