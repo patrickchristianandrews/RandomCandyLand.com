@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-26T16:56:45Z",
+  "updatedAt": "2026-12-26T18:00:26Z",
   "offers": [
+    {
+      "id": "loc-alfredo-rodriguez-20270211",
+      "title": "Free Alfredo Rodríguez and Pedrito Martínez concert",
+      "category": "Unique experiences",
+      "brand": "Library of Congress",
+      "description": "February 11, 2027, 8–10 p.m. EST, Coolidge Auditorium, Thomas Jefferson Building, 10 1st Street SE. Grammy-nominated musicians blend Cuban roots, jazz and Afro-Latin rhythms.",
+      "url": "https://www.loc.gov/item/event-421689/live-at-the-library-alfredo-rodriguez-band-featuring-pedrito-martinez/2027-02-11/",
+      "sourceUrl": "https://www.loc.gov/item/event-421689/live-at-the-library-alfredo-rodriguez-band-featuring-pedrito-martinez/2027-02-11/",
+      "source": "Library of Congress",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-02-11",
+      "checkedAt": "2026-12-26",
+      "status": "Upcoming — listed by provider",
+      "terms": "Free tickets required; released January 6 at 10 a.m. ET. Select Get Tickets on the event page. Capacity limited; registration does not guarantee admission. Parking costs not verified.",
+      "eventDates": [
+        "2027-02-11"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "epic-unbeatable-20261227",
       "title": "UNBEATABLE — free $27.99 PC game",
