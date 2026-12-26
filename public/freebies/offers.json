@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-26T05:04:00Z",
+  "updatedAt": "2026-12-26T06:03:28Z",
   "offers": [
+    {
+      "id": "gold-canyon-arts-festival-20270123",
+      "title": "Gold Canyon Arts Festival — free juried art and live music",
+      "category": "Unique experiences",
+      "brand": "Gold Canyon Arts Council",
+      "description": "January 23, 2027, 9 a.m.–3 p.m. MST, Gold Canyon United Methodist Church, 6640 S. King's Ranch Rd. Juried art show and live musical performances; last year's event drew over 4,000 visitors and 85 artists.",
+      "url": "https://www.goldcanyonarts.org/gcartsfestival",
+      "sourceUrl": "https://www.goldcanyonarts.org/gcartsfestival",
+      "source": "Gold Canyon Arts Council",
+      "costType": "No purchase",
+      "region": "Gold Canyon, AZ",
+      "expiration": "2027-01-23",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free admission and parking. Optional food and art purchases; capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2027-01-23"
+      ]
+    },
     {
       "id": "funky-ice-fest-2027",
       "title": "Free Funky Ice Fest: Space Odyssey 2027",
