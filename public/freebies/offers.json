@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-26T18:00:26Z",
+  "updatedAt": "2026-12-26T19:44:32Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "brand": "Henrico Recreation & Parks",
+      "source": "Henrico County event calendar and winter program guide",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "id": "rva-henrico-butter-bread-20270129",
+      "title": "Make and take home sourdough starter and butter",
+      "description": "January 29, 2027, 5:30–7 p.m. ET, Belmont Recreation Center, 1600 Hilliard Road, Henrico, VA. Try hands-on stations on the history of sourdough and butter, learn to prepare a starter and make butter from cream.",
+      "url": "https://henrico.gov/calendar/butter-bread-and-beyond/",
+      "sourceUrl": "https://henrico.gov/calendar/butter-bread-and-beyond/",
+      "expiration": "2027-01-29",
+      "terms": "Free for all ages. Take-home starter and butter are planned; supplies and capacity are not guaranteed. No advance registration requirement stated.",
+      "eventDates": [
+        "2027-01-29"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "category": "Unique experiences",
+      "brand": "Henrico Recreation & Parks",
+      "source": "Henrico County event calendar and winter program guide",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "id": "rva-henrico-sprout-share-20270130",
+      "title": "Free seed swap and Master Gardener tips",
+      "description": "January 30, 2027, 10 a.m.–noon ET, Deep Run Recreation Center, 9910 Ridgefield Parkway, Henrico, VA. Exchange seeds and get gardening advice from Master Gardeners.",
+      "url": "https://henrico.gov/calendar/sprout-and-share/",
+      "sourceUrl": "https://henrico.gov/calendar/sprout-and-share/",
+      "expiration": "2027-01-30",
+      "terms": "Free community event. Bring seeds to exchange if you have them; available seeds are while supplies last. No advance registration requirement stated. Exact indoor/outdoor setup not specified.",
+      "eventDates": [
+        "2027-01-30"
+      ]
+    },
     {
       "id": "loc-alfredo-rodriguez-20270211",
       "title": "Free Alfredo Rodríguez and Pedrito Martínez concert",
