@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:59:00Z",
+  "updatedAt": "2026-12-26T08:55:25Z",
   "offers": [
     {
       "id": "aaa-tow-to-go-holidays-20261224",
@@ -198,23 +198,6 @@
       ]
     },
     {
-      "id": "slickdeals-amazon-draw-20261225",
-      "title": "Enter to win a $500 Amazon eGift Card — Christmas Day",
-      "category": "Giveaways",
-      "brand": "Slickdeals",
-      "description": "Enter today's Daily Draw for a chance to win a $500 Amazon eGift Card. No purchase necessary.",
-      "url": "https://slickdeals.net/giveaway/daily-draw/2026-12-25/",
-      "sourceUrl": "https://slickdeals.net/giveaway/daily-draw/2026-12-25/",
-      "source": "Slickdeals official Daily Draw",
-      "costType": "Giveaway / chance",
-      "region": "US",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-25",
-      "status": "active",
-      "terms": "Click Enter Now on the official draw page. Legal residents of the 50 US states and DC, age 18+. Ends December 25 at 11:59:59 p.m. Pacific time. Prize not guaranteed.",
-      "setting": "online"
-    },
-    {
       "id": "vb-vibe-guided-bike-20270103",
       "title": "Free guided ViBe public art bike tour",
       "category": "Unique experiences",
@@ -291,23 +274,6 @@
       "eventDates": [
         "2027-01-02"
       ]
-    },
-    {
-      "id": "mercurial-blink-20261225",
-      "title": "Mercurial Tones Blink — free audio-to-MIDI software",
-      "category": "Digital",
-      "brand": "Mercurial Tones",
-      "description": "Claim the audio-to-MIDI plugin and standalone software free through December 25; serial and download links are emailed after checkout.",
-      "url": "https://shop.mercurialtones.com/products/blink",
-      "sourceUrl": "https://shop.mercurialtones.com/products/blink",
-      "source": "Mercurial Tones",
-      "costType": "No purchase",
-      "region": "US",
-      "expiration": "2026-12-25",
-      "checkedAt": "2026-12-25",
-      "status": "Listed by provider",
-      "terms": "Free to keep; regular price €49 after promotion. Windows 10+ 64-bit or macOS 11+. Install and activate with emailed serial. Exact cutoff time not stated; checkout not tested.",
-      "setting": "online"
     },
     {
       "id": "great-american-cookies-cookie-week-20270108",
