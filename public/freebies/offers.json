@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-26T10:00:58Z",
+  "updatedAt": "2026-12-26T12:02:09Z",
   "offers": [
+    {
+      "id": "huron-watershed-calendar-2027",
+      "title": "Free 2027 Huron River nature photography calendar",
+      "category": "Promotional gifts",
+      "brand": "Huron River Watershed Council",
+      "description": "Wall calendar with local nature photography and twelve watershed bird species. Request by email or collect from participating Michigan community offices.",
+      "url": "https://www.hrwc.org/2027-watershed-community-calendar/",
+      "sourceUrl": "https://www.hrwc.org/2027-watershed-community-calendar/",
+      "source": "Huron River Watershed Council",
+      "costType": "No purchase",
+      "region": "Southeast Michigan",
+      "expiration": "While supplies last",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Email dpotter@hrwc.org with mailing address and subject calendar; batches mailed every few weeks until supplies run out. No shipping charge stated; delivery outside the region not confirmed. Ann Arbor council office closed December 24 through January 1; normally Monday and Wednesday 10am–4pm. Stock not independently confirmed."
+    },
+    {
+      "id": "bk-holiday-hangout-20261231",
+      "title": "Burger King Holiday Hangout — chance at bonus Crowns or free food with $3 purchase",
+      "category": "Food",
+      "brand": "Burger King",
+      "description": "Royal Perks holiday game offers a chance at bonus Crowns or a qualifying food reward through December 31.",
+      "url": "https://www.bk.com/",
+      "sourceUrl": "https://www.bk.com/holidayhangout-rules",
+      "source": "Burger King official rules",
+      "costType": "Giveaway / chance",
+      "region": "United States",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Royal Perks account required. One deal per person per day; food rewards require at least $3 pre-tax purchase and expire at midnight local time the day after loading. Crowns are not guaranteed and have no cash value. Participating US restaurants only; territories excluded. Taxes and fees may apply."
+    },
     {
       "id": "warwick-curiosities-reception-20270107",
       "title": "Curiosities — free unusual art exhibition opening reception",
