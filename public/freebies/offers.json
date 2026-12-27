@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-27T06:55:06Z",
+  "updatedAt": "2026-12-27T08:58:14Z",
   "offers": [
+    {
+      "id": "shake-shack-chickensunday-20261227",
+      "title": "Shake Shack — free Chicken Shack with $10 purchase (CHICKENSUNDAY)",
+      "category": "Food",
+      "brand": "Shake Shack",
+      "description": "Today only: add a Chicken Shack or Chicken Shack Lettuce Wrap plus at least $10 in other qualifying food or drinks; enter uppercase CHICKENSUNDAY at checkout. Save up to $9.99 (up to 49.97% of a $19.99 qualifying basket before fees).",
+      "url": "https://shakeshack.com/national-regional-offers",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack",
+      "costType": "Purchase required",
+      "region": "United States",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-27",
+      "status": "active",
+      "terms": "Participating US locations; kiosk or official app/web pickup or delivery. One free sandwich per order, $9.99 cap. No drive-thru or third-party delivery. Gift cards, paid add-ons, taxes and fees excluded; tips extra where applicable. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No stacking. Checkout not tested."
+    },
     {
       "checkedAt": "2026-12-26",
       "status": "Listed by provider",
