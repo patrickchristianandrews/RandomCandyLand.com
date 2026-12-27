@@ -787,23 +787,24 @@
       "terms": "One sauce per order; savings limited to sauce price. Participating kiosks and direct app/web orders only; no drive-through or third-party delivery. Most special venues excluded. Taxes and fees extra; no stacking; while supplies last."
     },
     {
-      "checkedAt": "2026-12-24",
-      "status": "Listed by provider",
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — listed by provider",
       "costType": "No purchase",
       "id": "vb-winter-wildlife-kickoff-20270123",
       "title": "Free Winter Wildlife Festival kickoff",
       "category": "Unique experiences",
       "brand": "Virginia Beach Parks & Recreation",
-      "description": "January 23, 2027, 10 am–3 pm ET, Princess Anne Recreation Center, 1400 Nimmo Parkway. Conservation exhibits, wildlife workshops and children's activities.",
+      "description": "Saturday, January 23, 2027, 10 a.m.–3 p.m. ET at Princess Anne Recreation Center, 1400 Nimmo Parkway, Virginia Beach, VA 23456. Free kickoff with conservation-group exhibits, children's activities, walk-up workshops about coastal wildlife and native plants, a food truck and a silent auction benefiting FLOW Camp.",
       "url": "https://parks.virginiabeach.gov/events-information/special-events/winter-wildlife-festival",
       "sourceUrl": "https://parks.virginiabeach.gov/events-information/special-events/winter-wildlife-festival",
       "source": "City of Virginia Beach",
       "region": "Virginia Beach, VA",
       "expiration": "2027-01-23",
-      "terms": "Free kickoff, no registration according to local event listing; separate excursions require registration and may cost extra. Food purchases optional; parking costs unverified.",
+      "terms": "The January 23 kickoff is free and open to the public; walk-up workshops run 10 a.m.–3 p.m. and no registration is needed for the kickoff. Separate guided trips during the wider January 23–31 festival require their own sign-up and may have fees or capacity limits. Food truck purchases are optional. Parking costs and capacity not specified; confirm with Parks & Recreation.",
       "eventDates": [
         "2027-01-23"
-      ]
+      ],
+      "setting": "indoor"
     },
     {
       "checkedAt": "2026-12-24",
@@ -1605,7 +1606,7 @@
       "setting": "indoor"
     },
     {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-27",
       "status": "Listed by provider",
       "costType": "No purchase",
       "id": "edible-free-cookie-20261231",
@@ -1618,7 +1619,7 @@
       "source": "Edible Arrangements",
       "region": "Nationwide",
       "expiration": "2026-12-31",
-      "terms": "In-store only, participating US and Canadian stores, one per customer per visit, while supplies last. No online, phone, delivery or shipping orders."
+      "terms": "Official Edible Arrangements promotion terms confirm one cookie of any variety free in-store November 30–December 31, 2026, at participating US and Canadian locations. One per customer per visit. Not valid on web, app, phone, delivery or shipped orders. While supplies last; call the local store to confirm participation and stock. No purchase or public promo code required."
     },
     {
       "checkedAt": "2026-12-26",
