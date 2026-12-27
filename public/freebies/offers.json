@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-27T03:05:05.245Z",
+  "updatedAt": "2026-12-27T03:58:38Z",
   "offers": [
+    {
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "region": "United States",
+      "id": "nbp-free-braille-alphabet-card",
+      "title": "Free embossed Braille alphabet card",
+      "category": "Promotional gifts",
+      "brand": "National Braille Press",
+      "description": "Email orders@nbp.org with your name and full mailing address to request one free embossed Braille alphabet card.",
+      "url": "https://www.nbp.org/ic/nbp/about/aboutbraille/alphacard.html",
+      "sourceUrl": "https://www.nbp.org/ic/nbp/about/aboutbraille/alphacard.html",
+      "source": "National Braille Press",
+      "costType": "No purchase",
+      "expiration": "Not specified",
+      "terms": "One free card; first-time visitors. No shipping charge stated; geographic fulfillment limits not specified. Classroom packs cost extra."
+    },
+    {
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "region": "United States",
+      "id": "ea-sims4-maker-drops-20270114",
+      "title": "The Sims 4 free holiday Maker drops",
+      "category": "Digital games",
+      "brand": "Electronic Arts",
+      "description": "Open The Sims 4 Marketplace and claim available free Maker gifts. EA advertises rotating drops through January 14, 2027.",
+      "url": "https://www.ea.com/games/the-sims/the-sims-marketplace",
+      "sourceUrl": "https://www.ea.com/games/the-sims/the-sims-marketplace",
+      "source": "Electronic Arts",
+      "costType": "Eligibility required",
+      "expiration": "2027-01-14",
+      "terms": "Requires The Sims 4 and account access. Individual drops have separate availability windows; paid Marketplace items are optional."
+    },
     {
       "id": "reno-western-lights-20270218",
       "title": "Free Western Lights immersive art festival",
