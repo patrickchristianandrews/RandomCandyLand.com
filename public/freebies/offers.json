@@ -377,9 +377,9 @@
       "costType": "Giveaway / chance",
       "region": "United States",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "status": "Listed by provider",
-      "terms": "Royal Perks account required. One deal per person per day; food rewards require at least $3 pre-tax purchase and expire at midnight local time the day after loading. Crowns are not guaranteed and have no cash value. Participating US restaurants only; territories excluded. Taxes and fees may apply."
+      "terms": "Royal Perks account and daily play required; prizes are chance-based. For Dec 25–31, official rules list free Whopper Jr (3% odds), free Hershey's Sundae Pie (8%), free Original Soft Serve (8%), free cheeseburger (10%), or any-size drink (20%), each requiring a $3+ pre-tax purchase at redemption. Other possible prizes are Crowns. One deal per person per day; food rewards expire at midnight local time the day after loading. Participating US restaurants only; territories excluded. Taxes and fees may apply. No guaranteed free food."
     },
     {
       "id": "warwick-curiosities-reception-20270107",
@@ -1115,18 +1115,18 @@
     },
     {
       "id": "tacobell-quesarito-welcome-20270106",
-      "title": "Taco Bell — free Quesarito welcome reward",
+      "title": "Taco Bell — free welcome reward for new Rewards members",
       "category": "Food",
       "brand": "Taco Bell",
-      "description": "Join Taco Bell Rewards in the app by January 6 and choose the Quesarito as your welcome reward.",
-      "url": "https://www.tacobell.com/",
-      "sourceUrl": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
-      "source": "Taco Bell",
+      "description": "New Taco Bell Rewards members can choose an available free welcome reward after joining through the Taco Bell app. Current eligible reward choices can vary; check the app before relying on a specific menu item.",
+      "url": "https://www.tacobell.com/offers-and-deals",
+      "sourceUrl": "https://www.tacobell.com/offers-and-deals",
+      "source": "Taco Bell official Offers & Deals page",
       "costType": "Eligibility required",
       "region": "US",
-      "expiration": "2027-01-06",
-      "terms": "New members only; reward valid 14 days after issuance. App pickup or drive-thru at participating US stores, while supplies last. No delivery, substitutions or upgrades; taxes may apply.",
-      "checkedAt": "2026-12-23",
+      "expiration": "Not specified",
+      "terms": "Join Taco Bell Rewards in the mobile app and choose an available welcome reward. The offer is valid for 14 days from issuance and is redeemable only through the Taco Bell app for in-store or drive-thru pickup at participating US locations, while supplies last. Not valid for delivery orders; no substitutions, upgrades or add-ons. One per registered user; cannot be combined with other offers. Check the app for the current reward item and exact expiration.",
+      "checkedAt": "2026-12-27",
       "status": "Listed by provider"
     },
     {
@@ -3077,15 +3077,15 @@
       "category": "Food",
       "brand": "McDonald's",
       "description": "Free medium fries with a minimum $1 qualifying purchase, once weekly.",
-      "url": "https://www.mcdonalds.com/us/en-us/whats-hot.html",
-      "sourceUrl": "https://www.mcdonalds.com/us/en-us/whats-hot.html",
-      "source": "McDonald's",
+      "url": "https://www.mcdonalds.com/us/en-us/deals.html",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
+      "source": "McDonald's official Deals page",
       "costType": "Purchase required",
       "region": "Participating US restaurants",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-27",
       "status": "Listed by provider",
-      "terms": "Opt in to Rewards and redeem in the app. One use per week, excludes tax and McDelivery. No universal code."
+      "terms": "Opt into MyMcDonald's Rewards and claim the free medium fries deal in the app with a qualifying purchase of $1 or more. Valid once per week through December 31, 2026 at participating US restaurants. Excludes tax and McDelivery. One deal per person per visit; offer must be visible in the app. No universal promo code. Checkout not tested."
     },
     {
       "id": "jimmy-johns-first-reward-sandwich",
