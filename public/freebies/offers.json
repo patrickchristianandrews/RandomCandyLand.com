@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-27T08:58:14Z",
+  "updatedAt": "2026-12-27T10:59:00Z",
   "offers": [
+    {
+      "id": "rove-next-nine-fabric-swatches",
+      "title": "Free Rove NEXT nine-fabric swatch set",
+      "category": "Samples",
+      "brand": "Rove NEXT",
+      "description": "Order an envelope containing all nine NEXT upholstery fabrics, including bouclé, velvet and vegan suede. Free US shipping.",
+      "url": "https://www.rovenext.com/pages/swatches",
+      "sourceUrl": "https://www.rovenext.com/pages/swatches",
+      "source": "Rove NEXT official swatch order page",
+      "costType": "No purchase",
+      "region": "US",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by provider",
+      "terms": "Select Order Free Swatch Set on the provider page. One set per household; no purchase or return required. Checkout not tested."
+    },
     {
       "id": "shake-shack-chickensunday-20261227",
       "title": "Shake Shack — free Chicken Shack with $10 purchase (CHICKENSUNDAY)",
