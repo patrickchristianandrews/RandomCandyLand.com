@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T00:01:03Z",
+  "updatedAt": "2026-12-27T03:05:05.245Z",
   "offers": [
+    {
+      "id": "reno-western-lights-20270218",
+      "title": "Free Western Lights immersive art festival",
+      "category": "Unique experiences",
+      "brand": "Western Lights Festival",
+      "description": "Downtown Reno, NV, February 18–20, 2027, 5–10 p.m. PT daily. Six blocks and three plazas from West Street Plaza to Virginia Street Bridge feature interactive illuminated art, live bands and DJs.",
+      "url": "https://westernlightsfestival.com/the-festival/general-information/",
+      "sourceUrl": "https://westernlightsfestival.com/the-festival/general-information/",
+      "source": "Western Lights Festival official visitor information",
+      "costType": "No purchase",
+      "region": "Reno, NV",
+      "expiration": "2027-02-20",
+      "checkedAt": "2026-12-26",
+      "status": "Listed by provider",
+      "terms": "Free public family-friendly outdoor festival. Food and vendor purchases optional; 2027 parking fees, capacity and reservation requirements not specified.",
+      "eventDates": [
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "dupont-underground-reveal-labor-arts-2027",
       "title": "Free REVEAL: Labor of the Arts underground projection exhibition",
