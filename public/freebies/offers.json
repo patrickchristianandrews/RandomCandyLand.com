@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:59:00Z",
+  "updatedAt": "2026-12-27T16:02:06Z",
   "offers": [
     {
       "id": "rove-next-nine-fabric-swatches",
@@ -211,22 +211,6 @@
         "2027-02-11"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "epic-unbeatable-20261227",
-      "title": "UNBEATABLE — free $27.99 PC game",
-      "category": "Digital",
-      "brand": "Epic Games",
-      "description": "Claim the Windows rhythm adventure base game for $0 (100% off $27.99) before December 27, 2026 at 11 a.m. ET.",
-      "url": "https://store.epicgames.com/p/unbeatable-e0ea49",
-      "sourceUrl": "https://store.epicgames.com/p/unbeatable-e0ea49",
-      "source": "Epic Games Store",
-      "costType": "Eligibility required",
-      "region": "United States",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-26",
-      "status": "Listed by provider",
-      "terms": "Sign in with a free Epic account, select Get and claim the base game before 16:00 UTC December 27. Optional DLC costs extra. Windows only; checkout not tested."
     },
     {
       "id": "huron-watershed-calendar-2027",
