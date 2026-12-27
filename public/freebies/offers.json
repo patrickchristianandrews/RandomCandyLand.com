@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-27T16:02:06Z",
+  "updatedAt": "2026-12-27T19:48:26Z",
   "offers": [
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by provider",
+      "setting": "indoor",
+      "id": "dc-hirshhorn-love-queen-open-studio-20270102",
+      "title": "Free collage-making open studio at the Hirshhorn",
+      "brand": "Smithsonian Hirshhorn Museum",
+      "description": "January 2, 2027, 10 a.m.–2 p.m. ET, Independence Avenue SW and 7th Street SW, Washington, DC. Make a collage using photographs, stencils and art materials inspired by Adam Pendleton’s exhibition Love, Queen, which closes January 3.",
+      "url": "https://hirshhorn.si.edu/event/open-studio-love-queen/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/open-studio-love-queen/",
+      "source": "Hirshhorn Museum event and Open Studio program",
+      "region": "Washington, DC",
+      "expiration": "2027-01-02",
+      "terms": "Free for all ages, drop in without registration; groups of 10 or more should arrange a program with the museum in advance.",
+      "eventDates": [
+        "2027-01-02"
+      ]
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by provider",
+      "setting": "indoor",
+      "id": "dc-nmnh-prehistoric-sea-creatures-20270119",
+      "title": "Explore prehistoric sea creatures and make an ocean mural",
+      "brand": "Smithsonian National Museum of Natural History",
+      "description": "January 19, 2027, 10:30 a.m.–noon ET, first-floor Explorer Theater in Sant Ocean Hall, Washington, DC. Examine specimens, see a mosasaur in the nearby exhibit, and create an ocean mural inspired by the Cretaceous period.",
+      "url": "https://naturalhistory.si.edu/events/play-date-nmnh-prehistoric-sea-creatures",
+      "sourceUrl": "https://naturalhistory.si.edu/events/play-date-nmnh-prehistoric-sea-creatures",
+      "source": "Smithsonian Natural History Museum event and family programs",
+      "region": "Washington, DC",
+      "expiration": "2027-01-19",
+      "terms": "Free drop-in family program, capacity permitting. Designed for ages 0–5 and caregivers; all ages welcome.",
+      "eventDates": [
+        "2027-01-19"
+      ]
+    },
+    {
+      "category": "Unique experiences",
+      "costType": "No purchase",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by provider",
+      "setting": "indoor",
+      "id": "rva-henrico-sip-back-in-time-20270206",
+      "title": "Free historic hot drinks with costumed interpreters",
+      "brand": "Henrico Recreation & Parks",
+      "description": "February 6, 2027, 1–3 p.m. ET, Belmont Recreation Center, 1600 Hilliard Road, Henrico, VA. Discover the history of hot chocolate, tea and coffee with interpreters dressed in 18th- and 19th-century attire, and sample hot drinks.",
+      "url": "https://henrico.gov/calendar/sip-back-in-time/",
+      "sourceUrl": "https://henrico.gov/calendar/sip-back-in-time/",
+      "source": "Henrico County event calendar and winter program guide",
+      "region": "Richmond, VA",
+      "expiration": "2027-02-06",
+      "terms": "Free for the whole family. No advance registration requirement stated; capacity and supplies not guaranteed.",
+      "eventDates": [
+        "2027-02-06"
+      ]
+    },
     {
       "id": "rove-next-nine-fabric-swatches",
       "title": "Free Rove NEXT nine-fabric swatch set",
