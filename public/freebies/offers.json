@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T17:55:37.000Z",
+  "updatedAt": "2026-12-28T18:56:43.000Z",
   "offers": [
+    {
+      "id": "dc-national-museum-african-art-experience-kwanzaa-20261229",
+      "title": "Washington, DC — free Experience Kwanzaa! African-inspired fan workshop and gallery scavenger hunt (Dec. 29, 11 a.m.–3 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of African Art",
+      "description": "Tuesday, December 29, 2026, 11:00 a.m.–3:00 p.m. Eastern at the National Museum of African Art, Washington, DC. Free Kwanzaa program: create an African-inspired fan connected to Nia (purpose), then pick up a scavenger hunt at the Visitor Information Desk and explore the seven Kwanzaa principles through African art in the galleries.",
+      "url": "https://my.si.edu/events/kwanzaa-214215396",
+      "sourceUrl": "https://my.si.edu/events/kwanzaa-214215396",
+      "source": "Smithsonian National Museum of African Art official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free drop-in workshop and museum activity",
+      "terms": "The Smithsonian lists the event as free on Tuesday, December 29, 2026, 11:00 a.m.–3:00 p.m. EST at the National Museum of African Art in Washington, DC. Create an African-inspired fan connected to the Kwanzaa principle Nia (purpose); a scavenger hunt is available from the Visitor Information Desk in the Pavilion. The official listing describes a drop-in artmaking workshop and does not state an advance registration requirement. Museum hours are 10:00 a.m.–5:30 p.m. daily. Parking costs and capacity limits are not stated; verify current visitor guidance before travel. No purchase required.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "itch-rulebound-free-20261231",
       "title": "Rulebound — free Windows game on itch.io (100% off through Dec. 31)",
@@ -170,7 +190,7 @@
       "title": "Subway — free Footlong with each $50 gift card purchase (through Dec. 31)",
       "category": "Food",
       "brand": "Subway",
-      "description": "Receive one free Footlong for every $50 Subway gift card purchased through December 31, 2026. Gift card purchase is required; the free sandwich is a promotional reward, not a no-purchase offer.",
+      "description": "Subway advertises one free Footlong for every $50 gift card purchased through December 31, 2026. The gift card itself is a paid purchase; this is a bonus item, not a no-purchase freebie.",
       "url": "https://www.subway.com/en-us/subwaycard",
       "sourceUrl": "https://www.subway.com/en-us/subwaycard",
       "source": "Subway official US homepage and gift card promotion page",
@@ -179,7 +199,7 @@
       "expiration": "2026-12-31",
       "checkedAt": "2026-12-28",
       "status": "Active — gift card purchase required",
-      "terms": "Purchase a $50 Subway gift card through the official Subway gift card page by December 31, 2026. Subway advertises one free Footlong for every $50 gift card purchased. Follow the official Gift Now link and review the linked promotion terms before purchase for eligible gift card types, qualifying Footlong choices, redemption timing, participating locations and any exclusions. The $50 gift card purchase is not free; taxes and any applicable delivery fees on later orders may apply. Not checkout-tested."
+      "terms": "Purchase a $50 Subway gift card through the official gift card page by December 31, 2026. Subway advertises one free Footlong for every $50 gift card purchased. The official public offer confirms the purchase threshold and deadline; review linked Gift Card Terms & Conditions for reward delivery, eligible Footlongs, redemption deadline, participating locations and exclusions before purchasing. Taxes may apply to food redemption; gift card purchase is required. No checkout testing."
     },
     {
       "id": "pizzahut-wings-wednesday-bogowings-ongoing",
@@ -621,30 +641,6 @@
       "terms": "Download the Great American Cookies and Marble Slab Creamery app or sign up online for the rewards program. Existing members should find the offer in their app. Redeem one Original Chocolate Chip or Sugar Cookie in store, online or in-app at participating locations January 4–8, 2027. One-time use. Participation and availability vary by location. The official page does not state a purchase requirement for this Cookie Week reward. No checkout testing."
     },
     {
-      "id": "dc-anacostia-kwanzaa-20270101",
-      "title": "Washington, DC — free Kwanzaa week at Anacostia Community Museum with daily storytelling, music and art",
-      "category": "Unique experiences",
-      "brand": "Smithsonian Anacostia Community Museum",
-      "description": "December 26, 2026–January 1, 2027, daily noon–2 p.m. at the Anacostia Community Museum, 1901 Fort Place SE, Washington, DC. The free series explores the seven Kwanzaa principles through storytelling, music, dance, theater and hands-on art workshops; December 28 features Ujima programming.",
-      "url": "https://anacostia.si.edu/kwanzaa",
-      "sourceUrl": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong",
-      "source": "Smithsonian Anacostia Community Museum official 2026 Kwanzaa announcement",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2027-01-01",
-      "checkedAt": "2026-12-28",
-      "status": "Active — free daily museum program; advance registration encouraged",
-      "terms": "The Smithsonian announcement confirms free daily programming Saturday, December 26, 2026 through Friday, January 1, 2027, noon–2 p.m. at 1901 Fort Place SE, Washington, DC. Programs include storytelling, music, dance, theater and hands-on art workshops. December 28's Ujima program includes storytelling with The Honorable Baba-C and performances by the Taratibu Youth Association; December 29 includes drum-making, December 30 decorative arts, December 31 basket weaving, and January 1 painting. Admission is free; advance registration is encouraged. Confirm current capacity and registration details with the museum. Parking fees are not stated. No purchase required.",
-      "eventDates": [
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "dc-nmaahc-kwanzaa-week-20270101",
       "title": "Washington, DC — free Kwanzaa week at NMAAHC with daily programs and Jan. 1 live music",
       "category": "Unique experiences",
@@ -995,22 +991,6 @@
         "2027-01-11"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "subway-free-footlong-50-giftcard-20261231",
-      "title": "Subway — free Footlong with every $50 gift card purchase through December 31",
-      "category": "Food",
-      "brand": "Subway",
-      "description": "Subway advertises one free Footlong for every $50 gift card purchased through December 31, 2026. The gift card itself is a paid purchase; this is a bonus item, not a no-purchase freebie.",
-      "url": "https://www.subway.com/en-us/subwaycard",
-      "sourceUrl": "https://www.subway.com/en-us/subwaycard",
-      "source": "Subway official gift card promotion",
-      "costType": "Purchase required",
-      "region": "United States; see Subway gift card and participating restaurant terms",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Active — official Subway gift card promotion",
-      "terms": "Purchase a $50 Subway gift card through the official gift card page by December 31, 2026. Subway advertises one free Footlong for every $50 gift card purchased. Review linked Gift Card Terms & Conditions for reward delivery, eligible Footlongs, redemption deadline, participating locations and exclusions before purchasing; those detailed mechanics were not fully visible in the public offer excerpt. Taxes may apply to food redemption; gift card purchase is required. No checkout testing."
     },
     {
       "id": "cava-free-pita-chips-rewards-20261228",
