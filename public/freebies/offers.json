@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-28T03:55:15.000Z",
+  "updatedAt": "2026-12-28T05:00:27.000Z",
   "offers": [
+    {
+      "id": "rva-shockoe-institute-expanding-freedom-20261230",
+      "title": "Richmond — free Expanding Freedom history exhibit at Shockoe Institute",
+      "category": "Unique experiences",
+      "brand": "Shockoe Institute",
+      "description": "Richmond, 1500 E. Main Street, first floor at Main Street Station. The immersive Expanding Freedom exhibit explores Richmond’s role in the national history of slavery and the continuing struggle to expand human freedom. The local event calendar lists visits at 10 a.m. on December 28, 29 and 30, 2026; the duration is not specified.",
+      "url": "https://www.shockoeinstitute.org/visit",
+      "sourceUrl": "https://calendar.richmondcultureworks.org/events/expanding-freedom-exhibit/",
+      "source": "Shockoe Institute official visit information and Richmond CultureWorks event calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free exhibit; check organizer ticket availability",
+      "terms": "Free exhibit admission. The Richmond CultureWorks calendar lists 10 a.m. starts on December 28, 29 and 30; it does not publish an end time or visit duration. The organizer's Visit page provides ticket/visit information; check current availability and any reservation instructions before traveling. Parking at Main Street Station is free for the first hour, then $1 per hour with a $6 daily maximum depending on lot; street parking may also be available. No purchase required.",
+      "eventDates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-hirshhorn-highlights-tour-20261228",
+      "title": "Washington, DC — free Hirshhorn Highlights guided museum tour",
+      "category": "Unique experiences",
+      "brand": "Hirshhorn Museum and Sculpture Garden",
+      "description": "December 28, 2026, 2:30–3:30 p.m. ET. Join a Gallery Guide in the Hirshhorn lobby for a free guided tour of selected works and current exhibitions, with close looking and conversation about contemporary art.",
+      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-28/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-28/",
+      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Today — free guided tour; no registration required",
+      "terms": "Free; registration is not required. Meet the Gallery Guide in the Hirshhorn Lobby. December 28, 2026, 2:30–3:30 p.m. ET. Groups of 10 or more should request a separate guided experience. Accessibility accommodations can be requested from the museum; parking fees are not specified. No purchase required.",
+      "eventDates": [
+        "2026-12-28"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-african-art-museum-experience-kwanzaa-20261228",
+      "title": "Washington, DC — free Experience Kwanzaa! art workshop and scavenger hunt",
+      "category": "Unique experiences",
+      "brand": "National Museum of African Art",
+      "description": "December 28, 2026, 11 a.m.–3 p.m. ET at the National Museum of African Art, 950 Independence Avenue SW, Washington, DC. Drop in to create a vision board about collective community work, then pick up a scavenger hunt and explore African art through the seven principles of Kwanzaa.",
+      "url": "https://my.si.edu/events/kwanzaa-214215394",
+      "sourceUrl": "https://my.si.edu/events/kwanzaa-214215394",
+      "source": "Smithsonian My Smithsonian official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Today — free drop-in workshop and museum activity",
+      "terms": "Free admission; listed as a drop-in workshop, with no advance registration requirement stated. Event runs 11 a.m.–3 p.m. ET on December 28. Scavenger hunt available from the Visitor Information Desk in the Pavilion. Parking costs are not stated. No purchase required.",
+      "eventDates": [
+        "2026-12-28"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "epic-monument-valley-3-free-20261228",
+      "title": "Epic Games Store — Monument Valley 3 free to keep (ends Dec. 28 at 11 a.m. ET)",
+      "category": "Digital games",
+      "brand": "Epic Games Store",
+      "description": "Claim the Windows PC base game Monument Valley 3 for $0 and keep it in your Epic library. Epic lists the normal price as $14.99 and the 100% discount ends December 28, 2026 at 16:00 UTC (11 a.m. Eastern).",
+      "url": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=en-US",
+      "sourceUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=en-US",
+      "source": "Epic Games Store official product page; Slickdeals Freebies and public gaming deal discussions corroborate the limited-time giveaway",
+      "costType": "Eligibility required",
+      "region": "Epic Games Store regions where the title is available",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Active — official 100% off PC game promotion",
+      "terms": "Sign in to a free Epic Games account, open the Windows PC product page, select Get and complete the $0 checkout before December 28, 2026 at 16:00 UTC (11 a.m. ET). Once claimed, it remains in the Epic library. Epic account required; regional storefront availability may vary. This is the PC version; do not confuse it with the separately priced Android edition. No purchase required and no checkout testing."
+    },
     {
       "id": "rva-valentine-religious-freedom-short-story-20270114",
       "title": "Richmond — free Valentine Museum short story tour on Virginia’s religious-freedom roots",
@@ -181,7 +259,7 @@
       "costType": "Purchase required",
       "region": "United States; see Subway gift card and participating restaurant terms",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "status": "Active — official Subway gift card promotion",
       "terms": "Purchase a $50 Subway gift card through the official gift card page by December 31, 2026. Subway advertises one free Footlong for every $50 gift card purchased. Review linked Gift Card Terms & Conditions for reward delivery, eligible Footlongs, redemption deadline, participating locations and exclusions before purchasing; those detailed mechanics were not fully visible in the public offer excerpt. Taxes may apply to food redemption; gift card purchase is required. No checkout testing."
     },
@@ -491,22 +569,6 @@
       "checkedAt": "2026-12-27",
       "status": "Listed by provider",
       "terms": "Select Order Free Swatch Set on the provider page. One set per household; no purchase or return required. Checkout not tested."
-    },
-    {
-      "id": "shake-shack-chickensunday-20261227",
-      "title": "Shake Shack — free Chicken Shack with $10 purchase (CHICKENSUNDAY)",
-      "category": "Food",
-      "brand": "Shake Shack",
-      "description": "Today only: add a Chicken Shack or Chicken Shack Lettuce Wrap plus at least $10 in other qualifying food or drinks; enter uppercase CHICKENSUNDAY at checkout. Save up to $9.99 (up to 49.97% of a $19.99 qualifying basket before fees).",
-      "url": "https://shakeshack.com/national-regional-offers",
-      "sourceUrl": "https://shakeshack.com/national-regional-offers",
-      "source": "Shake Shack",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-27",
-      "status": "active",
-      "terms": "Participating US locations; kiosk or official app/web pickup or delivery. One free sandwich per order, $9.99 cap. No drive-thru or third-party delivery. Gift cards, paid add-ons, taxes and fees excluded; tips extra where applicable. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No stacking. Checkout not tested."
     },
     {
       "checkedAt": "2026-12-26",
@@ -1104,7 +1166,7 @@
       "costType": "Purchase required",
       "region": "Contiguous US",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "status": "active",
       "terms": "December 22–31, 2026 at participating Shake Shack locations in the 48 contiguous US states. Add one side of Truffle Sauce and at least one additional menu item, then enter uppercase code TRUFFLE at kiosk or in the official app/site for pickup or delivery. One sauce per order. No drive-thru or third-party delivery. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. Taxes, delivery/service/other fees remain payable; no stacking; while supplies last. Checkout not tested."
     },
@@ -1354,7 +1416,7 @@
       "costType": "Purchase required",
       "region": "Participating Shake Shack locations in the 48 contiguous United States",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "status": "Active — official promotion terms",
       "terms": "Add at least two Single ShackBurgers to a qualifying order placed at an in-Shack kiosk or through the official Shake Shack app/site for pickup or delivery; enter uppercase code OURTREAT at checkout. One free Single ShackBurger per order; maximum savings $9.99. Valid for orders fulfilled December 15–31, 2026, while supplies last. Excludes drive-thru and third-party delivery; excludes airports, stadiums, arenas, travel plazas, museums and casinos except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No doubles, triples or paid add-ons such as avocado or bacon. Taxes, delivery fees, service fees and other fees remain payable. Cannot combine with other offers. Checkout not tested."
     },
@@ -1522,22 +1584,6 @@
       "status": "Listed by provider"
     },
     {
-      "id": "quickchek-holiday-20261227",
-      "title": "QuickChek — BOGO made-to-order sub or sandwich (Dec. 27)",
-      "category": "BOGO",
-      "brand": "QuickChek",
-      "description": "December 27 only: QC Rewards members can buy one qualifying made-to-order breakfast sandwich, sub, subwich, wrap or grilled cheese and receive a second qualifying item free.",
-      "url": "https://quickchek.com/31-days-31-freebies/",
-      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
-      "source": "QuickChek official 31 Days. 31 Freebies promotion",
-      "costType": "Purchase required",
-      "region": "US — participating QuickChek stores",
-      "expiration": "2026-12-27",
-      "terms": "QC Rewards membership required. Valid December 27, 2026 only; one per customer per day, while supplies last. Buy one qualifying made-to-order breakfast sandwich, sub, subwich, wrap or grilled cheese and receive one qualifying second item free. Limit one per customer; cannot combine with other offers. Modifiers and add-ons may cost extra. This is 50% off two equally priced items before tax when values match; no checkout testing.",
-      "checkedAt": "2026-12-27",
-      "status": "Listed by provider"
-    },
-    {
       "id": "quickchek-holiday-20261228",
       "title": "QuickChek — free 12 oz La Colombe coffee (Dec. 28)",
       "category": "Food",
@@ -1550,7 +1596,7 @@
       "region": "US — participating QuickChek stores",
       "expiration": "2026-12-28",
       "terms": "QC Rewards membership required. Valid December 28, 2026 only; one 12 oz La Colombe can per customer per day, any variety, while supplies last. No purchase required for this specific daily free-item offer. Cannot combine with other offers; selection may vary by store and app. Activate/redeem the December 28 offer in the QC Rewards app or account. No checkout testing.",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "status": "Active — listed by provider"
     },
     {
@@ -1872,7 +1918,7 @@
       "status": "Listed by provider"
     },
     {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-28",
       "status": "Listed by provider",
       "costType": "No purchase",
       "id": "swifdoo-christmas-pro-20261228",
@@ -2417,25 +2463,6 @@
       "setting": "outdoor"
     },
     {
-      "id": "az-sparkling-surprise-20261227",
-      "title": "Free Sparkling Surprise lakeside holiday lights",
-      "category": "Unique experiences",
-      "brand": "City of Surprise",
-      "description": "Walk around illuminated Surprise Community Park lake, with holiday displays and photo opportunities. December 4–27, 2026, nightly 5:30–10 p.m. MST, 16089 N. Bullard Ave., Surprise, AZ.",
-      "url": "https://surpriseaz.gov/sparkling-surprise?contentId=9360c5cc-87c1-4847-9f03-d0edc9d5a43c",
-      "sourceUrl": "https://surpriseaz.gov/sparkling-surprise?contentId=9360c5cc-87c1-4847-9f03-d0edc9d5a43c",
-      "source": "City of Surprise Parks & Recreation",
-      "costType": "No purchase",
-      "region": "Surprise, AZ",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-20",
-      "status": "active",
-      "terms": "Free attraction; parking, capacity and reservation details not specified by organizer.",
-      "eventStart": "2026-12-04",
-      "eventEnd": "2026-12-27",
-      "setting": "outdoor"
-    },
-    {
       "checkedAt": "2026-12-19",
       "status": "Listed by provider",
       "costType": "No purchase",
@@ -2959,16 +2986,16 @@
       "title": "Free Smithsonian Kwanzaa week of music, storytelling and art",
       "category": "Unique experiences",
       "brand": "Anacostia Community Museum",
-      "description": "Washington DC, Anacostia Community Museum, December 26–January 1, noon–2 p.m. Eastern daily. Storytelling, dance, theater, music and hands-on art celebrate the seven principles of Kwanzaa.",
+      "description": "December 28, 2026–January 1, 2027, daily noon–2 p.m. ET at the Anacostia Community Museum, 1901 Fort Place SE, Washington, DC. The December 28 Ujima program includes 12–1 p.m. storytelling with griot The Honorable Baba-C, followed by 1–2 p.m. performances by the Taratibu Youth Association.",
       "url": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong",
       "sourceUrl": "https://www.si.edu/newsdesk/releases/anacostia-community-museum-marks-nearly-50-years-kwanzaa-traditions-weeklong",
       "source": "Smithsonian official news release",
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2027-01-01",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "status": "Upcoming — confirmed by organizer",
-      "terms": "Free daily programs, noon–2 p.m. ET, December 26, 2026–January 1, 2027. Registration is requested/recommended; available space is first come, first served. Materials are provided for workshops, designed for all ages. Daily program themes and activities vary; see the organizer schedule. Parking costs not specified. Confirm any changes before travel.",
+      "terms": "Free daily programs, noon–2 p.m. ET, December 26, 2026–January 1, 2027. The organizer requests registration; check the official event page for current registration and capacity. Workshop materials are provided; program themes and activities vary by date. Parking costs are not specified. No purchase required.",
       "eventStart": "2026-12-26",
       "eventEnd": "2027-01-01",
       "eventDates": [
@@ -3099,9 +3126,9 @@
       "costType": "No purchase",
       "region": "Virginia Beach, VA",
       "expiration": "Ongoing",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-28",
       "status": "Listed by provider",
-      "terms": "Admission is free; donations optional. Check museum hours.",
+      "terms": "Admission is free; donations are optional. Published regular hours are Wednesday–Sunday, 10 a.m.–5 p.m.; closed Mondays and Tuesdays. Holiday hours may vary, so call 757-437-8432 before visiting. Limited on-site parking and paid municipal/private parking are available; fees vary. This is an evergreen local attraction, not a scheduled event.",
       "setting": "indoor",
       "localSuggestion": true
     },
