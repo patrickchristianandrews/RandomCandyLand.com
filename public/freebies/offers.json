@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T10:02:43.000Z",
+  "updatedAt": "2026-12-28T10:08:30.000Z",
   "offers": [
+    {
+      "id": "tacobell-calm-30day-trial-20270131",
+      "title": "Taco Bell Rewards — free 30-day Calm Premium trial with Quesarito-themed meditation",
+      "category": "Subscriptions",
+      "brand": "Calm",
+      "description": "Taco Bell Rewards members can unlock a complimentary 30-day Calm Premium trial through January 6, 2027 using a unique access code emailed after opening the offer in the Taco Bell app. The Quesarito-themed meditation is available in Calm. The trial auto-renews into a one-year paid subscription unless cancelled.",
+      "url": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "sourceUrl": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "source": "Taco Bell official newsroom announcement with Calm trial eligibility and renewal terms",
+      "costType": "Free trial",
+      "region": "United States",
+      "expiration": "2027-01-31",
+      "checkedAt": "2026-12-28",
+      "status": "Active — unlock through Jan. 6; code redemption available through Jan. 31 or until codes run out",
+      "terms": "Be a Taco Bell Rewards member in good standing and open the Taco Bell app by January 6, 2027 to unlock the complimentary 30-day Calm Premium trial. A unique access code is sent by email; redeem it with Calm and search “Quesarito” for the custom meditation. Trial offer ends January 31, 2027 or when codes are depleted, whichever occurs first. US residents age 18+ only. It automatically renews into a one-year subscription at Calm's then-current retail price plus tax, then renews annually until cancelled. Cancel before the trial ends to avoid the paid renewal; Calm says cancellation is available at any time. Exact renewal price was not stated in Taco Bell's announcement and is not verified here. Not available to existing Calm subscribers or anyone who previously used a Calm Premium free trial. No purchase required for the trial itself; Taco Bell Rewards enrollment is required."
+    },
     {
       "id": "dc-temple-free-holiday-concerts-20261230",
       "title": "Washington, DC metro — free Olney Big Band and Baxter Family Bluegrass holiday concerts",
@@ -1846,19 +1862,19 @@
     },
     {
       "id": "tacobell-quesarito-welcome-20270106",
-      "title": "Taco Bell — free welcome reward for new Rewards members",
+      "title": "Taco Bell — free Quesarito welcome reward for new Rewards members (claim by Jan. 6)",
       "category": "Food",
       "brand": "Taco Bell",
-      "description": "New Taco Bell Rewards members can choose an available free welcome reward after joining through the Taco Bell app. Current eligible reward choices can vary; check the app before relying on a specific menu item.",
-      "url": "https://www.tacobell.com/offers-and-deals",
-      "sourceUrl": "https://www.tacobell.com/offers-and-deals",
-      "source": "Taco Bell official Offers & Deals page",
+      "description": "New Taco Bell Rewards members who join December 22, 2026–January 6, 2027 can choose one free Quesarito as their Welcome Reward in the Taco Bell app. Other eligible choices include a Free Cantina Chicken Crispy Taco, Seasoned Beef Soft Taco or Beefy 5-Layer Burrito.",
+      "url": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "sourceUrl": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "source": "Taco Bell official December 17, 2026 newsroom announcement and reward terms",
       "costType": "Eligibility required",
-      "region": "US",
-      "expiration": "Not specified",
-      "terms": "Join Taco Bell Rewards in the mobile app and choose an available welcome reward. The offer is valid for 14 days from issuance and is redeemable only through the Taco Bell app for in-store or drive-thru pickup at participating US locations, while supplies last. Not valid for delivery orders; no substitutions, upgrades or add-ons. One per registered user; cannot be combined with other offers. Check the app for the current reward item and exact expiration.",
-      "checkedAt": "2026-12-27",
-      "status": "Listed by provider"
+      "region": "Participating Taco Bell locations in the United States",
+      "expiration": "2027-01-06",
+      "terms": "Join Taco Bell Rewards as a new member between December 22, 2026 and January 6, 2027, then open the Taco Bell mobile app and select the free Quesarito Welcome Reward (or one of the other listed eligible items). Reward is valid for 14 days from issuance but must be redeemed before January 6, 2027. Redeem only through the Taco Bell app at participating U.S. locations, while supplies last. One per registered user. No purchase minimum is stated for this Welcome Reward. No substitutions, upgrades or add-ons; non-transferable and cannot be combined with another offer. Taxes may apply. Not checkout-tested.",
+      "checkedAt": "2026-12-28",
+      "status": "Active — new Taco Bell Rewards members only; welcome reward must be claimed before Jan. 6"
     },
     {
       "id": "red-cross-shirt-20270103",
@@ -3722,15 +3738,15 @@
       "category": "Food delivery",
       "brand": "7-Eleven",
       "description": "$7 off a minimum $11 basket; 63.6% at the minimum before fees.",
-      "url": "https://www.7-eleven.com/?os=http",
-      "sourceUrl": "https://www.7-eleven.com/?os=http",
-      "source": "7-Eleven",
+      "url": "https://www.7-eleven.com/",
+      "sourceUrl": "https://www.7-eleven.com/",
+      "source": "7-Eleven official website and 7NOW first-order promotion terms",
       "costType": "Purchase required",
       "region": "US limited delivery areas",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-28",
       "status": "Listed by provider",
-      "terms": "New 7NOW customers only. Enter 711TREAT, 7-Eleven products only, cannot combine with other basket discounts. Taxes and delivery fees extra. Not checkout tested."
+      "terms": "Enter code 711TREAT for $7 off the first 7NOW delivery order. New 7NOW customers only; minimum $11 basket of 7-Eleven products. Valid through December 31, 2026 in limited delivery areas. Cannot combine with other basket discounts. Taxes and applicable delivery fees remain payable. Check the 7NOW app for full terms and local availability. Not checkout-tested."
     },
     {
       "id": "bertuccis-tuesday-bogo",
@@ -3787,14 +3803,14 @@
       "brand": "Wendy’s",
       "description": "Buy a $3 2027 Frosty Key Tag and redeem a complimentary Classic Jr. Frosty with a qualifying purchase through December 31, 2027.",
       "url": "https://www.wendys.com/adoption/frosty-key-tags",
-      "sourceUrl": "https://www.wendys.com/new-menu-items",
-      "source": "Wendy’s",
+      "sourceUrl": "https://www.wendys.com/adoption/frosty-key-tags",
+      "source": "Wendy's official 2027 Frosty Key Tag offer and FAQ",
       "costType": "Purchase required",
       "region": "US participating Wendy’s restaurants",
       "expiration": "2027-12-31",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-28",
       "status": "Listed by provider",
-      "terms": "$3 upfront for physical or digital key tag; additional purchase required each redemption. Tags on sale through January 31, 2027 or while supplies last. Physical tag: one per transaction per visit with in-restaurant purchase; digital tag: in-restaurant or mobile purchase. Classic Jr. Frosty only; excludes mix-ins, swirls and toppings. Taxes may apply."
+      "terms": "Purchase a 2027 Frosty Key Tag for $3 at participating U.S. Wendy's, while supplies last. Physical tags are available in restaurant, drive-thru, kiosk, app or website; digital tags are sold through the app or website and appear in the MyWendy's account. Each physical tag provides one free Classic Jr. Frosty per transaction per visit with any in-restaurant purchase; digital tag redemption requires an in-restaurant or mobile purchase. Only Classic Chocolate or Vanilla Jr. Frosty; excludes mix-ins, swirls and toppings. Tags are redeemable through December 31, 2027. Tag sales available through January 31, 2027 or while supplies last. 90% of each $3 tag supports the Dave Thomas Foundation for Adoption. Purchase required; not a no-purchase freebie."
     },
     {
       "id": "hallmark-monthly-free-card",
