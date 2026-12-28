@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T13:59:00.000Z",
+  "updatedAt": "2026-12-28T14:00:00.000Z",
   "offers": [
+    {
+      "id": "burger-king-snoopys-holiday-hangout-instant-win-20261231",
+      "title": "Burger King — daily chance to win free food or Crowns in Snoopy’s Holiday Hangout",
+      "category": "Giveaways",
+      "brand": "Burger King",
+      "description": "Free Burger King Royal Perks members can play once per day through December 31, 2026 for a chance to win a free Whopper Jr., Hershey’s Sundae Pie, soft serve, cheeseburger, any-size drink or bonus Crowns. No purchase is necessary to play; food prizes require a $3 pre-tax purchase to redeem.",
+      "url": "https://www.bk.com/campaigns/holidayhangout",
+      "sourceUrl": "https://www.bk.com/holidayhangout-rules",
+      "source": "Burger King official Snoopy’s Holiday Hangout instant-win game rules; promotion also surfaced in Slickdeals coupon forum",
+      "costType": "Giveaway / chance",
+      "region": "48 contiguous US states and Washington, DC; excludes Alaska and Hawaii",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Active — one free instant-win play daily; winning food rewards require purchase",
+      "terms": "No purchase necessary to play; a purchase will not increase odds. Join Burger King Royal Perks free, sign in on the BK app or bk.com, open the Snoopy’s Holiday Hangout tile, agree to the official rules, then play the interactive game or choose Skip Game. One instant-win result per person per day; a play may return no prize. Promotion runs Dec. 1, 2026 at 10:30 a.m. ET through Dec. 31, 2026 at 11:59 p.m. ET. Open to legal residents of the 48 contiguous states and DC, age 18+ (19+ in Alabama and Nebraska); excludes Alaska, Hawaii and territories. For Dec. 25–31, official rules list free Whopper Jr. (3/100 odds), Hershey’s Sundae Pie (8/100), Original Soft Serve (8/100), Cheeseburger (10/100), any-size drink (20/100), and 10–50 Crowns prizes. Food prizes require a $3 minimum pre-tax purchase at redemption. Deals load to Royal Perks within up to 24 hours, expire at local midnight the day after loading, and redeem through the BK app or bk.com at participating US restaurants; not valid on delivery orders. Crowns have no cash value and are subject to Royal Perks terms. No checkout testing."
+    },
     {
       "id": "dc-hirshhorn-let-there-be-light-guided-tour-20261229",
       "title": "Washington, DC — free Hirshhorn guided tour: Let There Be Light (Dec. 29, 11:30 a.m.)",
