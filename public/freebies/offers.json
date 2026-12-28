@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-28T14:58:12.000Z",
+  "updatedAt": "2026-12-28T16:00:48.000Z",
   "offers": [
+    {
+      "id": "tropical-smoothie-cafe-free-24oz-smoothie-cheer26-20270103",
+      "title": "Tropical Smoothie Cafe — free 24 oz smoothie with food or Tropic Bowl, code CHEER26 (through Jan. 3)",
+      "category": "Food",
+      "brand": "Tropical Smoothie Cafe",
+      "description": "December 28, 2026–January 3, 2027: get one free 24 oz smoothie with any Tropic Bowl or food item when ordering digitally at participating cafes. Enter promo code CHEER26 at digital checkout. Purchase required.",
+      "url": "https://locations.tropicalsmoothiecafe.com/va/alexandria/3610-g-king-st",
+      "sourceUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
+      "source": "The Krazy Coupon Lady current food promo-code roundup; Tropical Smoothie Cafe official participating-location promotion page",
+      "costType": "Purchase required",
+      "region": "Participating Tropical Smoothie Cafe locations in the United States; availability varies by cafe",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-28",
+      "status": "Active — public code; qualifying food purchase required",
+      "terms": "Order through the Tropical Smoothie Cafe app or website at a participating cafe from Dec. 28, 2026 through Jan. 3, 2027. Add any Tropic Bowl or qualifying food item and enter CHEER26 at digital checkout to receive one free 24 oz smoothie. The official brand location page confirms the CHEER26 weekly digital promotion through Jan. 3; the exact free-smoothie offer and qualifying purchase are reported in The Krazy Coupon Lady's Dec. 28 food promo-code roundup. Participating cafes only; select the actual cafe before ordering and confirm the reward appears in the cart. Taxes, delivery fees and other extras may apply. No checkout testing."
+    },
+    {
+      "id": "dc-folger-family-workshop-shakespearean-actor-20261231",
+      "title": "Washington, DC — free Folger family workshop: To Be a Shakespearean Actor (Dec. 29 & 31)",
+      "category": "Events/Attractions",
+      "brand": "Folger Shakespeare Library",
+      "description": "Families try Elizabethan acting styles and explore how Shakespeare's words inspire actors. Sessions are Dec. 29 and 31, 2026 at 11:30 a.m. (recommended ages 5–7) and 1 p.m. (ages 8–11), each 60 minutes, at the Folger Learning Lab in Washington, DC.",
+      "url": "https://www.folger.edu/whats-on/family-workshop-shakespearean-actor/",
+      "sourceUrl": "https://www.folger.edu/whats-on/family-workshop-shakespearean-actor/",
+      "source": "Folger Shakespeare Library official workshop details and reservation listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free with suggested donation; registration required",
+      "terms": "Admission is free with a recommended $10 donation; donation is optional. Registration is required through the official Reserve Your Spot link. Confirmed dates and sessions: Tuesday, Dec. 29 and Thursday, Dec. 31, 2026; 11:30 a.m.–12:30 p.m. for recommended ages 5–7, and 1:00–2:00 p.m. for recommended ages 8–11. Each session lasts 60 minutes. Venue: Learning Lab, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Check registration availability before travel. Capacity and parking fees are not specified. No purchase required.",
+      "eventDates": [
+        "2026-12-29",
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "subway-free-footlong-50-gift-card-20261231",
       "title": "Subway — free Footlong with each $50 gift card purchase (through Dec. 31)",
@@ -481,30 +518,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dc-national-zoolights-20270103",
-      "title": "Washington, DC — free ZooLights at the Smithsonian National Zoo",
-      "category": "Unique experiences",
-      "brand": "Smithsonian National Zoo",
-      "description": "A free evening holiday display across the zoo featuring more than one million lights, live music, winter-themed treats and activities. Confirmed remaining dates are December 28–30, 2026 and January 2–3, 2027.",
-      "url": "https://nationalzoo.si.edu/events/zoolights",
-      "sourceUrl": "https://nationalzoo.si.edu/sites/default/files/2026-12/Sensory-Friendly_Tip_Sheet_for_ZooLights_2026.pdf",
-      "source": "Smithsonian National Zoo official 2026 ZooLights visitor guide",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2027-01-03",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming/current — free event on select dates",
-      "terms": "The Smithsonian National Zoo's 2026 sensory-friendly visitor guide describes ZooLights as a free holiday event. Confirmed remaining dates: December 28, 29 and 30, 2026, and January 2 and 3, 2027. Evening hours are 5–9 p.m. Monday–Saturday and 5–8 p.m. Sunday. The display includes more than one million lights, live music, winter-themed treats and activities. Check the official ZooLights page for current entry, capacity, accessibility and weather updates before traveling. Parking and any optional purchases may cost extra. No purchase required.",
-      "eventDates": [
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "setting": "outdoor"
-    },
-    {
       "id": "dc-nmaahc-kwanzaa-week-20270101",
       "title": "Washington, DC — free Kwanzaa week at NMAAHC with daily programs and Jan. 1 live music",
       "category": "Unique experiences",
@@ -698,22 +711,6 @@
         "2026-12-28"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "epic-monument-valley-3-free-20261228",
-      "title": "Epic Games Store — Monument Valley 3 free to keep (ends Dec. 28 at 11 a.m. ET)",
-      "category": "Digital games",
-      "brand": "Epic Games Store",
-      "description": "Claim the Windows PC base game Monument Valley 3 for $0 and keep it in your Epic library. Epic lists the normal price as $14.99 and the 100% discount ends December 28, 2026 at 16:00 UTC (11 a.m. Eastern).",
-      "url": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=en-US",
-      "source": "Epic Games Store official product page; Slickdeals Freebies and public gaming deal discussions corroborate the limited-time giveaway",
-      "costType": "Eligibility required",
-      "region": "Epic Games Store regions where the title is available",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Active — official 100% off PC game promotion",
-      "terms": "Sign in to a free Epic Games account, open the Windows PC product page, select Get and complete the $0 checkout before December 28, 2026 at 16:00 UTC (11 a.m. ET). Once claimed, it remains in the Epic library. Epic account required; regional storefront availability may vary. This is the PC version; do not confuse it with the separately priced Android edition. No purchase required and no checkout testing."
     },
     {
       "id": "rva-valentine-religious-freedom-short-story-20270114",
@@ -2990,19 +2987,19 @@
     },
     {
       "id": "dc-folger-holiday-films-202612",
-      "title": "Free holiday movies in Folger’s Elizabethan-style theatre",
+      "title": "Washington, DC — free Folger Frost Fair films & early-music screenings (Dec. 29–30)",
       "category": "Movie tickets",
       "brand": "Folger Shakespeare Library",
-      "description": "Washington, DC, 201 East Capitol Street SE. Watch classic holiday films in the historic theatre on December 22, 23, 29 and 30 at 3 p.m. ET, and December 24 at noon ET. Admission is free.",
-      "url": "https://www.folger.edu/frostfair",
-      "sourceUrl": "https://www.folger.edu/about-us/press/folger-shakespeare-library-welcomes-visitors-for-the-third-annual-folger-frost-fair/",
-      "source": "Folger Shakespeare Library official announcement",
+      "description": "Free holiday films and recorded Folger Consort performances in the Folger's decorated Elizabethan-style Theatre, December 29–30, 2026. Dec. 29: A New World Christmas at noon and Frozen at 3 p.m.; Dec. 30: A Medieval Christmas at noon and The Wild Robot at 3 p.m. Eastern.",
+      "url": "https://www.folger.edu/whats-on/frost-fair-film-series/",
+      "sourceUrl": "https://www.folger.edu/whats-on/frost-fair-film-series/",
+      "source": "Folger Shakespeare Library official Frost Fair Film Series event page",
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2026-12-30",
-      "checkedAt": "2026-12-14",
-      "status": "Listed by provider",
-      "terms": "No tickets required. Library admission is free; suggested $15 donation is optional. Food and drinks sold separately. Film titles, capacity, parking charges and screening end times not confirmed.",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free admission; reservations requested; suggested donation optional",
+      "terms": "Free admission; the official event page lists a suggested $15 donation and says reservations are requested. Remaining confirmed screenings: Tuesday, Dec. 29, 2026 at 12:00 p.m. (Folger Consort: A New World Christmas) and 3:00 p.m. (Frozen); Wednesday, Dec. 30 at 12:00 p.m. (Folger Consort: A Medieval Christmas) and 3:00 p.m. (The Wild Robot). Venue: Folger Theatre, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Reserve through the official event page; do not mistake the suggested donation for an admission fee. Capacity and parking charges are not stated on the event page. No purchase required.",
       "eventDates": [
         "2026-12-29",
         "2026-12-30"
