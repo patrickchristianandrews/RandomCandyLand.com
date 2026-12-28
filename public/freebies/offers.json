@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:01:00.000Z",
+  "updatedAt": "2026-12-28T08:03:00.000Z",
   "offers": [
     {
       "id": "quickchek-free-flrt-20261229",
@@ -64,26 +64,6 @@
       "checkedAt": "2026-12-28",
       "status": "Upcoming — official Cookie Week reward; rewards enrollment required",
       "terms": "Download the Great American Cookies and Marble Slab Creamery app or sign up online for the rewards program. Existing members should find the offer in their app. Redeem one Original Chocolate Chip or Sugar Cookie in store, online or in-app at participating locations January 4–8, 2027. One-time use. Participation and availability vary by location. The official page does not state a purchase requirement for this Cookie Week reward. No checkout testing."
-    },
-    {
-      "id": "va-beach-gingerbread-exhibit-20261230",
-      "title": "Virginia Beach — free Gingerbread & Gratitude holiday competition and exhibit (Dec. 30)",
-      "category": "Unique experiences",
-      "brand": "Atlantic Wildfowl Heritage Museum / Virginia Beach Restaurant Association",
-      "description": "Visit the Gingerbread & Gratitude competition and exhibit at the historic de Witt Cottage, 1113 Atlantic Avenue, Virginia Beach. See locally created gingerbread entries; free public admission is confirmed through December 29, with museum hours Wednesday–Sunday, 10 a.m.–5 p.m. The final confirmed open day in that window is Wednesday, December 30, 2026.",
-      "url": "https://www.dineinvb.com/events/gingerbread-house/",
-      "sourceUrl": "https://www.dineinvb.com/events/gingerbread-house/",
-      "source": "Virginia Beach Restaurant Association official event listing",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-30",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free admission; confirm holiday hours before travel",
-      "terms": "The organizer lists free admission November 23–December 29, 2026 at the Atlantic Wildfowl Heritage Museum inside the historic de Witt Cottage, 1113 Atlantic Avenue, Virginia Beach. The museum is open Wednesday–Sunday, 10 a.m.–5 p.m.; it is closed Mondays and Tuesdays. Because December 29 is a Tuesday, the final confirmed regular open date within the exhibit window is Wednesday, December 30 only if the organizer's stated exhibit end date is extended; the page states the exhibit runs through Dec. 29, so verify with the museum before traveling. Call 757-437-8432. Parking may cost extra; no purchase required.",
-      "eventDates": [
-        "2026-12-30"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "dc-anacostia-kwanzaa-20270101",
