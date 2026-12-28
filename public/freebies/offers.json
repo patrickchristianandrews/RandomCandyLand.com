@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-28T21:57:01.000Z",
+  "updatedAt": "2026-12-28T23:01:54.000Z",
   "offers": [
+    {
+      "id": "hampton-roads-chesapeake-deck-the-hall-20270102",
+      "title": "Chesapeake, VA — free Deck the Hall drive-through holiday light display (nightly through Jan. 2)",
+      "category": "Unique experiences",
+      "brand": "City of Chesapeake Parks, Recreation & Tourism",
+      "description": "Free public drive-through holiday light display at Chesapeake City Hall, 306 Cedar Road, Chesapeake, VA 23322. Official city listing gives nightly hours of 5:00–9:00 p.m. from November 26, 2026 through January 2, 2027. View themed holiday lights from your vehicle.",
+      "url": "https://www.cityofchesapeake.net/809/Deck-the-Hall-Fa-La-La-Land",
+      "sourceUrl": "https://www.cityofchesapeake.net/809/Deck-the-Hall-Fa-La-La-Land",
+      "source": "City of Chesapeake official Parks, Recreation & Tourism event page",
+      "costType": "No purchase",
+      "region": "Hampton Roads, VA",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-28",
+      "status": "Ongoing nightly — free public drive-through display",
+      "terms": "Official city page lists Deck the Hall at Chesapeake City Hall, 306 Cedar Road, Chesapeake, VA 23322, November 26, 2026 through January 2, 2027, 5:00–9:00 p.m. nightly. Free to the public; view the themed holiday light display from your car. Free parking is described for the separate Fa La La Land event dates (Dec. 12 and 19), not necessarily as a separate benefit for every Deck the Hall visit. No ticket or purchase is stated as required for Deck the Hall. Check the official city page for any weather or operational changes.",
+      "eventStart": "2026-11-26",
+      "eventEnd": "2027-01-02",
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "chicago-winterland-gallagher-way-20261229",
+      "title": "Chicago, IL — free admission to Winterland at Gallagher Way (Dec. 29–31)",
+      "category": "Unique experiences",
+      "brand": "Gallagher Way / Winterland",
+      "description": "Free entry to Gallagher Way's holiday Winterland in Chicago, including the Christkindlmarket Wrigleyville and seasonal holiday atmosphere. The official event page lists free admission without tickets; the ice rink and other individual attractions or purchases may cost extra. Dec. 29–30 hours are 11 a.m.–9 p.m.; New Year's Eve hours are 11 a.m.–4 p.m.",
+      "url": "https://winterland.gallagherway.com/events/winterland-at-gallagher-way-2026/2026-12-28",
+      "sourceUrl": "https://winterland.gallagherway.com/events/winterland-at-gallagher-way-2026/2026-12-28",
+      "source": "Winterland at Gallagher Way official event page",
+      "costType": "No purchase",
+      "region": "Chicago, IL",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free site admission; paid attractions and purchases optional",
+      "terms": "Winterland runs through Thursday, December 31, 2026 at Gallagher Way, Chicago, IL. Official page states admission to Gallagher Way, including Christkindlmarket Wrigleyville, is free and does not require tickets. Winter Break hours: Tuesday, Dec. 29 and Wednesday, Dec. 30, 11:00 a.m.–9:00 p.m.; New Year's Eve, Thursday, Dec. 31, 11:00 a.m.–4:00 p.m. Individual attractions such as the Gallagher Ice Rink, food, drinks, shopping and other activities may have separate charges; free admission does not make those extras free. Hours and dates are subject to change. No purchase required to enter the public area.",
+      "eventDates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "setting": "mixed",
+      "localSuggestion": false
+    },
     {
       "id": "dc-anacostia-kwanzaa-drum-workshop-20261229",
       "title": "Washington, DC — free Kwanzaa found-object drum-making workshop at Anacostia Community Museum (Dec. 29, noon–2 p.m.)",
