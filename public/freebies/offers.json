@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-28T05:05:00.000Z",
+  "updatedAt": "2026-12-28T06:01:00.000Z",
   "offers": [
+    {
+      "id": "dc-temple-festival-lights-20270101",
+      "title": "Washington, DC area — free Festival of Lights with 500,000+ holiday lights and nightly performances",
+      "category": "Unique experiences",
+      "brand": "Washington DC Temple Visitors’ Center",
+      "description": "December 2, 2026–January 1, 2027 at 9900 Stoneybrook Drive, Kensington, Maryland. The grounds feature more than 500,000 holiday lights, while the Visitors’ Center has international nativity displays and decorated trees; free live musical performances are scheduled on many evenings. Lights run 4:45–8:45 p.m. ET.",
+      "url": "https://dctemplevisitorscenter.org/%20festival-of-lights/",
+      "sourceUrl": "https://dctemplevisitorscenter.org/%20festival-of-lights/",
+      "source": "Washington DC Temple Visitors’ Center official 2026 Festival of Lights schedule and parking instructions",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-28",
+      "status": "Active — free public event; timed parking reservation required after 4:30 p.m.",
+      "terms": "Free admission and free performances. The light display is scheduled nightly December 2, 2026–January 1, 2027, 4:45–8:45 p.m. ET. A free timed parking pass is required for each vehicle entering the adjacent Temple or Stake Center lots after 4:30 p.m.; reserve it through the organizer’s official Festival of Lights page and review its attendance and parking rules. Musical performance dates and start times vary; consult the official schedule before traveling. Venue is in Kensington, Maryland, in the Washington, DC metro area. No purchase required.",
+      "eventStart": "2026-12-02",
+      "eventEnd": "2027-01-01",
+      "setting": "mixed"
+    },
+    {
+      "id": "seattle-coliseum-let-there-be-light-20270227",
+      "title": "Seattle — free immersive Let There Be Light interactive art exhibition",
+      "category": "Unique experiences",
+      "brand": "Coliseum of Art",
+      "description": "November 27, 2026–February 27, 2027 at the historic Coliseum, 500 Pike Street, downtown Seattle. Explore an indoor light-art exhibition with illuminated sculpture, projection and interactive works by more than 40 Northwest artists. Free hot chocolate and spiced tea are also offered.",
+      "url": "https://coliseumofart.org/let-there-be-light",
+      "sourceUrl": "https://coliseumofart.org/let-there-be-light",
+      "source": "Coliseum of Art official exhibition and visitor information",
+      "costType": "No purchase",
+      "region": "Seattle, WA",
+      "expiration": "2027-02-27",
+      "checkedAt": "2026-12-28",
+      "status": "Active — free admission",
+      "terms": "Free admission; no appointment or purchase requirement is stated. Open Wednesday–Friday 2–8 p.m. and Saturday–Sunday noon–6 p.m.; closed Monday and Tuesday, December 23–25, and January 1. Venue: 500 Pike Street at Fifth Avenue, downtown Seattle. Free hot chocolate and spiced tea are offered while visiting. The organizer describes the exhibition as indoors. Parking is not included; street and paid parking options are available nearby.",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2027-02-27",
+      "eventWeekdays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "winxdvd-glary-utilities-pro-1year-20261228",
       "title": "WinXDVD Christmas Giveaway — Glary Utilities Pro free 1-year license for 3 PCs",
