@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T10:08:30.000Z",
+  "updatedAt": "2026-12-28T10:10:15.000Z",
   "offers": [
+    {
+      "id": "dc-hirshhorn-highlights-tour-20261229",
+      "title": "Washington, DC — free Hirshhorn Highlights guided tour (Dec. 29, 2:30 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Hirshhorn Museum and Sculpture Garden",
+      "description": "December 29, 2026, 2:30–3:30 p.m. ET. Meet a Gallery Guide in the Hirshhorn Museum lobby for a free 30–60 minute guided experience of selected works and current exhibitions, with close looking, critical thinking and conversation about modern and contemporary art.",
+      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-29/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-29/",
+      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free guided tour; registration not required",
+      "terms": "Free; registration is not required. December 29, 2026, 2:30–3:30 p.m. ET. Meet the Gallery Guide in the Hirshhorn Lobby, Independence Avenue SW & 7th Street SW, Washington, DC 20560. Groups of 10 or more should request a separate guided experience. ASL interpretation can be requested with two weeks' advance notice. Parking fees are not stated. No purchase required.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "tacobell-calm-30day-trial-20270131",
       "title": "Taco Bell Rewards — free 30-day Calm Premium trial with Quesarito-themed meditation",
