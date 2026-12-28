@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-28T08:55:15.000Z",
+  "updatedAt": "2026-12-28T10:02:43.000Z",
   "offers": [
+    {
+      "id": "dc-temple-free-holiday-concerts-20261230",
+      "title": "Washington, DC metro — free Olney Big Band and Baxter Family Bluegrass holiday concerts",
+      "category": "Unique experiences",
+      "brand": "Washington DC Temple Visitors’ Center",
+      "description": "Two free holiday concerts at the Washington D.C. Temple Visitors’ Center Auditorium, 9900 Stoneybrook Drive, Kensington, Maryland: The Olney Big Band on December 29, 2026, 6:30–7:30 p.m. ET, and the Baxter Family Bluegrass Band on December 30, 6:30–7:30 p.m. ET. The big-band performance features a 17-piece ensemble and vocalists; the bluegrass performance features the Baxter family.",
+      "url": "https://dctemplevisitorscenter.org/event/",
+      "sourceUrl": "https://dctemplevisitorscenter.org/event/",
+      "source": "Washington DC Temple Visitors’ Center official December 2026 event calendar",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free public concerts; free timed parking ticket required after 4:30 p.m.",
+      "terms": "Both auditorium concerts are listed by the organizer as free and open to visitors; non-members are welcome. The Olney Big Band performs December 29, 2026, 6:30–7:30 p.m. ET; the Baxter Family Bluegrass Band performs December 30, 6:30–7:30 p.m. ET. Venue: Washington D.C. Temple Visitors’ Center Auditorium, 9900 Stoneybrook Drive, Kensington, MD 20895. The center states timed parking tickets are free and required for parking after 4:30 p.m.; obtain one through the official Festival of Lights page if driving. Confirm event updates and parking availability before travel. No admission purchase required.",
+      "eventDates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "rva-tuckahoe-library-mini-golf-20261230",
+      "title": "Henrico, VA — free indoor mini golf at Tuckahoe Area Library",
+      "category": "Unique experiences",
+      "brand": "Henrico County Public Library",
+      "description": "December 30, 2026, 2–4 p.m. ET at Tuckahoe Area Library, 1901 Starling Drive, Henrico, VA 23229. Play a pop-up mini-golf course inside the library and explore books available for checkout.",
+      "url": "https://www.henricolibrary.org/tuckahoe",
+      "sourceUrl": "https://www.henricolibrary.org/tuckahoe",
+      "source": "Henrico County Public Library official Tuckahoe Area Library event calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — public library activity; no registration requirement listed",
+      "terms": "The library lists this indoor mini-golf activity for December 30, 2026, 2–4 p.m. ET. Venue: Tuckahoe Area Library, 1901 Starling Drive, Henrico, VA 23229. The library does not list an admission charge or registration requirement for this event. Public library parking is available; no parking fee is stated on the branch page. Check with the library for any capacity limits or last-minute changes. No purchase required.",
+      "eventDates": [
+        "2026-12-30"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "rva-tuckahoe-library-noon-years-eve-20261231",
+      "title": "Henrico, VA — free Noon Year’s Eve countdown at Tuckahoe Area Library",
+      "category": "Events/Attractions",
+      "brand": "Henrico County Public Library",
+      "description": "December 31, 2026, 11:30 a.m.–noon ET at Tuckahoe Area Library, 1901 Starling Drive, Henrico, VA 23229. Welcome 2027 early with games, crafts, bubbles and dancing during a family-friendly countdown to noon.",
+      "url": "https://www.henricolibrary.org/tuckahoe",
+      "sourceUrl": "https://www.henricolibrary.org/tuckahoe",
+      "source": "Henrico County Public Library official Tuckahoe Area Library event calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free family event; no registration requirement listed",
+      "terms": "The library lists the countdown for December 31, 2026, 11:30 a.m.–12 p.m. ET. Venue: Tuckahoe Area Library, 1901 Starling Drive, Henrico, VA 23229. The branch page does not list an admission charge, age restriction or registration requirement. Library parking is available; no parking fee is stated on the branch page. Henrico County Public Library closes at 6 p.m. that day. Confirm capacity and event changes with the library before attending. No purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "park-city-film-winter-break-films-20261230",
       "title": "Park City, Utah — free Winter Break Films with popcorn (Dec. 28–30)",
@@ -554,14 +615,14 @@
       "category": "Digital games",
       "brand": "GOG",
       "description": "Claim The Dark Eye: Memoria, a DRM-free point-and-click fantasy adventure, at no cost and keep it in your GOG library. The giveaway ends December 28, 2026 at 16:00 EET (09:00 Eastern).",
-      "url": "https://www.gog.com/giveaway/claim",
-      "sourceUrl": "https://www.gog.com/en/#giveaway",
-      "source": "GOG official giveaway; current public listings corroborated by r/FreeGameFindings and deal trackers",
+      "url": "https://www.gog.com/en/game/memoria",
+      "sourceUrl": "https://www.gog.com/en/game/memoria",
+      "source": "GOG official Memoria product giveaway page",
       "costType": "Eligibility required",
       "region": "GOG storefront; account and regional availability apply",
       "expiration": "2026-12-28",
-      "checkedAt": "2026-12-27",
-      "status": "Active — limited-time storefront giveaway",
+      "checkedAt": "2026-12-28",
+      "status": "Active — free claim confirmed on GOG; ends December 28 at 9 a.m. US Eastern",
       "terms": "Open the GOG giveaway page, select Get it Free and sign in to a GOG account to add the game to the library before the promotion ends December 28, 2026 at 16:00 EET (09:00 US Eastern). Public reports indicate opting in to GOG marketing communications may be required during claim; review the live claim flow. Once claimed, the game is DRM-free and remains in the library. No payment required. Regional availability is subject to GOG storefront terms; no checkout testing."
     },
     {
@@ -1695,15 +1756,15 @@
       "category": "BOGO",
       "brand": "Shake Shack",
       "description": "Buy two Single ShackBurgers in one qualifying order and get one free with public code OURTREAT. At equal prices this is 50% off the two-burger subtotal, with savings capped at $9.99 per order.",
-      "url": "https://shakeshack.com/",
-      "sourceUrl": "https://shakeshack.com/national-regional-offers",
-      "source": "Shake Shack — official national and regional offer terms",
+      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "source": "Shake Shack official December 2026 Holiday Deals page",
       "costType": "Purchase required",
       "region": "Participating Shake Shack locations in the 48 contiguous United States",
       "expiration": "2026-12-31",
       "checkedAt": "2026-12-28",
-      "status": "Active — official promotion terms",
-      "terms": "Add at least two Single ShackBurgers to a qualifying order placed at an in-Shack kiosk or through the official Shake Shack app/site for pickup or delivery; enter uppercase code OURTREAT at checkout. One free Single ShackBurger per order; maximum savings $9.99. Valid for orders fulfilled December 15–31, 2026, while supplies last. Excludes drive-thru and third-party delivery; excludes airports, stadiums, arenas, travel plazas, museums and casinos except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No doubles, triples or paid add-ons such as avocado or bacon. Taxes, delivery fees, service fees and other fees remain payable. Cannot combine with other offers. Checkout not tested."
+      "status": "Active — official BOGO promotion, valid through December 31",
+      "terms": "Add at least two Single ShackBurgers to a qualifying order placed at an in-Shack kiosk or through the official Shake Shack app/site for pickup or delivery; enter uppercase code OURTREAT at checkout or tell the team member at the kiosk. One free Single ShackBurger per order; maximum savings $9.99. Valid for qualifying orders fulfilled December 15–31, 2026, at participating locations in the 48 contiguous United States. Excludes drive-thru and third-party delivery; excludes airports, stadiums, arenas, travel plazas, museums and casinos except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No doubles, triples or paid add-ons such as avocado or bacon. Taxes, delivery fees, service fees and other fees remain payable. Cannot combine with other offers. While supplies last. Not checkout-tested."
     },
     {
       "id": "habit-grilled-chicken-20261229",
@@ -3203,14 +3264,14 @@
       "brand": "CBDA / IMGoing",
       "description": "December 31, 2026, festivities from 6 p.m. Eastern through midnight at Town Center Fountain Plaza, Virginia Beach. Grammy-winning Big Boi headlines with Rocky 7; family entertainment and live music precede the countdown.",
       "url": "https://lastnightonthetown.com/",
-      "sourceUrl": "https://www.cbda.net/events/last-night-on-the-town-2026/",
-      "source": "Central Business District Association",
+      "sourceUrl": "https://lastnightonthetown.com/",
+      "source": "Last Night on the Town official 2026 event site",
       "costType": "No purchase",
       "region": "Virginia Beach, VA",
       "expiration": "2027-01-01",
-      "checkedAt": "2026-12-27",
-      "status": "Upcoming — reconfirmed on organizer event page",
-      "terms": "Free public main event at Town Center Fountain Plaza; festivities begin at 6 p.m. ET, with DJ Melody 7–9 p.m., DJ A1 9–9:30 p.m., Rocky 7 9:30–10:30 p.m., DJ A1 10:30–11 p.m., and Big Boi 11 p.m.–12:15 a.m. Optional paid 21+ VIP party and food are extras. Town Center parking/garages are listed as free by the venue. Outdoor entertainment may be canceled in inclement weather; check organizer updates. Capacity and registration requirements for general admission are not specified.",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — organizer confirms free public main event; schedule page contains conflicting performer details",
+      "terms": "The organizer confirms the main event at Town Center Fountain Plaza is free to the public. Its announcement names Big Boi as headliner with Rocky 7 as special guest; however, the same page's schedule section contains inconsistent older performer information, so verify the current lineup and set times with the organizer before traveling. Free public entertainment and family activities; optional paid 21+ VIP admission is separate. Food and adult beverages are available for purchase. Organizer states Town Center garage parking is free. Outdoor event; weather, street closures and security screening may affect access. Main celebration is December 31, 2026 into January 1, 2027.",
       "eventDates": [
         "2026-12-31",
         "2027-01-01"
