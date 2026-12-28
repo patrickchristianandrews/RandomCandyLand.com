@@ -1,591 +1,508 @@
 {
-  "updatedAt": "2026-12-01T10:57:37.109Z",
+  "updatedAt": "2026-12-28T12:11:27.000Z",
+  "editionDate": "2026-12-28",
   "groups": [
     {
-      "id": "taiwan-local-elections-2026-11-28",
-      "title": "Taiwan local elections: governing party gains while opposition retains Taipei",
-      "category": "Politics",
-      "articleUrls": [
-        "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
-        "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
-        "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
-        "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
-        "https://apnews.com/article/taiwan-local-elections-dpp-kmt-china-cbfaf36781893dc1a7830b702889f829"
-      ],
-      "analysis": {
-        "summary": "Taiwan’s November 28 local elections expanded the governing Democratic Progressive Party’s local representation, while the opposition retained Taipei. Reports describe municipal issues as central to campaigning. Beijing responded the following day by reiterating its claim to Taiwan, which Taiwan’s government rejects. The local results provide evidence of party strength in municipalities but do not establish the outcome of the 2028 national election.",
-        "sharedFacts": "The elections covered local government across 22 cities and counties; domestic issues were prominent, and Beijing closely watched the contest.",
-        "differences": "Reuters emphasizes island-wide gains; AP’s results report concentrates on the Taipei concession and the separate energy referendum. ABC explains the electoral structure and earlier results; AP’s preview discusses local policy and disinformation concerns. Reuters’ subsequent report focuses on Beijing’s official response and continuing sovereignty dispute.",
-        "unresolved": "Final certified totals and the implications for national party nominations remain to be established.",
-        "contextToWatch": "Official final results, local administrations’ policy priorities and subsequent national candidate selection. Watch subsequent official cross-strait statements.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
-          "emphasis": "Beijing’s official reaction to the election",
-          "adds": "Reports the Taiwan Affairs Office statement reiterating its territorial position after the results."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
-          "emphasis": "Island-wide results",
-          "adds": "Reports gains in localities and the Taichung result."
-        },
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19",
-          "emphasis": "Taipei contest and referendum",
-          "adds": "Documents the concession and preliminary count."
-        },
-        {
-          "source": "ABC News (Australia)",
-          "articleUrl": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
-          "emphasis": "Electoral structure and historical context",
-          "adds": "Explains the nine ballot types and electorate size."
-        },
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/taiwan-local-elections-dpp-kmt-china-cbfaf36781893dc1a7830b702889f829",
-          "emphasis": "Pre-election local issues and interference concerns",
-          "adds": "Describes municipal policy debates and warnings about disinformation."
-        }
-      ]
-    },
-    {
-      "id": "us-black-friday-shopping-2026-11-27",
-      "title": "US Black Friday shopping amid higher living costs",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/",
-        "https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433",
-        "https://apnews.com/article/black-friday-shopping-ai-essentials-5e542ffd1f94f24e4ffb79d412223544"
-      ],
-      "analysis": {
-        "summary": "US shoppers returned to stores and online promotions during Black Friday, with household budgets under pressure and discounts already available for weeks. Adobe reported strong Thanksgiving online spending and projected further growth on Friday. Reporting indicates that shoppers are balancing gifts with everyday purchases, while inflation complicates interpretation of projected holiday sales growth.",
-        "sharedFacts": "Both Reuters and AP report strong expected holiday spending, prolonged promotions and cost-conscious shopping.",
-        "differences": "Reuters emphasizes inflation, retailer earnings commentary and toy prices. AP focuses on store visits, everyday purchases and online shopping data.",
-        "unresolved": "Final Black Friday sales, inflation-adjusted growth and the effect of promotions on retailer margins.",
-        "contextToWatch": "Actual weekend sales totals and subsequent retailer earnings.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/",
-          "emphasis": "Inflation and household budgets",
-          "adds": "Reports retailer commentary and rising toy prices."
-        },
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433",
-          "emphasis": "Shopping behavior and retail activity",
-          "adds": "Documents early store visits and Thanksgiving online spending."
-        },
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/black-friday-shopping-ai-essentials-5e542ffd1f94f24e4ffb79d412223544",
-          "emphasis": "Shopping behavior and retail activity",
-          "adds": "Reports early November online spending and purchases of essentials."
-        }
-      ]
-    },
-    {
-      "id": "west-java-illegal-gold-mine-flood-2026-11-26",
-      "title": "Flooded illegal gold mine in Indonesia leaves workers dead and missing",
+      "id": "us-strikes-cuba-2026-12-28",
+      "title": "US strikes Cuba, triggering international condemnation and questions over justification",
       "category": "World",
       "articleUrls": [
-        "https://www.reuters.com/world/asia-pacific/indonesian-rescuers-resume-search-13-people-trapped-inside-illegal-mine-after-13-2026-11-26/",
-        "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify"
+        "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+        "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
+        "https://www.investing.com/news/world-news/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump-5104294"
       ],
       "analysis": {
-        "summary": "Flooding at an unauthorized gold mine in West Java killed at least 13 workers and left 13 others missing, according to local rescue officials cited by both outlets. Rescue teams faced high water and unstable underground shafts. Reuters emphasizes the weather-related interruption to the search and the difficult rescue operation; Al Jazeera adds detail about the mine’s unauthorized status and delayed notification. The toll could still change.",
-        "sharedFacts": "Both reports describe a flooded illegal gold mine in West Java, with 13 workers reported dead and 13 still missing as rescue operations continued. Both describe difficult conditions for rescuers in deep, unstable shafts.",
-        "differences": "Reuters focuses on the search operation, including heavy rain forcing a pause and the use of narrow shafts and ropes. Al Jazeera places greater emphasis on the unauthorized operation and the delay before authorities were notified, after miners and residents initially tried to pump out water themselves.",
+        "summary": "President Trump announced that US forces had struck targets in Havana, a major escalation in the confrontation with Cuba. Trump described the operation as aimed at an alleged drone and missile capability, but AP said the public evidence for that threat was not established in the reporting. China condemned the strikes as a breach of sovereignty and international law; Reuters also documented calls in Washington for an explanation of the operation’s legal basis and duration. The initial accounts do not yet provide a complete independent assessment of damage, casualties or military effects.",
+        "sharedFacts": "AP reported the announcement and stated rationale. Reuters separately reported China’s condemnation and reactions from US officials and lawmakers. All three accounts describe a major escalation in US-Cuba tensions.",
+        "differences": "AP emphasizes the announcement and uncertainty around the alleged Cuban weapons program. Reuters’ China report foregrounds sovereignty and international law; its reaction roundup records both administration defenses and questions from a Republican senator.",
         "unresolved": [
-          "What caused the flooding and were there prior warnings or safety violations?",
-          "Will the search recover the 13 missing workers, and what will the final casualty count be?",
-          "Who operated the mine, and what accountability or enforcement action will follow?"
+          "The full extent of damage, casualties and disruption in Havana has not been independently established in these reports.",
+          "What evidence supports the US claim about a Cuban offensive weapons program?",
+          "What legal authority did the administration rely on, and will Congress receive a formal briefing?",
+          "How will Cuba respond, and will regional governments take diplomatic or economic action?"
         ],
-        "contextToWatch": "The immediate priority is the search and identification of victims. Subsequent investigations should clarify the mine’s ownership, safety conditions and why emergency services were not notified sooner.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/asia-pacific/indonesian-rescuers-resume-search-13-people-trapped-inside-illegal-mine-after-13-2026-11-26/",
-          "emphasis": "Concentrates on rescue logistics, weather delays and the condition of the underground shafts.",
-          "adds": "Reports that heavy rain halted the search and describes the depth and narrow access routes used by rescuers."
-        },
-        {
-          "source": "Al Jazeera",
-          "articleUrl": "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify",
-          "emphasis": "Highlights the human toll and the unauthorized nature of the mining operation.",
-          "adds": "Reports that delayed notification complicated the response after miners and residents first tried to pump out the water."
-        }
-      ]
-    },
-    {
-      "id": "us-proposed-tariffs-14-trading-partners-taiwan-2026-11-25",
-      "title": "U.S. tariff proposals prompt pushback from Asian trading partners",
-      "category": "Business",
-      "articleUrls": [
-        "https://apnews.com/article/us-tariffs-china-japan-singapore-b94a693004ad8f9b5e78f7aafb196a71",
-        "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-confident-keeping-previously-agreed-tariffs-with-us-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "A U.S. investigation has led to proposed new duties on imports from 14 trading partners, prompting governments in Asia and elsewhere to defend existing trade arrangements. The Associated Press outlines the proposed rates across several economies, while Reuters focuses on Taiwan’s confidence that its previously negotiated 15% rate will remain in place. The proposals are not yet final, and separate sector-specific duties could change the eventual impact.",
-        "sharedFacts": "Both reports describe proposed U.S. tariffs affecting multiple trading partners and identify Taiwan’s previously negotiated 15% rate as a key issue. Both indicate that the proposals are still developing and that governments are seeking to preserve existing trade terms.",
-        "differences": "The Associated Press provides a broad regional overview, listing proposed rates for China, Japan, Singapore, the EU, Vietnam and Taiwan and describing diplomatic pushback. Reuters concentrates on Taiwan’s position, quoting its vice premier’s confidence that the existing agreement will be maintained and highlighting the importance of semiconductors to Taiwan’s U.S. exports.",
-        "unresolved": [
-          "Which proposed rates will be finalized, and when will the measures take effect?",
-          "Will Taiwan’s negotiated rate be preserved once separate sectoral tariffs are announced?",
-          "How will the duties affect prices, supply chains and negotiations with individual trading partners?"
-        ],
-        "contextToWatch": "The next steps are publication of final U.S. measures and any formal responses or negotiations by affected governments. Taiwan’s semiconductor exports and any separate sectoral duties are particularly important to watch.",
+        "contextToWatch": "Watch for independent on-the-ground verification, Cuban government statements, congressional briefings, regional diplomatic responses and any further military activity. Treat claims about target capabilities and operational effects as provisional until corroborated.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
-        {
-          "source": "Associated Press / Reuters",
-          "articleUrl": "https://apnews.com/article/us-tariffs-china-japan-singapore-b94a693004ad8f9b5e78f7aafb196a71",
-          "emphasis": "Surveys the proposed duties across 14 economies and the wider diplomatic reaction.",
-          "adds": "Lists proposed tariff rates for several trading partners and notes that implementation is expected in the following year."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-confident-keeping-previously-agreed-tariffs-with-us-2026-11-25/",
-          "emphasis": "Reports Taiwan’s specific effort to preserve a negotiated 15% tariff rate.",
-          "adds": "Provides comments from Taiwan’s vice premier and notes that semiconductors make up a large share of Taiwan’s U.S. exports."
-        }
-      ]
-    },
-    {
-      "id": "iraq-baghdad-kurdistan-border-control-dispute-2026-11",
-      "title": "Baghdad's bid to take control of Kurdish borders sparks protests and talks",
-      "category": "World",
-      "articleUrls": [
-        "https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields",
-        "https://www.reuters.com/world/middle-east/iraq-closes-two-border-crossings-kurdistan-region-with-syria-iran-2026-11-26/",
-        "https://www.reuters.com/business/energy/iraqi-kurds-protest-against-baghdad-leaders-moves-assert-central-control-2026-11-26/",
-        "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"
-      ],
-      "analysis": {
-        "summary": "A court ruling backing federal authority over Iraq's international borders and oil and gas fields has triggered practical moves by Baghdad, Kurdish protests and plans for national dialogue. Al Jazeera explains the legal decision, Reuters reports border closures and demonstrations, and Anadolu describes an effort by senior state leaders to negotiate. The dispute concerns the balance of power between Iraq's federal government and the Kurdistan Regional Government.",
-        "sharedFacts": "The reports describe an escalating dispute between Baghdad and the Kurdistan Regional Government over federal authority, border crossings and oil resources. They connect recent actions to a Federal Supreme Court ruling that supports a larger federal role in border control.",
-        "differences": "Al Jazeera focuses on the court ruling and Kurdish officials' constitutional objections. Reuters reports the concrete consequences, including closures of two crossings and street protests against federal moves. Anadolu emphasizes the planned December 1 national dialogue as a possible political route to address the dispute.",
-        "unresolved": [
-          "Will the national dialogue produce an agreement accepted by both Baghdad and Kurdish authorities?",
-          "How will the federal government implement control over border crossings and oil fields?",
-          "Will protests lead to further disruption or legal and political challenges?",
-          "What powers will remain with the Kurdistan Regional Government under any negotiated arrangement?"
-        ],
-        "contextToWatch": "The December 1 dialogue, any further federal deployments and the status of the affected crossings are the next developments to follow. The reports show both an assertion of federal authority and an attempt to negotiate, but do not establish how the dispute will be resolved.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Al Jazeera",
-          "articleUrl": "https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields",
-          "emphasis": "Explains the court ruling and the legal basis for expanded federal authority.",
-          "adds": "Reports Kurdish officials' objection that the decision infringes on constitutional rights."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/middle-east/iraq-closes-two-border-crossings-kurdistan-region-with-syria-iran-2026-11-26/",
-          "emphasis": "Covers the operational implementation of federal control.",
-          "adds": "Identifies the al-Waleed and Bashta crossings that were closed."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/business/energy/iraqi-kurds-protest-against-baghdad-leaders-moves-assert-central-control-2026-11-26/",
-          "emphasis": "Reports public opposition and the broader political dispute.",
-          "adds": "Describes demonstrations and Kurdish rejection of the measures."
-        },
-        {
-          "source": "Anadolu Agency",
-          "articleUrl": "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066",
-          "emphasis": "Focuses on the proposed political dialogue between Iraq's senior state authorities.",
-          "adds": "Reports the December 1 meeting intended to address constitutional disputes."
-        }
-      ]
-    },
-    {
-      "id": "egypt-giza-ring-road-tanker-fire-2026-11-25",
-      "title": "Egypt investigates fatal Giza ring-road tanker fire",
-      "category": "World",
-      "articleUrls": [
-        "https://www.cbsnews.com/news/egypt-fuel-tanker-explosion-deaths-giza-cairo/",
-        "https://www.reuters.com/world/africa/least-21-killed-blaze-after-vehicle-overturns-egypt-health-ministry-says-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Egyptian authorities are investigating a fuel tanker fire on the Giza ring road that killed 31 people and injured 21. Reports agree that numerous vehicles burned. Reuters describes the initial account of an overturned vehicle, while CBS News reports a subsequent prosecutorial account involving a collision and an arrested driver. The investigation has not established a final legal determination of responsibility.",
-        "sharedFacts": "Authorities reported 31 deaths, 21 injuries and extensive vehicle damage.",
-        "differences": "CBS News emphasizes the driver investigation; Reuters emphasizes victim identification and wider road safety.",
-        "unresolved": "The final crash reconstruction and legal responsibility remain unsettled.",
-        "contextToWatch": "Watch prosecutors' findings and any road-safety response.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "CBS News",
-          "articleUrl": "https://www.cbsnews.com/news/egypt-fuel-tanker-explosion-deaths-giza-cairo/",
-          "emphasis": "Driver arrest and prosecutors' account of a collision.",
-          "adds": "Driver arrest and prosecutors' account of a collision."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/africa/least-21-killed-blaze-after-vehicle-overturns-egypt-health-ministry-says-2026-11-25/",
-          "emphasis": "Victim identification and national road-safety figures.",
-          "adds": "Victim identification and national road-safety figures."
-        }
-      ]
-    },
-    {
-      "id": "spain-general-election-campaign-2026-11-29",
-      "title": "Spain's election campaign: housing, living costs and climate",
-      "category": "Politics",
-      "articleUrls": [
-        "https://www.reuters.com/world/europe/spains-economic-gains-miss-voters-wallets-sanchez-seeks-reelection-2026-11-26/",
-        "https://www.reuters.com/world/europe/spains-election-pits-madrids-building-push-against-catalonias-rent-caps-2026-11-25/",
-        "https://www.theguardian.com/world/2026/nov/25/spain-election-climate-crisis"
-      ],
-      "analysis": {
-        "summary": "Reporting ahead of Spain’s November 29 general election describes a campaign shaped by housing affordability and uneven economic gains despite strong national growth. Competing housing proposals emphasize deregulation or rent controls, while climate preparedness receives less attention despite recent extreme weather. The reports illuminate different policy priorities in the same election campaign; they do not establish the election result or the effectiveness of proposed policies.",
-        "sharedFacts": "The reports describe the same election campaign, with economic and housing pressures prominent.",
-        "differences": "Reuters examines household economic pressures and competing housing proposals; The Guardian emphasizes the limited attention to climate risks and affected communities.",
-        "unresolved": "The election outcome and implementation or effectiveness of proposed policies are not established by these reports.",
-        "contextToWatch": "Certified election results, coalition formation and subsequent housing and climate policy decisions.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/europe/spains-economic-gains-miss-voters-wallets-sanchez-seeks-reelection-2026-11-26/",
-          "emphasis": "Economic conditions and voter concerns",
-          "adds": "Describes uneven growth and polling ahead of the vote."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/europe/spains-election-pits-madrids-building-push-against-catalonias-rent-caps-2026-11-25/",
-          "emphasis": "Competing housing proposals",
-          "adds": "Contrasts deregulation with rent caps and notes disagreement among economists."
-        },
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/world/2026/nov/25/spain-election-climate-crisis",
-          "emphasis": "Climate policy in the campaign",
-          "adds": "Describes limited climate debate and communities recovering from fire damage."
-        }
-      ]
-    },
-    {
-      "id": "chen-jining-investigation-2026-11-25",
-      "title": "China opens investigation into Shanghai party chief Chen Jining",
-      "category": "World",
-      "articleUrls": [
-        "https://www.lemonde.fr/en/international/article/2026/11/26/shanghai-s-chinese-communist-party-secretary-chen-jining-a-rising-star-is-the-latest-victim-of-xi-s-endless-purges_6788674_4.html",
-        "https://www.reuters.com/world/china/chinas-politburo-shrinks-graft-crackdown-spreads-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Chinese authorities opened an investigation into Shanghai Communist Party chief Chen Jining over alleged disciplinary and legal violations. Both Reuters and Le Monde place the investigation within a wider campaign affecting senior Politburo members. The allegations against Chen have not been publicly detailed. The investigation is significant because it reaches the party’s highest leadership ranks ahead of its 2027 congress.",
-        "sharedFacts": "Chen Jining is under investigation and is a senior Politburo member; authorities have not disclosed the specific allegations.",
-        "differences": "Reuters emphasizes the anti-corruption watchdog and earlier investigations of senior officials. Le Monde focuses on Chen’s political standing and uncertainty surrounding elite succession.",
-        "unresolved": "The specific allegations, evidence and eventual disciplinary outcome remain undisclosed.",
-        "contextToWatch": "Official disciplinary findings, any leadership replacement and developments ahead of the 2027 party congress.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Le Monde",
-          "articleUrl": "https://www.lemonde.fr/en/international/article/2026/11/26/shanghai-s-chinese-communist-party-secretary-chen-jining-a-rising-star-is-the-latest-victim-of-xi-s-endless-purges_6788674_4.html",
-          "emphasis": "Elite political succession",
-          "adds": "Places Chen’s investigation in the context of the Politburo formed in 2022 and the upcoming congress."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/china/chinas-politburo-shrinks-graft-crackdown-spreads-2026-11-25/",
-          "emphasis": "Anti-corruption campaign",
-          "adds": "Identifies the watchdog investigation and earlier cases involving senior military and provincial officials."
-        }
-      ]
-    },
-    {
-      "id": "eurostar-paris-staff-strike-2026-11-25",
-      "title": "Eurostar cancellations after Paris staff strike",
-      "category": "World",
-      "articleUrls": [
-        "https://apnews.com/article/eurostar-train-disruptions-strike-london-paris-2ff8838e93231546aa50f7e96c53f840",
-        "https://www.reuters.com/world/eurostar-cancels-london-paris-brussels-trains-due-strike-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Eurostar cancelled cross-Channel services on November 25 after Paris-based staff began an unannounced strike, disrupting travel between London, Paris and Brussels during a busy holiday period. Both reports describe sudden cancellations and uncertainty over how long disruption would last. Passengers were advised to check their bookings and use the operator’s rebooking or refund options; the available reports do not establish the eventual duration or settlement.",
-        "sharedFacts": "Both reports say Paris-based employees began an unannounced strike and Eurostar cancelled services linking major cross-Channel destinations. The operator said it was notified overnight, and the length of the disruption was not yet clear.",
-        "differences": "The Associated Press identifies drivers and managers among the striking staff and gives passengers practical guidance not to travel to stations if their train is cancelled, with rebooking or refunds available. Reuters quantifies at least six cancelled services and explicitly includes Brussels in its route picture, while noting Eurostar had not provided further detail.",
-        "unresolved": [
-          "What were the union’s specific demands and how far apart were the parties?",
-          "How many additional trains and passengers were affected beyond the cancellations reported at publication?",
-          "When did services return to normal?"
-        ],
-        "contextToWatch": "Watch for a union statement, an operator service update and confirmation of whether cancellations spread to other routes. The initial reports are a snapshot of the disruption, not a final account of its duration.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/eurostar-train-disruptions-strike-london-paris-2ff8838e93231546aa50f7e96c53f840",
-          "emphasis": "Focuses on the sudden walkout by Paris-based drivers and managers and the immediate effect on passengers.",
-          "adds": "Provides practical rebooking and refund guidance and notes that union talks were continuing."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/eurostar-cancels-london-paris-brussels-trains-due-strike-2026-11-25/",
-          "emphasis": "Emphasizes the cross-border scale of the cancellations, including Brussels, and the uncertainty around the length of the stoppage.",
-          "adds": "Reports at least six cancelled services and notes the operator had not specified how long the strike would last."
-        }
-      ]
-    },
-    {
-      "id": "poundland-administration-2026-11-25",
-      "title": "Poundland enters administration, putting stores and jobs at risk",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
-        "https://www.reuters.com/business/retail-consumer/uk-retailer-poundland-preparing-administration-sky-news-says-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Poundland entered administration after its owner failed to secure a viable buyer or rescue deal, putting more than 10,000 jobs and roughly 600 UK and Irish stores at risk. Administrators said stores and distribution centres would continue trading while sale options were explored. The Guardian adds detail about rejected bids and supplier exposure; Reuters emphasizes the administration process and government concern. Store closures and the final number of job losses were not yet settled.",
-        "sharedFacts": "Both reports say AlixPartners was appointed as administrator after a sale or rescue failed, that the chain has more than 600 stores across the UK and Ireland, and that employees face substantial uncertainty. Stores and distribution centres were still operating while options were considered.",
-        "differences": "The Guardian reports that at least two last-minute bids were rejected, describes the risk of a break-up and highlights the impact on suppliers as well as workers. Reuters frames the collapse around the owner’s failure to find a buyer, the administrators’ sale options and the government’s reaction. The reports give slightly different employment-risk figures: around 12,000 in the Guardian and about 10,000 in Reuters.",
-        "unresolved": [
-          "How many stores will be sold, closed or transferred to another operator?",
-          "How many jobs are ultimately lost, given the different estimates and changing workforce?",
-          "What recovery, if any, will suppliers receive for outstanding invoices?"
-        ],
-        "contextToWatch": "The administrators’ next announcements should clarify whether the business can be sold as a going concern or is broken up. The outcome will also show how much of the retailer’s supplier network and high-street footprint can be preserved.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
-          "emphasis": "Gives a detailed account of the failed bids, expected break-up, workers’ concerns and the chain’s supplier exposure.",
-          "adds": "Reports comments from the union, owner and administrators and says around 2,000 suppliers may lose significant business."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/business/retail-consumer/uk-retailer-poundland-preparing-administration-sky-news-says-2026-11-25/",
-          "emphasis": "Concentrates on the administration process, the owner’s inability to find a buyer and the implications for stores and staff.",
-          "adds": "Provides a separate estimate of about 10,000 jobs at risk and reports the government’s response."
-        }
-      ]
-    },
-    {
-      "id": "ukrainian-children-family-reunification-2026-11-25",
-      "title": "Nine more Ukrainian children reunited with relatives in US-backed effort",
-      "category": "World",
-      "articleUrls": [
-        "https://apnews.com/article/melania-trump-ukraine-russia-children-4fa1ae5512f4fb71dc36478b0f44514e",
-        "https://www.reuters.com/world/europe/more-ukrainian-children-are-reunited-with-their-families-white-house-russia-say-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Nine more Ukrainian children were reunited with relatives through an initiative involving U.S. first lady Melania Trump, the White House and Russian officials, bringing the reported total to 43. The accounts describe cooperation across the conflict divide, but provide limited public detail about the children or the arrangements. The reunifications are a humanitarian development within a much wider dispute over the wartime transfer of Ukrainian children.",
-        "sharedFacts": "Both reports say nine children were reunited with family members and that the initiative’s reported total reached 43. Both attribute the announcement to the White House and describe involvement by Russian officials.",
-        "differences": "The Associated Press places more emphasis on Melania Trump’s role and the history of her initiative. Reuters gives more detail about the children being moved from Russia and Russian-held parts of Ukraine to relatives in Ukraine and Germany, and notes that Ukrainian authorities had not immediately commented.",
-        "unresolved": [
-          "The children’s identities, individual circumstances and consent protections have not been publicly detailed in these reports.",
-          "Independent confirmation from Ukrainian authorities and families was not available in the cited coverage at publication.",
-          "The reports do not establish how many other children remain separated from relatives or what process will be used for future cases."
-        ],
-        "contextToWatch": "Look for confirmation from Ukrainian authorities, family members or international monitoring bodies, as well as details on how cases are identified and verified. These nine reunifications should not be mistaken for resolution of the broader child-transfer dispute.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/melania-trump-ukraine-russia-children-4fa1ae5512f4fb71dc36478b0f44514e",
-          "emphasis": "Centers the announcement on Melania Trump’s initiative and the reported number of children reunited so far.",
-          "adds": "Places the latest group in the context of earlier humanitarian contacts and a local ceasefire mentioned by officials."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/europe/more-ukrainian-children-are-reunited-with-their-families-white-house-russia-say-2026-11-25/",
-          "emphasis": "Emphasizes the cross-border logistics and the involvement of U.S. and Russian officials.",
-          "adds": "Specifies that children were moved from Russia and Russian-held areas to relatives in Ukraine and Germany, while noting the absence of an immediate Ukrainian official comment."
-        }
-      ]
-    },
-    {
-      "id": "great-britain-ofgem-energy-price-cap-2026-11-25",
-      "title": "Ofgem’s January price cap will raise typical UK energy bills by 26%",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
-        "https://www.reuters.com/world/uk/millions-set-soaring-energy-bills-britain-after-26-price-cap-hike-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Great Britain’s energy regulator Ofgem raised its household price cap by 26% for the January quarter, taking the annualized bill for a typical dual-fuel household to £2,166. The Guardian and Reuters agree that millions of variable-tariff households will face higher costs. They differ slightly on the number affected and on which market pressures they foreground; actual bills will still depend on household energy use.",
-        "sharedFacts": "Both reports identify a 26% increase from January and a typical annualized dual-fuel bill of £2,166. Both say the change affects households on capped variable tariffs and follows a rise in wholesale energy costs.",
-        "differences": "The Guardian estimates about 22 million households are covered and details the government’s £100 payment for eligible households, the warm home discount and forecasts for the next cap period. Reuters estimates about 20 million affected homes and emphasizes higher wholesale gas prices linked to the Middle East conflict and the pressure on household budgets and inflation.",
-        "unresolved": [
-          "Why do the reports use different estimates of affected households, and which tariff counts are included?",
-          "How much will individual bills change as usage, tariff type and supplier deals vary?",
-          "Will wholesale gas prices ease before Ofgem’s next quarterly review, or will the increase persist?"
-        ],
-        "contextToWatch": "The next Ofgem cap review and wholesale gas-market movements will determine whether the increase is temporary or prolonged. Eligibility rules for the government payment and warm-home support matter because the headline average is not every household’s bill.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
-          "emphasis": "Explains household impact, support measures and the wider causes of the price rise, including volatile fossil-fuel markets.",
-          "adds": "Details the £100 payment, warm home discount and forecasts suggesting bills could remain high into 2027."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/uk/millions-set-soaring-energy-bills-britain-after-26-price-cap-hike-2026-11-25/",
-          "emphasis": "Focuses on the scale of the price-cap increase and the impact on household budgets and inflation.",
-          "adds": "Highlights wholesale gas prices and gives a separate estimate of the number of households affected."
-        }
-      ]
-    },
-    {
-      "id": "england-coastal-erosion-preparation-funding-2026-11-25",
-      "title": "£11.2 million backs English coastal-erosion planning projects",
-      "category": "Environment",
-      "articleUrls": [
-        "https://www.theguardian.com/environment/2026/nov/25/coastal-areas-england-at-risk-erosion-11m-funding-drones-ea",
-        "https://www.gov.uk/government/news/huge-funding-boost-for-communities-leading-the-way-in-preparing-for-coastal-erosion"
-      ],
-      "analysis": {
-        "summary": "England has allocated more than £11 million to 12 council-led projects intended to help coastal communities monitor and prepare for erosion. The Guardian describes practical measures including drone surveys, dune restoration and moving roads inland; the government announcement presents the programme as a national pilot whose lessons will be shared. The funding supports planning and adaptation, not a guarantee that every threatened property or stretch of coastline can be protected.",
-        "sharedFacts": "Both sources report more than £11 million for 12 council-led projects to improve monitoring and preparation for coastal erosion. Both describe the programme as a way to support local planning and test approaches that could inform wider policy.",
-        "differences": "The government release emphasizes the programme’s scope, pilot period and the potential for lessons to be shared nationally. The Guardian adds examples of adaptation measures and foregrounds the consequences for homes, businesses and infrastructure, including the possibility that some roads or communities may need to move.",
-        "unresolved": [
-          "How will the 12 projects be selected, evaluated and compared?",
-          "Which communities or assets may ultimately require relocation rather than protective works?",
-          "Why do the sources cite different projections for the number of properties or businesses exposed by 2105, and what assumptions underpin those estimates?"
-        ],
-        "contextToWatch": "The projects run through 2029, so their monitoring results and local adaptation plans will show whether the methods can be scaled. Watch for transparent risk maps, cost estimates and decisions about relocation versus engineered defenses.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/environment/2026/nov/25/coastal-areas-england-at-risk-erosion-11m-funding-drones-ea",
-          "emphasis": "Explains what the funding could mean for exposed communities and the practical adaptation choices they may face.",
-          "adds": "Highlights specific techniques and the possibility of moving roads or planning for relocation where erosion cannot be stopped."
-        },
-        {
-          "source": "GOV.UK",
-          "articleUrl": "https://www.gov.uk/government/news/huge-funding-boost-for-communities-leading-the-way-in-preparing-for-coastal-erosion",
-          "emphasis": "Presents the official programme, funding allocation, participating councils and intended pilot outcomes.",
-          "adds": "Sets out the programme timetable and the government’s estimate of homes and businesses that may face coastal change."
-        }
-      ]
-    },
-    {
-      "id": "amazon-autos-uk-launch-2026-11-25",
-      "title": "Amazon prepares to launch its car marketplace in the UK",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.reuters.com/business/autos-transportation/amazon-launch-amazon-autos-uk-early-2027-first-expansion-beyond-us-2026-11-25/",
-        "https://www.theguardian.com/uk-news/2026/nov/25/amazon-motors-into-uk-car-market"
-      ],
-      "analysis": {
-        "summary": "Amazon plans to expand its online car marketplace into the United Kingdom in early 2027, with Hyundai among the initial partners. Reuters details the planned marketplace model and dealer participation, while The Guardian examines the move into a new market and its implications for car buying. The reports describe online browsing and reservations, but dealerships remain involved in completing sales; this is not a fully online vehicle-purchase system.",
-        "sharedFacts": "Both reports describe Amazon entering the UK car-sales market in early 2027, with Hyundai vehicles among the initial listings and customers able to browse or reserve vehicles online.",
-        "differences": "Reuters emphasizes the operating model, including dealer participation and the fact that dealerships retain control over pricing and complete the sale. The Guardian frames the launch as Amazon's expansion into the UK automotive market and focuses more on the consumer-facing shift in how cars may be discovered and reserved.",
-        "unresolved": [
-          "Which additional manufacturers and dealer groups will join at launch?",
-          "How will the marketplace handle financing, delivery, returns and after-sales support?",
-          "How much will the service change dealer pricing or consumer choice in practice?"
-        ],
-        "contextToWatch": "Watch for launch details, participating dealers, fees and the exact handoff from Amazon's platform to dealerships. The announcement describes planned capabilities, not measured consumer uptake.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/business/autos-transportation/amazon-launch-amazon-autos-uk-early-2027-first-expansion-beyond-us-2026-11-25/",
-          "emphasis": "Explains the planned marketplace structure and commercial partners.",
-          "adds": "Reports Hyundai as an initial partner and says customers reserve online but dealerships retain pricing control and complete purchases."
-        },
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/uk-news/2026/nov/25/amazon-motors-into-uk-car-market",
-          "emphasis": "Places the launch in the context of Amazon's UK retail expansion and changing car-shopping habits.",
-          "adds": "Provides additional framing on the UK market entry and consumer-facing service."
-        }
-      ]
-    },
-    {
-      "id": "bank-england-inflation-outlook-november-2026",
-      "title": "Bank of England officials outline competing risks for UK inflation",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-        "https://www.reuters.com/world/uk/boes-bailey-sees-lower-inflation-peak-if-energy-prices-stabilise-2026-11-25/"
-      ],
-      "analysis": {
-        "summary": "Bank of England officials described different risks to the UK's inflation outlook. Deputy Governor Clare Lombardelli warned food-price inflation could rise to 3–5% by mid-2027, while Governor Andrew Bailey said the overall inflation peak could be lower than the Bank's earlier forecast if energy prices stabilize. The reports highlight how food, household energy costs and monetary-policy decisions can pull the outlook in different directions.",
-        "sharedFacts": "Both reports describe uncertainty around UK inflation, the role of energy costs and the possibility that interest rates may need to rise further. Both point to household energy bills and food prices as important near-term pressures.",
-        "differences": "The Guardian focuses on Lombardelli's warning about food inflation and possible effects from energy costs and weather patterns. Reuters focuses on Bailey's view that the overall inflation peak may be lower if energy prices stabilize, while noting his expectation that further rate increases remain more likely than not.",
-        "unresolved": [
-          "Will energy prices stabilize enough to reduce the overall inflation peak?",
-          "How much of the expected food-price increase will materialize by mid-2027?",
-          "How will the Monetary Policy Committee balance food and energy pressures against wages and broader demand at its next rate decision?"
-        ],
-        "contextToWatch": "The next Bank of England policy decision and incoming food, energy and wage data will clarify whether the different risks are converging. A forecast for food inflation is not the same measure as the peak in overall consumer-price inflation.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-          "emphasis": "Highlights the risk of a renewed rise in food prices and the pressure that could place on households.",
-          "adds": "Reports Lombardelli's 3–5% food-inflation range and potential energy and weather-related drivers."
-        },
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/uk/boes-bailey-sees-lower-inflation-peak-if-energy-prices-stabilise-2026-11-25/",
-          "emphasis": "Focuses on the overall inflation peak and Bailey's conditional outlook if energy prices remain stable.",
-          "adds": "Reports Bailey's assessment of the likely rate path and market expectations for a December increase."
-        }
-      ]
-    },
-    {
-      "id": "nba-europe-arena-investment-2026-11-25",
-      "title": "NBA announces European arena investment initiative",
-      "category": "Sports",
-      "articleUrls": [
-        "https://www.reuters.com/sports/nba-plans-10-billion-push-europe-basketball-arenas-2026-11-25/",
-        "https://abcnews.com/Sports/wireStory/new-league-planning-stages-nba-announces-11b-initiative-138439506"
-      ],
-      "analysis": {
-        "summary": "The NBA announced a plan to mobilize at least €10 billion in investment for European basketball arenas and surrounding entertainment districts. The initiative accompanies preparations for a possible league with FIBA in 2027. Both reports describe investment ambitions rather than committed construction spending. The plans could reshape local sports infrastructure, but participating cities, financing arrangements and approvals remain unsettled.",
-        "sharedFacts": "The NBA announced a €10 billion arena initiative linked to preparations for a European league.",
-        "differences": "Reuters emphasizes development beyond arenas and the dependence on local approvals; Associated Press identifies potential national markets and the anticipated league timetable.",
-        "unresolved": "Which cities and investors will participate, and how much capital will actually be committed?",
-        "contextToWatch": "League formation, city selection, financing commitments and planning approvals.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/sports/nba-plans-10-billion-push-europe-basketball-arenas-2026-11-25/",
-          "emphasis": "Development scope and financing",
-          "adds": "Describes surrounding housing, shops and public spaces and the NBA-cited economic study."
-        },
         {
           "source": "Associated Press (via ABC News)",
-          "articleUrl": "https://abcnews.com/Sports/wireStory/new-league-planning-stages-nba-announces-11b-initiative-138439506",
-          "emphasis": "League planning and potential markets",
-          "adds": "Identifies seven potential national markets and notes that cities have not been selected."
+          "articleUrl": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+          "emphasis": "Reports the US announcement, stated target and limits of publicly established evidence for the alleged weapons threat.",
+          "adds": "Provides the initial account from Havana and distinguishes Trump’s claim from what US military officials had publicly established."
+        },
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
+          "emphasis": "Covers China’s formal condemnation and sovereignty and international-law objections.",
+          "adds": "Reports Beijing’s safety advice for Chinese nationals and the absence of reported Chinese casualties."
+        },
+        {
+          "source": "Reuters (via Investing.com)",
+          "articleUrl": "https://www.investing.com/news/world-news/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump-5104294",
+          "emphasis": "Compiles US political and official reactions to the announced operation.",
+          "adds": "Includes a Republican senator’s demand for information about legal authorization, duration and rationale."
         }
-      ]
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 96,
+      "controversy": 95,
+      "scoreReason": "Very high prominence: AP and Reuters placed the event at the center of international coverage. Controversy is high because the US justification is disputed by Cuban and Chinese officials and US lawmakers publicly question authorization; scores reflect prominence and documented disagreement, not audience measurements or ideological ratings."
+    },
+    {
+      "id": "bangladesh-hasina-return-2026-12-28",
+      "title": "Sheikh Hasina’s attempted return to Bangladesh is blocked amid deadly unrest",
+      "category": "Politics",
+      "articleUrls": [
+        "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/bangladeshs-ousted/4YWTSBHX3432ZF6AVU3NNCO4CM/"
+      ],
+      "analysis": {
+        "summary": "Sheikh Hasina attempted to return to Bangladesh from exile in India but was prevented from crossing the border, according to AP. The attempt became a flashpoint for unrest: AP reported at least seven deaths and dozens taken to hospitals, mostly with gunshot wounds, citing reports available at publication. Hasina faces a death sentence over her role in a deadly crackdown during the uprising that toppled her government. This is a fast-moving security story; the immediate circumstances and responsibility for the violence require further independent confirmation.",
+        "sharedFacts": "The single AP report says Hasina arrived at the border but was not permitted to enter Bangladesh and reports deaths and hospitalizations amid related violence.",
+        "differences": "No second independent account is included. AP is the sole published source represented here; the precise sequence, responsibility for individual incidents and official positions from both governments are not independently compared.",
+        "unresolved": [
+          "The number and circumstances of people killed or injured need confirmation from hospitals and independent monitors.",
+          "Which authorities made the decision to prevent Hasina’s entry, and on what legal basis?",
+          "Will India and Bangladesh issue matching accounts of the border events?",
+          "How will the unrest affect Bangladesh’s political transition?"
+        ],
+        "contextToWatch": "Watch for statements from Bangladesh’s interim authorities, India’s central government and West Bengal officials, hospital and police records, independent monitors, and confirmation of Hasina’s location and legal status.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press (via WSOC TV)",
+          "articleUrl": "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/bangladeshs-ousted/4YWTSBHX3432ZF6AVU3NNCO4CM/",
+          "emphasis": "Reports the attempted border return, decision preventing entry and immediate unrest.",
+          "adds": "Provides the reported toll and legal-political background; no independent second outlet is included."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 83,
+      "controversy": 88,
+      "scoreReason": "High prominence: AP carried a substantial same-day report on a former head of government and deadly unrest. Controversy is high because legal status, political legitimacy and responsibility for violence are contested, but this edition has one independent report and does not invent a counter-perspective."
+    },
+    {
+      "id": "serbia-presidential-election-2026-12-27",
+      "title": "Serbia’s student-backed candidate wins presidency by a landslide amid low turnout",
+      "category": "Politics",
+      "articleUrls": [
+        "https://www.audacy.com/upstatered/news/world/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy"
+      ],
+      "analysis": {
+        "summary": "Early official results confirmed a decisive presidential victory for Radomir Saicic, backed by Serbia’s student-led movement. AP reported a near-complete tally of roughly 84.7%, while Reuters reported 84.75% after 98% of polling stations had declared. Both connect the result to the movement’s earlier parliamentary breakthrough. Reuters stresses turnout of only about one-third amid a boycott by the main opposition party, so the scale of victory should not be confused with broad participation.",
+        "sharedFacts": "Both AP and Reuters report Saicic’s overwhelming lead in the official count and identify him as the candidate of the student-backed movement.",
+        "differences": "Reuters gives a more complete count and explicitly emphasizes low turnout and the opposition boycott. AP focuses on confirmation of the result and the shift in political power.",
+        "unresolved": [
+          "Final certified results and any remaining recount or complaint process.",
+          "How will the new president and student-backed parliamentary majority divide authority?",
+          "Will low turnout affect the perceived mandate for reforms and EU accession?"
+        ],
+        "contextToWatch": "Watch the State Election Commission’s final certification, incoming administration appointments and policy announcements, opposition responses and any legal challenges. The presidency has fewer executive powers than the government and prime minister.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press (via Audacy)",
+          "articleUrl": "https://www.audacy.com/upstatered/news/world/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
+          "emphasis": "Confirms the early official tally and explains the student movement’s rise to national power.",
+          "adds": "Provides the candidate’s background and the transition after the former ruling party’s defeat."
+        },
+        {
+          "source": "Reuters (via Internazionale)",
+          "articleUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy",
+          "emphasis": "Focuses on the scale of the win alongside low turnout and the opposition boycott.",
+          "adds": "Reports the near-complete election commission count and cautions that political division remains."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 86,
+      "controversy": 58,
+      "scoreReason": "Two independent international news organizations reported the official result. Controversy is moderate because the result is clear in the reported count, while boycott and low turnout create a documented dispute about representativeness."
+    },
+    {
+      "id": "cameroon-tiakola-concert-crush-2026-12-26",
+      "title": "Cameroon detains concert organizers after deadly crowd crush in Yaounde",
+      "category": "World",
+      "articleUrls": [
+        "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+        "https://www.reuters.com/world/africa/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21-2026-12-28/"
+      ],
+      "analysis": {
+        "summary": "A crowd crush before a Tiakola concert at Yaounde’s Ngoa-Ekelle Military Stadium killed at least 21 people and injured 31, according to the provisional official toll reported by AP and Reuters. Thousands of fans were trying to enter. Reuters’ follow-up says authorities detained organizers and that the government cited tension between security personnel and ticket holders, alongside an exceptionally large crowd. Detentions do not establish criminal responsibility; the investigation is continuing.",
+        "sharedFacts": "Both reports cite an official provisional toll of 21 dead and 31 injured and describe a crush as thousands tried to enter the stadium.",
+        "differences": "AP emphasizes the initial incident, young victims and witness accounts. Reuters adds the subsequent detentions and the government’s preliminary explanation, while noting that the number detained and any charges remain unknown.",
+        "unresolved": [
+          "How many people were detained, and have formal charges been filed?",
+          "What venue-capacity, ticketing, security and crowd-management decisions contributed?",
+          "Will investigators publish a transparent account of responsibility and safety failures?"
+        ],
+        "contextToWatch": "Watch for investigation findings, court filings, statements from organizers and the artist’s team, and any changes to event-safety rules. The government’s preliminary explanation is not a final determination of cause.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press (via ABC News)",
+          "articleUrl": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+          "emphasis": "Documents the provisional toll and circumstances reported by authorities and witnesses.",
+          "adds": "Provides the first detailed account of the crush and impact on concertgoers."
+        },
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/africa/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21-2026-12-28/",
+          "emphasis": "Tracks the government investigation and detention of event organizers.",
+          "adds": "Reports the ministry’s preliminary explanation and notes that the number detained and any charges remain undisclosed."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 82,
+      "controversy": 35,
+      "scoreReason": "AP and Reuters both covered the fatal event, and Reuters added a next-day investigation update. Controversy is limited so far; the score reflects scrutiny of event management, not an established dispute over the basic facts."
+    },
+    {
+      "id": "ukraine-russia-holiday-truce-strikes-2026-12-25",
+      "title": "Russia and Ukraine resume attacks after holiday pause as civilian harm and power disruption mount",
+      "category": "World",
+      "articleUrls": [
+        "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
+        "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "https://www.investing.com/news/world-news/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say-5104251"
+      ],
+      "analysis": {
+        "summary": "The short Christmas ceasefire did not become a sustained pause. The Guardian described mutual accusations of violations during the 48-hour truce; AP reporting on Dec. 28 said Russian strikes killed four people in Ukraine and caused fresh blackouts around Kyiv. Reuters separately reported Ukrainian drone attacks that injured people in southern Russia, while noting it could not independently confirm the local officials’ claims. The reports show the conflict continuing on both sides after the temporary pause, but claims about individual strikes remain subject to verification.",
+        "sharedFacts": "The reports describe a temporary holiday ceasefire, mutual accusations of violations and renewed attacks after the pause. AP documents deaths and power outages in Ukraine; Reuters reports injuries in Russia based on local officials.",
+        "differences": "The Guardian focuses on the truce and competing allegations. AP provides a later account of Russian attacks and blackouts. Reuters adds Russian-side impacts of Ukrainian drone attacks and explicitly qualifies local officials’ claims as not independently verified.",
+        "unresolved": [
+          "Which individual strike claims can be independently verified?",
+          "Will either side accept a longer ceasefire or additional monitored pauses?",
+          "How will attacks on power and transport infrastructure affect civilians during winter?"
+        ],
+        "contextToWatch": "Watch for independent verification by UN and other monitors, updated hospital and local-authority information, power-restoration data and the next round of diplomacy. Do not treat either side’s military claims as independently established solely because officials announced them.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press",
+          "articleUrl": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
+          "emphasis": "Reports the latest civilian deaths and renewed power outages in Kyiv and nearby areas.",
+          "adds": "Connects the latest strikes with infrastructure pressure and diplomatic efforts."
+        },
+        {
+          "source": "The Guardian",
+          "articleUrl": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "emphasis": "Examines the short ceasefire and competing claims of violations by both sides.",
+          "adds": "Explains why the temporary pause did not translate into a sustained halt in fighting."
+        },
+        {
+          "source": "Reuters (via Investing.com)",
+          "articleUrl": "https://www.investing.com/news/world-news/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say-5104251",
+          "emphasis": "Reports Ukrainian drone attacks in southern Russia using local officials’ statements.",
+          "adds": "Explicitly flags that Reuters could not immediately independently verify the regional claims."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 94,
+      "controversy": 89,
+      "scoreReason": "AP, Reuters and The Guardian covered the war and the failure of a holiday pause across several days. Controversy is high because both governments accuse the other of violations and some battlefield claims remain unverified."
+    },
+    {
+      "id": "sudan-ethiopia-border-escalation-2026-12-27",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions intensify",
+      "category": "World",
+      "articleUrls": [
+        "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
+        "https://www.suna.sd/posts/foreign-minister-announces-recall-of-sudanese-ambassador-from-ethiopia-for-consultations-and-closure-of-al-gallabat-metemma-border-crossing"
+      ],
+      "analysis": {
+        "summary": "Sudan recalled its ambassador to Ethiopia and announced closure of a key border crossing after alleging attacks from Ethiopian territory. Reuters reported the diplomatic move and Sudan’s accusation that the RSF were gathering across the border. Sudan’s state news agency gives the government’s more detailed account, including allegations involving aircraft and drones. These reports establish Sudan’s actions and accusations, not independent proof of Ethiopian involvement; an Ethiopian response is not included here.",
+        "sharedFacts": "Both reports say Sudan recalled its ambassador for consultations. Sudan’s state news agency also reports closure of the Al-Gallabat–Metemma crossing and attributes the move to alleged attacks from Ethiopian territory.",
+        "differences": "Reuters situates the recall within Sudan’s civil war and allegations about RSF movements. Sudan News Agency gives the government’s accusation in stronger terms and reports the border closure; it is an official outlet representing one party, not neutral confirmation.",
+        "unresolved": [
+          "Has Ethiopia responded formally to the allegations and border closure?",
+          "What independent evidence exists about the location and identity of forces involved?",
+          "Will the closure affect humanitarian access, trade or refugee movements?"
+        ],
+        "contextToWatch": "Watch for Ethiopia’s official response, African Union mediation, independent border reporting and verified changes in cross-border security or humanitarian access.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
+          "emphasis": "Reports the ambassador recall and situates it within Sudan’s civil war and border tensions.",
+          "adds": "Notes that allegations about RSF forces inside Ethiopia are claims by Sudan’s military-led government."
+        },
+        {
+          "source": "Sudan News Agency",
+          "articleUrl": "https://www.suna.sd/posts/foreign-minister-announces-recall-of-sudanese-ambassador-from-ethiopia-for-consultations-and-closure-of-al-gallabat-metemma-border-crossing",
+          "emphasis": "Presents the Sudanese foreign minister’s official account and border-crossing closure.",
+          "adds": "Details the government’s allegation of attacks from Ethiopia; it does not provide an independent or Ethiopian counter-account."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 73,
+      "controversy": 83,
+      "scoreReason": "Reuters and Sudan’s state news agency report the diplomatic escalation. Controversy is elevated because Sudan’s allegation of foreign involvement is not independently verified and the second source is the government’s own outlet."
+    },
+    {
+      "id": "drc-ebola-outbreak-update-2026-12-27",
+      "title": "DR Congo’s reported Ebola cases pass 14,000",
+      "category": "Health",
+      "articleUrls": [
+        "https://theprint.in/world/congo-ebola-cases-top-14000-government-data-show/3137493/"
+      ],
+      "analysis": {
+        "summary": "Government data reported by Reuters put the Democratic Republic of Congo’s cumulative Ebola case count at 14,001 across eight provinces, with 7,066 deaths. This is a public-health update, but the single Reuters item is a short data report rather than a field assessment. The figures should be understood as government-reported totals; the article does not reconcile them with a separate surveillance dataset.",
+        "sharedFacts": "The single report attributes the 14,001 cases and 7,066 deaths to Congolese government data and says the figures span eight provinces.",
+        "differences": "No second independent report is included. Reuters relays government figures; the item does not explain case definitions, reporting delays, geographic distribution or independent verification.",
+        "unresolved": [
+          "How many cases are active, recovered or still under investigation?",
+          "What is the current geographic distribution and which provinces have new transmission?",
+          "How do the totals compare with WHO surveillance and laboratory-confirmed data?"
+        ],
+        "contextToWatch": "Look for WHO situation reports, national surveillance, vaccination and treatment information, and independent field reporting. Cumulative totals alone do not show the current rate or location of transmission.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters (via ThePrint)",
+          "articleUrl": "https://theprint.in/world/congo-ebola-cases-top-14000-government-data-show/3137493/",
+          "emphasis": "Reports the latest national case and death totals attributed to government data.",
+          "adds": "Provides the cumulative count and provinces but no independent surveillance comparison."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 75,
+      "controversy": 22,
+      "scoreReason": "Reuters carried a concise update on a large outbreak using official national data. Controversy is low in the report; uncertainty comes from the single-source, government-data basis rather than a documented dispute."
+    },
+    {
+      "id": "china-payment-firms-ai-cyberattack-2026-12-27",
+      "title": "Report says AI-assisted attackers breached accounts at more than 50 Chinese payment firms",
+      "category": "Technology",
+      "articleUrls": [
+        "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+      ],
+      "analysis": {
+        "summary": "Reuters relayed Caixin’s report that attackers using AI compromised settlement accounts at more than 50 third-party payment firms in China, with one firm reportedly losing millions of yuan. The account describes abuse of weaknesses in internal management systems and fraudulent transfer instructions. Because the central claims come from Caixin’s unnamed industry sources and Reuters could not reach relevant providers for comment, the scale and technical details remain unconfirmed by a second independent investigation in this edition.",
+        "sharedFacts": "The single Reuters report, citing Caixin, says more than 50 payment firms were affected and one company lost millions of yuan.",
+        "differences": "No independent second report is included. Details originate in Caixin’s industry sources as relayed by Reuters; the report does not name affected firms or provide public incident reports from the companies involved.",
+        "unresolved": [
+          "Which firms were affected, and how many accounts or transfers were compromised?",
+          "Have regulators or banks independently confirmed the incidents and losses?",
+          "What role did AI play compared with conventional credential theft or automation?"
+        ],
+        "contextToWatch": "Watch for statements from regulators, payment firms and software providers, plus technical analysis from independent cybersecurity researchers. The AI framing is not proof that AI was the decisive cause.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters (via Investing.com)",
+          "articleUrl": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+          "emphasis": "Summarizes Caixin’s reporting on alleged breaches of payment settlement accounts.",
+          "adds": "Identifies the source limitations, unnamed industry sources and lack of comment from relevant providers."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 72,
+      "controversy": 55,
+      "scoreReason": "Reuters carried a same-day cybersecurity report about more than 50 firms. Controversy is moderate because scale and attribution rely on unnamed sources and AI’s role is not independently established."
+    },
+    {
+      "id": "iss-cooling-loop-pump-repair-2026-12-24",
+      "title": "ISS astronauts carry out successive spacewalks to restore cooling-loop redundancy",
+      "category": "Science",
+      "articleUrls": [
+        "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+        "https://www.afp.com/en/astronauts-take-christmas-eve-spacewalk-replace-iss-cooling-pump"
+      ],
+      "analysis": {
+        "summary": "NASA astronauts Anil Menon and Joshua Kutryk began work to replace a failed pump on one of the ISS external cooling loops. NASA said the Dec. 24 spacewalk made partial progress but encountered a stuck connection; on Dec. 27 the astronauts began a second excursion. NASA and AFP said the crew remained safe and the station was stable because the other loop continued operating. The repair restores redundancy rather than responding to a reported immediate emergency.",
+        "sharedFacts": "NASA and AFP agree that the failed pump affected one external loop, the crew was safe and the second loop remained operational. NASA’s later update confirms a second spacewalk was needed.",
+        "differences": "NASA provides the technical sequence and current status, including the difficulty encountered during the first excursion. AFP gives a concise independent account of the Christmas Eve work and attributes the safety assessment to NASA.",
+        "unresolved": [
+          "Was the spare pump fully installed and tested after the second spacewalk?",
+          "Will a third spacewalk be needed, and what is the revised schedule?",
+          "When will both cooling loops be restored to full redundancy?"
+        ],
+        "contextToWatch": "Watch NASA mission updates for completion, functional testing and any additional spacewalk schedule. Distinguish a stable one-loop configuration from restoration of full redundancy.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "NASA",
+          "articleUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+          "emphasis": "Details the first spacewalk’s progress and the stuck connection that prevented full completion.",
+          "adds": "Provides the agency’s assessment that the station remained stable on its second cooling loop."
+        },
+        {
+          "source": "NASA",
+          "articleUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+          "emphasis": "Reports the second spacewalk and plan to remove the failed pump and install a spare.",
+          "adds": "Clarifies that the remaining loop continued operating and the goal is to restore redundancy."
+        },
+        {
+          "source": "Agence France-Presse",
+          "articleUrl": "https://www.afp.com/en/astronauts-take-christmas-eve-spacewalk-replace-iss-cooling-pump",
+          "emphasis": "Provides independent wire-service coverage of the Christmas Eve spacewalk.",
+          "adds": "Confirms duration and broad purpose while attributing the safety status to NASA."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 62,
+      "controversy": 12,
+      "scoreReason": "NASA issued successive operational updates and AFP independently reported the first spacewalk. Controversy is low; this is a technical repair with clear official updates and no documented competing account."
+    },
+    {
+      "id": "south-korea-jindo-tanker-oil-spill-2026-12-25",
+      "title": "South Korea investigates tanker collision and oil spill off Jindo",
+      "category": "Environment",
+      "articleUrls": [
+        "https://en.yna.co.kr/topics/summit/view/AEN20261225001200315",
+        "https://en.yna.co.kr/k-biz/view/AEN20261226000800315?section=national%2Fnational"
+      ],
+      "analysis": {
+        "summary": "Two tankers collided off Jindo on Dec. 25, rupturing a fuel tank and releasing heavy bunker oil. Yonhap’s initial report said 35 crew members were uninjured and rough weather hampered containment. Its Dec. 26 follow-up cited a coast guard estimate that about 422 kiloliters had leaked, said the tank had been temporarily sealed and reported no further leakage at that time. Both reports come from the same news agency and rely on South Korean authorities.",
+        "sharedFacts": "Both reports describe the collision off Jindo, no crew injuries and a coast guard response. The follow-up adds an estimated leaked volume, a temporary seal and no further leakage at that point.",
+        "differences": "The first report focuses on the collision and initial response under rough conditions. The follow-up adds the estimated 422-kiloliter spill and investigation into the chemical tanker’s course change. These are sequential updates from one publisher, not independent confirmation.",
+        "unresolved": [
+          "What final volume of oil escaped, and how much was recovered?",
+          "Did the spill reach sensitive habitats, fisheries or aquaculture areas?",
+          "What caused the chemical tanker to change course, and will investigators identify rule violations?"
+        ],
+        "contextToWatch": "Watch coast guard sampling, shoreline and fisheries assessments, cleanup totals and the collision investigation. The 422-kiloliter figure is an authority estimate, not a final environmental impact measurement.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Yonhap News Agency",
+          "articleUrl": "https://en.yna.co.kr/topics/summit/view/AEN20261225001200315",
+          "emphasis": "Reports the collision, initial spill response and difficult sea conditions.",
+          "adds": "Provides initial crew-safety information and the amount of fuel believed to be in the damaged tank."
+        },
+        {
+          "source": "Yonhap News Agency",
+          "articleUrl": "https://en.yna.co.kr/k-biz/view/AEN20261226000800315?section=national%2Fnational",
+          "emphasis": "Updates the estimated leaked volume and coast guard investigation.",
+          "adds": "Reports the temporary seal, response deployment and absence of further leakage at publication."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 68,
+      "controversy": 28,
+      "scoreReason": "Two consecutive Yonhap reports track the incident and response. Controversy is low; uncertainty concerns the evolving spill estimate and environmental impact, and the reports are not separate independent confirmations."
+    },
+    {
+      "id": "japan-akishima-data-center-lawsuit-2026-12-25",
+      "title": "Tokyo-area residents sue to stop a major data-centre and logistics development",
+      "category": "Business",
+      "articleUrls": [
+        "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/"
+      ],
+      "analysis": {
+        "summary": "Eight residents of Akishima near Tokyo filed suit seeking to halt a proposed complex containing three logistics centres and eight data centres. Reuters reported plaintiffs cite fire risk, round-the-clock noise and heat, truck traffic and high projected electricity use. Construction had begun on logistics facilities, but the data centres had not yet received building permits. The case tests how local residents and courts weigh infrastructure investment against neighborhood and environmental concerns.",
+        "sharedFacts": "The single Reuters report says eight residents sued GLP Japan and related companies, seeking an injunction against the planned complex.",
+        "differences": "No second independent report is included. Reuters reports the plaintiffs’ claims and project status; GLP declined to comment, and the article does not establish that the alleged impacts have occurred.",
+        "unresolved": [
+          "Will the Tokyo District Court grant an injunction or allow construction to proceed?",
+          "How will the court assess projected electricity demand, emissions, fire safety and neighborhood impacts?",
+          "Will Japan’s planned community-coexistence guidelines change project approvals?"
+        ],
+        "contextToWatch": "Watch court filings, GLP’s response, local environmental and energy assessments, and Japan’s planned data-centre guidelines. Distinguish plaintiffs’ projected impacts from measured effects of an operating facility.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+          "emphasis": "Explains the lawsuit, project scope and residents’ stated health, safety and environmental concerns.",
+          "adds": "Reports permitting status and notes the developer declined to comment; allegations are not court findings."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 59,
+      "controversy": 43,
+      "scoreReason": "Reuters covered a potentially precedent-setting local lawsuit tied to data-centre expansion. Controversy is moderate because residents’ concerns and developer interests conflict, but impacts remain allegations rather than court findings."
+    },
+    {
+      "id": "google-gemini-cryptography-safeguards-2026-12-27",
+      "title": "Google adds safeguards against using Gemini to attack cryptography",
+      "category": "Technology",
+      "articleUrls": [
+        "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "analysis": {
+        "summary": "Google DeepMind said it is adding safeguards to Gemini to reduce the risk of misuse against widely deployed cryptographic systems. Reuters reported the rollout for Carbon and Neon and a planned clarification of prohibited-use rules. Google’s post frames the move as part of a wider transition toward post-quantum encryption while preserving defensive security work. Neither report says a practical break of widely deployed cryptography has occurred because of Gemini.",
+        "sharedFacts": "Both reports say Google DeepMind is introducing safeguards intended to prevent misuse of Gemini for cryptanalysis and that defensive security work remains allowed.",
+        "differences": "Reuters focuses on model rollout and policy changes. Google explains its rationale, the post-quantum transition and defensive uses it intends to support. The company’s own explanation is not an independent evaluation of safeguard effectiveness.",
+        "unresolved": [
+          "How will safeguards be tested and independently evaluated?",
+          "How will legitimate security research be distinguished from misuse?",
+          "How quickly will organizations migrate to post-quantum cryptography?"
+        ],
+        "contextToWatch": "Watch for technical evaluations, implementation details, independent security research and guidance from standards bodies and cyber agencies. Treat this as a preventive safeguard, not proof that cryptographic systems have already been broken.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters (via Investing.com)",
+          "articleUrl": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+          "emphasis": "Reports the product rollout and planned prohibited-use policy change.",
+          "adds": "Distinguishes defensive cryptography work from attempts to weaken widely used encryption."
+        },
+        {
+          "source": "Google DeepMind",
+          "articleUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "emphasis": "Explains the company’s stated threat model and rationale for dedicated safeguards.",
+          "adds": "Describes post-quantum migration and defensive uses the company says will remain supported; this is the developer’s own account."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 70,
+      "controversy": 47,
+      "scoreReason": "Reuters and Google DeepMind published same-day accounts. Controversy is moderate because the company’s policy and risk framing matter but the reports document no public dispute; independent evaluation remains limited."
+    },
+    {
+      "id": "us-china-ai-chip-export-controls-2026-12-27",
+      "title": "Trump declines to sign bipartisan China chip-control bill but allows it to become law",
+      "category": "Technology",
+      "articleUrls": [
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html"
+      ],
+      "analysis": {
+        "summary": "President Trump said he would not sign or veto legislation tightening controls on exports of advanced AI chips and chipmaking equipment to China, allowing it to become law. Reuters and AP report that the measure passed Congress without opposition and includes tracking requirements to deter diversion. Trump argues the law could damage relations with Beijing and US commercial interests; congressional supporters frame it as a national-security measure. Implementation and any Chinese countermeasures remain to be seen.",
+        "sharedFacts": "Both reports say the bill passed Congress without opposition, tightens controls on advanced chip and chipmaking-equipment exports, and will take effect without Trump’s signature.",
+        "differences": "Reuters emphasizes Trump’s reversal and possible effects on US-China relations. AP gives more detail on bipartisan support, tracking requirements and the political dispute over national-security and trade effects.",
+        "unresolved": [
+          "Will the administration implement the law on the expected timetable, and what guidance will exporters receive?",
+          "Will China impose retaliatory trade measures, including restrictions affecting critical minerals or agricultural imports?",
+          "How will the law affect allied suppliers and semiconductor supply chains?"
+        ],
+        "contextToWatch": "Watch the effective date, Commerce Department rules, export-license decisions, China’s response and allied-country controls. Separate the law’s stated requirements from forecasts about its trade and security consequences.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters",
+          "articleUrl": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "emphasis": "Reports the president’s reversal and expected effect on US-China relations.",
+          "adds": "Explains the bill’s tracking provisions and the administration’s stated concerns about commercial and diplomatic costs."
+        },
+        {
+          "source": "Associated Press (via The Washington Post)",
+          "articleUrl": "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html",
+          "emphasis": "Explains bipartisan passage, implementation mechanics and disagreement over the bill.",
+          "adds": "Adds congressional context and the significance of allowing legislation to become law without a signature."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "popularity": 88,
+      "controversy": 79,
+      "scoreReason": "Reuters and AP covered a bipartisan national-security law and a presidential reversal. Controversy is high because White House trade concerns conflict with congressional security arguments and Beijing has threatened countermeasures."
     }
   ]
 }
