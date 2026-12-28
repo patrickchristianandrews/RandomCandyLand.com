@@ -2,6 +2,26 @@
   "updatedAt": "2026-12-28T21:02:28.000Z",
   "offers": [
     {
+      "id": "rva-belmont-library-noon-years-eve-20261231",
+      "title": "Richmond, VA — free Belmont Library Noon Year's Eve party for ages 2–5 (Dec. 31, noon–12:45 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Richmond Public Library — Belmont Branch",
+      "description": "Thursday, December 31, 2026, noon–12:45 p.m. Eastern in the Belmont Meeting Room at Richmond Public Library's Belmont Branch, 3100 Ellwood Avenue, Richmond, VA 23221. A preschool-friendly New Year's celebration with dancing, crafts and treats for toddlers and children ages 2–5.",
+      "url": "https://rvalibrary.libcal.com/event/17388013",
+      "sourceUrl": "https://rvalibrary.libcal.com/event/17388013",
+      "source": "Richmond Public Library official event calendar; free admission cross-checked against Richmond regional event calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free library family event; ages 2–5",
+      "terms": "Thursday, December 31, 2026, 12:00–12:45 p.m. Eastern, Belmont Meeting Room, Richmond Public Library — Belmont Branch, 3100 Ellwood Avenue, Richmond, VA 23221. The library describes dancing, crafts and treats for toddlers and preschoolers ages 2–5. A regional event calendar lists admission as free. The official library event page does not state a registration requirement or capacity; check the event page or call the branch before traveling. No purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
+    {
       "id": "target-wellness-discovery-kit-20270102",
       "title": "Target — free Wellness Discovery sample kit at participating stores (Jan. 2, noon–4 p.m.)",
       "category": "Samples",
@@ -16,26 +36,6 @@
       "checkedAt": "2026-12-28",
       "status": "Upcoming — free in-store sample kit; age 18+; limited quantities",
       "terms": "Saturday, January 2, 2027, 12:00–4:00 p.m. local time at most participating Target stores. Request one free Wellness Discovery giveaway kit featuring samples from up&up, Clean Simple Eats, Create and other wellness brands. Age 18+; limit one kit per guest; while supplies last. Check Target's official store-events page and confirm local participation before making a trip. No purchase is required for the giveaway kit. A separate 10% Target Circle bonus applies to select wellness purchases; that purchase discount is optional and not part of the free kit. The Target event page could not be independently opened during this check; details were corroborated by current KCL and Freebie Guy listings. No checkout testing."
-    },
-    {
-      "id": "rva-stony-point-noon-years-eve-20261231",
-      "title": "Richmond, VA — free Noon Year's Eve at Stony Point Fashion Park (Dec. 31, 11 a.m.–1 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Stony Point Fashion Park",
-      "description": "Thursday, December 31, 2026, 11:00 a.m.–1:00 p.m. Eastern in Triangle Park at Stony Point Fashion Park, 9200 Stony Point Parkway, Richmond, VA 23235. Family-friendly midday New Year celebration with music, games, giveaways and a countdown just before noon. General event admission is listed as free; some activities may have additional fees.",
-      "url": "https://www.shopstonypoint.com/events/new-years-eve/",
-      "sourceUrl": "https://www.shopstonypoint.com/events/new-years-eve/",
-      "source": "Stony Point Fashion Park official event page; free admission and optional-fee note cross-checked against Richmond event calendar",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free event admission; some activities may cost extra",
-      "terms": "Thursday, December 31, 2026, 11:00 a.m.–1:00 p.m. Eastern in Triangle Park at Stony Point Fashion Park, 9200 Stony Point Parkway, Richmond, VA 23235. The organizer describes music, games, giveaways and a countdown just before noon. A Richmond event calendar lists the event as free and notes some activities may have additional fees; treat paid extras separately from free general admission. No advance registration requirement is stated on the organizer page. Parking and capacity details are not stated. Confirm event details before travel. No purchase required for general admission.",
-      "eventDates": [
-        "2026-12-31"
-      ],
-      "setting": "outdoor"
     },
     {
       "id": "nyc-lincoln-center-mayers-family-music-festival-20270116",
