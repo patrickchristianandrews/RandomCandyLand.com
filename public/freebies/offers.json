@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:03:38.000Z",
+  "updatedAt": "2026-12-28T00:57:02.000Z",
   "offers": [
     {
       "id": "virginia-beach-thoroughgood-house-free-tours",
@@ -846,13 +846,13 @@
       "description": "Add a side of truffle sauce and another menu item, then apply uppercase TRUFFLE at checkout for the sauce at no charge.",
       "url": "https://shakeshack.com/",
       "sourceUrl": "https://shakeshack.com/national-regional-offers",
-      "source": "Shake Shack",
+      "source": "Shake Shack — official national and regional offer terms",
       "costType": "Purchase required",
       "region": "Contiguous US",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-27",
       "status": "active",
-      "terms": "One sauce per order; savings limited to sauce price. Participating kiosks and direct app/web orders only; no drive-through or third-party delivery. Most special venues excluded. Taxes and fees extra; no stacking; while supplies last."
+      "terms": "December 22–31, 2026 at participating Shake Shack locations in the 48 contiguous US states. Add one side of Truffle Sauce and at least one additional menu item, then enter uppercase code TRUFFLE at kiosk or in the official app/site for pickup or delivery. One sauce per order. No drive-thru or third-party delivery. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. Taxes, delivery/service/other fees remain payable; no stacking; while supplies last. Checkout not tested."
     },
     {
       "checkedAt": "2026-12-27",
@@ -1095,14 +1095,14 @@
       "brand": "Shake Shack",
       "description": "Add two Single ShackBurgers and enter OURTREAT in uppercase at checkout. Get one free, up to $9.99 savings; 50% off two equal-price burgers when within cap.",
       "url": "https://shakeshack.com/",
-      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "source": "Shake Shack",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack — official national and regional offer terms",
       "costType": "Purchase required",
       "region": "Contiguous US",
       "expiration": "2026-12-31",
       "checkedAt": "2026-12-27",
       "status": "active",
-      "terms": "Participating contiguous US locations, December 15–31; kiosk or official app/web pickup or delivery. One free Single ShackBurger per order, $9.99 cap; no drive-thru or third-party delivery. Taxes, fees, tips and paid add-ons extra. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No stacking; while supplies last."
+      "terms": "December 15–31, 2026 at participating Shake Shack locations in the 48 contiguous US states. Add at least two Single ShackBurgers and enter uppercase code OURTREAT at kiosk or in the official app/site for pickup or delivery. One free Single ShackBurger per order; maximum savings $9.99. No drive-thru or third-party delivery. Excludes double/triple burgers and paid add-ons. Airports, stadiums, arenas, travel plazas, museums and casinos excluded except MGM NYNY, Encore Boston Harbor and MGM National Harbor. Taxes, delivery/service/other fees remain payable; no stacking; while supplies last. Checkout not tested."
     },
     {
       "id": "habit-grilled-chicken-20261229",
@@ -1295,9 +1295,9 @@
       "costType": "Eligibility required",
       "region": "US — participating QuickChek stores",
       "expiration": "2026-12-28",
-      "terms": "Valid 2026-12-28 only; one per customer, while supplies last; cannot combine with other offers. No purchase specified.",
-      "checkedAt": "2026-12-22",
-      "status": "Listed by provider"
+      "terms": "Valid December 28, 2026 only at participating QuickChek locations. QC Rewards membership required; open the QuickChek app and redeem the December 28 offer for one 12 oz La Colombe can, any variety. Limit one per customer per day; while supplies last; cannot combine with other offers. No purchase requirement is stated for this specific free-item offer. Confirm local availability in the app; checkout not tested.",
+      "checkedAt": "2026-12-27",
+      "status": "Active — listed by provider"
     },
     {
       "id": "quickchek-holiday-20261229",
