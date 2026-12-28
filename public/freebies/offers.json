@@ -2,6 +2,46 @@
   "updatedAt": "2026-12-28T12:57:00.000Z",
   "offers": [
     {
+      "id": "virginia-beach-francis-land-house-free-tour-20261231",
+      "title": "Virginia Beach — free guided tour of historic Francis Land House (Dec. 31)",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums",
+      "description": "Free guided tours of the historic Francis Land House on December 31, 2026, with timed slots at 10 a.m., 11 a.m., noon, 1 p.m., 2 p.m. and 3 p.m. Explore the historic home and its interpretation of early Virginia Beach history.",
+      "url": "https://culture.virginiabeach.gov/1720/2034",
+      "sourceUrl": "https://culture.virginiabeach.gov/1720/2034",
+      "source": "Virginia Beach Cultural Affairs official tour registration listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free guided tour; reservations encouraged; walk-ups welcome",
+      "terms": "The City lists the historic Francis Land House guided tours as free. Confirmed December 31, 2026 time slots: 10:00 a.m., 11:00 a.m., 12:00 p.m., 1:00 p.m., 2:00 p.m. and 3:00 p.m. Eastern. Venue: Francis Land House, 3131 Virginia Beach Blvd., Virginia Beach, VA 23452. Walk-ups are welcome and reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Availability may change; check the official registration page before travel. No purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "virginia-beach-thoroughgood-house-free-tour-20261231",
+      "title": "Virginia Beach — free guided tour of historic Thoroughgood House (Dec. 31)",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums",
+      "description": "Free guided tours of the historic Thoroughgood House on December 31, 2026, with timed slots at 10 a.m., 10:45 a.m., 11:30 a.m., 12:15 p.m., 1 p.m., 1:45 p.m., 2:30 p.m. and 3:15 p.m. Visit one of Virginia Beach’s historic house museums.",
+      "url": "https://culture.virginiabeach.gov/1724/1824",
+      "sourceUrl": "https://culture.virginiabeach.gov/1724/1824",
+      "source": "Virginia Beach Cultural Affairs official tour registration listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free guided tour; reservations encouraged; walk-ups welcome",
+      "terms": "The City lists the historic Thoroughgood House guided tours as free. Confirmed December 31, 2026 time slots: 10:00 a.m., 10:45 a.m., 11:30 a.m., 12:15 p.m., 1:00 p.m., 1:45 p.m., 2:30 p.m. and 3:15 p.m. Eastern. Venue: Thoroughgood House, 1636 Parish Road, Virginia Beach, VA 23455. Walk-ups are welcome and reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Availability may change; check the official registration page before travel. No purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
+    {
       "id": "dc-anacostia-kwanzaa-free-programs-20270101",
       "title": "Washington, DC — free Kwanzaa storytelling, performances & hands-on art at Smithsonian Anacostia (Dec. 28–Jan. 1)",
       "category": "Unique experiences",
