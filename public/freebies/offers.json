@@ -349,13 +349,13 @@
       "description": "Free Burger King Royal Perks members can play once per day through December 31, 2026 for a chance to win a free Whopper Jr., Hershey’s Sundae Pie, soft serve, cheeseburger, any-size drink or bonus Crowns. No purchase is necessary to play; food prizes require a $3 pre-tax purchase to redeem.",
       "url": "https://www.bk.com/campaigns/holidayhangout",
       "sourceUrl": "https://www.bk.com/holidayhangout-rules",
-      "source": "Burger King official Snoopy’s Holiday Hangout instant-win game rules; promotion also surfaced in Slickdeals coupon forum",
+      "source": "Burger King official Snoopy’s Holiday Hangout instant-win game rules",
       "costType": "Giveaway / chance",
       "region": "48 contiguous US states and Washington, DC; excludes Alaska and Hawaii",
       "expiration": "2026-12-31",
       "checkedAt": "2026-12-28",
       "status": "Active — one free instant-win play daily; winning food rewards require purchase",
-      "terms": "No purchase necessary to play; a purchase will not increase odds. Join Burger King Royal Perks free, sign in on the BK app or bk.com, open the Snoopy’s Holiday Hangout tile, agree to the official rules, then play the interactive game or choose Skip Game. One instant-win result per person per day; a play may return no prize. Promotion runs Dec. 1, 2026 at 10:30 a.m. ET through Dec. 31, 2026 at 11:59 p.m. ET. Open to legal residents of the 48 contiguous states and DC, age 18+ (19+ in Alabama and Nebraska); excludes Alaska, Hawaii and territories. For Dec. 25–31, official rules list free Whopper Jr. (3/100 odds), Hershey’s Sundae Pie (8/100), Original Soft Serve (8/100), Cheeseburger (10/100), any-size drink (20/100), and 10–50 Crowns prizes. Food prizes require a $3 minimum pre-tax purchase at redemption. Deals load to Royal Perks within up to 24 hours, expire at local midnight the day after loading, and redeem through the BK app or bk.com at participating US restaurants; not valid on delivery orders. Crowns have no cash value and are subject to Royal Perks terms. No checkout testing."
+      "terms": "No purchase necessary to play; a purchase does not increase odds. Join Burger King Royal Perks free, sign in on the BK app or bk.com, open the Snoopy’s Holiday Hangout tile, agree to the official rules, then play the interactive game or choose Skip Game. One instant-win result per person per day; a play may return no prize. Promotion runs Dec. 1, 2026 at 10:30 a.m. ET through Dec. 31, 2026 at 11:59 p.m. ET. Open to legal residents of the 48 contiguous states and DC, age 18+ (19+ in Alabama and Nebraska); excludes Alaska, Hawaii and territories. For Dec. 25–31, official rules list free Whopper Jr. (3/100 odds), Hershey’s Sundae Pie (8/100), Original Soft Serve (8/100), Cheeseburger (10/100), any-size drink (20/100), and Crowns prizes. Food prizes require a $3 minimum pre-tax purchase at redemption. Deals load to Royal Perks within up to 24 hours, expire at local midnight the day after loading, and redeem through the BK app or bk.com at participating US restaurants; not valid on delivery orders. Crowns have no cash value and are subject to Royal Perks terms. No checkout testing."
     },
     {
       "id": "dc-hirshhorn-let-there-be-light-guided-tour-20261229",
@@ -1085,22 +1085,6 @@
         "2027-01-02"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "bk-snoopy-holiday-hangout-20261231",
-      "title": "Burger King Snoopy's Holiday Hangout — daily chance to win free food or Crowns",
-      "category": "Giveaways",
-      "brand": "Burger King",
-      "description": "Play or skip the Snoopy's Holiday Hangout instant-win game once per day through December 31, 2026 for a chance at free food offers or 10–50 Royal Perks Crowns. No purchase is necessary to play.",
-      "url": "https://www.bk.com/holidayhangout-rules",
-      "sourceUrl": "https://www.bk.com/holidayhangout-rules",
-      "source": "Burger King official Snoopy's Holiday Hangout rules",
-      "costType": "Giveaway / chance",
-      "region": "48 contiguous United States and Washington, DC",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-27",
-      "status": "Active — official instant-win rules",
-      "terms": "Join the free Royal Perks program, sign in through the BK app or bk.com, open the Snoopy's Holiday Hangout tile, accept the official rules, then play the interactive game or choose Skip Game. One instant-win result per person per day; the result may be no prize. Open to legal residents of the 48 contiguous states and DC, age 18+ (19+ in Alabama and Nebraska); void in Alaska, Hawaii and where prohibited. For December 25–31 the listed odds include free Whopper Jr. (3/100), Hershey's Sundae Pie (8/100), soft serve (8/100), cheeseburger (10/100), any-size drink (20/100), plus Crowns awards. Each food prize requires a $3 pre-tax purchase at redemption; offers load within up to 24 hours and expire at local midnight the day after loading. Redeem through the app or bk.com at participating US restaurants; delivery excluded. No purchase necessary to play and purchase does not increase odds."
     },
     {
       "id": "jimmybar-free-taster-4pack",
