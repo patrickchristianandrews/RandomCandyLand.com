@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T21:02:28.000Z",
+  "updatedAt": "2026-12-28T21:57:01.000Z",
   "offers": [
+    {
+      "id": "dc-anacostia-kwanzaa-drum-workshop-20261229",
+      "title": "Washington, DC — free Kwanzaa found-object drum-making workshop at Anacostia Community Museum (Dec. 29, noon–2 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Smithsonian Anacostia Community Museum",
+      "description": "Tuesday, December 29, 2026, noon–2:00 p.m. Eastern at the Anacostia Community Museum, Washington, DC. Artist Rain Young leads a hands-on Ujamaa-inspired workshop transforming found objects into a handmade drum; materials are provided. Free admission.",
+      "url": "https://my.si.edu/events/kwanzaa-at-acm-ujamaa---drum-making-workshop-212801694",
+      "sourceUrl": "https://my.si.edu/events/kwanzaa-at-acm-ujamaa---drum-making-workshop-212801694",
+      "source": "Smithsonian official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free drop-in workshop; materials provided",
+      "terms": "Tuesday, December 29, 2026, 12:00–2:00 p.m. Eastern at the Anacostia Community Museum, Washington, DC. Artist Rain Young leads a hands-on workshop inspired by Ujamaa (Cooperative Economics), making a drum from found objects; materials are provided. Smithsonian lists admission as free. The listing does not specify advance registration, age limits, or capacity; check the official event page before travel. Parking and transit costs are not included. No purchase required.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-hirshhorn-let-there-be-light-tour-20261229",
+      "title": "Washington, DC — free Hirshhorn guided tour: Let There Be Light (Dec. 29, 11:30 a.m.–12:30 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Hirshhorn Museum and Sculpture Garden",
+      "description": "Tuesday, December 29, 2026, 11:30 a.m.–12:30 p.m. Eastern. Join a free guided tour exploring how artists use light as a medium at the Hirshhorn Museum in Washington, DC. Meet the Gallery Guide in the lobby; registration is not required.",
+      "url": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
+      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
+      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free guided museum tour; no registration",
+      "terms": "Tuesday, December 29, 2026, 11:30 a.m.–12:30 p.m. Eastern at the Hirshhorn Museum and Sculpture Garden, Independence Ave SW & 7th St SW, Washington, DC. Free guided experience focused on Let There Be Light: Light as an Artist’s Medium. Meet the Gallery Guide in the lobby. The museum states registration is not required. Groups of 10 or more should request a guided experience in advance. Capacity and parking fees are not specified; confirm visitor guidance before travel. No purchase required.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "rva-belmont-library-noon-years-eve-20261231",
       "title": "Richmond, VA — free Belmont Library Noon Year's Eve party for ages 2–5 (Dec. 31, noon–12:45 p.m.)",
