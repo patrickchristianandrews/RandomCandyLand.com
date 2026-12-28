@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T00:57:02.000Z",
+  "updatedAt": "2026-12-28T02:01:19.000Z",
   "offers": [
+    {
+      "id": "pilot-weekly-free-drink-20270228",
+      "title": "Pilot Flying J — free drink every week in the app through February 28",
+      "category": "Food",
+      "brand": "Pilot Flying J",
+      "description": "Claim one free drink each week in the Pilot app from December 1, 2026 through February 28, 2027. Select the weekly drink offer in the app and redeem at a participating Pilot or Flying J location.",
+      "url": "https://pilotcompany.com/pilot-app",
+      "sourceUrl": "https://apps.apple.com/us/app/pilot/id474259675",
+      "source": "Pilot Flying J app listing; promotion also listed by Slickdeals Freebies",
+      "costType": "No purchase",
+      "region": "Participating Pilot and Flying J locations in the United States",
+      "expiration": "2027-02-28",
+      "checkedAt": "2026-12-27",
+      "status": "Active — app promotion listed",
+      "terms": "One free drink per app user per week; claim the current weekly offer in the Pilot app before redeeming at a participating US Pilot or Flying J location. No purchase or credit card required according to the public offer listing. Eligible drink choices and each week's claim window are shown in the app and may vary. No checkout testing."
+    },
     {
       "id": "port-comedy-captains-quarters-20261228",
       "title": "Free Captain's Quarters comedy showcase at The Port — December 28",
@@ -88,22 +104,6 @@
         "2026-12-27"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "great-american-cookies-cookie-week-20270104",
-      "title": "Great American Cookies: free chocolate chip or sugar cookie January 4–8",
-      "category": "Food",
-      "brand": "Great American Cookies",
-      "description": "Join the free Great American Cookies Rewards program through the app or online and receive one free Original Chocolate Chip or Sugar Cookie during Cookie Week, January 4–8, 2027. Existing members should find the offer in the app.",
-      "url": "https://www.greatamericancookies.com/rewards/",
-      "sourceUrl": "https://www.greatamericancookies.com/rewards/",
-      "source": "Great American Cookies official Rewards page",
-      "costType": "Eligibility required",
-      "region": "United States; participating locations",
-      "expiration": "2027-01-08",
-      "checkedAt": "2026-12-27",
-      "status": "Upcoming — listed by provider",
-      "terms": "Download the Great American Cookies and Marble Slab Creamery app and join the free loyalty program, or sign up online; members should find the one-time free cookie offer in the app. Redeem in-store, online or in-app January 4–8, 2027. Participating locations only; age 13+; one-time use; cannot combine with other special offers. No purchase is stated as required for this Cookie Week offer. Confirm local participation. No checkout testing."
     },
     {
       "id": "atom-artificial-free-ticket-artfree-20270110",
@@ -752,16 +752,16 @@
       "title": "Free chocolate chip or sugar cookie — Cookie Week January 4–8",
       "category": "Food",
       "brand": "Great American Cookies",
-      "description": "January 4–8, 2027: join the free rewards program or open your existing account to redeem one Original Chocolate Chip or Sugar Cookie at participating stores.",
+      "description": "January 4–8, 2027: join the free Great American Cookies and Marble Slab Creamery rewards program in the app or online, or open an existing member account, to redeem one free Original Chocolate Chip or Sugar Cookie at participating locations.",
       "url": "https://www.greatamericancookies.com/rewards/",
       "sourceUrl": "https://www.greatamericancookies.com/rewards/",
       "source": "Great American Cookies",
       "costType": "Eligibility required",
       "region": "US participating locations",
       "expiration": "2027-01-08",
-      "checkedAt": "2026-12-24",
-      "status": "Listed by provider",
-      "terms": "One use per member; redeem in-store, online or in-app. No purchase stated; rewards membership required, individuals over age 13 eligible. Optional delivery fees may apply; checkout not tested."
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — listed by provider",
+      "terms": "Join the free rewards program or sign in; find the one-time Cookie Week offer in the app/account and redeem in-store, online or in-app January 4–8, 2027. Participating locations only; age 13+; one-time use; cannot combine with other special offers. No purchase is stated as required for this offer. Confirm local participation. Taxes or optional delivery fees may apply. No checkout testing."
     },
     {
       "id": "virginia-beach-lego-shipbuilding-20270130",
@@ -2711,9 +2711,9 @@
       "costType": "No purchase",
       "region": "Virginia Beach, VA",
       "expiration": "2027-01-01",
-      "checkedAt": "2026-12-05",
-      "status": "Listed by provider",
-      "terms": "Free public main event and garage parking; optional paid VIP experience and food. Organizer calendar lists 7 p.m.–midnight, announcement states festivities start at 6 p.m. Outdoor entertainment may be canceled in bad weather. Capacity and registration requirements not specified.",
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — reconfirmed on organizer event page",
+      "terms": "Free public main event at Town Center Fountain Plaza; festivities begin at 6 p.m. ET, with DJ Melody 7–9 p.m., DJ A1 9–9:30 p.m., Rocky 7 9:30–10:30 p.m., DJ A1 10:30–11 p.m., and Big Boi 11 p.m.–12:15 a.m. Optional paid 21+ VIP party and food are extras. Town Center parking/garages are listed as free by the venue. Outdoor entertainment may be canceled in inclement weather; check organizer updates. Capacity and registration requirements for general admission are not specified.",
       "eventDates": [
         "2026-12-31",
         "2027-01-01"
@@ -2997,19 +2997,19 @@
     },
     {
       "id": "mcdonalds-weekly-free-fries-20261231",
-      "title": "McDonald's — free medium fries with $1 purchase weekly",
+      "title": "McDonald's — free medium fries with $1+ purchase weekly through March 31, 2027",
       "category": "Food",
       "brand": "McDonald's",
-      "description": "Free medium fries with a minimum $1 qualifying purchase, once weekly.",
+      "description": "Get one free medium fries with a qualifying purchase of $1 or more, once per week, through March 31, 2027. Opt into MyMcDonald's Rewards and claim the offer in the app at a participating restaurant.",
       "url": "https://www.mcdonalds.com/us/en-us/deals.html",
       "sourceUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
       "source": "McDonald's official Deals page",
       "costType": "Purchase required",
       "region": "Participating US restaurants",
-      "expiration": "2026-12-31",
+      "expiration": "2027-03-31",
       "checkedAt": "2026-12-27",
-      "status": "Listed by provider",
-      "terms": "Opt into MyMcDonald's Rewards and claim the free medium fries deal in the app with a qualifying purchase of $1 or more. Valid once per week through December 31, 2026 at participating US restaurants. Excludes tax and McDelivery. One deal per person per visit; offer must be visible in the app. No universal promo code. Checkout not tested."
+      "status": "Active — listed by provider",
+      "terms": "Official McDonald's Deals page lists free medium Fries with a $1+ purchase, valid once per week through March 31, 2027. Opt into MyMcDonald's Rewards and claim the offer in the app; participating US restaurants only. Excludes tax and McDelivery. One deal per person per visit; availability and participation may vary by location. No universal promo code. Checkout not tested."
     },
     {
       "id": "jimmy-johns-first-reward-sandwich",
