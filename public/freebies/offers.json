@@ -2,6 +2,38 @@
   "updatedAt": "2026-12-28T02:01:19.000Z",
   "offers": [
     {
+      "id": "shake-shack-bogo-single-shackburger-20261231",
+      "title": "Shake Shack BOGO Single ShackBurger — code OURTREAT through December 31",
+      "category": "BOGO",
+      "brand": "Shake Shack",
+      "description": "Buy two Single ShackBurgers in one qualifying order and get one free with public code OURTREAT. At equal prices this is 50% off the two-burger subtotal, with savings capped at $9.99 per order.",
+      "url": "https://shakeshack.com/national-regional-offers",
+      "sourceUrl": "https://shakeshack.com/national-regional-offers",
+      "source": "Shake Shack official National and Regional Offers terms",
+      "costType": "Purchase required",
+      "region": "Participating Shake Shack locations in the 48 contiguous United States",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-27",
+      "status": "Active — official promotion terms",
+      "terms": "Add at least two Single ShackBurgers to a qualifying order placed at an in-Shack kiosk or through the official Shake Shack app/site for pickup or delivery; enter uppercase code OURTREAT at checkout. One free Single ShackBurger per order; maximum savings $9.99. Valid for orders fulfilled December 15–31, 2026, while supplies last. Excludes drive-thru and third-party delivery; excludes airports, stadiums, arenas, travel plazas, museums and casinos except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No doubles, triples or paid add-ons such as avocado or bacon. Taxes, delivery fees, service fees and other fees remain payable. Cannot combine with other offers. Checkout not tested."
+    },
+    {
+      "id": "jimmybar-free-taster-4pack",
+      "title": "Free JiMMYBAR! protein + creatine bar 4-pack for first-time tasters",
+      "category": "Samples",
+      "brand": "JiMMYBAR!",
+      "description": "Request a complimentary 4-pack of JiMMYBAR! protein + creatine bars directly from the brand. Complete the taste-tester form; first-time tasters only, while supplies last.",
+      "url": "https://jimmybars.com/pages/taste-tester",
+      "sourceUrl": "https://jimmybars.com/pages/taste-tester",
+      "source": "JiMMYBAR! official taste-tester page",
+      "costType": "Eligibility required",
+      "region": "Continental United States",
+      "expiration": "While supplies last",
+      "checkedAt": "2026-12-27",
+      "status": "Active — request form listed by brand",
+      "terms": "One free 4-pack per person and household, while supplies last; continental US only. First-time tasters only, age 18+. Complete the form with name, email, phone for shipping updates and shipping address, indicate whether you have tried JiMMYBAR! before, and submit. No purchase necessary. Flavor may vary. Allergen information is on packaging. No checkout testing."
+    },
+    {
       "id": "pilot-weekly-free-drink-20270228",
       "title": "Pilot Flying J — free drink every week in the app through February 28",
       "category": "Food",
