@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T14:01:00.000Z",
+  "updatedAt": "2026-12-28T14:02:00.000Z",
   "offers": [
+    {
+      "id": "mcdonalds-free-medium-fries-1plus-weekly-20270331",
+      "title": "McDonald’s — free medium fries with $1+ purchase in the app (once weekly)",
+      "category": "Food",
+      "brand": "McDonald’s",
+      "description": "Opt in to MyMcDonald’s Rewards in the app and get one free medium order of World Famous Fries with a $1 minimum purchase once per week at participating US restaurants. Valid through March 31, 2027.",
+      "url": "https://www.mcdonalds.com/us/en-us/deals.html",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/deals.html",
+      "source": "McDonald’s official US Deals and Offers page",
+      "costType": "Purchase required",
+      "region": "Participating McDonald’s restaurants in the United States",
+      "expiration": "2027-03-31",
+      "checkedAt": "2026-12-28",
+      "status": "Active — app and MyMcDonald’s Rewards opt-in required; once weekly",
+      "terms": "Download/open the McDonald’s app, opt in to MyMcDonald’s Rewards, find the free medium Fries deal in Deals and redeem with a qualifying purchase of at least $1. Valid once per week through March 31, 2027 at participating McDonald’s restaurants. Tax excluded. Not valid on McDelivery. Prices and participation may vary by restaurant; delivery and other fees may apply to other order components. Confirm the offer appears in the app for the selected restaurant before ordering. Not checkout-tested."
+    },
     {
       "id": "burger-king-snoopys-holiday-hangout-instant-win-20261231",
       "title": "Burger King — daily chance to win free food or Crowns in Snoopy’s Holiday Hangout",
