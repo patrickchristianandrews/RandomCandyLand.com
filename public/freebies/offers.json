@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-27T21:59:14.000Z",
+  "updatedAt": "2026-12-28T00:03:38.000Z",
   "offers": [
+    {
+      "id": "virginia-beach-thoroughgood-house-free-tours",
+      "title": "Free guided tours of Virginia Beach's historic Thoroughgood House",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums",
+      "description": "Tour the nearly 300-year-old Thoroughgood House at 1636 Parish Road, Virginia Beach, VA 23455. The City lists regular public hours Thursday–Saturday 10 a.m.–4 p.m. and Sunday 1–5 p.m.; walk-ups are welcome, with reservations encouraged.",
+      "url": "https://culture.virginiabeach.gov/",
+      "sourceUrl": "https://virginiabeach.gov/connect/blog/history-lunch-and-learns",
+      "source": "City of Virginia Beach — History Museums visitor information",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by city; confirm tour availability",
+      "terms": "Free guided tours. Public hours listed as Thursday–Saturday 10 a.m.–4 p.m. and Sunday 1–5 p.m.; hours or access may vary by date. Walk-ups welcome, reservations encouraged. Groups of 10 or more should give at least 24–48 hours notice by phone or email. Parking costs not specified. Check the city event/registration page before visiting.",
+      "eventWeekdays": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "virginia-beach-francis-land-house-free-tours",
+      "title": "Free guided tours of Virginia Beach's historic Francis Land House",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums",
+      "description": "Explore the 18th-century Francis Land House with a free guided tour at 3131 Virginia Beach Boulevard, Virginia Beach, VA 23452. The City lists regular public hours Thursday–Saturday 10 a.m.–4 p.m. and Sunday 1–5 p.m.; walk-ups are welcome, with reservations encouraged.",
+      "url": "https://culture.virginiabeach.gov/",
+      "sourceUrl": "https://virginiabeach.gov/connect/blog/history-lunch-and-learns",
+      "source": "City of Virginia Beach — History Museums visitor information",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-27",
+      "status": "Listed by city; confirm tour availability",
+      "terms": "Free guided tours. Public hours listed as Thursday–Saturday 10 a.m.–4 p.m. and Sunday 1–5 p.m.; hours or access may vary by date. Walk-ups welcome, reservations encouraged. Groups of 10 or more should give at least 24–48 hours notice by phone or email. Parking costs not specified. Check the city event/registration page before visiting.",
+      "eventWeekdays": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor",
+      "localSuggestion": true
+    },
+    {
+      "id": "ucb-free-asssscat-ny-20261227",
+      "title": "Free ASSSSCAT improv show at UCB New York — December 27",
+      "category": "Comedy tickets",
+      "brand": "Upright Citizens Brigade",
+      "description": "Sunday, December 27, 2026 at 8:30 p.m. ET, UCB NY 14th Street Mainstage, New York City; a free live performance of UCB's signature ASSSSCAT improv show. A livestream ticket is also listed.",
+      "url": "https://ucbcomedy.com/",
+      "sourceUrl": "https://ucbcomedy.com/",
+      "source": "Upright Citizens Brigade official event calendar",
+      "costType": "No purchase",
+      "region": "New York, NY; livestream",
+      "expiration": "2026-12-27",
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — listed by organizer",
+      "terms": "Tickets are free but an online reservation is required. For in-person seating, arrive before 8:25 p.m. ET; seating is first come, first served and late arrival is not guaranteed. Organizer states livestream tickets are also available. No purchase required; availability may change.",
+      "eventDates": [
+        "2026-12-27"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "great-american-cookies-cookie-week-20270104",
       "title": "Great American Cookies: free chocolate chip or sugar cookie January 4–8",
@@ -1887,28 +1955,6 @@
       "setting": "indoor"
     },
     {
-      "id": "virginia-beach-gingerbread-gratitude-20261229",
-      "title": "Free Gingerbread & Gratitude holiday art exhibition",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach Restaurant Association",
-      "description": "See creative gingerbread houses and vote for your favorites at the Atlantic Wildfowl Heritage Museum, 1113 Atlantic Avenue, Virginia Beach. Remaining scheduled dates Dec 23 and 26–27, 10 a.m.–5 p.m. ET; closed Dec 24–25 and Mondays/Tuesdays.",
-      "url": "https://www.dineinvb.com/events/gingerbread-house/",
-      "sourceUrl": "https://www.dineinvb.com/events/gingerbread-house/",
-      "source": "Virginia Beach Restaurant Association",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-21",
-      "status": "active",
-      "terms": "Free admission; holiday hours may vary, call 757-437-8432 before visiting. Limited on-site parking; other parking may cost extra. Reservation, age and capacity requirements not specified.",
-      "eventDates": [
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "grand-rapids-world-of-winter-20270228",
       "title": "Free World of Winter Festival — interactive illuminated outdoor art",
       "category": "Unique experiences",
@@ -1981,7 +2027,6 @@
       "status": "Listed by provider",
       "terms": "Free projection show, general museum admission and parking. Optional café purchases; special Harper retrospective is ticketed Wednesday and Friday evenings and free Thursday evening. Capacity and reservation requirements for the projection not specified.",
       "eventDates": [
-        "2026-12-23",
         "2026-12-30",
         "2027-01-01",
         "2027-01-06",
@@ -2025,8 +2070,6 @@
       "status": "Listed by provider",
       "terms": "Free admission. Reservation, capacity, age restrictions and parking costs not specified. Optional photo contest separate from admission.",
       "eventDates": [
-        "2026-12-26",
-        "2026-12-27",
         "2026-12-30",
         "2026-12-31",
         "2027-01-02",
@@ -2154,12 +2197,6 @@
       "expiration": "2026-12-30",
       "terms": "Free for all ages; optional donations on select nights. Closed Dec 24–25. No reservation requirement stated.",
       "eventDates": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30"
@@ -2206,13 +2243,6 @@
       "expiration": "2027-01-03",
       "terms": "Free admission, no reservations, optional donations. Limited parking; weather cancellations possible. Organizer gives conflicting Christmas Day information; confirm before visiting that day.",
       "eventDates": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
@@ -2240,9 +2270,6 @@
       "status": "Listed by provider",
       "terms": "No tickets required. Library admission is free; suggested $15 donation is optional. Food and drinks sold separately. Film titles, capacity, parking charges and screening end times not confirmed.",
       "eventDates": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
         "2026-12-29",
         "2026-12-30"
       ],
@@ -2266,31 +2293,6 @@
       "setting": "mixed",
       "localSuggestion": false,
       "eventDates": [
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
@@ -2316,16 +2318,6 @@
       "status": "Listed by provider",
       "terms": "Free admission and parking; optional art and gifts cost extra. Holiday hours may differ; confirm with venue. MRAA exhibition ends December 26; other exhibitions through January 16 unless otherwise noted. No reservation stated.",
       "eventDates": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
         "2026-12-29",
         "2026-12-30"
       ],
@@ -2521,31 +2513,6 @@
       "setting": "indoor"
     },
     {
-      "id": "dc-folger-games-202612",
-      "title": "Free games and puzzles in Folger’s historic Reading Room",
-      "category": "Unique experiences",
-      "brand": "Folger Shakespeare Library",
-      "description": "Play board games and solve puzzles in the decorated Reading Room, normally reserved for researchers. Washington, DC; Dec 20, 22, 23, 24, 26 and 27, 11am–6pm ET except Dec 24 closes at 3pm.",
-      "url": "https://www.folger.edu/whats-on/family-games-and-puzzles-frost-fair/",
-      "sourceUrl": "https://www.folger.edu/whats-on/family-games-and-puzzles-frost-fair/",
-      "source": "Folger Shakespeare Library",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-13",
-      "status": "Listed by provider",
-      "terms": "Free drop-in admission, no tickets required; all ages. No food; covered drinks permitted. Optional shop purchases. Capacity and parking costs not specified.",
-      "eventDates": [
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "setting": "indoor"
-    },
-    {
       "id": "hrc-trans-rights-bumper-sticker",
       "title": "Free HRC trans rights bumper sticker",
       "category": "Free samples",
@@ -2629,9 +2596,6 @@
       "status": "active",
       "terms": "Free in-person admission per presenting organization. Registration, capacity and parking charges not specified; confirm schedule with venue. Museum website blocked automated access.",
       "eventDates": [
-        "2026-12-09",
-        "2026-12-16",
-        "2026-12-23",
         "2026-12-30"
       ],
       "setting": "indoor"
@@ -2709,14 +2673,6 @@
       "status": "Listed by provider",
       "terms": "Free and open to all; no tickets or reservations required. Closed Christmas Day. Food and market purchases optional. Flashing lights; steep and narrow trail sections. Parking fees and capacity not specified.",
       "eventDates": [
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-24",
-        "2026-12-26",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02"
@@ -2756,42 +2712,19 @@
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2027-01-01",
-      "checkedAt": "2026-12-05",
-      "status": "Provider listing",
-      "terms": "Free daily programs per official release indexed December 5; registration, capacity and parking costs not confirmed. Direct page could not be opened.",
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — confirmed by organizer",
+      "terms": "Free daily programs, noon–2 p.m. ET, December 26, 2026–January 1, 2027. Registration is requested/recommended; available space is first come, first served. Materials are provided for workshops, designed for all ages. Daily program themes and activities vary; see the organizer schedule. Parking costs not specified. Confirm any changes before travel.",
       "eventStart": "2026-12-26",
-      "eventEnd": "2027-01-01"
-    },
-    {
-      "id": "sf-nights-of-wonder-2026",
-      "title": "Free Nights of Wonder — Pyramid of Light holiday festival",
-      "category": "Unique experiences",
-      "brand": "Nights of Wonder",
-      "description": "Holiday lights beneath redwoods, live music, market and seasonal programming at Redwood Park, Transamerica Pyramid Center, San Francisco. December 10–27, Thursday–Sunday, 6–9 p.m. Pacific.",
-      "url": "https://www.nightsofwonder.com/",
-      "sourceUrl": "https://www.nightsofwonder.com/",
-      "source": "Nights of Wonder official organizer",
-      "costType": "No purchase",
-      "region": "San Francisco, CA",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-05",
-      "status": "Provider listing",
-      "terms": "Free admission; RSVP via organizer site. Market purchases extra. Separate late-night programming is 21+. Parking, capacity and RSVP availability not confirmed.",
+      "eventEnd": "2027-01-01",
       "eventDates": [
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "setting": "outdoor"
+      "setting": "indoor"
     },
     {
       "checkedAt": "2026-12-03",
@@ -2826,36 +2759,6 @@
       "terms": "Free viewing of the building projection; parking costs and reservation requirements not specified by organizer.",
       "eventStart": "2026-12-04",
       "eventEnd": "2027-01-04",
-      "setting": "outdoor"
-    },
-    {
-      "id": "winter-garden-projection-show-202612",
-      "title": "Free animated holiday projection show and street performers",
-      "category": "Unique experiences",
-      "brand": "City of Winter Garden",
-      "description": "December 4, 5, 6, 11, 12, 13, 18, 19, 20, 26 and 27, 6–9 p.m. ET, City Hall, 300 W. Plant Street. A 25-minute animated light show synchronized to music repeats throughout the evening, with downtown street entertainment.",
-      "url": "https://www.wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026",
-      "sourceUrl": "https://www.wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026",
-      "source": "City of Winter Garden",
-      "costType": "No purchase",
-      "region": "Winter Garden, FL",
-      "expiration": "2026-12-27",
-      "checkedAt": "2026-12-03",
-      "status": "Listed by provider",
-      "terms": "Free outdoor admission. Optional purchases extra; parking and capacity details not specified in event listing.",
-      "eventDates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-26",
-        "2026-12-27"
-      ],
       "setting": "outdoor"
     },
     {
@@ -3136,9 +3039,6 @@
       "status": "Active",
       "terms": "Free admission ticket listed; advance reservation strongly recommended. Optional cocktail package costs $18.15; not required. Age limits, parking costs and remaining ticket inventory not confirmed. No checkout testing.",
       "eventDates": [
-        "2026-12-02",
-        "2026-12-09",
-        "2026-12-16",
         "2026-12-30"
       ],
       "setting": "indoor"
