@@ -2,6 +2,26 @@
   "updatedAt": "2026-12-28T00:57:02.000Z",
   "offers": [
     {
+      "id": "port-comedy-captains-quarters-20261228",
+      "title": "Free Captain's Quarters comedy showcase at The Port — December 28",
+      "category": "Comedy tickets",
+      "brand": "The Port Comedy Club",
+      "description": "Monday, December 28, 2026 at 8:00 p.m. ET (doors 7:30 p.m.), The Port Comedy Club, 813 S. Broadway, Baltimore, Maryland. A free showcase featuring the club's regular comics, some seen at DC Improv, The Stand and Laugh Factory.",
+      "url": "https://wl.eventim.us/event/Captains-Quarters/697057?afflky=ThePortComedyClub",
+      "sourceUrl": "https://wl.eventim.us/event/Captains-Quarters/697057?afflky=ThePortComedyClub",
+      "source": "The Port Comedy Club — official ticketing/event listing",
+      "costType": "No purchase",
+      "region": "Baltimore, MD",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-27",
+      "status": "Upcoming — free online tickets listed",
+      "terms": "Reserve the $0 admission ticket online in advance; walk-ups without a reserved ticket are charged a $5 cover. 21+; valid ID required. Doors open 7:30 p.m.; show begins 8:00 p.m. No food or drink minimum is stated; venue does not serve food and outside drinks are prohibited. Taxes may be added at checkout. Availability is limited and can change; no checkout testing.",
+      "eventDates": [
+        "2026-12-28"
+      ],
+      "setting": "indoor"
+    },
+    {
       "id": "virginia-beach-thoroughgood-house-free-tours",
       "title": "Free guided tours of Virginia Beach's historic Thoroughgood House",
       "category": "Unique experiences",
