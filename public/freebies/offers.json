@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:00:00.000Z",
+  "updatedAt": "2026-12-28T14:01:00.000Z",
   "offers": [
     {
       "id": "burger-king-snoopys-holiday-hangout-instant-win-20261231",
@@ -798,22 +798,6 @@
       "checkedAt": "2026-12-28",
       "status": "Active — official Subway gift card promotion",
       "terms": "Purchase a $50 Subway gift card through the official gift card page by December 31, 2026. Subway advertises one free Footlong for every $50 gift card purchased. Review linked Gift Card Terms & Conditions for reward delivery, eligible Footlongs, redemption deadline, participating locations and exclusions before purchasing; those detailed mechanics were not fully visible in the public offer excerpt. Taxes may apply to food redemption; gift card purchase is required. No checkout testing."
-    },
-    {
-      "id": "gog-memoria-free-game-20261228",
-      "title": "GOG — The Dark Eye: Memoria free to keep through December 28",
-      "category": "Digital games",
-      "brand": "GOG",
-      "description": "Claim The Dark Eye: Memoria, a DRM-free point-and-click fantasy adventure, at no cost and keep it in your GOG library. The giveaway ends December 28, 2026 at 16:00 EET (09:00 Eastern).",
-      "url": "https://www.gog.com/en/game/memoria",
-      "sourceUrl": "https://www.gog.com/en/game/memoria",
-      "source": "GOG official Memoria product giveaway page",
-      "costType": "Eligibility required",
-      "region": "GOG storefront; account and regional availability apply",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Active — free claim confirmed on GOG; ends December 28 at 9 a.m. US Eastern",
-      "terms": "Open the GOG giveaway page, select Get it Free and sign in to a GOG account to add the game to the library before the promotion ends December 28, 2026 at 16:00 EET (09:00 US Eastern). Public reports indicate opting in to GOG marketing communications may be required during claim; review the live claim flow. Once claimed, the game is DRM-free and remains in the library. No payment required. Regional availability is subject to GOG storefront terms; no checkout testing."
     },
     {
       "id": "cava-free-pita-chips-rewards-20261228",
