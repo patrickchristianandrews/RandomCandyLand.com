@@ -96,21 +96,21 @@ export const pages = [
     "/deals/",
     "Candy Cart | Hot Deal Picks",
     "Browse recently reported Candy Cart deals. Compare featured offers, open the full deal catalog and find retailer ad previews.",
-    "Browse reported holiday deal highlights",
+    "Browse reported deal highlights",
     "Start with featured offers, then open the full catalog for category filters and upcoming promotions. Check the retailer's current price, seller, delivery and promotion dates before purchasing."
   ],
   [
     "/deals/all/",
     "Candy Cart Deal Catalog | Search by Category",
     "Search the Candy Cart deal catalog by product or category. Filter reported offers, save favorites and compare upcoming sales.",
-    "Search the complete holiday deal catalog",
+    "Search the complete deal catalog",
     "Filter cataloged offers by product and category, save favorites and compare upcoming sale windows. Reported deal prices can change; follow the source and retailer links for current terms."
   ],
   [
     "/deals/ad-scans/",
     "Retailer Ads & Circulars",
     "Find retailer ad previews, retailer circulars and official sale pages. Search by store and follow publisher links to check offers and dates.",
-    "Find a retailer's holiday ad or sale preview",
+    "Find a retailer's ad or sale preview",
     "Search by store and distinguish published ad scans from weekly circulars and official sale pages. Open the original source to inspect offer dates, exclusions and availability."
   ],
   [
