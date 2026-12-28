@@ -2,6 +2,28 @@
   "updatedAt": "2026-12-28T02:01:19.000Z",
   "offers": [
     {
+      "id": "rva-second-studio-exhibition-20270102",
+      "title": "Free Richmond art exhibition — The Second Studio: Personal Practices of Art Educators",
+      "category": "Unique experiences",
+      "brand": "Universal Arts Teaching Gallery",
+      "description": "A group exhibition featuring seven Richmond-area art educators working across painting, textiles, encaustic, fibers and sculpture. The show explores how working teachers sustain their own creative practices. Universal Arts Teaching Gallery, 120 N. 18th Street, Richmond, VA 23223. Confirmed public hours: December 31, 2026, January 1 and 2, 2027, noon–6 p.m. ET.",
+      "url": "https://universalartsrva.com/",
+      "sourceUrl": "https://calendar.richmondcultureworks.org/events/the-second-studio-personal-practices-of-art-educators/",
+      "source": "Universal Arts Teaching Gallery official exhibition page; Richmond CultureWorks event listing",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-27",
+      "status": "Open — confirmed upcoming gallery dates",
+      "terms": "Free admission. No registration requirement stated. Gallery hours are Thursday, Friday and Saturday noon–6 p.m.; the remaining confirmed dates during this run are Dec. 31, 2026, Jan. 1 and Jan. 2, 2027. Venue address 120 North 18th Street, Richmond, VA 23223. Parking is on the northwest corner of 18th and Grace Street; fees not specified. Wheelchair-accessible facility and bathroom; audio descriptions are listed by the event calendar.",
+      "eventDates": [
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "setting": "indoor"
+    },
+    {
       "id": "bk-snoopy-holiday-hangout-20261231",
       "title": "Burger King Snoopy's Holiday Hangout — daily chance to win free food or Crowns",
       "category": "Giveaways",
