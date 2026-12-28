@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T07:04:00.000Z",
+  "updatedAt": "2026-12-28T07:06:00.000Z",
   "offers": [
+    {
+      "id": "dc-national-zoolights-20270103",
+      "title": "Washington, DC — free ZooLights at the Smithsonian National Zoo",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Zoo",
+      "description": "A free evening holiday display across the zoo featuring more than one million lights, live music, winter-themed treats and activities. Confirmed remaining dates are December 28–30, 2026 and January 2–3, 2027.",
+      "url": "https://nationalzoo.si.edu/events/zoolights",
+      "sourceUrl": "https://nationalzoo.si.edu/sites/default/files/2026-12/Sensory-Friendly_Tip_Sheet_for_ZooLights_2026.pdf",
+      "source": "Smithsonian National Zoo official 2026 ZooLights visitor guide",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming/current — free event on select dates",
+      "terms": "The Smithsonian National Zoo's 2026 sensory-friendly visitor guide describes ZooLights as a free holiday event. Confirmed remaining dates: December 28, 29 and 30, 2026, and January 2 and 3, 2027. Evening hours are 5–9 p.m. Monday–Saturday and 5–8 p.m. Sunday. The display includes more than one million lights, live music, winter-themed treats and activities. Check the official ZooLights page for current entry, capacity, accessibility and weather updates before traveling. Parking and any optional purchases may cost extra. No purchase required.",
+      "eventDates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "dc-nmaahc-kwanzaa-week-20270101",
       "title": "Washington, DC — free Kwanzaa week at NMAAHC with daily programs and Jan. 1 live music",
