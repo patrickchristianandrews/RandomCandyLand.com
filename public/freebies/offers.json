@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-28T20:01:00.000Z",
+  "updatedAt": "2026-12-28T21:02:28.000Z",
   "offers": [
+    {
+      "id": "target-wellness-discovery-kit-20270102",
+      "title": "Target — free Wellness Discovery sample kit at participating stores (Jan. 2, noon–4 p.m.)",
+      "category": "Samples",
+      "brand": "Target",
+      "description": "Saturday, January 2, 2027, noon–4 p.m. local time at most participating Target stores. Pick up one free Wellness Discovery giveaway kit featuring samples from brands including up&up, Clean Simple Eats and Create. Ages 18+; limit one per guest; while supplies last. Check the official Target store-events page for participating locations before visiting.",
+      "url": "https://www.target.com/c/store-events/-/N-4z3o1",
+      "sourceUrl": "https://www.target.com/c/store-events/-/N-4z3o1",
+      "source": "Target store-events page; event details corroborated by The Krazy Coupon Lady and The Freebie Guy on Dec. 28",
+      "costType": "No purchase",
+      "region": "United States — most participating Target stores; verify local participation",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free in-store sample kit; age 18+; limited quantities",
+      "terms": "Saturday, January 2, 2027, 12:00–4:00 p.m. local time at most participating Target stores. Request one free Wellness Discovery giveaway kit featuring samples from up&up, Clean Simple Eats, Create and other wellness brands. Age 18+; limit one kit per guest; while supplies last. Check Target's official store-events page and confirm local participation before making a trip. No purchase is required for the giveaway kit. A separate 10% Target Circle bonus applies to select wellness purchases; that purchase discount is optional and not part of the free kit. The Target event page could not be independently opened during this check; details were corroborated by current KCL and Freebie Guy listings. No checkout testing."
+    },
+    {
+      "id": "rva-stony-point-noon-years-eve-20261231",
+      "title": "Richmond, VA — free Noon Year's Eve at Stony Point Fashion Park (Dec. 31, 11 a.m.–1 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Stony Point Fashion Park",
+      "description": "Thursday, December 31, 2026, 11:00 a.m.–1:00 p.m. Eastern in Triangle Park at Stony Point Fashion Park, 9200 Stony Point Parkway, Richmond, VA 23235. Family-friendly midday New Year celebration with music, games, giveaways and a countdown just before noon. General event admission is listed as free; some activities may have additional fees.",
+      "url": "https://www.shopstonypoint.com/events/new-years-eve/",
+      "sourceUrl": "https://www.shopstonypoint.com/events/new-years-eve/",
+      "source": "Stony Point Fashion Park official event page; free admission and optional-fee note cross-checked against Richmond event calendar",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free event admission; some activities may cost extra",
+      "terms": "Thursday, December 31, 2026, 11:00 a.m.–1:00 p.m. Eastern in Triangle Park at Stony Point Fashion Park, 9200 Stony Point Parkway, Richmond, VA 23235. The organizer describes music, games, giveaways and a countdown just before noon. A Richmond event calendar lists the event as free and notes some activities may have additional fees; treat paid extras separately from free general admission. No advance registration requirement is stated on the organizer page. Parking and capacity details are not stated. Confirm event details before travel. No purchase required for general admission.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "outdoor"
+    },
     {
       "id": "nyc-lincoln-center-mayers-family-music-festival-20270116",
       "title": "New York, NY — free Mayers Consulting Family Music Festival at Lincoln Center (Jan. 16, 2 p.m.)",
@@ -848,46 +884,6 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-hirshhorn-highlights-tour-20261228",
-      "title": "Washington, DC — free Hirshhorn Highlights guided museum tour",
-      "category": "Unique experiences",
-      "brand": "Hirshhorn Museum and Sculpture Garden",
-      "description": "December 28, 2026, 2:30–3:30 p.m. ET. Join a Gallery Guide in the Hirshhorn lobby for a free guided tour of selected works and current exhibitions, with close looking and conversation about contemporary art.",
-      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-28/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-28/",
-      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Today — free guided tour; no registration required",
-      "terms": "Free; registration is not required. Meet the Gallery Guide in the Hirshhorn Lobby. December 28, 2026, 2:30–3:30 p.m. ET. Groups of 10 or more should request a separate guided experience. Accessibility accommodations can be requested from the museum; parking fees are not specified. No purchase required.",
-      "eventDates": [
-        "2026-12-28"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-african-art-museum-experience-kwanzaa-20261228",
-      "title": "Washington, DC — free Experience Kwanzaa! art workshop and scavenger hunt",
-      "category": "Unique experiences",
-      "brand": "National Museum of African Art",
-      "description": "December 28, 2026, 11 a.m.–3 p.m. ET at the National Museum of African Art, 950 Independence Avenue SW, Washington, DC. Drop in to create a vision board about collective community work, then pick up a scavenger hunt and explore African art through the seven principles of Kwanzaa.",
-      "url": "https://my.si.edu/events/kwanzaa-214215394",
-      "sourceUrl": "https://my.si.edu/events/kwanzaa-214215394",
-      "source": "Smithsonian My Smithsonian official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Today — free drop-in workshop and museum activity",
-      "terms": "Free admission; listed as a drop-in workshop, with no advance registration requirement stated. Event runs 11 a.m.–3 p.m. ET on December 28. Scavenger hunt available from the Visitor Information Desk in the Pavilion. Parking costs are not stated. No purchase required.",
-      "eventDates": [
-        "2026-12-28"
       ],
       "setting": "indoor"
     },
@@ -3432,19 +3428,19 @@
     },
     {
       "id": "richmond-jazz-cafe-dec-2026",
-      "title": "Free Dominion Energy Jazz Café at VMFA",
+      "title": "Richmond, VA — free Dominion Energy Jazz Café: Graystone at VMFA (Dec. 30, 6–8 p.m.)",
       "category": "Unique experiences",
-      "brand": "Richmond Jazz Society",
-      "description": "Live local jazz in the Cochrane Atrium at Virginia Museum of Fine Arts, 200 N Arthur Ashe Blvd, Richmond. December 9, 16, 23 and 30, 6–8 p.m. Eastern.",
-      "url": "https://calendar.richmondcultureworks.org/events/dominion-energy-jazz-cafe/",
+      "brand": "Virginia Museum of Fine Arts / Richmond Jazz Society",
+      "description": "Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern in the Cochrane Atrium at the Virginia Museum of Fine Arts, 200 N. Arthur Ashe Blvd., Richmond, VA. Free live jazz featuring Graystone, with vocals and jazz standards alongside R&B classics. The museum says seating is limited and first-come, first-served; early arrival is strongly recommended.",
+      "url": "https://reservations.vmfa.museum/state/Info.aspx?EventID=128",
       "sourceUrl": "https://calendar.richmondcultureworks.org/events/dominion-energy-jazz-cafe/",
-      "source": "Richmond Jazz Society presenting organization listing",
+      "source": "Richmond CultureWorks date listing, cross-checked against VMFA's official Jazz Café program and event guidance",
       "costType": "No purchase",
       "region": "Richmond, VA",
       "expiration": "2026-12-30",
-      "checkedAt": "2026-12-09",
-      "status": "active",
-      "terms": "Free in-person admission per presenting organization. Registration, capacity and parking charges not specified; confirm schedule with venue. Museum website blocked automated access.",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free admission; limited first-come, first-served seating",
+      "terms": "Free in-person admission. Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern, Cochrane Atrium, Virginia Museum of Fine Arts, 200 N. Arthur Ashe Blvd., Richmond, VA 23220. Richmond CultureWorks lists the Dec. 30 performance; VMFA's official program lists Graystone and says early arrival is strongly recommended because seating is limited and first-come, first-served. No reservation or purchase requirement is stated. No outside alcohol; venue policies apply. Parking charges and capacity are not specified. Confirm last-minute schedule changes with VMFA before travel. No purchase required.",
       "eventDates": [
         "2026-12-30"
       ],
