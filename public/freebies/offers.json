@@ -2,6 +2,38 @@
   "updatedAt": "2026-12-28T06:01:00.000Z",
   "offers": [
     {
+      "id": "veganuary-free-celebrity-cookbook-2027",
+      "title": "Veganuary — free celebrity vegan cookbook, meal plans and 31-day email starter resources",
+      "category": "Digital items",
+      "brand": "Veganuary",
+      "description": "Sign up for the free Veganuary 2027 challenge to receive a celebrity recipe e-cookbook, meal plans, nutrition guides and 31 days of coaching emails. Digital delivery; no purchase or credit card required.",
+      "url": "https://veganuary.com/en-us/",
+      "sourceUrl": "https://veganuary.com/en-us/",
+      "source": "Veganuary official 2027 US campaign and free cookbook signup",
+      "costType": "No purchase",
+      "region": "United States",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-28",
+      "status": "Active — free digital signup",
+      "terms": "Open the official Veganuary US campaign page and select the signup/take-part flow. Provide your name, email and country, choose a start date, and consent to receive campaign emails. The provider says its cookbook, meal plans and 31 days of support are free; no credit card or purchase is required. Marketing/coaching emails are part of the signup; the organizer says users may unsubscribe at any time. Optional donations are not required."
+    },
+    {
+      "id": "quickchek-free-la-colombe-20261228",
+      "title": "QuickChek — free 12 oz La Colombe canned coffee for QC Rewards members (Dec. 28 only)",
+      "category": "Food",
+      "brand": "QuickChek",
+      "description": "QC Rewards members can claim one free 12 oz La Colombe canned coffee on December 28, 2026. This is a one-day in-store or mobile offer at participating QuickChek locations.",
+      "url": "https://quickchek.com/31-days-31-freebies/",
+      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
+      "source": "QuickChek official 31 Days. 31 Freebies. promotion",
+      "costType": "Eligibility required",
+      "region": "Participating QuickChek locations; regional availability varies",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Active today only — QC Rewards membership required",
+      "terms": "Join QC Rewards at no charge, open the QuickChek app, find the December 28 daily freebie under Rewards & Offers, activate it, and redeem in store or on mobile. Offer is for one 12 oz La Colombe can, any variety; limit one per customer for the day. Cannot be combined with other offers; restrictions may apply and supplies may be limited. Valid December 28, 2026 only. Not checkout-tested."
+    },
+    {
       "id": "dc-temple-festival-lights-20270101",
       "title": "Washington, DC area — free Festival of Lights with 500,000+ holiday lights and nightly performances",
       "category": "Unique experiences",
