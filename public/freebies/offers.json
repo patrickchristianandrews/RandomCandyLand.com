@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T14:02:00.000Z",
+  "updatedAt": "2026-12-28T14:58:12.000Z",
   "offers": [
+    {
+      "id": "rva-belmont-noon-years-eve-20261231",
+      "title": "Richmond, VA — free Belmont Branch Noon Year's Eve celebration for ages 2–5 (Dec. 31, noon)",
+      "category": "Events/Attractions",
+      "brand": "Richmond Public Library — Belmont Branch",
+      "description": "December 31, 2026, 12:00–12:45 p.m. EST at Belmont Branch, 3100 Ellwood Avenue, Richmond, VA 23221. Ring in 2027 with dancing, crafts and treats. The library's winter program guide lists this as a free family event for ages 2–5.",
+      "url": "https://rvalibrary.org/wp-content/uploads/2026/11/WhatsHappening-2026-Winter-Final-accessible.pdf",
+      "sourceUrl": "https://rvalibrary.org/wp-content/uploads/2026/11/WhatsHappening-2026-Winter-Final-accessible.pdf",
+      "source": "Richmond Public Library official Winter 2026 program guide; Belmont Branch location information",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free family event; ages 2–5",
+      "terms": "Free event on Thursday, December 31, 2026, 12:00 p.m.–12:45 p.m. Eastern. Richmond Public Library's official Winter 2026 guide describes dancing, crafts and treats for ages 2–5 at Belmont Branch. Venue: 3100 Ellwood Avenue, Richmond, VA 23221. The guide marks programs requiring registration with a pencil icon; this listing is not marked. Confirm details with Belmont Branch at 804-646-1139 before travel. The branch lists a 16-space parking lot and nearby on-street parking; parking availability is not guaranteed. No admission purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "mcdonalds-free-medium-fries-1plus-weekly-20270331",
       "title": "McDonald’s — free medium fries with $1+ purchase in the app (once weekly)",
