@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-28T18:56:43.000Z",
+  "updatedAt": "2026-12-28T20:01:00.000Z",
   "offers": [
+    {
+      "id": "nyc-lincoln-center-mayers-family-music-festival-20270116",
+      "title": "New York, NY — free Mayers Consulting Family Music Festival at Lincoln Center (Jan. 16, 2 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Lincoln Center for the Performing Arts",
+      "description": "Saturday, January 16, 2027 at 2:00 p.m. Eastern, David Rubenstein Atrium, 1887 Broadway, New York, NY. A roughly two-hour family-friendly mini-concert festival featuring award-winning artists with songs, stories, movement and interactive fun. Free general admission, first come, first served; simply show up.",
+      "url": "https://lincolncenter.org/series/lincoln-center-presents/mayers-consulting-family-music-festival-968",
+      "sourceUrl": "https://lincolncenter.org/series/lincoln-center-presents/mayers-consulting-family-music-festival-968",
+      "source": "Lincoln Center official event page",
+      "costType": "No purchase",
+      "region": "New York, NY",
+      "expiration": "2027-01-16",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free general admission; first come, first served",
+      "terms": "Saturday, January 16, 2027 at 2:00 p.m. Eastern at the David Rubenstein Atrium, Lincoln Center, 1887 Broadway, New York, NY 10023. Approximate run time two hours. Free general admission is first come, first served; no ticket or advance reservation is required. A free Fast Track reservation option opens Monday at noon during the week of the event and provides priority entry, but is not required for general admission. Family-friendly musical celebration with mini-concerts by award-winning artists, songs, stories and movement. Capacity is limited by venue space; arrive early. Parking costs are not specified. No purchase required.",
+      "eventDates": [
+        "2027-01-16"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "dc-nmaahc-kwanzaa-pathway-tour-20261230",
+      "title": "Washington, DC — free NMAAHC Kwanzaa Pathway Tour (Dec. 30, 11:30 a.m.–12:30 p.m.)",
+      "category": "Unique experiences",
+      "brand": "National Museum of African American History and Culture",
+      "description": "Wednesday, December 30, 2026, 11:30 a.m.–12:30 p.m. Eastern. Join a free walk-in guided tour exploring the seven principles of Kwanzaa through historical narratives and objects across the museum’s Community and Culture Galleries in Washington, DC.",
+      "url": "https://nmaahc.si.edu/events/kwanzaa-pathway-tour-3",
+      "sourceUrl": "https://nmaahc.si.edu/events/kwanzaa-pathway-tour-3",
+      "source": "National Museum of African American History and Culture official event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free walk-in tour; subject to staff availability",
+      "terms": "Free walk-in guided tour on Wednesday, December 30, 2026, 11:30 a.m.–12:30 p.m. Eastern. Meet at the entrance of Level 3 (L3) at the National Museum of African American History and Culture, Washington, DC. The tour explores seven Kwanzaa principles through historical narratives and objects in the Community Galleries (L3) and Culture Galleries (L4). No registration or purchase is required. The museum notes tours are subject to staff availability and may be cancelled at short notice. Capacity and parking fees are not stated; check the official event page before travel.",
+      "eventDates": [
+        "2026-12-30"
+      ],
+      "setting": "indoor"
+    },
+    {
+      "id": "torchys-bogo-tacos-huddle-20261228",
+      "title": "Torchy’s Tacos — BOGO tacos with code HUDDLE (Dec. 26–28)",
+      "category": "BOGO",
+      "brand": "Torchy’s Tacos",
+      "description": "Through December 28, 2026, buy one taco and get a second taco free at Torchy’s Tacos using public promo code HUDDLE. Add two tacos to an in-restaurant, app or website order and enter HUDDLE at checkout. Limit one BOGO redemption per transaction. This is 50% off the two-taco pair before tax, not a free meal.",
+      "url": "https://torchystacos.com/",
+      "sourceUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
+      "source": "The Krazy Coupon Lady’s Dec. 28 food promo-code roundup, cross-checked against Torchy’s Tacos’ public official social post announcing the Dec. 26–28 offer",
+      "costType": "Purchase required",
+      "region": "United States — Torchy’s Tacos locations; offer announced for any Torchy’s location",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Active today — public code; one BOGO pair per transaction",
+      "terms": "Valid December 26–28, 2026. Add two tacos to an order at a Torchy’s location, in the Torchy’s app or at torchystacos.com, then enter promo code HUDDLE at checkout. One taco is free with the purchase of one taco; limit one BOGO redemption per transaction. The effective discount is 50% on the qualifying two-taco pair before taxes, not 50% off the entire basket. Additional items, taxes and delivery fees are not included. The brand’s public post states the offer is available at any Torchy’s location. Confirm that the discount appears before submitting the order; no checkout testing was performed."
+    },
     {
       "id": "coca-cola-free-sprite-20oz-squad-20261231",
       "title": "Coca-Cola — free 20 oz Sprite mobile coupon (first 115,000; no purchase; through Dec. 31)",
@@ -645,7 +701,7 @@
       "title": "Great American Cookies — free Original Chocolate Chip or Sugar Cookie during Cookie Week (Jan. 4–8)",
       "category": "Food",
       "brand": "Great American Cookies",
-      "description": "Join the Great American Cookies rewards program and claim one free Original Chocolate Chip or Sugar Cookie during Cookie Week, January 4–8, 2027. Valid in store, online or in-app at participating locations.",
+      "description": "January 4–8, 2027: join the free Great American Cookies & Marble Slab Creamery Rewards program or sign in to an existing account to redeem one free Original Chocolate Chip or Sugar Cookie at participating locations. Valid in store, online or in-app; one-time use.",
       "url": "https://www.greatamericancookies.com/rewards/",
       "sourceUrl": "https://www.greatamericancookies.com/rewards/",
       "source": "Great American Cookies official Rewards page",
@@ -653,8 +709,8 @@
       "region": "Participating Great American Cookies locations in the United States",
       "expiration": "2027-01-08",
       "checkedAt": "2026-12-28",
-      "status": "Upcoming — official Cookie Week reward; rewards enrollment required",
-      "terms": "Download the Great American Cookies and Marble Slab Creamery app or sign up online for the rewards program. Existing members should find the offer in their app. Redeem one Original Chocolate Chip or Sugar Cookie in store, online or in-app at participating locations January 4–8, 2027. One-time use. Participation and availability vary by location. The official page does not state a purchase requirement for this Cookie Week reward. No checkout testing."
+      "status": "Upcoming — official Cookie Week reward; participating locations; one-time use",
+      "terms": "Join the free Great American Cookies & Marble Slab Creamery Rewards program through the official app or online sign-up, or sign in if already a member. Find the Cookie Week offer in the account and redeem one Original Chocolate Chip or Sugar Cookie in store, online or in-app January 4–8, 2027. One-time use at participating locations only; participation varies. The official page states no purchase requirement for this Cookie Week offer. Rewards eligibility is age 13+. Cannot combine with other special offers. No checkout testing."
     },
     {
       "id": "dc-nmaahc-kwanzaa-week-20270101",
@@ -890,22 +946,6 @@
         "2027-01-30"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "gac-cookie-week-free-cookie-20270108",
-      "title": "Great American Cookies — free Original Chocolate Chip or Sugar Cookie for Cookie Week (Jan. 4–8)",
-      "category": "Food",
-      "brand": "Great American Cookies",
-      "description": "Join the Great American Cookies & Marble Slab Creamery Rewards program and claim one free Original Chocolate Chip or Sugar Cookie during Cookie Week, January 4–8, 2027. The offer is available to new sign-ups and existing members at participating locations.",
-      "url": "https://www.greatamericancookies.com/rewards/",
-      "sourceUrl": "https://www.greatamericancookies.com/rewards/",
-      "source": "Great American Cookies official Rewards and Cookie Week promotion",
-      "costType": "Eligibility required",
-      "region": "United States — participating Great American Cookies locations",
-      "expiration": "2027-01-08",
-      "checkedAt": "2026-12-27",
-      "status": "Upcoming — free cookie with free rewards enrollment",
-      "terms": "Download the Great American Cookies & Marble Slab Creamery Rewards app or sign up online. New members receive the free cookie offer; existing members should find it in the app. Redeem once in-store, online or in-app at participating locations January 4–8, 2027. No purchase necessary. Members must be over age 13. Location participation varies; confirm the store in the app. Cannot combine with other special offers. No checkout testing."
     },
     {
       "id": "fandango-mr-irrelevant-bogo-20270117",
@@ -1773,22 +1813,6 @@
       ]
     },
     {
-      "id": "great-american-cookies-cookie-week-20270108",
-      "title": "Free chocolate chip or sugar cookie — Cookie Week January 4–8",
-      "category": "Food",
-      "brand": "Great American Cookies",
-      "description": "January 4–8, 2027: join the free Great American Cookies and Marble Slab Creamery rewards program in the app or online, or open an existing member account, to redeem one free Original Chocolate Chip or Sugar Cookie at participating locations.",
-      "url": "https://www.greatamericancookies.com/rewards/",
-      "sourceUrl": "https://www.greatamericancookies.com/rewards/",
-      "source": "Great American Cookies",
-      "costType": "Eligibility required",
-      "region": "US participating locations",
-      "expiration": "2027-01-08",
-      "checkedAt": "2026-12-27",
-      "status": "Upcoming — listed by provider",
-      "terms": "Join the free rewards program or sign in; find the one-time Cookie Week offer in the app/account and redeem in-store, online or in-app January 4–8, 2027. Participating locations only; age 13+; one-time use; cannot combine with other special offers. No purchase is stated as required for this offer. Confirm local participation. Taxes or optional delivery fees may apply. No checkout testing."
-    },
-    {
       "id": "virginia-beach-lego-shipbuilding-20270130",
       "title": "Free Brick by Brick LEGO Shipbuilding festival",
       "category": "Unique experiences",
@@ -2637,22 +2661,6 @@
         "2027-01-21"
       ],
       "setting": "indoor"
-    },
-    {
-      "checkedAt": "2026-12-27",
-      "status": "Listed by provider",
-      "costType": "No purchase",
-      "id": "edible-free-cookie-20261231",
-      "title": "Free cookie at Edible Arrangements",
-      "category": "Food",
-      "brand": "Edible Arrangements",
-      "description": "Visit a participating shop and request one complimentary cookie of any variety. No purchase or public code specified.",
-      "url": "https://www.ediblearrangements.com/pages/promotion-terms-conditions",
-      "sourceUrl": "https://www.ediblearrangements.com/pages/promotion-terms-conditions",
-      "source": "Edible Arrangements",
-      "region": "Nationwide",
-      "expiration": "2026-12-31",
-      "terms": "Official Edible Arrangements promotion terms confirm one cookie of any variety free in-store November 30–December 31, 2026, at participating US and Canadian locations. One per customer per visit. Not valid on web, app, phone, delivery or shipped orders. While supplies last; call the local store to confirm participation and stock. No purchase or public promo code required."
     },
     {
       "checkedAt": "2026-12-27",
