@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T05:00:27.000Z",
+  "updatedAt": "2026-12-28T05:05:00.000Z",
   "offers": [
+    {
+      "id": "winxdvd-glary-utilities-pro-1year-20261228",
+      "title": "WinXDVD Christmas Giveaway — Glary Utilities Pro free 1-year license for 3 PCs",
+      "category": "Software",
+      "brand": "Glarysoft",
+      "description": "Claim a one-year Glary Utilities Pro license for up to three PCs through the WinXDVD 2026 Christmas software giveaway. The campaign's Round 2 is listed as active through December 28, 2026, with 999 copies remaining when checked.",
+      "url": "https://www.winxdvd.com/giveaway/advent-calendar.htm",
+      "sourceUrl": "https://www.winxdvd.com/giveaway/advent-calendar.htm",
+      "source": "WinXDVD official 2026 Christmas Mega Giveaway; Glary Utilities Pro license details and activation steps on campaign page",
+      "costType": "Eligibility required",
+      "region": "Online; Windows PCs",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Active — limited software giveaway; remaining quantity can change",
+      "terms": "No purchase required. Open the WinXDVD 2026 Christmas Giveaway page and choose the Glary Utilities Pro $0 licensed-copy offer while Round 2 is active. Download Glary Utilities Pro, install and open it, choose Register Now or Manage License, then enter your email address and the license code supplied through the giveaway and select Activate Now. License covers one year and up to three PCs; no free upgrades are included. Windows supported. The campaign is listed as active through December 28, 2026; the provider does not state an exact cutoff time for this individual gift. Email address and license activation required. No checkout testing."
+    },
     {
       "id": "rva-shockoe-institute-expanding-freedom-20261230",
       "title": "Richmond — free Expanding Freedom history exhibit at Shockoe Institute",
