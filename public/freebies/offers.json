@@ -2,6 +2,22 @@
   "updatedAt": "2026-12-28T23:01:54.000Z",
   "offers": [
     {
+      "id": "coca-cola-free-sprite-20oz-20261231",
+      "title": "Coca-Cola — free 20 oz Sprite digital coupon (no purchase; first 115,000 claims, ends Dec. 31)",
+      "category": "Food",
+      "brand": "Sprite / The Coca-Cola Company",
+      "description": "Claim one digital coupon for a participating 20 oz Sprite product at no purchase cost. Coca-Cola's official rules say the first 115,000 eligible entrants who complete the claim receive a coupon; one per person. Claim period ends December 31, 2026 at 11:59 p.m. ET or earlier when all prizes are awarded.",
+      "url": "https://www.coca-cola.com/us/en/offerings/sprite/sprite-on-us",
+      "sourceUrl": "https://www.coca-cola.com/us/en/legal/sprite-squad-obey-your-thirst-promotion",
+      "source": "The Coca-Cola Company official Sprite On Us promotion page and official rules; initial listing spotted by FreebieShark Dec. 28",
+      "costType": "No purchase",
+      "region": "United States — 50 states and Washington, DC; age 13+",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-28",
+      "status": "Active — limited to first 115,000 eligible claims",
+      "terms": "Visit Coca-Cola's official Sprite On Us page, log in to or create a Coca-Cola account, and follow the claim instructions. Under the official rules, the first 115,000 eligible entrants receive one digital coupon for one participating 20 oz Sprite, Sprite Zero Sugar, Sprite + Tea, Sprite + Tea Zero Sugar, Sprite Chill, Sprite Winter Spiced Cranberry or Sprite Winter Spiced Cranberry Zero Sugar. No purchase necessary; one entry and one prize per person. Open to legal residents of the 50 U.S. states and DC age 13+ with a web-enabled mobile device; minors need parental permission. Promotion ends Dec. 31, 2026 at 11:59 p.m. ET or once all 115,000 prizes are awarded, whichever occurs first. After award, follow the emailed claim link, send the prize to your phone, verify by text, select a sponsor-specified retailer, and use the resulting barcode within 14 days and no later than Jan. 14, 2027 at 11:59 p.m. ET. Taxes, data charges and applicable bottle deposit may apply. Not checkout-tested."
+    },
+    {
       "id": "hampton-roads-chesapeake-deck-the-hall-20270102",
       "title": "Chesapeake, VA — free Deck the Hall drive-through holiday light display (nightly through Jan. 2)",
       "category": "Unique experiences",
