@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-28T10:10:15.000Z",
+  "updatedAt": "2026-12-28T10:56:13.000Z",
   "offers": [
+    {
+      "id": "dc-loc-alive-in-many-hands-folklife-20261228",
+      "title": "Washington, DC — free Library of Congress exhibit: Alive in Many Hands, American Folklife Center at 50",
+      "category": "Unique experiences",
+      "brand": "Library of Congress",
+      "description": "December 28, 2026, 10 a.m.–5 p.m. EST at the Thomas Jefferson Building, Southwest Gallery, 10 1st Street SE, Washington, DC 20540. This 50th-anniversary exhibition highlights the American Folklife Center’s collections and living cultural traditions, including music, dance, foodways, crafts and storytelling.",
+      "url": "https://www.loc.gov/item/event-423437/alive-in-many-hands-the-american-folklife-center-at-50/2026-12-28/",
+      "sourceUrl": "https://www.loc.gov/item/event-423437/alive-in-many-hands-the-american-folklife-center-at-50/2026-12-28/",
+      "source": "Library of Congress official event and exhibition listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-28",
+      "checkedAt": "2026-12-28",
+      "status": "Today — free exhibition; timed-entry Library of Congress pass required",
+      "terms": "Free exhibition admission. A timed-entry pass is required to enter the Library of Congress; reserve the free pass through the official Library of Congress event page before visiting. Date: Monday, December 28, 2026, 10:00 a.m.–5:00 p.m. EST. Venue: Thomas Jefferson Building, Southwest Gallery, 10 1st Street SE, Washington, DC 20540. Request ADA accommodations at least five business days in advance at (202) 707-6362 or ADA@loc.gov. Parking fees are not stated by the event listing. No purchase required.",
+      "eventDates": [
+        "2026-12-28"
+      ],
+      "setting": "indoor"
+    },
     {
       "id": "dc-hirshhorn-highlights-tour-20261229",
       "title": "Washington, DC — free Hirshhorn Highlights guided tour (Dec. 29, 2:30 p.m.)",
