@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:06:00.000Z",
+  "updatedAt": "2026-12-29T11:07:30.000Z",
   "offers": [
     {
       "id": "hampton-carousel-winter-whimsy-20261231",
@@ -1128,16 +1128,19 @@
       "title": "Milwaukee Improv — free Two Cents Tuesday live comedy show (Dec. 29, 7 p.m.)",
       "category": "Comedy tickets",
       "brand": "Milwaukee Improv",
-      "description": "Free live comedy show Tuesday, December 29, 2026 at 7:00 p.m. at Milwaukee Improv Main Room. The venue describes it as a free show featuring up-and-coming comics; select food and drinks are advertised at 50% off all night, but purchasing them is optional.",
+      "description": "Free Two Cents Tuesday live comedy at Milwaukee Improv Main Room, Tuesday, Dec. 29 at 7 p.m. The venue advertises no cover charge and 50% off select food and drinks all night; purchases are optional. Ticket/RSVP name must match the ID presented at the venue.",
       "url": "https://improv.com/milwaukee/event/two%2Bcents%2Btuesday%2B%28main%2Broom%29/14320044/",
       "sourceUrl": "https://improv.com/milwaukee/event/two%2Bcents%2Btuesday%2B%28main%2Broom%29/14320044/",
       "source": "Milwaukee Improv official event listing",
       "costType": "No purchase",
       "region": "Milwaukee, WI",
       "expiration": "2026-12-29",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free show; venue ID requirements apply",
-      "terms": "Tuesday, December 29, 2026 at 7:00 p.m., Milwaukee Improv Main Room. Venue listing describes a free show; select food and drinks are 50% off all night but are optional. The venue says third-party tickets will not be honored and attendees must present ID matching the name on the ticket. Use the official Buy Tickets/RSVP link on the event page and verify availability before travel. No cover charge or purchase requirement is stated; drinks, food, taxes and fees may cost extra."
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — $0 starting admission; optional food/drink specials; venue ID requirements apply",
+      "terms": "Tuesday, Dec. 29, 2026 at 7:00 p.m. local time, Milwaukee Improv Main Room. Official venue page lists tickets starting at $0.00 and describes the event as a free show with no cover charge. Select food and drinks are 50% off all night but are optional; no minimum purchase is stated. Third-party tickets will not be honored. Attendees must present ID at the venue and the ticketholder's name must match the ID. Use the official venue ticket/RSVP link and confirm availability before travel. Food, drinks, taxes and any separately selected extras may cost extra. No checkout testing performed.",
+      "eventDates": [
+        "2026-12-29"
+      ]
     },
     {
       "id": "rva-belmont-noon-years-eve-20261231",
