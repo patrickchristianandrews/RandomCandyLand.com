@@ -2,6 +2,22 @@
   "updatedAt": "2026-12-29T08:56:15.000Z",
   "offers": [
     {
+      "id": "amazon-luna-construction-simulator-3-20261229",
+      "title": "Amazon Luna / Prime — Construction Simulator 3 PC game via GOG code (scheduled Dec. 29)",
+      "category": "Digital games",
+      "brand": "Amazon Luna / weltenbauer. Software Entwicklung / GOG",
+      "description": "Amazon's official December 2026 Luna lineup schedules Construction Simulator 3 as a GOG code for Prime members on Dec. 29. Sign in to the Amazon account with an active Prime membership, open Luna's game-claims page and select the GOG game card to reveal the code. Redeem it in a GOG account. Amazon confirms the December 29 release date, but the live claims page returned a service-error screen when checked, so availability has not been independently confirmed yet.",
+      "url": "https://luna.amazon.com/claims/home",
+      "sourceUrl": "https://www.amazongamestudios.com/en-gb/news/articles/luna-december-2026?language-picker=true",
+      "source": "Amazon Game Studios official Luna December 2026 content update; GOG official redemption instructions",
+      "costType": "Purchase required",
+      "region": "Amazon Prime members in Luna-supported regions; check account and country availability",
+      "expiration": "Not specified",
+      "checkedAt": "2026-12-29",
+      "status": "Scheduled for Dec. 29 — not live-verified; Amazon Luna claims page showed a service error when checked",
+      "terms": "Requires an active paid Amazon Prime membership. Amazon's official December 2026 content update lists Construction Simulator 3 as arriving Dec. 29, 2026 as a GOG code. To claim, sign in at https://luna.amazon.com/claims/home with the Prime account, select the Construction Simulator 3 card marked GOG, and choose Get game to reveal the code. Redeem the code in GOG Galaxy using Settings/cogwheel > Add games & friends > Redeem GOG code, or on GOG's official redeem page. The GOG code's validity period is shown in the game's Luna card; Amazon's announcement does not state a universal claim deadline. The game, once redeemed, remains in the GOG library after Prime membership ends. Regional eligibility and claim availability depend on the Prime account. Live claim page was showing a technical-difficulties message at the time of this check; do not assume the claim button is live until the page recovers."
+    },
+    {
       "id": "richmond-art-works-january-february-exhibits-20270220",
       "title": "Richmond, VA — free January–February art exhibitions at Art Works, six galleries and 82 artist studios (Jan. 23–Feb. 20)",
       "category": "Events/Attractions",
