@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:56:15.000Z",
+  "updatedAt": "2026-12-29T10:03:01.000Z",
   "offers": [
     {
       "id": "amazon-luna-construction-simulator-3-20261229",
@@ -115,6 +115,61 @@
       "eventWeekdays": [
         3
       ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "walgreens-photo-magnets-b1g2mag-20270109",
+      "title": "Walgreens Photo — Buy 1 Get 2 Free Same Day Photo Magnets with code B1G2MAG (through Jan. 9)",
+      "category": "BOGO",
+      "brand": "Walgreens Photo",
+      "description": "Walgreens advertises Buy One Get Two Free on Same Day Photo Magnets. Sign in to a registered Walgreens Photo account, add at least three eligible Same Day Magnets to the cart, and enter code B1G2MAG at online, app or photo-kiosk checkout. Order must use Same Day Pickup or Local Express Delivery; shipping-to-home and ship-to-store orders are excluded. Same Day Pickup is not guaranteed. The official terms say the free discount is applied to the lowest-priced item in the cart; review the final cart discount before paying.",
+      "url": "https://photo.walgreens.com/store/photo-magnets-details?tab=photo_AllProducts_5x7PhotoMagnets",
+      "sourceUrl": "https://photo.walgreens.com/store/offer-details-sep",
+      "source": "Walgreens Photo official promotion terms; Hip2Save reported the current offer and free pickup",
+      "costType": "Purchase required",
+      "region": "United States — Walgreens Photo; Same Day Pickup / Local Express Delivery availability varies by store",
+      "expiration": "2027-01-09",
+      "checkedAt": "2026-12-29",
+      "status": "Active — public promo code; eligible purchase required",
+      "terms": "Use code B1G2MAG. A logged-in registered Walgreens.com/Photo account is required. Cart must contain at least 3 eligible Same Day Magnets. Enter the code during online, Walgreens Mobile App or in-store photo-kiosk checkout. Walgreens labels the promotion Buy 1 Get 2 Free and says the free discount is applied to the lowest-priced item in the cart; verify the actual item-level discount and final total in the cart before payment, because the terms do not spell out the allocation across multiple items. Order must be for Same Day Pickup or Local Express Delivery only; Ship to You, Ship to Store and other shipping methods are excluded. Same Day Pickup is not guaranteed. Taxes and other charges are excluded. Offer expires 11:59 p.m. Central Time Jan. 9, 2027, and may be changed or cancelled. No checkout testing performed."
+    },
+    {
+      "id": "walgreens-photo-cards-60off-27write-20270213",
+      "title": "Walgreens Photo — 60% off photo cards & premium stationery with code 27WRITE (through Feb. 13)",
+      "category": "Discounts",
+      "brand": "Walgreens Photo",
+      "description": "Save 60% on eligible Photo Cards and Premium Stationery. Sign in to a registered Walgreens Photo account and enter public code 27WRITE at online, in-store photo kiosk or mobile checkout. Select products may not be available through the mobile app; passport photos are excluded. Taxes and other charges are not discounted.",
+      "url": "https://photo.walgreens.com/store/cards",
+      "sourceUrl": "https://photo.walgreens.com/store/offer-details-sep",
+      "source": "Walgreens Photo official promotion terms",
+      "costType": "Purchase required",
+      "region": "United States — Walgreens Photo",
+      "expiration": "2027-02-13",
+      "checkedAt": "2026-12-29",
+      "status": "Active — public 60% off code",
+      "terms": "Sign in to a registered Walgreens Photo online account, add eligible Photo Cards or Premium Stationery, and enter code 27WRITE at checkout online, at an in-store photo kiosk or through the Walgreens Mobile App. Valid through 11:59 p.m. Central Time Feb. 13, 2027. Select products may not be available through the mobile app. Passport photos are excluded. The discount does not apply to previous purchases, taxes or shipping charges; account product credits cannot be combined with coupon or strike-through discounts. Same Day Pickup is not guaranteed. Offer may be changed or cancelled. No checkout testing performed."
+    },
+    {
+      "id": "hampton-roads-norfolk-soul-umoja-kwanzaa-20261229",
+      "title": "Norfolk, VA — free S.O.U.L. Sounds of Umoja Live immersive Kwanzaa experience at Chrysler Museum (Dec. 29, 3–5 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Ubuntu Rising / Chrysler Museum of Art",
+      "description": "Free, two-hour interactive Kwanzaa experience combining crystal singing bowls, soulful music, Kemetic African Yoga, breathwork and creative movement inside the Chrysler Museum's Define Yourself exhibition. Tuesday, Dec. 29, 2026, 3–5 p.m. Eastern. All ages and abilities welcome. Free Eventbrite registration; no purchase required.",
+      "url": "https://www.eventbrite.com/e/soul-sounds-of-umoja-live-immersive-kwanzaa-experience-tickets-2005785164421",
+      "sourceUrl": "https://www.eventbrite.com/e/soul-sounds-of-umoja-live-immersive-kwanzaa-experience-tickets-2005785164421",
+      "source": "Ubuntu Rising organizer Eventbrite listing; Hampton Roads event calendar corroboration",
+      "costType": "No purchase",
+      "region": "Hampton Roads, VA",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free public event; check Eventbrite for remaining registration availability",
+      "terms": "Tuesday, December 29, 2026, 3:00–5:00 p.m. Eastern at the Chrysler Museum of Art, 1 Memorial Place, Norfolk, VA 23510. Organized by Ubuntu Rising. The two-hour experience celebrates Kwanzaa through crystal singing bowls, Kemetic African Yoga, soulful music, breathwork and creative movement in the Define Yourself exhibition. All ages and abilities welcome. Event is listed as free; use the organizer's Eventbrite page to register and check availability. No purchase required. The museum's general admission is free and it advertises free onsite parking; confirm event access and parking on arrival. Eventbrite page lists no refunds; this is a free event, not a paid ticket.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "eventStart": "2026-12-29",
+      "eventEnd": "2026-12-29",
       "setting": "indoor",
       "localSuggestion": false
     },
@@ -573,14 +628,14 @@
       "category": "Digital games",
       "brand": "Epic Games Store / SEGA",
       "description": "Claim the Windows PC base game Alien: Isolation for $0 on the Epic Games Store by Tuesday, December 29, 2026 at 11:00 a.m. Eastern (16:00 UTC). The base game is free; the separate Collection edition remains paid. Once claimed, the base game stays in your Epic library.",
-      "url": "https://store.epicgames.com/p/alien-isolation--the-collection?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/alien-isolation--the-collection?lang=en-US",
+      "url": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
+      "sourceUrl": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
       "source": "Epic Games Store official product page; current listing shows the base game at 100% off through Dec. 29, 2026",
       "costType": "Eligibility required",
       "region": "United States — Epic Games Store; Windows PC",
       "expiration": "2026-12-29",
-      "checkedAt": "2026-12-28",
-      "status": "Active — limited-time digital claim",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free to keep until Dec. 29, 2026 at 11:00 a.m. Eastern / 16:00 UTC",
       "terms": "Sign in to an Epic Games account, open the official product page, select the base-game edition (not Alien: Isolation - The Collection), add it to cart and complete the $0 checkout before Dec. 29, 2026 at 11:00 a.m. Eastern / 16:00 UTC. Epic's product page lists the base game at 100% off and the Collection bundle at a separate paid price. PC/Windows offer; account required. Once claimed, the game remains in the library. Regional restrictions may apply; verify the price shown for your Epic account before checkout. Not checkout-tested."
     },
     {
@@ -1335,8 +1390,8 @@
       "costType": "Eligibility required",
       "region": "Participating QuickChek locations; regional availability varies",
       "expiration": "2026-12-29",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free one-day app reward; QC Rewards membership required",
+      "checkedAt": "2026-12-29",
+      "status": "Active today — free 12 oz FLRT Energy Drink; QC Rewards membership required",
       "terms": "Join QC Rewards at no charge, open the QuickChek app, find the December 29 daily freebie under Rewards & Offers, activate it, and redeem in store or on mobile. Offer is for one 12 oz FLRT Energy Drink, any variety; limit one per customer for the day. Cannot be combined with other offers; restrictions apply and supplies may be limited. Valid December 29, 2026 only. Not checkout-tested."
     },
     {
