@@ -2,6 +2,30 @@
   "updatedAt": "2026-12-29T01:55:42.000Z",
   "offers": [
     {
+      "id": "nps-2027-fee-free-entrance-days",
+      "title": "National Park Service — free entrance days at fee-charging parks in 2027 (five dates)",
+      "category": "Events/Attractions",
+      "brand": "National Park Service",
+      "description": "The National Park Service waives entrance fees at sites that normally charge an entrance fee on February 15, June 14, August 25, October 27 and November 11, 2027. Free days do not cover timed-entry or reservation fees or other non-entrance charges. The NPS states that free entrance days apply to U.S. citizens and permanent residents; nonresidents must pay applicable fees.",
+      "url": "https://www.nps.gov/planyourvisit/passes.htm",
+      "sourceUrl": "https://www.nps.gov/planyourvisit/passes.htm",
+      "source": "National Park Service official Entrance Passes page, updated December 15, 2026",
+      "costType": "Eligibility required",
+      "region": "United States — participating National Park Service sites",
+      "expiration": "2027-11-11",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — five official 2027 entrance-fee-free dates",
+      "terms": "2027 fee-free entrance dates: February 15 (Presidents Day), June 14 (Flag Day), August 25 (National Park Service birthday), October 27 (Theodore Roosevelt's birthday) and November 11 (Veterans Day). Applies to entrance fees at National Park Service sites that normally charge them; most NPS sites are already free. U.S. citizens and permanent residents qualify for fee-free days. Nonresidents must pay entrance fees and applicable nonresident surcharges. Timed-entry or reservation fees, camping, tours, concessions and other non-entrance charges may still apply. Check the individual park's official page for reservations, closures and fee details before visiting. No purchase required for qualifying entrance admission.",
+      "eventDates": [
+        "2027-02-15",
+        "2027-06-14",
+        "2027-08-25",
+        "2027-10-27",
+        "2027-11-11"
+      ],
+      "localSuggestion": false
+    },
+    {
       "id": "wpcouncil-free-2027-lunar-calendars",
       "title": "Western Pacific Fishery Council — free printed 2027 traditional lunar calendars (limited quantities)",
       "category": "Promotional gifts",
