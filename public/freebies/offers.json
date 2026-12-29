@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:00:00.000Z",
+  "updatedAt": "2026-12-29T06:02:00.000Z",
   "offers": [
     {
       "id": "shipgarten-kids-early-new-years-eve-free-admission-20261231",
@@ -842,9 +842,9 @@
       "costType": "Purchase required",
       "region": "Participating McDonald’s restaurants in the United States",
       "expiration": "2027-03-31",
-      "checkedAt": "2026-12-28",
-      "status": "Active — app and MyMcDonald’s Rewards opt-in required; once weekly",
-      "terms": "Download/open the McDonald’s app, opt in to MyMcDonald’s Rewards, find the free medium Fries deal in Deals and redeem with a qualifying purchase of at least $1. Valid once per week through March 31, 2027 at participating McDonald’s restaurants. Tax excluded. Not valid on McDelivery. Prices and participation may vary by restaurant; delivery and other fees may apply to other order components. Confirm the offer appears in the app for the selected restaurant before ordering. Not checkout-tested."
+      "checkedAt": "2026-12-29",
+      "status": "Active — once weekly through Mar. 31, 2027; app opt-in and $1 minimum purchase required",
+      "terms": "Download/open the McDonald’s app, opt in to MyMcDonald’s Rewards, find the free medium Fries deal in Deals and redeem with a qualifying purchase of at least $1. Valid once per week through March 31, 2027 at participating McDonald’s restaurants. Tax excluded. Not valid on McDelivery. Prices and participation may vary by restaurant; delivery and other fees may apply to other order components. Confirm the offer appears in the app for the selected restaurant before ordering. Not checkout-tested. Rechecked against McDonald’s official Deals page on Dec. 29, 2026: free medium Fries with a $1 minimum purchase, valid once per week through March 31, 2027 at participating restaurants. Must opt in to Rewards; excludes tax and McDelivery. Check the app for the weekly reward and location eligibility before ordering."
     },
     {
       "id": "burger-king-snoopys-holiday-hangout-instant-win-20261231",
@@ -2557,9 +2557,9 @@
       "costType": "Purchase required",
       "region": "United States",
       "expiration": "2026-12-29",
-      "checkedAt": "2026-12-23",
-      "status": "Listed by provider",
-      "terms": "One per member at participating US locations; Gotta Habit items excluded from qualifying subtotal. Taxes, fees and extras may apply. No third-party delivery, catering or group orders; airport, university, casino and stadium locations excluded. Payment method required; while supplies last. Basket discount varies; not verified as 50% overall."
+      "checkedAt": "2026-12-29",
+      "status": "Active — final day; MyHabit account and qualifying $8+ subtotal required; participating locations",
+      "terms": "Official Habit Burger terms rechecked Dec. 29, 2026. Sign in or join MyHabit free and select the free Grilled Chicken Sandwich offer from My Offers or the app wallet. Add the sandwich and ensure qualifying purchase subtotal before taxes/fees is at least $8; Gotta Habit items do not count. Valid Dec. 23–29, 2026 at participating U.S. locations, one redemption per member, while supplies last. Redeem on Habit website, app, kiosk or in restaurant by scanning at register; not third-party delivery, catering or group orders. Airport, university, casino and stadium locations excluded. Taxes, fees, add-ons and substitutions extra; accepted payment method required. Not checkout-tested."
     },
     {
       "id": "dc-let-freedom-ring-20270118",
