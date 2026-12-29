@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:01:00.000Z",
+  "updatedAt": "2026-12-29T19:55:28.000Z",
   "offers": [
     {
       "id": "epic-the-survivalists-free-to-keep-20261230",
@@ -1317,26 +1317,6 @@
       "checkedAt": "2026-12-29",
       "status": "Active — one free daily play; food prizes require a $3 pre-tax purchase at redemption",
       "terms": "No purchase necessary to play; a purchase does not increase odds. Join Burger King Royal Perks free, sign in on the BK app or bk.com, open the Snoopy’s Holiday Hangout tile, agree to the official rules, then play the interactive game or choose Skip Game. One instant-win result per person per day; a play may return no prize. Promotion runs Dec. 1, 2026 at 10:30 a.m. ET through Dec. 31, 2026 at 11:59 p.m. ET. Open to legal residents of the 48 contiguous states and DC, age 18+ (19+ in Alabama and Nebraska); excludes Alaska, Hawaii and territories. For Dec. 25–31, official rules list free Whopper Jr. (3/100 odds), Hershey’s Sundae Pie (8/100), Original Soft Serve (8/100), Cheeseburger (10/100), any-size drink (20/100), and Crowns prizes. Food prizes require a $3 minimum pre-tax purchase at redemption. Deals load to Royal Perks within up to 24 hours, expire at local midnight the day after loading, and redeem through the BK app or bk.com at participating US restaurants; not valid on delivery orders. Crowns have no cash value and are subject to Royal Perks terms. No checkout testing."
-    },
-    {
-      "id": "dc-hirshhorn-let-there-be-light-guided-tour-20261229",
-      "title": "Washington, DC — free Hirshhorn guided tour: Let There Be Light (Dec. 29, 11:30 a.m.)",
-      "category": "Unique experiences",
-      "brand": "Hirshhorn Museum and Sculpture Garden",
-      "description": "December 29, 2026, 11:30 a.m.–12:30 p.m. ET. Meet a Gallery Guide in the Hirshhorn lobby for a free 30–60 minute guided exploration of the exhibition Let There Be Light: Light as an Artist’s Medium, with close looking and conversation about contemporary art.",
-      "url": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
-      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Today — free guided tour, 11:30 a.m.–12:30 p.m. ET; registration not required",
-      "terms": "Free; registration is not required. December 29, 2026, 11:30 a.m.–12:30 p.m. Eastern. Meet the Gallery Guide in the Hirshhorn Lobby, Independence Avenue SW and 7th Street SW, Washington, DC 20560. Tour duration listed as 30–60 minutes. Groups of 10 or more should request a separate guided experience. The museum says the campus, exhibitions and public programs are accessible; ASL interpretation can be requested with two weeks' advance notice. Parking costs are not stated. No purchase required.",
-      "eventDates": [
-        "2026-12-29"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "ecosmetics-ecoshaul-daily-order-giveaway-20261231",
@@ -5109,6 +5089,96 @@
       "checkedAt": "2026-12-29",
       "status": "Active — official McDonald's delivery page lists code TRYMCD through Dec. 31 while supplies last; not checkout-tested",
       "terms": "For a first DoorDash order from a participating McDonald's, add more than $15 in eligible items and enter promo code TRYMCD before checkout. The official McDonald's page states $5 off the first order, valid through December 31, 2026 while supplies last. The subtotal must be greater than $15 before taxes and fees. Taxes, delivery and other fees still apply; delivery menu prices may be higher than in-restaurant prices. New DoorDash customers only; participating restaurants and app availability apply. Confirm the discount appears before placing the order. Not checkout-tested."
+    },
+    {
+      "id": "lego-tropical-parrot-free-build-20270110",
+      "title": "LEGO — free Tropical Parrot build-and-take-home event at participating stores (Jan. 10; ages 6+)",
+      "category": "Events/Attractions",
+      "brand": "LEGO",
+      "description": "Build a LEGO Tropical Parrot model in person and take it home at no cost on Sunday, January 10, 2027, 12–2 p.m. local store time, at participating LEGO Stores in the United States and Canada. No purchase is required. First come, first served while supplies last; limited to one model per guest; intended for ages 6 and up.",
+      "url": "https://www.lego.com/en-us/stores/events/lbr-27-make-and-take-tropical-parrot",
+      "sourceUrl": "https://www.lego.com/en-us/stores/events/lbr-27-make-and-take-tropical-parrot",
+      "source": "LEGO official Promotions, Offers and Events page and posted terms",
+      "costType": "No purchase",
+      "region": "United States and Canada — participating LEGO Stores",
+      "expiration": "2027-01-10",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free build-and-take-home; limited quantity; participating stores only",
+      "terms": "Sunday, January 10, 2027, 12:00–2:00 p.m. local store time at participating LEGO Stores in the United States and Canada. Build a LEGO Tropical Parrot model and take it home. No purchase is required and the model cannot be purchased. First-come, first-served while supplies last; one build per guest; intended for participants ages 6 and up. Check the LEGO store finder or local store page to confirm participation and availability before travelling.",
+      "eventDates": [
+        "2027-01-10"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "newks-rewards-free-signup-drink-ongoing",
+      "title": "Newk’s Eatery — free drink when you join Newk’s Rewards",
+      "category": "Food",
+      "brand": "Newk's Eatery",
+      "description": "Newk’s advertises a free drink for joining Newk’s Rewards. Sign up through the official Rewards page and check the account/app for the welcome reward and redemption instructions. A purchase requirement or offer expiration is not stated on the public Rewards page; participating-location availability may vary.",
+      "url": "https://newks.com/rewards/",
+      "sourceUrl": "https://newks.com/rewards/",
+      "source": "Newk's Eatery official Rewards page",
+      "costType": "Eligibility required",
+      "region": "United States — participating Newk's Eatery locations",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-29",
+      "status": "Ongoing — official Rewards signup benefit; confirm welcome reward in account",
+      "terms": "Join Newk’s Rewards using the official Rewards page. New members are advertised a free drink for signing up; the public page does not specify a deadline, drink size, or whether a separate purchase is required. Redeem in-store or online through the app as directed by the account offer; provide the phone number associated with the account at checkout. Participation and menu availability vary by location. Confirm the reward appears in the account before ordering."
+    },
+    {
+      "id": "texas-roadhouse-vip-free-welcome-gift-ongoing",
+      "title": "Texas Roadhouse — free VIP Club welcome gift for new email members",
+      "category": "Food",
+      "brand": "Texas Roadhouse",
+      "description": "Texas Roadhouse says new VIP Club members receive a special welcome gift within 48 hours of signing up. Register on the official VIP Club page with name, email, mobile number, ZIP code, birthday and favorite location. The public page does not identify the gift item or state a purchase requirement; check the welcome email for exact redemption terms.",
+      "url": "https://www.texasroadhouse.com/vip-club",
+      "sourceUrl": "https://www.texasroadhouse.com/vip-club",
+      "source": "Texas Roadhouse official VIP Club signup page",
+      "costType": "Eligibility required",
+      "region": "United States — select a participating Texas Roadhouse location",
+      "expiration": "Ongoing",
+      "checkedAt": "2026-12-29",
+      "status": "Ongoing — new VIP members receive a welcome gift within 48 hours; gift details not specified publicly",
+      "terms": "Join the Texas Roadhouse VIP Club through the official signup page. Required fields include name, email, mobile phone, ZIP code, birthday, country, state and preferred location. Texas Roadhouse states that new VIP Club members receive a special welcome gift within 48 hours. The public signup page does not disclose the gift contents, redemption deadline or whether a purchase is required; review the welcome email and local restaurant terms. Marketing text consent is optional and not required as a condition of purchase."
+    },
+    {
+      "id": "playstation-wrap-up-2026-it-happens-avatar-20270108",
+      "title": "PlayStation — free ‘It Happens on PS5’ digital avatar for completing 2026 Wrap-Up",
+      "category": "Digital items",
+      "brand": "Sony Interactive Entertainment / PlayStation",
+      "description": "Eligible PS5 and PS4 players can redeem a unique ‘It Happens on PS5’ avatar after completing the official PlayStation 2026 Wrap-Up experience. Available in the Americas since December 10 and through January 8, 2027. Requires a PlayStation account, adult age, at least 10 hours of PS4 or PS5 play during 2026, and required gameplay-data consent.",
+      "url": "https://wrapup.playstation.com/",
+      "sourceUrl": "https://blog.playstation.com/?p=426421",
+      "source": "PlayStation Blog official 2026 Wrap-Up announcement",
+      "costType": "Eligibility required",
+      "region": "Americas — PlayStation account region; PS4 and PS5 players",
+      "expiration": "2027-01-08",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free digital avatar reward after qualifying Wrap-Up completion",
+      "terms": "Visit https://wrapup.playstation.com/ and sign in with the PlayStation account for your region. Complete the 2026 Wrap-Up experience to redeem the unique ‘It Happens on PS5’ avatar and access the summary card. The Americas rollout began December 10, 2026; the experience is available through January 8, 2027. Eligibility: adult-age PlayStation account holder in a supported region and at least 10 hours of PS4 or PS5 gameplay between January 1 and December 31, 2026. PS5 users must have consented to collection of Full Data in PS5 system settings during 2026. No purchase is required; eligibility and account data requirements apply."
+    },
+    {
+      "id": "virginia-beach-francis-land-house-free-guided-tour-20261231",
+      "title": "Virginia Beach, VA — free guided tour of historic Francis Land House (Dec. 31; timed slots 10 a.m.–3 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Virginia Beach History Museums / City of Virginia Beach",
+      "description": "Explore the historic Francis Land House on a free guided tour Thursday, December 31, 2026. The official city calendar lists timed tour slots from 10 a.m. through 3 p.m. Walk-ups are welcome, but reservations are encouraged; groups of 10 or more should give at least 24 hours’ notice. 3131 Virginia Beach Blvd, Virginia Beach, VA.",
+      "url": "https://culture.virginiabeach.gov/1720",
+      "sourceUrl": "https://culture.virginiabeach.gov/1720",
+      "source": "City of Virginia Beach Cultural Affairs official event and reservation listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free guided historic-house tour; walk-ups welcome; reservations encouraged",
+      "terms": "Thursday, December 31, 2026, at the Francis Land House, 3131 Virginia Beach Blvd, Virginia Beach, VA 23452. The City of Virginia Beach listing provides selectable tour times from 10:00 a.m. through 3:00 p.m. and identifies the guided tours as free. Walk-ups are welcome, but reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Check the city's reservation page for available slots before travelling.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
     }
   ]
 }
