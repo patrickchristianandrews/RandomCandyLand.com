@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-29T05:00:23.306Z",
+  "updatedAt": "2026-12-29T05:57:38.000Z",
   "offers": [
+    {
+      "id": "virginia-beach-last-night-on-the-town-free-nye-20261231",
+      "title": "Virginia Beach, VA — free Last Night on the Town NYE celebration with Big Boi (Dec. 31, from 6 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Central Business District Association / IMGoing",
+      "description": "Virginia Beach's 13th annual family-friendly New Year's Eve celebration at Town Center Fountain Plaza features Grammy Award-winning Big Boi, special guest Rocky 7, DJs, an LED dance floor and a children's dance contest. Thursday, Dec. 31, 2026, activities begin at 6 p.m. at Town Center of Virginia Beach. Main public event is free; optional VIP tickets are paid. Organizer lists free garage parking; food and adult beverages are available for purchase.",
+      "url": "https://lastnightonthetown.com/",
+      "sourceUrl": "https://lastnightonthetown.com/",
+      "source": "Last Night on the Town official organizer website; Visit Virginia Beach official event guide",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free public event; optional paid VIP admission",
+      "terms": "Thursday, December 31, 2026, at Town Center Fountain Plaza, Virginia Beach, VA. The Central Business District Association and IMGoing identify the main public event as free and family friendly. Visit Virginia Beach says the event kicks off at 6 p.m.; organizer schedule lists family activities/DJ from 7–9 p.m. and main-stage entertainment 9 p.m.–midnight. Headliner Big Boi with special guest Rocky 7 and DJ A1 per Visit Virginia Beach. Optional VIP tickets are paid ($175 per person per organizer page) and are not required for the public event. Organizer states Town Center activities and entertainment are free and open to the public; food and adult beverages are paid extras. Organizer FAQ lists free garage parking. Event security may screen attendees and bags. No purchase required for the public event.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "dc-wunder-garten-free-nye-20261231",
+      "title": "Washington, DC — free New Year’s Eve party at Wunder Garten with DJ Neon Angel (Dec. 31, 7 p.m.–1 a.m.)",
+      "category": "Unique experiences",
+      "brand": "Wunder Garten",
+      "description": "Celebrate New Year's Eve at Wunder Garten in NoMa with DJ Neon Angel, a midnight toast, party favors, heated pavilions and fire pits. Thursday, Dec. 31, 2026, doors at 7 p.m.; DJ set 9 p.m.–12:30 a.m. at 1101 First St. NE, Washington, DC. Free admission, subject to venue capacity; reserve a free Eventbrite ticket. Guests under 21 must be accompanied by a parent or legal guardian; valid photo ID required for guests 21+. Drinks are optional paid extras.",
+      "url": "https://www.eventbrite.com/e/new-years-eve-at-wunder-garten-tickets-2007171232187",
+      "sourceUrl": "https://washington.org/event/new-years-eve-wunder-garten",
+      "source": "Wunder Garten event page and official Washington DC tourism event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free admission; subject to venue capacity; free reservation recommended",
+      "terms": "Thursday, December 31, 2026. Doors open 7 p.m.; DJ Neon Angel performs 9 p.m.–12:30 a.m. at Wunder Garten, 1101 First St. NE, Washington, DC 20002. Admission is free with zero cover and is subject to venue capacity; reserve a free ticket through the linked Eventbrite page. Guests under 21 must remain with a parent or legal guardian; guests 21+ need valid government-issued photo ID. Alcohol is served only to guests 21+. Drinks and optional purchases are not included. Organizer describes the venue as an outdoor gathering place with heated pavilions and fire pits; dress for winter weather. No purchase required.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "richmond-art-works-nov-jan-exhibits-20270116",
+      "title": "Richmond, VA — free November–January gallery exhibitions at Art Works (through Jan. 16)",
+      "category": "Events/Attractions",
+      "brand": "Art Works",
+      "description": "Explore rotating gallery exhibitions featuring work by Paul DiPasquale, Wolfgang Jasper, Darryl Starr, Dylan DeLuca, the Metropolitan Richmond Artists Association and the November All Media Show, plus 80+ working artist studios. Art Works, 320 Hull Street, Richmond, VA. Open Tuesday–Sunday, 11 a.m.–5 p.m. Free admission and free parking; the Made in RVA Holiday Shop closes Dec. 30.",
+      "url": "https://www.visitrichmondva.com/event/november-january-exhibits/52561/",
+      "sourceUrl": "https://www.visitrichmondva.com/event/november-january-exhibits/52561/",
+      "source": "Visit Richmond official event listing, presented by Art Works",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-16",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free public gallery admission and free parking",
+      "terms": "Presented by Art Works at 320 Hull Street, Richmond, VA. Confirmed exhibition run: Nov. 28, 2026–Jan. 16, 2027, recurring Sunday and Tuesday–Saturday, 11 a.m.–5 p.m.; closed Mondays. Free admission and free parking. Exhibitions include work by Paul DiPasquale, Wolfgang Jasper, Darryl Starr, Dylan DeLuca and the Metropolitan Richmond Artists Association; the MRAA show ends Dec. 26. The Made in RVA Holiday Shop is open through Dec. 30. See the organizer's website for individual exhibition details and any changes. No purchase required.",
+      "eventStart": "2026-11-28",
+      "eventEnd": "2027-01-16",
+      "eventWeekdays": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
     {
       "id": "subway-marvel-rivals-costume-code-20270120",
       "title": "Subway — free Marvel Rivals in-game costume code with qualifying meal purchase (through Jan. 20)",
@@ -470,22 +540,6 @@
         "2026-12-30"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "torchys-bogo-tacos-huddle-20261228",
-      "title": "Torchy’s Tacos — BOGO tacos with code HUDDLE (Dec. 26–28)",
-      "category": "BOGO",
-      "brand": "Torchy’s Tacos",
-      "description": "Through December 28, 2026, buy one taco and get a second taco free at Torchy’s Tacos using public promo code HUDDLE. Add two tacos to an in-restaurant, app or website order and enter HUDDLE at checkout. Limit one BOGO redemption per transaction. This is 50% off the two-taco pair before tax, not a free meal.",
-      "url": "https://torchystacos.com/",
-      "sourceUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
-      "source": "The Krazy Coupon Lady’s Dec. 28 food promo-code roundup, cross-checked against Torchy’s Tacos’ public official social post announcing the Dec. 26–28 offer",
-      "costType": "Purchase required",
-      "region": "United States — Torchy’s Tacos locations; offer announced for any Torchy’s location",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Active today — public code; one BOGO pair per transaction",
-      "terms": "Valid December 26–28, 2026. Add two tacos to an order at a Torchy’s location, in the Torchy’s app or at torchystacos.com, then enter promo code HUDDLE at checkout. One taco is free with the purchase of one taco; limit one BOGO redemption per transaction. The effective discount is 50% on the qualifying two-taco pair before taxes, not 50% off the entire basket. Additional items, taxes and delivery fees are not included. The brand’s public post states the offer is available at any Torchy’s location. Confirm that the discount appears before submitting the order; no checkout testing was performed."
     },
     {
       "id": "dc-national-museum-african-art-experience-kwanzaa-20261229",
@@ -1139,22 +1193,6 @@
       "terms": "Use the official Veganuary US cookbook signup. Enter first name, last name, email address and country; choose when to begin receiving the Veganuary emails and consent to receive coaching emails, recipes, product marketing and further Veganuary communications. The organizer states users may withdraw consent at any time by using the unsubscribe link or contacting Veganuary. The page also describes tracking cookies/pixels under its privacy notice. No purchase or credit card required. This is an email-marketing opt-in, not an anonymous download."
     },
     {
-      "id": "quickchek-free-la-colombe-20261228",
-      "title": "QuickChek — free 12 oz La Colombe canned coffee for QC Rewards members (Dec. 28 only)",
-      "category": "Food",
-      "brand": "QuickChek",
-      "description": "QC Rewards members can claim one free 12 oz La Colombe canned coffee on December 28, 2026. This is a one-day in-store or mobile offer at participating QuickChek locations.",
-      "url": "https://quickchek.com/31-days-31-freebies/",
-      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
-      "source": "QuickChek official 31 Days. 31 Freebies. promotion",
-      "costType": "Eligibility required",
-      "region": "Participating QuickChek locations; regional availability varies",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-28",
-      "status": "Active today only — QC Rewards membership required",
-      "terms": "Join QC Rewards at no charge, open the QuickChek app, find the December 28 daily freebie under Rewards & Offers, activate it, and redeem in store or on mobile. Offer is for one 12 oz La Colombe can, any variety; limit one per customer for the day. Cannot be combined with other offers; restrictions may apply and supplies may be limited. Valid December 28, 2026 only. Not checkout-tested."
-    },
-    {
       "id": "dc-temple-festival-lights-20270101",
       "title": "Washington, DC area — free Festival of Lights with 500,000+ holiday lights and nightly performances",
       "category": "Unique experiences",
@@ -1375,22 +1413,6 @@
         "2027-01-11"
       ],
       "setting": "indoor"
-    },
-    {
-      "id": "cava-free-pita-chips-rewards-20261228",
-      "title": "CAVA — free Classic or Garlic Ranch Pita Chips for eligible Rewards accounts",
-      "category": "Food",
-      "brand": "CAVA",
-      "description": "Eligible CAVA Rewards accounts may have a one-time reward for a free order of Classic or Garlic Ranch Pita Chips. Check the Rewards section before ordering; this is an account-targeted reward, not guaranteed for every member.",
-      "url": "https://cava.com/rewards",
-      "sourceUrl": "https://cava.com/rewards",
-      "source": "CAVA Rewards official program; public promotion details corroborated by VonBeau and Spoofee",
-      "costType": "Eligibility required",
-      "region": "Participating CAVA locations in the United States; airport locations excluded",
-      "expiration": "2026-12-28",
-      "checkedAt": "2026-12-27",
-      "status": "Active — account-targeted reward reported; check account",
-      "terms": "Sign in to a free CAVA Rewards account in the app or online, look for the free Pita Chips reward, add Classic or Garlic Ranch Pita Chips and apply the reward at checkout. Eligible accounts only; not every account is expected to receive it. One-time use per account, no purchase required, valid through December 28, 2026 at participating locations during business hours. Excludes airport locations and catering; cannot be combined with other offers; subject to availability. No checkout testing."
     },
     {
       "id": "rva-second-studio-exhibition-20270102",
@@ -2897,22 +2919,6 @@
       "sourceUrl": "https://thevalentine.org/event/controversy-history-ai-and-local-government/",
       "costType": "No purchase",
       "status": "Listed by provider"
-    },
-    {
-      "checkedAt": "2026-12-28",
-      "status": "Listed by provider",
-      "costType": "No purchase",
-      "id": "swifdoo-christmas-pro-20261228",
-      "title": "Free 6-month SwifDoo PDF Pro license — m-swifdoo-xmas26",
-      "category": "Digital",
-      "brand": "SwifDoo PDF",
-      "description": "Download the Windows app, sign in, then choose Help > Activate License and enter m-swifdoo-xmas26 for six months of Pro access.",
-      "url": "https://www.swifdoo.com/campaign/2026-christmas",
-      "sourceUrl": "https://www.swifdoo.com/campaign/2026-christmas",
-      "source": "SwifDoo PDF",
-      "region": "Nationwide",
-      "expiration": "2026-12-28",
-      "terms": "No purchase; account required. Limited-term license, not lifetime. Automatic renewal and subsequent pricing not specified by provider."
     },
     {
       "checkedAt": "2026-12-27",
