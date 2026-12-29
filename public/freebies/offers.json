@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-29T00:55:45.000Z",
+  "updatedAt": "2026-12-29T01:55:42.000Z",
   "offers": [
+    {
+      "id": "vb-first-landing-trail-mix-trek-20270101",
+      "title": "Virginia Beach, VA — free First Day Hike: Trail Mix Trek at First Landing State Park (Jan. 1, 8:30–10 a.m.)",
+      "category": "Unique experiences",
+      "brand": "Virginia State Parks / First Landing State Park",
+      "description": "Start 2027 with a ranger-led 3.5-mile hike through First Landing State Park's coastal wetland habitats, including cypress swamps, salt marshes and maritime forest. Friday, January 1, 2027, 8:30–10:00 a.m. ET, meeting at the Trail Center, 2500 Shore Drive, Virginia Beach, VA. Free; no registration or extra fee required. Virginia State Parks also waives parking fees on Jan. 1.",
+      "url": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-06-14-20-18-638492-ltg",
+      "sourceUrl": "https://www.dcr.virginia.gov/state-parks/event?id=2026-11-06-14-20-18-638492-ltg",
+      "source": "Virginia Department of Conservation and Recreation / Virginia State Parks official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free guided hike; registration not required",
+      "terms": "Friday, January 1, 2027, 8:30–10:00 a.m. Eastern. Meet at the Trail Center, First Landing State Park, 2500 Shore Dr., Virginia Beach, VA 23451. The official DCR listing describes a guided hike of approximately 3.5 miles through wetlands, cypress swamps, salt marshes and maritime forest. No extra fee and no registration required; children welcome. Virginia State Parks identifies Jan. 1 as a free-parking day. Wear suitable walking shoes, dress for weather and bring water. Route includes uneven terrain; check the organizer's page for updates before travel. No purchase required.",
+      "eventDates": [
+        "2027-01-01"
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
     {
       "id": "cracker-barrel-kids-eat-free-dec2026",
       "title": "Cracker Barrel — free kids entrée with adult entrée after 4 p.m. (through Dec. 30)",
