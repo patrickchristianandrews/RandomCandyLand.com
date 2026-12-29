@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-29T21:00:24.000Z",
+  "updatedAt": "2026-12-29T21:57:38.000Z",
   "offers": [
+    {
+      "id": "richmond-belmont-noon-years-eve-20261231",
+      "title": "Richmond, VA — free Belmont Library Noon Year's Eve party for toddlers and preschoolers (Dec. 31, noon–12:45 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Richmond Public Library",
+      "description": "Free early New Year celebration at the Belmont Branch Meeting Room with dancing, crafts and treats, designed for children ages 2–5. Thursday, December 31, 2026, noon–12:45 p.m. at 3100 Ellwood Avenue, Richmond, VA. Check the library event page for registration/capacity updates; no purchase is listed.",
+      "url": "https://rvalibrary.libcal.com/event/17388013",
+      "sourceUrl": "https://rvalibrary.libcal.com/event/17388013",
+      "source": "Richmond Public Library official LibCal event listing",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free preschool family event; ages 2–5",
+      "terms": "Thursday, December 31, 2026, 12:00–12:45 p.m. Eastern in the Belmont Meeting Room at Richmond Public Library's Belmont Branch, 3100 Ellwood Avenue, Richmond, VA 23221. The official library event listing describes a Noon Year's Eve celebration with dancing, crafts and treats for toddlers and preschoolers ages 2–5. Listed as free; no purchase requirement is stated. Check the library's event page for registration or capacity changes. Belmont Branch closes at 5:00 p.m. on New Year's Eve. Library parking is limited to 16 spaces plus two accessible spaces, with some nearby street parking.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "virginia-beach-orange-night-before-fact-20261230",
+      "title": "Virginia Beach, VA — free The Orange Night Before inclusive New Year celebration at F.A.C.T. (Dec. 30, 5–8 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Victory's Village / F.A.C.T. Resource Center",
+      "description": "Free community New Year celebration for individuals supported by Victory's Village, their families and the wider community. Wednesday, December 30, 2026, 5–8 p.m. at F.A.C.T., 3509 Virginia Beach Blvd., Virginia Beach. Includes dancing, food and a shades-of-orange theme; headphones will be available for guests who may need them. RSVP through the organizer's Eventbrite page so hosts can plan. Admission is free; food availability and any extras should be confirmed with the organizer.",
+      "url": "https://www.eventbrite.com/e/the-orange-night-before-tickets-2004903366941",
+      "sourceUrl": "https://www.eventbrite.com/e/the-orange-night-before-tickets-2004903366941",
+      "source": "Victory's Village official Eventbrite organizer listing; corroborated by Hampton Roads event calendar",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free community event; RSVP requested; organizer listing confirms date and time",
+      "terms": "Wednesday, December 30, 2026, 5:00–8:00 p.m. Eastern at F.A.C.T. Resource Center, 3509 Virginia Beach Boulevard, Virginia Beach, VA 23452. Organized by Victory's Village LLC for the community, including individuals with developmental disabilities and their families. Program includes dancing, food and an orange-themed celebration; headphones will be available for anyone who may need them. Eventbrite lists the event as free and in person. RSVP through the official organizer's Eventbrite listing so the hosts can prepare. The event listing does not specify capacity, age restrictions, parking charges or whether all food is complimentary; contact the organizer for accessibility or dietary questions. No ticket charge or purchase requirement is listed.",
+      "eventDates": [
+        "2026-12-30"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "wingstop-10free-boneless-wings-20261231",
+      "title": "Wingstop — 10 free boneless wings with $15+ qualifying order; code 10FREE (member/account eligibility; verify offer before ordering)",
+      "category": "Food",
+      "brand": "Wingstop",
+      "description": "A current Club Wingstop/Slickdeals promotion reports one free 10-piece boneless wings order with a qualifying $15+ food subtotal and code 10FREE. Sign in to Club Wingstop, add at least $15 in eligible food plus one 10-piece boneless wings order, and apply 10FREE. Important: a separate current deal report says this offer is targeted to selected accounts and lists Dec. 31 as its end date, while the public Slickdeals post lists Jan. 9, 2027. Check the offer and its expiration in your own account before relying on it. Taxes, delivery/service fees and tip are extra.",
+      "url": "https://www.wingstop.com/",
+      "sourceUrl": "https://slickdeals.net/f/20595897-wingstop-get-10-free-wings-when-you-spend-15-in-app-or-online",
+      "source": "Slickdeals public coupon-forum post with offer terms attributed to Wingstop; cross-checked against Freebie Mom's account-targeting and Dec. 31 warning",
+      "costType": "Purchase required",
+      "region": "United States — participating Wingstop locations; Club Wingstop account and possible account-targeted offer",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Reported active for eligible accounts; conflicting published end dates (Dec. 31 vs Jan. 9); confirm exact offer in account before purchase; not checkout-tested",
+      "terms": "Sign in to a fully enrolled Club Wingstop account in the Wingstop app or on Wingstop.com. Check whether the 10-piece boneless wings offer is present in the account first. If available, start a participating U.S. carryout or delivery order placed directly through Wingstop, add at least $15 in qualifying retail food items before tax, fees and gratuity, add one 10-piece boneless wings order, and apply promo code 10FREE in the cart; confirm the wings discount appears before paying. Gift card purchases do not count toward the $15 minimum. Limit one free order per qualifying order; not valid through third-party marketplaces or combined with other promotions. Taxes, delivery/service fees and tip remain payable. Public Slickdeals terms list validity through Jan. 9, 2027, but Freebie Mom's Dec. 29 report describes the same reward as select-member targeted and valid Dec. 21–31. Treat Dec. 31 as the conservative expiration and rely only on the date shown in your own account. Not checkout-tested."
+    },
     {
       "id": "epic-the-survivalists-free-to-keep-20261230",
       "title": "Epic Games Store — The Survivalists base game free to keep (normally $24.99; claim by Dec. 30 at 11 a.m. ET)",
@@ -955,26 +1013,6 @@
       ],
       "setting": "mixed",
       "localSuggestion": false
-    },
-    {
-      "id": "dc-anacostia-kwanzaa-drum-workshop-20261229",
-      "title": "Washington, DC — free Kwanzaa found-object drum-making workshop at Anacostia Community Museum (Dec. 29, noon–2 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Smithsonian Anacostia Community Museum",
-      "description": "Tuesday, December 29, 2026, noon–2:00 p.m. Eastern at the Anacostia Community Museum, Washington, DC. Artist Rain Young leads a hands-on Ujamaa-inspired workshop transforming found objects into a handmade drum; materials are provided. Free admission.",
-      "url": "https://my.si.edu/events/kwanzaa-at-acm-ujamaa---drum-making-workshop-212801694",
-      "sourceUrl": "https://my.si.edu/events/kwanzaa-at-acm-ujamaa---drum-making-workshop-212801694",
-      "source": "Smithsonian official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free drop-in workshop; materials provided",
-      "terms": "Tuesday, December 29, 2026, 12:00–2:00 p.m. Eastern at the Anacostia Community Museum, Washington, DC. Artist Rain Young leads a hands-on workshop inspired by Ujamaa (Cooperative Economics), making a drum from found objects; materials are provided. Smithsonian lists admission as free. The listing does not specify advance registration, age limits, or capacity; check the official event page before travel. Parking and transit costs are not included. No purchase required.",
-      "eventDates": [
-        "2026-12-29"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "rva-belmont-library-noon-years-eve-20261231",
@@ -1952,14 +1990,14 @@
       "brand": "Pilot Flying J",
       "description": "Claim one free drink each week in the Pilot app from December 1, 2026 through February 28, 2027. Select the weekly drink offer in the app and redeem at a participating Pilot or Flying J location.",
       "url": "https://pilotcompany.com/pilot-app",
-      "sourceUrl": "https://apps.apple.com/us/app/pilot/id474259675",
-      "source": "Pilot Flying J app listing; promotion also listed by Slickdeals Freebies",
+      "sourceUrl": "https://newsroom.pilotcompany.com/pilot-gives-drivers-a-free-drink-each-week/",
+      "source": "Pilot official newsroom announcement (Dec. 15, 2026) and official app page",
       "costType": "No purchase",
       "region": "Participating Pilot and Flying J locations in the United States",
       "expiration": "2027-02-28",
-      "checkedAt": "2026-12-27",
-      "status": "Active — app promotion listed",
-      "terms": "One free drink per app user per week; claim the current weekly offer in the Pilot app before redeeming at a participating US Pilot or Flying J location. No purchase or credit card required according to the public offer listing. Eligible drink choices and each week's claim window are shown in the app and may vary. No checkout testing."
+      "checkedAt": "2026-12-29",
+      "status": "Confirmed active — Pilot says all Pilot app users can claim one select drink weekly through Feb. 28, 2027; no purchase necessary",
+      "terms": "Starting December 1, 2026 through February 28, 2027, all Pilot app users can claim one free drink each week in the Pilot app, choosing any size fountain drink, Pilot coffee or select cooler/packaged beverage at participating locations. Professional drivers with PushForPoints Elite status may receive two select drinks weekly. Open the Pilot app, claim the weekly offer and follow the in-app redemption instructions at a participating Pilot/Flying J location. No purchase necessary for the weekly drink. Product selection and participating locations apply; confirm the offer is visible in the app before travel."
     },
     {
       "id": "virginia-beach-thoroughgood-house-free-tours",
