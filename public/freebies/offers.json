@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-29T01:55:42.000Z",
+  "updatedAt": "2026-12-29T03:01:42.000Z",
   "offers": [
+    {
+      "id": "vb-first-landing-salt-marsh-safari-20270101",
+      "title": "Virginia Beach, VA — free First Day Hike: Salt Marsh Safari with wagon ride and winter birdwatching (Jan. 1, 11 a.m.–12:30 p.m.)",
+      "category": "Unique experiences",
+      "brand": "Virginia State Parks / First Landing State Park",
+      "description": "Take a seasonal ranger-led outing into First Landing’s salt marshes: ride a wagon to the Cape Henry Trail, then walk 1.5 miles back while learning about the marsh ecosystem and watching for winter birds such as buffleheads, bald eagles and herons. Friday, January 1, 2027, 11:00 a.m.–12:30 p.m. ET, starting at the 64th Street boat ramp, First Landing State Park, 2500 Shore Drive, Virginia Beach, VA. Free; registration required and space is limited.",
+      "url": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-04-15-15-22-835769-wpe",
+      "sourceUrl": "https://www.dcr.virginia.gov/state-parks/event?id=2026-12-04-15-15-22-835769-wpe",
+      "source": "Virginia Department of Conservation and Recreation / Virginia State Parks official event listing",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — free ranger-led outing; registration required; limited space",
+      "terms": "Friday, January 1, 2027, 11:00 a.m.–12:30 p.m. Eastern. Meet at the 64th Street boat ramp, First Landing State Park, 2500 Shore Drive, Virginia Beach, VA 23451. The official listing describes a wagon ride to the Cape Henry Trail followed by a 1.5-mile walk through the salt marsh; look for winter migratory birds including buffleheads, bald eagles and herons. Standard park admission/parking and extra fees are listed as none; Virginia State Parks also identifies January 1 as a free-parking day. Registration is required and space is limited; use the “sign up” link on the official event page. Children are welcome. No purchase required. Check the organizer page for availability and weather-related changes before traveling.",
+      "eventDates": [
+        "2027-01-01"
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
     {
       "id": "nps-2027-fee-free-entrance-days",
       "title": "National Park Service — free entrance days at fee-charging parks in 2027 (five dates)",
@@ -302,26 +323,6 @@
       "checkedAt": "2026-12-28",
       "status": "Upcoming — free drop-in workshop; materials provided",
       "terms": "Tuesday, December 29, 2026, 12:00–2:00 p.m. Eastern at the Anacostia Community Museum, Washington, DC. Artist Rain Young leads a hands-on workshop inspired by Ujamaa (Cooperative Economics), making a drum from found objects; materials are provided. Smithsonian lists admission as free. The listing does not specify advance registration, age limits, or capacity; check the official event page before travel. Parking and transit costs are not included. No purchase required.",
-      "eventDates": [
-        "2026-12-29"
-      ],
-      "setting": "indoor"
-    },
-    {
-      "id": "dc-hirshhorn-let-there-be-light-tour-20261229",
-      "title": "Washington, DC — free Hirshhorn guided tour: Let There Be Light (Dec. 29, 11:30 a.m.–12:30 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Hirshhorn Museum and Sculpture Garden",
-      "description": "Tuesday, December 29, 2026, 11:30 a.m.–12:30 p.m. Eastern. Join a free guided tour exploring how artists use light as a medium at the Hirshhorn Museum in Washington, DC. Meet the Gallery Guide in the lobby; registration is not required.",
-      "url": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/guided-tour-let-there-be-light-light-as-an-artists-medium/2026-12-29/",
-      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free guided museum tour; no registration",
-      "terms": "Tuesday, December 29, 2026, 11:30 a.m.–12:30 p.m. Eastern at the Hirshhorn Museum and Sculpture Garden, Independence Ave SW & 7th St SW, Washington, DC. Free guided experience focused on Let There Be Light: Light as an Artist’s Medium. Meet the Gallery Guide in the lobby. The museum states registration is not required. Groups of 10 or more should request a guided experience in advance. Capacity and parking fees are not specified; confirm visitor guidance before travel. No purchase required.",
       "eventDates": [
         "2026-12-29"
       ],
