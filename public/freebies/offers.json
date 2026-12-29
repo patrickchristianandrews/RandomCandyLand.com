@@ -1,6 +1,113 @@
 {
-  "updatedAt": "2026-12-29T05:57:38.000Z",
+  "updatedAt": "2026-12-29T06:00:00.000Z",
   "offers": [
+    {
+      "id": "shipgarten-kids-early-new-years-eve-free-admission-20261231",
+      "title": "McLean, VA — free Kids’ Early New Year’s Eve at Shipgarten with balloon drop, character visits and magic shows (Dec. 31, noon–5 p.m.)",
+      "category": "Events/Attractions",
+      "brand": "Shipgarten",
+      "description": "Family daytime New Year's Eve celebration Thursday, December 31, 2026, noon–5 p.m. at Shipgarten, McLean, VA. Free admission; the event listing advertises a 2 p.m. balloon drop, kids' toast, two magic shows, appearances by Elsa, Anna and Rumi, bouncing, balloon creations, music and character photos. Reserve free admission through Eventbrite; paid food/drinks or other optional extras may be available.",
+      "url": "https://www.eventbrite.com/e/kids-early-new-years-eve-2026-at-shipgarten-free-admission-tickets-2004154283412",
+      "sourceUrl": "https://www.eventbrite.com/e/kids-early-new-years-eve-2026-at-shipgarten-free-admission-tickets-2004154283412",
+      "source": "Shipgarten official organizer Eventbrite listing",
+      "costType": "No purchase",
+      "region": "McLean, VA",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free admission; reserve through organizer's Eventbrite page",
+      "terms": "Thursday, December 31, 2026, 12:00–5:00 p.m. at Shipgarten, McLean, Virginia. Organizer listing advertises a 2:00 p.m. balloon drop, kids' toast, two magic shows, appearances by Elsa, Anna and Rumi, bouncing, balloon creations, music and character photos. Admission is advertised as free; reserve through the organizer's Eventbrite page and check the ticket selection for current availability. The event page does not state a capacity limit or parking terms. Food, drinks and any optional extras are not stated as included. Confirm event details with Shipgarten before travel.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "social-nature-david-protein-bar-100-percent-cashback-20270127",
+      "title": "David Protein Gold Cookies & Cream bar — 100% Social Nature cash-back rebate (purchase upfront; offer may end early)",
+      "category": "Rebates",
+      "brand": "David Protein / Social Nature",
+      "description": "Social Nature lists a 100% cash-back offer on one David Gold Cookies & Cream High Protein Bar (listed price $2.99; offer page showed 465 claimed when checked). Create/sign in to Social Nature, open the offer and check eligible retailers, buy the qualifying bar in store, upload the receipt and share the required review. You pay upfront; cash back is issued after receipt approval, not at checkout. Freebie listing states an advertised end date of January 27, 2027, or earlier if allocation is claimed.",
+      "url": "https://www.socialnature.com/high-protein-bar",
+      "sourceUrl": "https://www.socialnature.com/high-protein-bar",
+      "source": "Social Nature official offer page; FreebiesCentral December 29, 2026 claim instructions and stated end date",
+      "costType": "Purchase required",
+      "region": "United States — eligible in-store retailer shown in Social Nature account",
+      "expiration": "2027-01-27",
+      "checkedAt": "2026-12-29",
+      "status": "Active — 100% cash-back rebate; purchase and receipt submission required; limited allocation",
+      "terms": "Social Nature's official offer page lists David Protein Gold Cookies & Cream High Protein Bar at $2.99 with 100% back and showed 465 claimed when checked on Dec. 29, 2026. Create or sign in to Social Nature, open the offer, confirm an eligible nearby retailer, purchase the qualifying single bar in store, upload a legible receipt and complete the required review/mission. Social Nature says cash back is paid via Venmo, PayPal or gift cards within 48 hours after receipt submission; receipt approval and payment processing may vary. This is not free at checkout: the shopper pays the retail price upfront and receives reimbursement later. FreebiesCentral's Dec. 29 listing states Jan. 27, 2027 expiration or earlier when allocation is fully claimed; the Social Nature offer page itself does not display a closing date. Check current eligibility, retailer and remaining allocation before buying. No checkout testing performed."
+    },
+    {
+      "id": "national-harbor-nightly-tree-light-show-20270103",
+      "title": "National Harbor, MD — free nightly 60-foot RGB tree light show set to U.S. Air Force Band holiday music (through Jan. 3)",
+      "category": "Unique experiences",
+      "brand": "National Harbor",
+      "description": "Watch a 60-foot RGB tree come alive with a choreographed light show set to a holiday medley recorded by the United States Air Force Band at the Belvedere above National Harbor Plaza, 150 National Plaza, National Harbor, MD 20745. The show runs nightly through January 3, 2027, every half hour from sunset until 9 p.m. Free public viewing; no ticket or registration required. Waterfront parking is paid.",
+      "url": "https://www.nationalharbor.com/events/nightly-tree-lighting-show/",
+      "sourceUrl": "https://www.nationalharbor.com/events/nightly-tree-lighting-show/",
+      "source": "National Harbor official event page; free public admission corroborated by Dulles Moms and local event listings",
+      "costType": "No purchase",
+      "region": "National Harbor, MD",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free outdoor public viewing; nightly through Jan. 3",
+      "terms": "Nightly December 29, 2026–January 3, 2027 at the Belvedere above National Harbor Plaza, 150 National Plaza, National Harbor, MD 20745. The official National Harbor listing confirms a 60-foot RGB tree light show set to a holiday medley recorded by the United States Air Force Band. The show runs every half hour from sunset until 9:00 p.m. Eastern. Public viewing is free; no ticket or registration is stated as necessary. Parking in nearby garages/lots is paid; food, drinks and other attractions are optional paid extras. Check the official event page for weather-related changes.",
+      "eventDates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "eventStart": "2026-11-07",
+      "eventEnd": "2027-01-03",
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "aarp-utah-avengers-doomsday-free-screening-sandy-20261229",
+      "title": "Sandy, UT — free AARP Utah screening of Avengers: Doomsday at Megaplex Jordan Commons (Dec. 29, 5–8 p.m. MT)",
+      "category": "Movie tickets",
+      "brand": "AARP Utah / Megaplex Sandy at Jordan Commons",
+      "description": "Free screening of Avengers: Doomsday on Tuesday, December 29, 2026, 5:00–8:00 p.m. Mountain Time at Megaplex Sandy at Jordan Commons, 9335 State Street, Sandy, UT 84070. Register each attendee separately. Theatre 14 has 297 seats; seating begins at 4:30 p.m. and is first-come, first-served. Registration does not guarantee a seat.",
+      "url": "https://events.aarp.org/event/27d94b76-f617-42ef-a39b-2fcb1598c452/summary",
+      "sourceUrl": "https://events.aarp.org/event/27d94b76-f617-42ef-a39b-2fcb1598c452/summary",
+      "source": "AARP Utah official event registration page",
+      "costType": "No purchase",
+      "region": "Sandy, UT",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "status": "Today — free admission; individual registration required; 297 seats, first-come first-served",
+      "terms": "Tuesday, December 29, 2026, 5:00–8:00 p.m. Mountain Time at Megaplex Sandy at Jordan Commons, 9335 State Street, Sandy, UT 84070. AARP Utah lists this as a free screening of Avengers: Doomsday. Each attendee must register separately and guests are checked in at arrival. Theatre 14 is limited to 297 seats; seating begins at 4:30 p.m. and is first-come, first-served. Registration does not guarantee a seat; arrive early. Registration deadline is 1:59 p.m. MT on Dec. 29. The page does not state an AARP membership requirement. Admission is free; concessions are optional and paid. Verify availability on the official event page.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "aarp-utah-avengers-doomsday-free-screening-ogden-20261229",
+      "title": "Ogden, UT — free AARP Utah screening of Avengers: Doomsday at Megaplex Ogden (Dec. 29, 5–8 p.m. MT)",
+      "category": "Movie tickets",
+      "brand": "AARP Utah / Megaplex Ogden",
+      "description": "Free screening of Avengers: Doomsday on Tuesday, December 29, 2026, 5:00–8:00 p.m. Mountain Time at Megaplex Ogden at The Junction, 2351 Kiesel Avenue, Ogden, UT 84401. Register each attendee separately through AARP Events. Theatre 1 has 121 seats; seating begins at 4:30 p.m. and is first-come, first-served.",
+      "url": "https://events.aarp.org/event/df539e7a-ae45-4a91-97d3-52d8ef9e462c/summary",
+      "sourceUrl": "https://events.aarp.org/event/df539e7a-ae45-4a91-97d3-52d8ef9e462c/summary",
+      "source": "AARP Utah official event registration page",
+      "costType": "No purchase",
+      "region": "Ogden, UT",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-29",
+      "status": "Today — free admission; individual registration required; 121 seats, first-come first-served",
+      "terms": "Tuesday, December 29, 2026, 5:00–8:00 p.m. Mountain Time at Megaplex Ogden at The Junction, 2351 Kiesel Avenue, Ogden, UT 84401. AARP Utah lists this as a free screening of Avengers: Doomsday. Each attendee must register separately and guests are checked in at arrival. Theatre 1 is limited to 121 seats; seating begins at 4:30 p.m. and is first-come, first-served. Registration deadline is 7:59 p.m. MT on Dec. 29. The page does not state an AARP membership requirement. Admission is free; food and concessions are not included. Registration does not guarantee a seat. Verify remaining availability on the official event page.",
+      "eventDates": [
+        "2026-12-29"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
     {
       "id": "dc-wunder-garten-free-nye-20261231",
       "title": "Washington, DC — free New Year’s Eve party at Wunder Garten with DJ Neon Angel (Dec. 31, 7 p.m.–1 a.m.)",
@@ -676,16 +783,16 @@
       "title": "Pizza Hut — second wings order free on Wings Wednesday, code BOGOWINGS",
       "category": "BOGO",
       "brand": "Pizza Hut",
-      "description": "At participating Pizza Hut locations, order wings on Wednesday and get a second order of wings free online or in the app using promo code BOGOWINGS. For two equal-priced qualifying orders this is 50% off the combined wings subtotal before tax, tip and fees.",
+      "description": "At participating Pizza Hut locations, on Wednesdays buy any count of menu-priced boneless or traditional wings and get a second order of menu-priced wings of equal or lesser value free. Order online or in the app and enter promo code BOGOWINGS at checkout. For two equal-priced qualifying orders, the wings subtotal is 50% off before tax, tip and fees. Delivery minimums apply.",
       "url": "https://www.pizzahut.com/c/content/daily-deals-hut-hookup",
       "sourceUrl": "https://www.pizzahut.com/c/content/daily-deals-hut-hookup",
       "source": "Pizza Hut official Hut Hookup daily deals page",
       "costType": "Purchase required",
       "region": "Participating Pizza Hut locations in the United States",
       "expiration": "Not specified",
-      "checkedAt": "2026-12-28",
-      "status": "Listed by provider — recurring Wednesday promotion; limited time",
-      "terms": "On Wednesday, place a qualifying wings order on the Pizza Hut website or app and apply promo code BOGOWINGS for a second order of wings free. Hut Rewards membership is promoted for access to these deals; confirm the offer appears for the selected location and account before checkout. Participating locations only, while supplies last. Extra dipping sauce costs extra. Product availability, prices and participation vary. Taxes, tip and fees are not included. Not combinable with other offers. No checkout testing."
+      "checkedAt": "2026-12-29",
+      "status": "Active — official recurring Wednesday offer; participating locations only; limited time",
+      "terms": "On Wednesdays, order menu-priced boneless or traditional wings online or in the Pizza Hut app and enter promo code BOGOWINGS at checkout. The second order of menu-priced wings of equal or lesser value is free. For two equal-priced qualifying orders, this is 50% off the combined wings subtotal before taxes, tip, delivery charges and fees; a more expensive first order reduces the effective percentage. Offer valid Wednesdays only at participating locations, while supplies last. Wing availability/flavors vary and extra dipping sauce costs extra. Delivery minimums apply. The official page says delivery and carryout are supported; confirm participation and the free item in the selected store's cart before paying. The page does not state that Hut Rewards membership is required for this code. No checkout testing performed."
     },
     {
       "id": "milwaukee-improv-two-cents-tuesday-free-show-20261229",
@@ -3720,13 +3827,19 @@
       "costType": "No purchase",
       "region": "Richmond, VA",
       "expiration": "2026-12-30",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free admission; limited first-come, first-served seating",
-      "terms": "Free in-person admission. Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern, Cochrane Atrium, Virginia Museum of Fine Arts, 200 N. Arthur Ashe Blvd., Richmond, VA 23220. Richmond CultureWorks lists the Dec. 30 performance; VMFA's official program lists Graystone and says early arrival is strongly recommended because seating is limited and first-come, first-served. No reservation or purchase requirement is stated. No outside alcohol; venue policies apply. Parking charges and capacity are not specified. Confirm last-minute schedule changes with VMFA before travel. No purchase required.",
+      "checkedAt": "2026-12-29",
+      "status": "Active — next confirmed performance Dec. 30; free admission",
+      "terms": "Free in-person admission. Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern, Cochrane Atrium, Virginia Museum of Fine Arts, 200 N. Arthur Ashe Blvd., Richmond, VA 23220. Richmond CultureWorks lists the Dec. 30 performance; VMFA's official program lists Graystone and says early arrival is strongly recommended because seating is limited and first-come, first-served. No reservation or purchase requirement is stated. No outside alcohol; venue policies apply. Parking charges and capacity are not specified. Confirm last-minute schedule changes with VMFA before travel. No purchase required. The Richmond CultureWorks listing confirms the remaining 2026 performance on Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern, at the Virginia Museum of Fine Arts, 200 N Arthur Ashe Blvd, Richmond, VA 23220. Free in-person admission in the Cochrane Atrium; check the presenting organization's page for artist updates.",
       "eventDates": [
         "2026-12-30"
       ],
-      "setting": "indoor"
+      "setting": "indoor",
+      "eventStart": "2026-05-06",
+      "eventEnd": "2026-12-30",
+      "eventWeekdays": [
+        3
+      ],
+      "localSuggestion": false
     },
     {
       "id": "denver-mile-high-drone-shows-2026",
