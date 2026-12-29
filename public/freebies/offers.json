@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-29T18:10:00.000Z",
+  "updatedAt": "2026-12-29T19:01:00.000Z",
   "offers": [
+    {
+      "id": "epic-the-survivalists-free-to-keep-20261230",
+      "title": "Epic Games Store — The Survivalists base game free to keep (normally $24.99; claim by Dec. 30 at 11 a.m. ET)",
+      "category": "Digital games",
+      "brand": "Epic Games Store / Team17",
+      "description": "The Survivalists base game is listed at 100% off (normally $24.99) on the Epic Games Store holiday giveaway. Sign in to a free Epic account, open the base-game listing, select Get and complete the $0 checkout before Wednesday, December 30, 2026 at 11:00 a.m. Eastern. Claimed copies remain in the library. Deluxe/Complete editions and add-ons are not included.",
+      "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=en-US",
+      "sourceUrl": "https://store.epicgames.com/browse?count=40&lang=en-US&sortBy=releaseDate&sortDir=DESC&start=160&tag=Survival",
+      "source": "Epic Games Store official browse listing; 100% off base-game price shown on current storefront",
+      "costType": "No purchase",
+      "region": "United States — Epic Games Store; account and storefront region availability apply",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-29",
+      "status": "Active — official storefront lists base game free; ends Dec. 30 at 11 a.m. ET; not checkout-tested",
+      "terms": "Claim the base game The Survivalists through the Epic Games Store before Wednesday, December 30, 2026 at 11:00 a.m. Eastern (16:00 UTC). Sign in to or create a free Epic account, open the base-game listing (not Deluxe or Complete Edition), select Get and complete the order while the total is $0.00. The Epic storefront browse listing displayed the base game as -100% / Free at the time checked; the regular listed price is $24.99. Once claimed, the game is added to the account library. Deluxe/Complete editions, upgrades and add-ons are separate paid products. Account and regional storefront availability apply. No payment required for the base game. Checkout was not performed by this catalog."
+    },
+    {
+      "id": "virginia-beach-last-night-on-the-town-20261231",
+      "title": "Virginia Beach, VA — free Last Night on the Town NYE celebration with Big Boi at Town Center (Dec. 31)",
+      "category": "Unique experiences",
+      "brand": "Central Business District Association / IMGoing / City of Virginia Beach",
+      "description": "Free, family-friendly New Year's Eve celebration at Town Center of Virginia Beach, with Grammy Award-winning artist Big Boi, special guest Rocky 7, DJs and an LED dance floor. Festivities begin at 6 p.m. ET on Thursday, December 31, 2026; the organizer event page lists 7 p.m.–midnight. Main public event is free; optional VIP balcony tickets and restaurant reservations are paid. Free Town Center parking is confirmed. Outdoor entertainment may be canceled for hazardous weather.",
+      "url": "https://www.cbda.net/events/last-night-on-the-town-2026/",
+      "sourceUrl": "https://www.cbda.net/events/last-night-on-the-town-2026/",
+      "source": "Central Business District Association official event listing; corroborated by City of Virginia Beach BeachEvents",
+      "costType": "No purchase",
+      "region": "Virginia Beach, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free public NYE event; optional VIP tickets and restaurant purchases",
+      "terms": "Thursday, December 31, 2026 into Friday, January 1, 2027 at Town Center of Virginia Beach, VA. The organizer announces free family-friendly entertainment beginning at 6:00 p.m. Eastern; its event page lists 7:00 p.m.–midnight. Big Boi headlines with special guest Rocky 7; additional programming includes DJ performances, an LED dance floor and a children's dance contest for ages 12 and under. Public event admission is free. Optional VIP balcony tickets are paid and dinner reservations at nearby restaurants are separate purchases. Town Center parking and Wi-Fi are free; garage parking is recommended. Outdoor entertainment may be canceled or changed for inclement or hazardous weather; check the organizer's updates before travel. No general admission reservation or age restriction is stated.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "eventStart": "2026-12-31",
+      "eventEnd": "2027-01-01",
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "dc-national-museum-african-art-experience-kwanzaa-20261231",
+      "title": "Washington, DC — free Experience Kwanzaa! artmaking workshop and gallery scavenger hunt at National Museum of African Art (Dec. 31)",
+      "category": "Unique experiences",
+      "brand": "Smithsonian National Museum of African Art",
+      "description": "Drop in for a free Kwanzaa artmaking workshop at the National Museum of African Art: make an African-inspired doll or West African mask, then explore the seven principles of Kwanzaa through a gallery scavenger hunt. Thursday, December 31, 2026, 11 a.m.–3 p.m. EST. Museum admission is free; no separate event fee is listed.",
+      "url": "https://my.si.edu/events/kwanzaa-214215398",
+      "sourceUrl": "https://my.si.edu/events/kwanzaa-214215398",
+      "source": "Smithsonian official MySmithsonian event listing",
+      "costType": "No purchase",
+      "region": "Washington, DC",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free drop-in family workshop and gallery activity",
+      "terms": "Thursday, December 31, 2026, 11:00 a.m.–3:00 p.m. Eastern at the National Museum of African Art, Washington, DC. The Smithsonian event listing says visitors can drop in to make an African-inspired doll or West African mask and pick up a scavenger hunt from the Visitor Information Desk to explore the seven principles of Kwanzaa through the collection. Listed as free. No registration, age limit or purchase requirement is stated on the event page. Materials/capacity limits and parking fees are not specified; check the museum before visiting.",
+      "eventDates": [
+        "2026-12-31"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
     {
       "id": "richmond-sound-hall-musicians-consignment-sale-20261230",
       "title": "Richmond, VA — free admission to Sound Hall Studios musicians’ gear sale (Dec. 29–30; 20% off on Dec. 30)",
