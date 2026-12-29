@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:05:00.000Z",
+  "updatedAt": "2026-12-29T18:10:00.000Z",
   "offers": [
     {
       "id": "richmond-sound-hall-musicians-consignment-sale-20261230",
@@ -2219,13 +2219,13 @@
       "description": "First-time Grubhub diners get $10 off a qualifying McDonald's delivery subtotal of $15 or more with MCDS26, equivalent to 66.7% off at $15 before fees.",
       "url": "https://www.grubhub.com/",
       "sourceUrl": "https://www.mcdonalds.com/us/en-us/food-delivery-near-me.html",
-      "source": "McDonald's",
+      "source": "McDonald's official delivery-partner promotion terms",
       "costType": "Purchase required",
       "region": "US",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-26",
-      "status": "Active",
-      "terms": "Enter MCDS26 before ordering from participating McDonald's on Grubhub. One use for first-time Grubhub diners; expires December 31 at 11:59 p.m. local time. $10 maximum discount; at $20 subtotal discount is 50%, above $20 less than 50%. Taxes, tip, delivery and other fees extra; delivery menu prices may be higher. Not checkout-tested."
+      "checkedAt": "2026-12-29",
+      "status": "Active — official McDonald's delivery page lists code MCDS26 through Dec. 31; not checkout-tested",
+      "terms": "For a first Grubhub order from a participating McDonald's, add at least $15 in eligible items and enter MCDS26 before checkout. The official McDonald's page states $10 off a $15+ subtotal, valid one time through December 31, 2026 at 11:59 p.m. local time. First-time Grubhub diners only. Taxes, tip, delivery and other fees remain payable; delivery menu prices may be higher than in-restaurant prices. Participating restaurant and app availability apply. At the $15 minimum the discount is 66.7% of the qualifying subtotal before fees. Confirm the discount appears before placing the order. Not checkout-tested."
     },
     {
       "category": "Unique experiences",
@@ -5017,6 +5017,38 @@
       "checkedAt": "2026-12-28",
       "status": "Reported active — verify the personalized Fetch offer in your account before purchase",
       "terms": "Buy one eligible Downy Refresh Fabric Sheets 30-count package (White Neroli or Crisp Linen) at Target for the listed $9.99. Before buying, open Fetch > Offers and confirm the exact 100% back Downy Refresh In-Dryer Wet Sheets offer appears in your own account; Fetch states offers are personalized and can differ between users. If it is absent, do not buy expecting reimbursement. If present, purchase the eligible item and submit the Target receipt/eReceipt in Fetch by Dec. 31, 2026; deal source lists a one-item limit. Optional Target Circle Card savings may reduce the upfront payment to about $9.49; otherwise expect to pay $9.99. Reimbursement is in Fetch points redeemable for gift cards, not cash at checkout; redemption minimums apply. Sales tax, shipping and other fees are not covered by the rebate. Target pickup is free where available; shipping is free only when the order meets Target's free-shipping threshold. Not checkout-tested."
+    },
+    {
+      "id": "mcdonalds-ubereats-mcds2026-20261231",
+      "title": "McDonald’s on Uber Eats — $5 off $20 first order with code mcds2026",
+      "category": "Food delivery",
+      "brand": "McDonald's / Uber Eats",
+      "description": "First-time Uber Eats customers can get $5 off a McDonald's order of $20 or more with code mcds2026. At the minimum, that is 25% off the qualifying food subtotal before taxes and fees. Valid through Dec. 31, 2026 at participating U.S. locations.",
+      "url": "https://www.ubereats.com/",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/food-delivery-near-me.html",
+      "source": "McDonald's official delivery-partner promotion terms",
+      "costType": "Purchase required",
+      "region": "United States — first-time Uber Eats customers; participating McDonald's restaurants and delivery areas",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Active — official McDonald's delivery page lists code mcds2026 through Dec. 31; not checkout-tested",
+      "terms": "For a first Uber Eats order from a participating McDonald's, add at least $20 in eligible items and enter promo code mcds2026 in the Uber Eats app before completing checkout. The official McDonald's page states up to $5 off one first order, valid through December 31, 2026 at 11:59 p.m. Eastern. Minimum is $20 before taxes and fees. Taxes and fees still apply; delivery menu prices may be higher than in-restaurant prices. One order per customer; cannot be combined with other offers. Availability depends on participating restaurants and the Uber Eats app. Not checkout-tested."
+    },
+    {
+      "id": "mcdonalds-doordash-trymcd-20261231",
+      "title": "McDonald’s on DoorDash — $5 off $15+ first order with code TRYMCD",
+      "category": "Food delivery",
+      "brand": "McDonald's / DoorDash",
+      "description": "New DoorDash customers can get $5 off a first McDonald's order over $15 with code TRYMCD. At a $15 subtotal the discount is about 33.3% before taxes and fees. Valid through Dec. 31, 2026 while supplies last at participating restaurants.",
+      "url": "https://www.doordash.com/",
+      "sourceUrl": "https://www.mcdonalds.com/us/en-us/food-delivery-near-me.html",
+      "source": "McDonald's official delivery-partner promotion terms",
+      "costType": "Purchase required",
+      "region": "United States — new DoorDash customers; participating McDonald's restaurants and delivery areas",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Active — official McDonald's delivery page lists code TRYMCD through Dec. 31 while supplies last; not checkout-tested",
+      "terms": "For a first DoorDash order from a participating McDonald's, add more than $15 in eligible items and enter promo code TRYMCD before checkout. The official McDonald's page states $5 off the first order, valid through December 31, 2026 while supplies last. The subtotal must be greater than $15 before taxes and fees. Taxes, delivery and other fees still apply; delivery menu prices may be higher than in-restaurant prices. New DoorDash customers only; participating restaurants and app availability apply. Confirm the discount appears before placing the order. Not checkout-tested."
     }
   ]
 }
