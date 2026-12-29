@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-29T15:58:37.000Z",
+  "updatedAt": "2026-12-29T16:03:00.000Z",
   "offers": [
+    {
+      "id": "newport-news-lights-at-the-fountain-20270101",
+      "title": "Newport News, VA — free Lights at the Fountain holiday light-and-sound walk with 50-foot talking tree (through Jan. 1)",
+      "category": "Unique experiences",
+      "brand": "Newport News Parks & Recreation / City Center at Oyster Point",
+      "description": "Walk the five-acre City Center fountain plaza through holiday lights and decorations, with a custom sound-and-light show and Timber, a 50-foot talking holiday tree that emcees the show every half hour. Free admission and free parking in three City Center garages. Daily 5–9 p.m. through January 1, 2027.",
+      "url": "https://nnparksandrec.org/event/lights-at-the-fountain/2026-12-06/",
+      "sourceUrl": "https://nnparksandrec.org/event/lights-at-the-fountain/2026-12-06/",
+      "source": "Newport News Parks & Recreation official event listing",
+      "costType": "No purchase",
+      "region": "Newport News, VA",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free nightly outdoor light-and-sound experience; free parking confirmed",
+      "terms": "December 6, 2026 through January 1, 2027, daily 5:00–9:00 p.m. Eastern at City Center at Oyster Point, 701 Town Center Dr., Newport News, VA 23606. Strolling experience across the five-acre fountain plaza with holiday lights, decorations and a custom sound-and-light show. A 50-foot talking holiday tree named Timber emcees the show every half hour. Admission is free. Free parking is available in three garages at City Center at Oyster Point. No registration, age restriction or purchase requirement is stated by the organizer. Confirm event details with Newport News Parks & Recreation before travel.",
+      "eventStart": "2026-12-06",
+      "eventEnd": "2027-01-01",
+      "eventWeekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "outdoor",
+      "localSuggestion": false
+    },
     {
       "id": "coca-cola-free-sprite-20oz-115k-20261231",
       "title": "Coca-Cola / Sprite — free 20 oz Sprite digital coupon (first 115,000; no purchase; claim by Dec. 31)",
