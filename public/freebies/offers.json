@@ -2,27 +2,6 @@
   "updatedAt": "2026-12-29T05:57:38.000Z",
   "offers": [
     {
-      "id": "virginia-beach-last-night-on-the-town-free-nye-20261231",
-      "title": "Virginia Beach, VA — free Last Night on the Town NYE celebration with Big Boi (Dec. 31, from 6 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Central Business District Association / IMGoing",
-      "description": "Virginia Beach's 13th annual family-friendly New Year's Eve celebration at Town Center Fountain Plaza features Grammy Award-winning Big Boi, special guest Rocky 7, DJs, an LED dance floor and a children's dance contest. Thursday, Dec. 31, 2026, activities begin at 6 p.m. at Town Center of Virginia Beach. Main public event is free; optional VIP tickets are paid. Organizer lists free garage parking; food and adult beverages are available for purchase.",
-      "url": "https://lastnightonthetown.com/",
-      "sourceUrl": "https://lastnightonthetown.com/",
-      "source": "Last Night on the Town official organizer website; Visit Virginia Beach official event guide",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-29",
-      "status": "Upcoming — free public event; optional paid VIP admission",
-      "terms": "Thursday, December 31, 2026, at Town Center Fountain Plaza, Virginia Beach, VA. The Central Business District Association and IMGoing identify the main public event as free and family friendly. Visit Virginia Beach says the event kicks off at 6 p.m.; organizer schedule lists family activities/DJ from 7–9 p.m. and main-stage entertainment 9 p.m.–midnight. Headliner Big Boi with special guest Rocky 7 and DJ A1 per Visit Virginia Beach. Optional VIP tickets are paid ($175 per person per organizer page) and are not required for the public event. Organizer states Town Center activities and entertainment are free and open to the public; food and adult beverages are paid extras. Organizer FAQ lists free garage parking. Event security may screen attendees and bags. No purchase required for the public event.",
-      "eventDates": [
-        "2026-12-31"
-      ],
-      "setting": "outdoor",
-      "localSuggestion": false
-    },
-    {
       "id": "dc-wunder-garten-free-nye-20261231",
       "title": "Washington, DC — free New Year’s Eve party at Wunder Garten with DJ Neon Angel (Dec. 31, 7 p.m.–1 a.m.)",
       "category": "Unique experiences",
@@ -41,34 +20,6 @@
         "2026-12-31"
       ],
       "setting": "outdoor",
-      "localSuggestion": false
-    },
-    {
-      "id": "richmond-art-works-nov-jan-exhibits-20270116",
-      "title": "Richmond, VA — free November–January gallery exhibitions at Art Works (through Jan. 16)",
-      "category": "Events/Attractions",
-      "brand": "Art Works",
-      "description": "Explore rotating gallery exhibitions featuring work by Paul DiPasquale, Wolfgang Jasper, Darryl Starr, Dylan DeLuca, the Metropolitan Richmond Artists Association and the November All Media Show, plus 80+ working artist studios. Art Works, 320 Hull Street, Richmond, VA. Open Tuesday–Sunday, 11 a.m.–5 p.m. Free admission and free parking; the Made in RVA Holiday Shop closes Dec. 30.",
-      "url": "https://www.visitrichmondva.com/event/november-january-exhibits/52561/",
-      "sourceUrl": "https://www.visitrichmondva.com/event/november-january-exhibits/52561/",
-      "source": "Visit Richmond official event listing, presented by Art Works",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2027-01-16",
-      "checkedAt": "2026-12-29",
-      "status": "Active — free public gallery admission and free parking",
-      "terms": "Presented by Art Works at 320 Hull Street, Richmond, VA. Confirmed exhibition run: Nov. 28, 2026–Jan. 16, 2027, recurring Sunday and Tuesday–Saturday, 11 a.m.–5 p.m.; closed Mondays. Free admission and free parking. Exhibitions include work by Paul DiPasquale, Wolfgang Jasper, Darryl Starr, Dylan DeLuca and the Metropolitan Richmond Artists Association; the MRAA show ends Dec. 26. The Made in RVA Holiday Shop is open through Dec. 30. See the organizer's website for individual exhibition details and any changes. No purchase required.",
-      "eventStart": "2026-11-28",
-      "eventEnd": "2027-01-16",
-      "eventWeekdays": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "setting": "indoor",
       "localSuggestion": false
     },
     {
