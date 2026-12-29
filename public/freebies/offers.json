@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-29T21:57:38.000Z",
+  "updatedAt": "2026-12-29T23:00:00.000Z",
   "offers": [
+    {
+      "id": "richmond-conex-winter-wonderland-20270103",
+      "title": "Richmond, VA — Conex RVA Winter Wonderland: free admission to holiday lights and seasonal attractions (through Jan. 3)",
+      "category": "Unique experiences",
+      "brand": "Conex RVA",
+      "description": "Free general admission to Conex RVA’s second annual Winter Wonderland, featuring holiday lights, festive entertainment and a synthetic skating rink. At 900 Axtell Street, Richmond, VA. Remaining public hours after the Dec. 29 closure: Wednesday Dec. 30, 4–10 p.m.; Thursday Dec. 31, 4–10 p.m.; Friday Jan. 1, 4–11 p.m.; Saturday Jan. 2, 11:30 a.m.–11 p.m.; Sunday Jan. 3, 11:30 a.m.–9 p.m. Skating, select attractions, food, beverages and private igloo reservations cost extra.",
+      "url": "https://www.conexrva.com/blogs/news/winter-wonderland-at-conex-rva-a-holiday-experience-like-no-other-in-richmond",
+      "sourceUrl": "https://www.conexrva.com/blogs/news/winter-wonderland-at-conex-rva-a-holiday-experience-like-no-other-in-richmond",
+      "source": "Conex RVA official Winter Wonderland 2026 announcement and operating hours",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free general admission; paid skating, selected attractions, food and igloo reservations",
+      "terms": "Conex RVA, 900 Axtell Street, Richmond, VA 23220. Winter Wonderland runs December 2, 2026–January 3, 2027. General admission is free. The venue's published weekly hours are Monday and Tuesday closed; Wednesday 4:00–10:00 p.m.; Thursday 4:00–10:00 p.m.; Friday 4:00–11:00 p.m.; Saturday 11:30 a.m.–11:00 p.m.; Sunday 11:30 a.m.–9:00 p.m. For the remaining dates in this listing: Dec. 30 (Wed) 4–10 p.m.; Dec. 31 (Thu) 4–10 p.m.; Jan. 1 (Fri) 4–11 p.m.; Jan. 2 (Sat) 11:30 a.m.–11 p.m.; Jan. 3 (Sun) 11:30 a.m.–9 p.m. The venue advertises holiday traditions, festive entertainment and a synthetic skating rink. Ice skating, select attractions, food, beverages and private igloo reservations are additional-cost options; free admission does not include those extras. Hours may vary on holidays and during special events; check the organizer's page/social updates before travelling. No general admission reservation or age restriction is stated.",
+      "eventStart": "2026-12-30",
+      "eventEnd": "2027-01-03",
+      "eventWeekdays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "localSuggestion": false
+    },
+    {
+      "id": "shake-shack-ourtreat-bogo-single-shackburger-20261231",
+      "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Dec. 31)",
+      "category": "BOGO",
+      "brand": "Shake Shack",
+      "description": "Buy two qualifying Single ShackBurgers and get the second free with public promo code OURTREAT. Add two Single ShackBurgers and enter OURTREAT (all caps) at checkout on shakeshack.com, in the Shack app, or at an in-Shack kiosk; in-store guests may tell the team member. One free burger per order, maximum savings $9.99. Valid Dec. 15–31, 2026 at participating locations in the contiguous U.S.; taxes and delivery/service fees remain payable.",
+      "url": "https://shakeshack.com/",
+      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
+      "source": "Shake Shack official December 2026 promotion and terms",
+      "costType": "Purchase required",
+      "region": "United States — participating Shake Shack locations in the 48 contiguous states; exclusions apply",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Active — official terms confirm code OURTREAT through Dec. 31; not checkout-tested",
+      "terms": "Valid for qualifying orders of two (2) Single ShackBurgers placed at an in-Shack kiosk, or for pickup/delivery via the Shake Shack app or shakeshack.com, and fulfilled December 15–31, 2026 at participating locations in the 48 contiguous United States. Excludes airports, stadiums, arenas, travel plazas, museums and casinos, except MGM NYNY in Las Vegas, Encore Boston Harbor and MGM National Harbor. Add at least two Single ShackBurgers and enter the case-sensitive code OURTREAT in all caps at checkout; in-store kiosk or team-member ordering is also permitted. Limit one free Single ShackBurger per order; maximum savings $9.99. Not valid for drive-thru or third-party delivery apps; excludes double/triple burgers and paid add-ons; cannot be combined with other offers. Taxes, delivery fees, service fees and other charges are not discounted. While supplies last. This catalog has not tested checkout."
+    },
     {
       "id": "richmond-belmont-noon-years-eve-20261231",
       "title": "Richmond, VA — free Belmont Library Noon Year's Eve party for toddlers and preschoolers (Dec. 31, noon–12:45 p.m.)",
