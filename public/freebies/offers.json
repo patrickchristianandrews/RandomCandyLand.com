@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-29T16:59:00.000Z",
+  "updatedAt": "2026-12-29T18:05:00.000Z",
   "offers": [
+    {
+      "id": "richmond-sound-hall-musicians-consignment-sale-20261230",
+      "title": "Richmond, VA — free admission to Sound Hall Studios musicians’ gear sale (Dec. 29–30; 20% off on Dec. 30)",
+      "category": "Events/Attractions",
+      "brand": "Sound Hall Studios",
+      "description": "Browse and test used guitars, basses, drums, pedals, amps, recording gear and band/orchestra instruments at Sound Hall Studios, 2821 N. Parham Rd., Suite 204, Richmond, VA. Admission is free. Remaining hours: Tuesday, Dec. 29 and Wednesday, Dec. 30, 11 a.m.–7 p.m.; listed prices are 10% off Dec. 29 and 20% off Dec. 30. Purchases are optional; all sales final and items sold as-is.",
+      "url": "https://soundhallstudios.com/consignment-sale/",
+      "sourceUrl": "https://soundhallstudios.com/consignment-sale/",
+      "source": "Sound Hall Studios official Musicians Consignment Sale page",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2026-12-30",
+      "checkedAt": "2026-12-29",
+      "status": "Active — free admission; remaining dates Dec. 29–30; optional gear purchases",
+      "terms": "Sound Hall Studios, 2821 N. Parham Rd., Suite 204, Richmond, VA 23294. Remaining event dates are Tuesday, December 29 and Wednesday, December 30, 2026, 11:00 a.m.–7:00 p.m. Eastern each day. Free admission; visitors can browse and plug in/test used guitars, basses, drums, pedals, amplifiers, recording equipment, and band/orchestra instruments. Prices are 10% off on Dec. 29 and 20% off on Dec. 30. Purchases are optional; items are sold as-is and all sales are final. Sound Hall lists free admission and venue parking. No registration or age restriction is stated. The event is indoors at the studio. Check the organizer page for last-minute changes.",
+      "eventDates": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
+    {
+      "id": "richmond-home-depot-kids-workshop-claw-machine-20270102",
+      "title": "Richmond, VA — free Home Depot Kids Workshop: build a mini claw-machine bank (Jan. 2)",
+      "category": "Unique experiences",
+      "brand": "The Home Depot",
+      "description": "Free in-store children's workshop on Saturday, January 2, 2027, from 9 a.m. to noon, at the Intown Richmond Home Depot. Kids build and decorate a claw-machine bank with a movable claw; materials are supplied. Registration is recommended and projects are available while supplies last.",
+      "url": "https://www.homedepot.com/l/Intown-Richmond/VA/Richmond/23230/4632",
+      "sourceUrl": "https://www.homedepot.com/c/kids-workshop",
+      "source": "The Home Depot official Kids Workshops calendar and Intown Richmond store event information",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-02",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free in-store workshop; registration recommended; while supplies last",
+      "terms": "Saturday, January 2, 2027, 9:00 a.m.–12:00 p.m. local time at The Home Depot Intown Richmond, VA. The official Home Depot Kids Workshop listing identifies the project as a Claw Machine Bank. The Richmond store page confirms the local workshop date and 9 a.m.–noon time. Workshops are free; materials are provided. Registration is recommended; availability is limited and projects are offered while supplies last. No purchase requirement is stated. Register through the official Home Depot Kids Workshop page and select the participating Richmond store; confirm remaining capacity and local details before attending.",
+      "eventDates": [
+        "2027-01-02"
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
     {
       "id": "newport-news-lights-at-the-fountain-20270101",
       "title": "Newport News, VA — free Lights at the Fountain holiday light-and-sound walk with 50-foot talking tree (through Jan. 1)",
@@ -1583,7 +1626,7 @@
       "costType": "No purchase",
       "region": "United States; participating Walgreens stores with pickup availability",
       "expiration": "2027-01-02",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "status": "Upcoming — official code; starts Dec. 31",
       "terms": "Starting December 31, 2026 at 12:01 a.m. and ending January 2, 2027 at 11:59 p.m. Central Time, sign in to a registered Walgreens Photo account online or in the Walgreens mobile app, add one single-image 8×10 enlargement, and enter code CONFETTI at checkout. Limit one free 8×10 print per household/account. Not valid in-store. Select free store pickup to avoid shipping; shipping, if selected, is extra. Same-day pickup is not guaranteed and local availability varies. Taxes may apply. Walgreens may change or cancel the offer. Not checkout-tested."
     },
@@ -4704,19 +4747,19 @@
     },
     {
       "id": "7now-711treat-20261231",
-      "title": "7NOW — up to 63.6% off first order, code 711TREAT",
+      "title": "7NOW — $7 off first delivery order with code 711TREAT (new customers; through Dec. 31)",
       "category": "Food delivery",
       "brand": "7-Eleven",
-      "description": "$7 off a minimum $11 basket; 63.6% at the minimum before fees.",
+      "description": "New 7NOW customers can enter code 711TREAT for $7 off a minimum $11 basket of 7-Eleven products. At the $11 minimum, the item subtotal discount is 63.6% before tax and delivery fees. Limited delivery areas; not checkout-tested.",
       "url": "https://www.7-eleven.com/",
       "sourceUrl": "https://www.7-eleven.com/",
-      "source": "7-Eleven official website and 7NOW first-order promotion terms",
+      "source": "7-Eleven official website and posted 7NOW promotion terms",
       "costType": "Purchase required",
       "region": "US limited delivery areas",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Listed by provider",
-      "terms": "Enter code 711TREAT for $7 off the first 7NOW delivery order. New 7NOW customers only; minimum $11 basket of 7-Eleven products. Valid through December 31, 2026 in limited delivery areas. Cannot combine with other basket discounts. Taxes and applicable delivery fees remain payable. Check the 7NOW app for full terms and local availability. Not checkout-tested."
+      "checkedAt": "2026-12-29",
+      "status": "Active — confirmed on 7-Eleven official site; valid through Dec. 31, 2026; limited delivery areas",
+      "terms": "In the 7NOW app, place a first delivery order containing at least $11 in eligible 7-Eleven products and enter 711TREAT in the promo-code field before checkout. New 7NOW customers only. Valid through December 31, 2026. The code takes $7 off the eligible product basket; at the $11 minimum that is 63.6% off the qualifying subtotal, but the percentage falls on larger baskets. Cannot be combined with other basket discounts. Taxes and applicable delivery fees remain payable. Offer is limited to 7NOW delivery areas; check local availability and the app's full terms. Not checkout-tested."
     },
     {
       "id": "bertuccis-tuesday-bogo",
