@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:05:00.000Z",
+  "updatedAt": "2026-12-29T23:57:00.000Z",
   "offers": [
     {
       "id": "shake-shack-ourtreat-bogo-single-shackburger-20261231",
@@ -206,22 +206,6 @@
       ],
       "setting": "outdoor",
       "localSuggestion": false
-    },
-    {
-      "id": "coca-cola-free-sprite-20oz-115k-20261231",
-      "title": "Coca-Cola / Sprite — free 20 oz Sprite digital coupon (first 115,000; no purchase; claim by Dec. 31)",
-      "category": "Food",
-      "brand": "The Coca-Cola Company / Sprite",
-      "description": "Claim a digital coupon for one participating 20 oz Sprite product at no charge. Sign in to or create a free Coca-Cola account at the official Sprite On Us promotion, select “Claim Yours,” and follow the email instructions. Open the “Get Your Sprite” link on a phone, select a participating retailer, and present the mobile coupon at checkout. No purchase necessary. Limited to the first 115,000 coupons; offer ends Dec. 31, 2026 at 11:59 p.m. ET or when all coupons are awarded, whichever comes first. Coupon redemption deadline is Jan. 14, 2027 at 11:59 p.m. ET. Taxes, fees and bottle deposit may apply.",
-      "url": "https://www.coca-cola.com/us/en/offerings/sprite/sprite-on-us",
-      "sourceUrl": "https://www.coca-cola.com/us/en/offerings/sprite/sprite-on-us",
-      "source": "Coca-Cola official Sprite On Us promotion; current coverage cross-checked against Slickdeals and Hip2Save",
-      "costType": "No purchase",
-      "region": "United States — legal residents of the 50 states and Washington, DC, age 13+; participating retailers and eligible products only",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-29",
-      "status": "Reported active — first 115,000 digital coupons; ends Dec. 31 or when claimed out; not checkout-tested",
-      "terms": "One digital coupon for one participating 20 oz Sprite product. No purchase necessary. Sign in to or create a free Coca-Cola account and claim the offer on the official promotion page. Check email for the “Get Your Sprite” link; open that link on a mobile phone, choose a participating retailer, and present the barcode at checkout. Opening the link on a desktop may display a QR code that must be scanned with a phone. Offer ends at 11:59 p.m. Eastern on December 31, 2026, or when all 115,000 coupons have been awarded, whichever occurs first. After receiving a coupon, select a retailer and redeem by 11:59 p.m. Eastern January 14, 2027. Eligible legal residents of the 50 US states and DC, age 13 or older; minors need parental permission. Participating Sprite varieties and retailer availability apply. Additional taxes, fees and bottle deposit may apply. Email and mobile phone verification are part of the claim/redemption flow. No checkout testing performed."
     },
     {
       "id": "blue-buffalo-health-bars-ripple-street-chatterbox-20270107",
@@ -1483,26 +1467,6 @@
       "checkedAt": "2026-12-28",
       "status": "Active — in-store only; while supplies last",
       "terms": "Visit a participating Edible Arrangements location and request one cookie of any variety. Official terms state no purchase requirement; in-store redemption only, not valid for web, app, phone, delivery or shipping orders. Limit one free cookie per customer per visit for the promotion. Cannot combine with other coupons or offers. Valid Nov. 30–Dec. 31, 2026, while supplies last; participating locations only. Call the local store to confirm participation. Not checkout-tested."
-    },
-    {
-      "id": "dc-hirshhorn-highlights-tour-20261229",
-      "title": "Washington, DC — free Hirshhorn Highlights guided tour (Dec. 29, 2:30 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Hirshhorn Museum and Sculpture Garden",
-      "description": "December 29, 2026, 2:30–3:30 p.m. ET. Meet a Gallery Guide in the Hirshhorn Museum lobby for a free 30–60 minute guided experience of selected works and current exhibitions, with close looking, critical thinking and conversation about modern and contemporary art.",
-      "url": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-29/",
-      "sourceUrl": "https://hirshhorn.si.edu/event/hirshhorn-highlights/2026-12-29/",
-      "source": "Hirshhorn Museum and Sculpture Garden official event listing",
-      "costType": "No purchase",
-      "region": "Washington, DC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Today — free guided tour, 2:30–3:30 p.m. ET; registration not required",
-      "terms": "Free; registration is not required. December 29, 2026, 2:30–3:30 p.m. ET. Meet the Gallery Guide in the Hirshhorn Lobby, Independence Avenue SW & 7th Street SW, Washington, DC 20560. Groups of 10 or more should request a separate guided experience. ASL interpretation can be requested with two weeks' advance notice. Parking fees are not stated. No purchase required.",
-      "eventDates": [
-        "2026-12-29"
-      ],
-      "setting": "indoor"
     },
     {
       "id": "tacobell-calm-30day-trial-20270131",
