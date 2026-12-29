@@ -254,30 +254,6 @@
       "localSuggestion": false
     },
     {
-      "id": "richmond-vmfa-dominion-jazz-cafe-20261230",
-      "title": "Richmond, VA — free Dominion Energy Jazz Café at VMFA (Wednesday, Dec. 30, 6–8 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Virginia Museum of Fine Arts / Richmond Jazz Society",
-      "description": "Hear a live jazz performance in the Virginia Museum of Fine Arts’ Cochrane Atrium at the free weekly Dominion Energy Jazz Café. The Richmond Experience lists the Dec. 30 performance from 6–8 p.m. Eastern; VMFA confirms the series is free, with limited first-come, first-served seating. Early arrival is strongly recommended.",
-      "url": "https://reservations.vmfa.museum/State/Info.aspx?EventID=128",
-      "sourceUrl": "https://reservations.vmfa.museum/State/Info.aspx?EventID=128",
-      "source": "VMFA official Jazz Café program and Richmond Experience event calendar for Dec. 30 time",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2026-12-30",
-      "checkedAt": "2026-12-29",
-      "status": "Upcoming — free; limited first-come, first-served seating",
-      "terms": "Wednesday, December 30, 2026, 6:00–8:00 p.m. Eastern at the Virginia Museum of Fine Arts, 200 N. Arthur Ashe Blvd., Richmond, VA, in the Cochrane Atrium. The weekly series is presented with the Richmond Jazz Society. Admission is free. VMFA says seating is limited and first-come, first-served; early arrival is strongly recommended. No reservation or purchase is stated as required. The performer may change; verify the current VMFA listing before traveling.",
-      "eventDates": [
-        "2026-12-30"
-      ],
-      "eventWeekdays": [
-        3
-      ],
-      "setting": "indoor",
-      "localSuggestion": false
-    },
-    {
       "id": "walgreens-photo-magnets-b1g2mag-20270109",
       "title": "Walgreens Photo — Buy 1 Get 2 Free Same Day Photo Magnets with code B1G2MAG (through Jan. 9)",
       "category": "BOGO",
@@ -404,7 +380,7 @@
       "region": "United States — participating Shake Shack locations in the 48 contiguous states",
       "expiration": "2026-12-31",
       "checkedAt": "2026-12-29",
-      "status": "Active — public code; qualifying purchase required",
+      "status": "Active — confirmed on Shake Shack's official December holiday deals page; valid through Dec. 31, 2026; maximum savings $9.99",
       "terms": "Add at least two Single ShackBurgers to an eligible order and enter the case-sensitive code OURTREAT in all caps. Valid for qualifying kiosk orders or app / shakeshack.com pickup or delivery fulfilled Dec. 15–31, 2026. Limit one free Single ShackBurger per order; maximum savings $9.99. Excludes drive-thru and third-party delivery apps; excludes airports, stadiums, arenas, travel plazas, museums and casinos, with the official listed exceptions (MGM NYNY, Encore Boston Harbor and MGM National Harbor). Double/triple burgers and paid add-ons such as avocado and bacon are excluded. Taxes, delivery, service and other fees remain payable. Cannot combine with other promotions; while supplies last. No checkout testing performed."
     },
     {
@@ -833,22 +809,6 @@
       ],
       "setting": "indoor",
       "localSuggestion": false
-    },
-    {
-      "id": "coca-cola-free-sprite-20oz-20261231",
-      "title": "Coca-Cola — free 20 oz Sprite digital coupon (no purchase; first 115,000 claims, ends Dec. 31)",
-      "category": "Food",
-      "brand": "Sprite / The Coca-Cola Company",
-      "description": "Claim a digital coupon for one participating 20 oz Sprite at no purchase cost. Coca-Cola says 115,000 coupons are available, first come, first served, through Dec. 31, 2026 at 11:59 p.m. ET or until all coupons are awarded. Sign up or follow the claim flow on Coca-Cola’s official Sprite On Us page. Taxes, fees and bottle deposit may apply.",
-      "url": "https://www.coca-cola.com/us/en/offerings/sprite/sprite-on-us",
-      "sourceUrl": "https://www.coca-cola.com/us/en/offerings/sprite/sprite-on-us",
-      "source": "The Coca-Cola Company official Sprite On Us offer and official rules",
-      "costType": "No purchase",
-      "region": "United States — legal residents of the 50 states and Washington, DC; age 13+ (minors need parental permission)",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-29",
-      "status": "Active — no purchase necessary; limited to 115,000 digital coupons or Dec. 31, whichever comes first",
-      "terms": "No purchase necessary. Follow the sign-up/claim instructions on Coca-Cola's official Sprite On Us page to receive a digital coupon for one (1) 20 oz bottle of a participating Sprite product. Limited to 115,000 coupons, while supplies last. Offer ends at 11:59 p.m. Eastern Time on Dec. 31, 2026, or when all coupons have been awarded, whichever occurs first. Open to legal residents of the 50 U.S. states and Washington, DC who are at least 13 years old and have a web-enabled mobile device; minors must have parental permission. The coupon is for one qualifying bottle. Additional taxes, fees and bottle deposit may apply. Sponsor: The Coca-Cola Company. No checkout testing performed."
     },
     {
       "id": "hampton-roads-chesapeake-deck-the-hall-20270102",
@@ -2921,22 +2881,6 @@
         "2027-01-23",
         "2027-01-24"
       ]
-    },
-    {
-      "id": "shake-shack-ourtreat-dec-2026",
-      "title": "Shake Shack BOGO Single ShackBurger — code OURTREAT through December 31",
-      "category": "BOGO",
-      "brand": "Shake Shack",
-      "description": "Buy two Single ShackBurgers in one qualifying order and get one free with public code OURTREAT. At equal prices this is 50% off the two-burger subtotal, with savings capped at $9.99 per order.",
-      "url": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
-      "source": "Shake Shack official December 2026 Holiday Deals page",
-      "costType": "Purchase required",
-      "region": "Participating Shake Shack locations in the 48 contiguous United States",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Active — official BOGO promotion, valid through December 31",
-      "terms": "Add at least two Single ShackBurgers to a qualifying order placed at an in-Shack kiosk or through the official Shake Shack app/site for pickup or delivery; enter uppercase code OURTREAT at checkout or tell the team member at the kiosk. One free Single ShackBurger per order; maximum savings $9.99. Valid for qualifying orders fulfilled December 15–31, 2026, at participating locations in the 48 contiguous United States. Excludes drive-thru and third-party delivery; excludes airports, stadiums, arenas, travel plazas, museums and casinos except MGM NYNY, Encore Boston Harbor and MGM National Harbor. No doubles, triples or paid add-ons such as avocado or bacon. Taxes, delivery fees, service fees and other fees remain payable. Cannot combine with other offers. While supplies last. Not checkout-tested."
     },
     {
       "id": "habit-grilled-chicken-20261229",
