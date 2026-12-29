@@ -851,9 +851,9 @@
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2026-12-30",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free guided tour; registration not required",
-      "terms": "Wednesday, December 30, 2026, 11:30 a.m.–12:30 p.m. Eastern. Meet the Gallery Guide in the Hirshhorn lobby, Independence Ave SW & 7th St SW, Washington, DC. The official listing marks the tour free and says registration is not required. Groups of 10 or more should request a guided experience in advance. Capacity and parking fees are not specified; confirm visitor guidance before travel. No purchase required.",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free guided outdoor tour; registration not required; weather dependent",
+      "terms": "Wednesday, December 30, 2026, 11:30 a.m.–12:30 p.m. Eastern. Meet the Gallery Guide in the Hirshhorn lobby, Independence Ave SW & 7th St SW, Washington, DC 20560. The official listing marks the 30–60 minute tour free and says registration is not required. Groups of 10 or more may request a separate guided experience. The tour takes place outdoors and may be modified or canceled in inclement weather. Parking fees are not specified. No purchase required.",
       "eventDates": [
         "2026-12-30"
       ],
@@ -888,9 +888,9 @@
       "costType": "Eligibility required",
       "region": "United States — participating Dunkin' locations",
       "expiration": "2027-01-14",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — official Dunkin' Rewards member offer",
-      "terms": "Valid January 8–14, 2027. Single-use per Dunkin' Rewards member at participating U.S. Dunkin' stores. Redeem by ordering ahead in the Dunkin' app, scanning the Dunkin' Rewards ID at checkout, or paying with an enrolled Dunkin' card. No substitutions; no cash refunds; cannot be combined with another offer, promotion or coupon. Dunkin's official announcement does not state a purchase minimum for this free 3-count MUNCHKINS offer. Check the Dunkin' app for offer availability and redemption instructions. Not checkout-tested."
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — official Dunkin' Rewards member offer rechecked Dec. 29; single-use; verify in app",
+      "terms": "Valid January 8–14, 2027. Single-use per Dunkin' Rewards member at participating U.S. Dunkin' stores. Redeem by ordering ahead in the Dunkin' app, scanning the Dunkin' Rewards ID at checkout, or paying with an enrolled Dunkin' card. No substitutions; no cash refunds; cannot be combined with another offer, promotion or coupon. Dunkin's official Dec. 16, 2026 announcement does not state a purchase minimum for this free 3-count MUNCHKINS offer. Check the individual app offer for any additional restrictions. Not checkout-tested."
     },
     {
       "id": "dc-loc-declarations-promise-exhibit-20261229",
@@ -1340,15 +1340,15 @@
       "category": "Unique experiences",
       "brand": "Virginia Beach History Museums",
       "description": "Free guided tours of the historic Francis Land House on December 31, 2026, with timed slots at 10 a.m., 11 a.m., noon, 1 p.m., 2 p.m. and 3 p.m. Explore the historic home and its interpretation of early Virginia Beach history.",
-      "url": "https://culture.virginiabeach.gov/1720/2034",
-      "sourceUrl": "https://culture.virginiabeach.gov/1720/2034",
-      "source": "Virginia Beach Cultural Affairs official tour registration listing",
+      "url": "https://culture.virginiabeach.gov/1720",
+      "sourceUrl": "https://culture.virginiabeach.gov/1720",
+      "source": "City of Virginia Beach Cultural Affairs official event and reservation listing",
       "costType": "No purchase",
       "region": "Virginia Beach, VA",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free guided tour; reservations encouraged; walk-ups welcome",
-      "terms": "The City lists the historic Francis Land House guided tours as free. Confirmed December 31, 2026 time slots: 10:00 a.m., 11:00 a.m., 12:00 p.m., 1:00 p.m., 2:00 p.m. and 3:00 p.m. Eastern. Venue: Francis Land House, 3131 Virginia Beach Blvd., Virginia Beach, VA 23452. Walk-ups are welcome and reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Availability may change; check the official registration page before travel. No purchase required.",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free guided tour; Dec. 31 slots 10 a.m.–3 p.m.; reservations encouraged; walk-ups welcome",
+      "terms": "The City of Virginia Beach lists the historic Francis Land House guided tours as free. Confirmed December 31, 2026 time slots shown on the city event page are 10:00 a.m., 11:00 a.m., noon, 1:00 p.m., 2:00 p.m. and 3:00 p.m. Eastern. Venue: Francis Land House, 3131 Virginia Beach Blvd., Virginia Beach, VA 23452. Walk-ups are welcome and reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Availability may change; check the official registration page before travel. No purchase required.",
       "eventDates": [
         "2026-12-31"
       ],
@@ -5158,27 +5158,6 @@
       "checkedAt": "2026-12-29",
       "status": "Active — free digital avatar reward after qualifying Wrap-Up completion",
       "terms": "Visit https://wrapup.playstation.com/ and sign in with the PlayStation account for your region. Complete the 2026 Wrap-Up experience to redeem the unique ‘It Happens on PS5’ avatar and access the summary card. The Americas rollout began December 10, 2026; the experience is available through January 8, 2027. Eligibility: adult-age PlayStation account holder in a supported region and at least 10 hours of PS4 or PS5 gameplay between January 1 and December 31, 2026. PS5 users must have consented to collection of Full Data in PS5 system settings during 2026. No purchase is required; eligibility and account data requirements apply."
-    },
-    {
-      "id": "virginia-beach-francis-land-house-free-guided-tour-20261231",
-      "title": "Virginia Beach, VA — free guided tour of historic Francis Land House (Dec. 31; timed slots 10 a.m.–3 p.m.)",
-      "category": "Unique experiences",
-      "brand": "Virginia Beach History Museums / City of Virginia Beach",
-      "description": "Explore the historic Francis Land House on a free guided tour Thursday, December 31, 2026. The official city calendar lists timed tour slots from 10 a.m. through 3 p.m. Walk-ups are welcome, but reservations are encouraged; groups of 10 or more should give at least 24 hours’ notice. 3131 Virginia Beach Blvd, Virginia Beach, VA.",
-      "url": "https://culture.virginiabeach.gov/1720",
-      "sourceUrl": "https://culture.virginiabeach.gov/1720",
-      "source": "City of Virginia Beach Cultural Affairs official event and reservation listing",
-      "costType": "No purchase",
-      "region": "Virginia Beach, VA",
-      "expiration": "2026-12-31",
-      "checkedAt": "2026-12-29",
-      "status": "Upcoming — free guided historic-house tour; walk-ups welcome; reservations encouraged",
-      "terms": "Thursday, December 31, 2026, at the Francis Land House, 3131 Virginia Beach Blvd, Virginia Beach, VA 23452. The City of Virginia Beach listing provides selectable tour times from 10:00 a.m. through 3:00 p.m. and identifies the guided tours as free. Walk-ups are welcome, but reservations are encouraged. Groups of 10 or more should provide at least 24 hours' notice by calling 757-385-5100 or emailing vbhistory@vbgov.com. Check the city's reservation page for available slots before travelling.",
-      "eventDates": [
-        "2026-12-31"
-      ],
-      "setting": "indoor",
-      "localSuggestion": false
     }
   ]
 }
