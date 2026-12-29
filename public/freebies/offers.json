@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:02:44.000Z",
+  "updatedAt": "2026-12-29T14:57:16.000Z",
   "offers": [
     {
       "id": "blue-buffalo-health-bars-ripple-street-chatterbox-20270107",
@@ -741,7 +741,7 @@
       "title": "Epic Games Store — Alien: Isolation free to keep on PC (claim by Dec. 29, 11 a.m. ET)",
       "category": "Digital games",
       "brand": "Epic Games Store / SEGA",
-      "description": "Claim the Windows PC base game Alien: Isolation for $0 on the Epic Games Store by Tuesday, December 29, 2026 at 11:00 a.m. Eastern (16:00 UTC). The base game is free; the separate Collection edition remains paid. Once claimed, the base game stays in your Epic library.",
+      "description": "Epic's official product page currently lists the Windows PC base game Alien: Isolation at 100% off, $39.99 reduced to $0, through Tuesday, December 29, 2026 at 16:00 UTC (11:00 a.m. Eastern). The separate Collection edition remains paid. Once claimed, the base game stays in your Epic library.",
       "url": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
       "sourceUrl": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
       "source": "Epic Games Store official product page; current listing shows the base game at 100% off through Dec. 29, 2026",
@@ -749,8 +749,8 @@
       "region": "United States — Epic Games Store; Windows PC",
       "expiration": "2026-12-29",
       "checkedAt": "2026-12-29",
-      "status": "Active — free to keep until Dec. 29, 2026 at 11:00 a.m. Eastern / 16:00 UTC",
-      "terms": "Sign in to an Epic Games account, open the official product page, select the base-game edition (not Alien: Isolation - The Collection), add it to cart and complete the $0 checkout before Dec. 29, 2026 at 11:00 a.m. Eastern / 16:00 UTC. Epic's product page lists the base game at 100% off and the Collection bundle at a separate paid price. PC/Windows offer; account required. Once claimed, the game remains in the library. Regional restrictions may apply; verify the price shown for your Epic account before checkout. Not checkout-tested."
+      "status": "Active — official Epic product page confirms $0 through Dec. 29, 2026 at 16:00 UTC / 11:00 a.m. Eastern",
+      "terms": "Sign in to an Epic Games account, open the official product page, select the base-game edition (not Alien: Isolation - The Collection), add it to cart and complete the $0 checkout before Dec. 29, 2026 at 16:00 UTC (11:00 a.m. Eastern). Epic's product page shows the base game at 100% off, reduced from $39.99 to Free. The Collection bundle remains paid. Windows PC; Epic account required. Once claimed, the game remains in the library. Regional restrictions may apply; verify the price shown for your Epic account before checkout. Not checkout-tested."
     },
     {
       "id": "tacobell-venmo-free-quesarito-20270106",
@@ -1114,9 +1114,9 @@
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2026-12-31",
-      "checkedAt": "2026-12-28",
-      "status": "Upcoming — free with suggested donation; registration required",
-      "terms": "Admission is free with a recommended $10 donation; donation is optional. Registration is required through the official Reserve Your Spot link. Confirmed dates and sessions: Tuesday, Dec. 29 and Thursday, Dec. 31, 2026; 11:30 a.m.–12:30 p.m. for recommended ages 5–7, and 1:00–2:00 p.m. for recommended ages 8–11. Each session lasts 60 minutes. Venue: Learning Lab, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Check registration availability before travel. Capacity and parking fees are not specified. No purchase required.",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — free; registration required; optional suggested donation",
+      "terms": "Free admission; Folger recommends a $10 donation, which is optional. Registration is required through the official Reserve Your Spot link. Confirmed dates and sessions: Tuesday, Dec. 29 and Thursday, Dec. 31, 2026; 11:30 a.m.–12:30 p.m. for recommended ages 5–7, and 1:00–2:00 p.m. for recommended ages 8–11. Each session lasts 60 minutes. Venue: Learning Lab, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Check registration availability before travel. Capacity and parking fees are not specified. No purchase required.",
       "eventDates": [
         "2026-12-29",
         "2026-12-31"
@@ -3869,9 +3869,9 @@
       "costType": "No purchase",
       "region": "Washington, DC",
       "expiration": "2026-12-30",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "status": "Upcoming — free admission; reservations requested; suggested donation optional",
-      "terms": "Free admission; the official event page lists a suggested $15 donation and says reservations are requested. Remaining confirmed screenings: Tuesday, Dec. 29, 2026 at 12:00 p.m. (Folger Consort: A New World Christmas) and 3:00 p.m. (Frozen); Wednesday, Dec. 30 at 12:00 p.m. (Folger Consort: A Medieval Christmas) and 3:00 p.m. (The Wild Robot). Venue: Folger Theatre, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Reserve through the official event page; do not mistake the suggested donation for an admission fee. Capacity and parking charges are not stated on the event page. No purchase required.",
+      "terms": "Free admission; the official event page lists a suggested $15 donation and says reservations are requested. Remaining confirmed screenings: Tuesday, Dec. 29, 2026 at 12:00 p.m. (Folger Consort: A New World Christmas) and 3:00 p.m. (Frozen); Wednesday, Dec. 30 at 12:00 p.m. (Folger Consort: A Medieval Christmas) and 3:00 p.m. (The Wild Robot). Venue: Folger Theatre, Folger Shakespeare Library, 201 East Capitol Street SE, Washington, DC 20003. Reserve through the official event page; the suggested donation is not an admission fee. Capacity and parking charges are not stated. No purchase required.",
       "eventDates": [
         "2026-12-29",
         "2026-12-30"
