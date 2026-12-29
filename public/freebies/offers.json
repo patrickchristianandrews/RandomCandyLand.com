@@ -2,6 +2,38 @@
   "updatedAt": "2026-12-29T00:00:00.000Z",
   "offers": [
     {
+      "id": "epic-games-alien-isolation-free-20261229",
+      "title": "Epic Games Store — Alien: Isolation free to keep on PC (claim by Dec. 29, 11 a.m. ET)",
+      "category": "Digital games",
+      "brand": "Epic Games Store / SEGA",
+      "description": "Claim the Windows PC base game Alien: Isolation for $0 on the Epic Games Store by Tuesday, December 29, 2026 at 11:00 a.m. Eastern (16:00 UTC). The base game is free; the separate Collection edition remains paid. Once claimed, the base game stays in your Epic library.",
+      "url": "https://store.epicgames.com/p/alien-isolation--the-collection?lang=en-US",
+      "sourceUrl": "https://store.epicgames.com/p/alien-isolation--the-collection?lang=en-US",
+      "source": "Epic Games Store official product page; current listing shows the base game at 100% off through Dec. 29, 2026",
+      "costType": "Eligibility required",
+      "region": "United States — Epic Games Store; Windows PC",
+      "expiration": "2026-12-29",
+      "checkedAt": "2026-12-28",
+      "status": "Active — limited-time digital claim",
+      "terms": "Sign in to an Epic Games account, open the official product page, select the base-game edition (not Alien: Isolation - The Collection), add it to cart and complete the $0 checkout before Dec. 29, 2026 at 11:00 a.m. Eastern / 16:00 UTC. Epic's product page lists the base game at 100% off and the Collection bundle at a separate paid price. PC/Windows offer; account required. Once claimed, the game remains in the library. Regional restrictions may apply; verify the price shown for your Epic account before checkout. Not checkout-tested."
+    },
+    {
+      "id": "tacobell-venmo-free-quesarito-20270106",
+      "title": "Taco Bell Rewards + Venmo — free Quesarito on a future $5+ app order",
+      "category": "Food",
+      "brand": "Taco Bell / Venmo",
+      "description": "From Dec. 10, 2026 through Jan. 6, 2027, Taco Bell Rewards members can start the Venmo x Quesarito Challenge in the app and complete a qualifying app order paid with Venmo to unlock one free Quesarito on a future qualifying app order of $5 or more. One per registered user; reward must be redeemed within 14 days of issuance.",
+      "url": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "sourceUrl": "https://www.tacobell.com/newsroom/calm-taco-bell-guided-meditation",
+      "source": "Taco Bell official newsroom promotion announcement and official offer terms",
+      "costType": "Purchase required",
+      "region": "United States — participating Taco Bell locations",
+      "expiration": "2027-01-06",
+      "checkedAt": "2026-12-28",
+      "status": "Active — Rewards membership, qualifying Venmo-paid order and future $5 minimum purchase required",
+      "terms": "In the Taco Bell app, open the Rewards tab, find the Venmo x Quesarito Challenge and tap Start. During Dec. 10, 2026–Jan. 6, 2027, complete a qualifying app order and pay using Venmo to unlock one free Quesarito for a future qualifying Taco Bell app order of $5 or more (before taxes, fees and tip). Entering Venmo debit or credit card credentials directly into the Taco Bell app does not qualify; payment must use Venmo as the payment method. Requires a valid Venmo account in good standing and Taco Bell Rewards membership. Participating U.S. locations only; not available for delivery orders placed outside the Taco Bell app; while supplies last. Reward must be redeemed within 14 days of issuance, once per registered user. Upgrades/add-ons may cost extra; taxes, fees and tip excluded from the $5 minimum. Not checkout-tested."
+    },
+    {
       "id": "dunkin-free-3ct-munchkins-rewards-20270114",
       "title": "Dunkin' Rewards — free 3-count MUNCHKINS (Jan. 8–14; members)",
       "category": "Food",
