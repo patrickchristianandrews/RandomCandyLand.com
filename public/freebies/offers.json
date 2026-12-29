@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:03:00.000Z",
+  "updatedAt": "2026-12-29T16:59:00.000Z",
   "offers": [
     {
       "id": "newport-news-lights-at-the-fountain-20270101",
@@ -780,22 +780,6 @@
       ],
       "setting": "outdoor",
       "localSuggestion": false
-    },
-    {
-      "id": "epic-games-alien-isolation-free-20261229",
-      "title": "Epic Games Store — Alien: Isolation free to keep on PC (claim by Dec. 29, 11 a.m. ET)",
-      "category": "Digital games",
-      "brand": "Epic Games Store / SEGA",
-      "description": "Epic's official product page currently lists the Windows PC base game Alien: Isolation at 100% off, $39.99 reduced to $0, through Tuesday, December 29, 2026 at 16:00 UTC (11:00 a.m. Eastern). The separate Collection edition remains paid. Once claimed, the base game stays in your Epic library.",
-      "url": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
-      "sourceUrl": "https://store.epicgames.com/p/alien-isolation?lang=en-US",
-      "source": "Epic Games Store official product page; current listing shows the base game at 100% off through Dec. 29, 2026",
-      "costType": "Eligibility required",
-      "region": "United States — Epic Games Store; Windows PC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Active — official Epic product page confirms $0 through Dec. 29, 2026 at 16:00 UTC / 11:00 a.m. Eastern",
-      "terms": "Sign in to an Epic Games account, open the official product page, select the base-game edition (not Alien: Isolation - The Collection), add it to cart and complete the $0 checkout before Dec. 29, 2026 at 16:00 UTC (11:00 a.m. Eastern). Epic's product page shows the base game at 100% off, reduced from $39.99 to Free. The Collection bundle remains paid. Windows PC; Epic account required. Once claimed, the game remains in the library. Regional restrictions may apply; verify the price shown for your Epic account before checkout. Not checkout-tested."
     },
     {
       "id": "tacobell-venmo-free-quesarito-20270106",
