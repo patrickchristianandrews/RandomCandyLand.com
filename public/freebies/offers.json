@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T11:56:00.000Z",
+  "updatedAt": "2026-12-29T12:58:26.000Z",
   "offers": [
+    {
+      "id": "uber-eats-10-off-20-first-order-eats15us1226-20261231",
+      "title": "Uber Eats — 50% off first $20 order with code EATS15US1226 ($10 off; new customers)",
+      "category": "Food delivery",
+      "brand": "Uber Eats",
+      "description": "New Uber Eats customers can enter promo code EATS15US1226 at checkout for $10 off a first eligible order of $20 or more. At the $20 minimum, the discount is 50% of the qualifying food subtotal before tax, tips and fees. Limited to 9,000 uses; some stores/items may be excluded.",
+      "url": "https://www.ubereats.com/",
+      "sourceUrl": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html",
+      "source": "DealNews public promotion listing; corroborated by DealNews Uber Eats coupon page",
+      "costType": "Purchase required",
+      "region": "United States — new Uber Eats customers; participating restaurants and delivery areas",
+      "expiration": "2026-12-31",
+      "checkedAt": "2026-12-29",
+      "status": "Reported active — public first-order code; limited to 9,000 uses; not checkout-tested",
+      "terms": "For new Uber Eats customers only. Add at least $20 of eligible items to a first order, then enter EATS15US1226 in the promo-code field at checkout and confirm the $10 discount appears before placing the order. Promotion is reported valid Dec. 1–31, 2026, with a limit of 9,000 redemptions; exclusions may apply by restaurant, item, account or location. At exactly $20 eligible subtotal, $10 off equals 50% before tax, tips, delivery/service fees and other charges; larger baskets receive a lower percentage discount. Only one promo code may be used per order. Do not order unless the discount is visible in the account checkout. Code has not been checkout-tested by this catalog."
+    },
     {
       "id": "hampton-carousel-winter-whimsy-20261231",
       "title": "Hampton, VA — free admission to Winter Whimsy at the historic Hampton Carousel (free candy cane; $1 rides)",
