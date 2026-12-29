@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-29T04:00:06.000Z",
+  "updatedAt": "2026-12-29T04:58:36.000Z",
   "offers": [
+    {
+      "id": "fazolis-bogo-fettuccine-alfredo-newyear26-20270103",
+      "title": "Fazoli’s — BOGO free Fettuccine Alfredo with code NEWYEAR26 (Dec. 29–Jan. 3)",
+      "category": "BOGO",
+      "brand": "Fazoli’s",
+      "description": "From December 29, 2026 through January 3, 2027, buy one Fettuccine Alfredo and get a second Fettuccine Alfredo free at participating Fazoli’s locations. Enter promo code NEWYEAR26 when ordering online or through the Fazoli’s app. Fazoli’s Rewards registration is required (free to join). For two equal-price entrées, the offer saves 50% of the two-entrée subtotal before tax and fees.",
+      "url": "https://order.fazolis.com/",
+      "sourceUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
+      "source": "The Krazy Coupon Lady December 2026 food promo-code roundup, linked to Fazoli’s official ordering portal",
+      "costType": "Purchase required",
+      "region": "United States — participating Fazoli’s locations; availability may vary by restaurant",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-28",
+      "status": "Upcoming — public promo code; participating location and Rewards account required",
+      "terms": "December 29, 2026–January 3, 2027. Join Fazoli’s Rewards (free), select a participating restaurant, add two Fettuccine Alfredo entrées to an online or app order, and enter NEWYEAR26 in the promo-code field. The Krazy Coupon Lady’s current food promo-code roundup identifies this exact BOGO and code and links directly to Fazoli’s. Participating locations only; availability can vary by store. The second qualifying entrée is free; with two equal-price entrées, the entrée subtotal is 50% off before taxes, delivery charges, fees, tips or optional add-ons. Confirm the discount appears before submitting the order. No checkout testing was performed."
+    },
+    {
+      "id": "richmond-reservoir-under-christmas-tree-free-pop-up-20270103",
+      "title": "Richmond, VA — free-entry “Under the Christmas Tree” holiday pop-up at Reservoir Distillery (through Jan. 3)",
+      "category": "Unique experiences",
+      "brand": "Reservoir Distillery",
+      "description": "Walk into Reservoir Distillery’s holiday pop-up tasting room, transformed with overhead Christmas greenery, lights, ornaments and seasonal décor. Free walk-in admission at 1800 A Summit Avenue, Richmond, VA 23230. Confirmed remaining dates: Dec. 30–31, 2026 and Jan. 1–3, 2027. Hours: Wednesday–Saturday 1–9 p.m. ET; Sunday 1–6 p.m. ET. Seasonal cocktails and spirits are optional paid extras; the listing describes admission as free.",
+      "url": "https://www.visitrichmondva.com/event/under-the-christmas-tree/52924/",
+      "sourceUrl": "https://www.visitrichmondva.com/event/under-the-christmas-tree/52924/",
+      "source": "Visit Richmond official tourism event listing for Reservoir Distillery’s organizer-presented holiday pop-up",
+      "costType": "No purchase",
+      "region": "Richmond, VA",
+      "expiration": "2027-01-03",
+      "checkedAt": "2026-12-28",
+      "status": "Active — free walk-in entry; optional drinks are paid",
+      "terms": "Reservoir Distillery, 1800 A Summit Avenue, Richmond, VA 23230. The Visit Richmond listing identifies the event as presented by Reservoir Distillery, free, and walk-ins welcome. Remaining confirmed dates in the listed run are Dec. 30–31, 2026 and Jan. 1–3, 2027. Venue hours: Monday and Wednesday–Saturday 1–9 p.m.; Sunday 1–6 p.m.; Tuesday closed. Holiday happy hour is listed 3–7 p.m. Entry is free; seasonal cocktails, whiskey and other drinks are paid and are not required for admission. No reservation is stated as necessary. Check the organizer’s current hours before visiting.",
+      "eventDates": [
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "eventStart": "2026-11-27",
+      "eventEnd": "2027-01-03",
+      "eventWeekdays": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "setting": "indoor",
+      "localSuggestion": false
+    },
     {
       "id": "vb-first-landing-salt-marsh-safari-20270101",
       "title": "Virginia Beach, VA — free First Day Hike: Salt Marsh Safari with wagon ride and winter birdwatching (Jan. 1, 11 a.m.–12:30 p.m.)",
