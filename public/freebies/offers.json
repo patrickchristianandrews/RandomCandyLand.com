@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:01:16.000Z",
+  "updatedAt": "2026-12-29T11:06:00.000Z",
   "offers": [
     {
       "id": "hampton-carousel-winter-whimsy-20261231",
@@ -126,34 +126,6 @@
       "checkedAt": "2026-12-29",
       "status": "Scheduled for Dec. 29 — not live-verified; Amazon Luna claims page showed a service error when checked",
       "terms": "Requires an active paid Amazon Prime membership. Amazon's official December 2026 content update lists Construction Simulator 3 as arriving Dec. 29, 2026 as a GOG code. To claim, sign in at https://luna.amazon.com/claims/home with the Prime account, select the Construction Simulator 3 card marked GOG, and choose Get game to reveal the code. Redeem the code in GOG Galaxy using Settings/cogwheel > Add games & friends > Redeem GOG code, or on GOG's official redeem page. The GOG code's validity period is shown in the game's Luna card; Amazon's announcement does not state a universal claim deadline. The game, once redeemed, remains in the GOG library after Prime membership ends. Regional eligibility and claim availability depend on the Prime account. Live claim page was showing a technical-difficulties message at the time of this check; do not assume the claim button is live until the page recovers."
-    },
-    {
-      "id": "richmond-art-works-january-february-exhibits-20270220",
-      "title": "Richmond, VA — free January–February art exhibitions at Art Works, six galleries and 82 artist studios (Jan. 23–Feb. 20)",
-      "category": "Events/Attractions",
-      "brand": "Art Works",
-      "description": "Explore six galleries and 82 working artist studios, with photography, paintings, a monthly all-media show and the Community Bridge Project. Free admission and free parking. Jan. 23–Feb. 20, 2027, 11 a.m.–5 p.m. at Art Works, 320 Hull Street, Richmond. Open Sundays and Tuesdays–Saturdays; closed Mondays.",
-      "url": "https://www.visitrichmondva.com/event/january-february-exhibits%21/53329/",
-      "sourceUrl": "https://www.visitrichmondva.com/event/january-february-exhibits%21/53329/",
-      "source": "Visit Richmond official tourism listing for Art Works",
-      "costType": "No purchase",
-      "region": "Richmond, VA",
-      "expiration": "2027-02-20",
-      "checkedAt": "2026-12-29",
-      "status": "Upcoming — free admission and free parking",
-      "terms": "Art Works, 320 Hull Street, Richmond, VA. Jan. 23–Feb. 20, 2027, 11:00 a.m.–5:00 p.m. Eastern. Open Sunday and Tuesday–Saturday; closed Monday. Visit Richmond lists six galleries, 82 working artist studios and exhibitions including 8News: Lifted by Legacy, photography by Bollin Millner, paintings by Emmy Turner, the monthly All Media Show and the Community Bridge Project. Admission and parking are free. No reservation is stated as required. Check the organizer listing for exhibit-specific changes.",
-      "eventStart": "2027-01-23",
-      "eventEnd": "2027-02-20",
-      "eventWeekdays": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "setting": "indoor",
-      "localSuggestion": false
     },
     {
       "id": "virginia-beach-out-of-the-box-free-concert-series-20270304",
@@ -3904,8 +3876,8 @@
       "brand": "Art Works",
       "description": "Richmond, 320 Hull Street. Free indoor galleries and 80+ working artist studios; current exhibitions by Paul DiPasquale, Wolfgang Jasper, Darryl Starr, Dylan DeLuca and local artists continue through January 16, 2027 unless noted. The Made in RVA Holiday Shop runs through December 30, with locally made art, jewelry, pottery, candles, soaps, Richmond gifts and ornaments in a Sugar Plum Fairy-inspired setting; the venue also advertises hot apple cider, cookies and children's crafts.",
       "url": "https://artworksrva.com/calendar-of-events/",
-      "sourceUrl": "https://www.visitrichmondva.com/event/november-january-exhibits/52561/",
-      "source": "Art Works official calendar, corroborated by Visit Richmond official event listing",
+      "sourceUrl": "https://artworksrva.com/calendar-of-events/",
+      "source": "Art Works official calendar and Made in RVA Holiday Shop page",
       "costType": "No purchase",
       "region": "Richmond, VA",
       "expiration": "2027-01-16",
