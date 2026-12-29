@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T04:58:36.000Z",
+  "updatedAt": "2026-12-29T05:00:23.306Z",
   "offers": [
+    {
+      "id": "subway-marvel-rivals-costume-code-20270120",
+      "title": "Subway — free Marvel Rivals in-game costume code with qualifying meal purchase (through Jan. 20)",
+      "category": "Digital items",
+      "brand": "Subway / Marvel Rivals",
+      "description": "Activate the Marvel Rivals promotion in the Subway app or on Subway.com, then buy a qualifying Subway meal through the app or website at a participating U.S. restaurant. Subway emails one code for an exclusive in-game costume. Kids Meals are excluded; limit one code per order. Offer runs Dec. 3, 2026–Jan. 20, 2027 or while the 450,000 available codes last.",
+      "url": "https://www.subway.com/en-us/marvel-rivals",
+      "sourceUrl": "https://www.subway.com/en-us/marvel-rivals",
+      "source": "Subway official Marvel Rivals promotion page and linked official terms",
+      "costType": "Purchase required",
+      "region": "United States — participating Subway restaurants",
+      "expiration": "2027-01-20",
+      "checkedAt": "2026-12-28",
+      "status": "Active — opt-in and qualifying meal purchase required; limited to 450,000 codes",
+      "terms": "First activate/opt in to the Marvel Rivals promotion in the Subway app or on Subway.com. Then purchase a qualifying Subway meal through the Subway app or Subway.com at a participating U.S. restaurant. Subway emails one Marvel Rivals code after the qualifying order; Kids Meals are excluded and the limit is one code per order. Offer valid Dec. 3, 2026–Jan. 20, 2027, or while the 450,000 available codes last. Redeem the emailed code in Marvel Rivals by Feb. 4, 2027 at 11:59:59 p.m. Pacific Time. A Marvel Rivals player account and game license are required; age 13+ only. Optional in-game purchases are separate. Meal purchase, tax and any delivery fees are not free. The promotion page does not promise a particular costume choice with each qualifying order. No checkout testing performed."
+    },
     {
       "id": "fazolis-bogo-fettuccine-alfredo-newyear26-20270103",
       "title": "Fazoli’s — BOGO free Fettuccine Alfredo with code NEWYEAR26 (Dec. 29–Jan. 3)",
