@@ -1,508 +1,831 @@
 {
-  "updatedAt": "2026-12-28T12:11:27.000Z",
-  "editionDate": "2026-12-28",
+  "updatedAt": "2026-12-30T05:26:44.000Z",
+  "editionDate": "2026-12-30",
   "groups": [
     {
       "id": "us-strikes-cuba-2026-12-28",
-      "title": "US strikes Cuba, triggering international condemnation and questions over justification",
+      "title": "Cuba cuts ties with Washington as UN Security Council meets over US strikes on Havana",
       "category": "World",
       "articleUrls": [
-        "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-        "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
-        "https://www.investing.com/news/world-news/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump-5104294"
+        "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+        "https://www.scrippsnews.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike",
+        "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+        "https://justthenews.com/government/diplomacy/trump-says-rubio-has-been-dispatched-deliver-us-terms-cuba-after-strikes"
       ],
       "analysis": {
-        "summary": "President Trump announced that US forces had struck targets in Havana, a major escalation in the confrontation with Cuba. Trump described the operation as aimed at an alleged drone and missile capability, but AP said the public evidence for that threat was not established in the reporting. China condemned the strikes as a breach of sovereignty and international law; Reuters also documented calls in Washington for an explanation of the operation’s legal basis and duration. The initial accounts do not yet provide a complete independent assessment of damage, casualties or military effects.",
-        "sharedFacts": "AP reported the announcement and stated rationale. Reuters separately reported China’s condemnation and reactions from US officials and lawmakers. All three accounts describe a major escalation in US-Cuba tensions.",
-        "differences": "AP emphasizes the announcement and uncertainty around the alleged Cuban weapons program. Reuters’ China report foregrounds sovereignty and international law; its reaction roundup records both administration defenses and questions from a Republican senator.",
+        "summary": "A day after US forces struck military sites in Havana, Cuba severed its remaining diplomatic ties with Washington, ordered American diplomats out and halted flights returning Cuban migrants. The UN Security Council held an emergency meeting on Tuesday and took no action. President Trump says the strikes stopped an emerging Cuban drone and missile threat; he has not made evidence public, and Cuba denies having such weapons. Trump also said Secretary of State Marco Rubio is delivering US terms to Cuban leaders, a claim the reports could not confirm from the Cuban side.",
+        "sharedFacts": "The reports agree that the US struck military facilities in Havana before dawn on Monday, that Trump justified the strikes by pointing to a Cuban drone and missile program, that Cuba denies having offensive weapons, that Cuba cut diplomatic ties, and that the Security Council met on Tuesday without acting.",
+        "differences": "AP’s roundup is the broadest, listing foreign reactions and the doubts of outside experts about the weapons claim. CBS News concentrates on Congress, where Senate Democrats asked for written answers on the legal basis. Just The News leads with Trump’s account of talks with Cuba. On casualties, Cuba’s president said one person was wounded, while US Ambassador Mike Waltz said there were none.",
         "unresolved": [
-          "The full extent of damage, casualties and disruption in Havana has not been independently established in these reports.",
-          "What evidence supports the US claim about a Cuban offensive weapons program?",
-          "What legal authority did the administration rely on, and will Congress receive a formal briefing?",
-          "How will Cuba respond, and will regional governments take diplomatic or economic action?"
+          "What evidence supports the US claim that Cuba was building attack drones, missiles and underwater weapons?",
+          "Are talks between Rubio and Cuban leaders actually under way, and what are the US terms?",
+          "Were there casualties, and how much damage was done in Havana?",
+          "Will Congress vote on a war powers resolution after the new session opens on Jan. 3, and will there be further strikes?"
         ],
-        "contextToWatch": "Watch for independent on-the-ground verification, Cuban government statements, congressional briefings, regional diplomatic responses and any further military activity. Treat claims about target capabilities and operational effects as provisional until corroborated.",
+        "contextToWatch": "Watch for any release of US intelligence, a Cuban response to the reported talks, the congressional answers requested by Jan. 4, and independent reporting from Havana on damage and injuries.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Associated Press (via ABC News)",
-          "articleUrl": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-          "emphasis": "Reports the US announcement, stated target and limits of publicly established evidence for the alleged weapons threat.",
-          "adds": "Provides the initial account from Havana and distinguishes Trump’s claim from what US military officials had publicly established."
+          "source": "Associated Press (via PBS News)",
+          "articleUrl": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+          "emphasis": "Gives the widest view: the US rationale, Cuba’s denial, the Security Council meeting and a long list of foreign reactions.",
+          "adds": "Reports that outside experts doubt the weapons claim, that House Democrats plan a war powers resolution, and that US aviation limits were narrowed to eastern Cuba."
         },
         {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
-          "emphasis": "Covers China’s formal condemnation and sovereignty and international-law objections.",
-          "adds": "Reports Beijing’s safety advice for Chinese nationals and the absence of reported Chinese casualties."
+          "source": "Associated Press (via Scripps News)",
+          "articleUrl": "https://www.scrippsnews.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike",
+          "emphasis": "Focuses on Cuba’s diplomatic response in the hours after the strikes.",
+          "adds": "Carries the Cuban president’s statement that one person was wounded and the State Department’s assurance that US personnel are accounted for."
         },
         {
-          "source": "Reuters (via Investing.com)",
-          "articleUrl": "https://www.investing.com/news/world-news/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump-5104294",
-          "emphasis": "Compiles US political and official reactions to the announced operation.",
-          "adds": "Includes a Republican senator’s demand for information about legal authorization, duration and rationale."
+          "source": "CBS News",
+          "articleUrl": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+          "emphasis": "Centers on the reaction in Congress and the debate at the United Nations.",
+          "adds": "Notes that Trump later said intelligence did not point to an imminent attack, and lists governments that supported or criticized the strikes."
+        },
+        {
+          "source": "Just The News",
+          "articleUrl": "https://justthenews.com/government/diplomacy/trump-says-rubio-has-been-dispatched-deliver-us-terms-cuba-after-strikes",
+          "emphasis": "Leads with Trump’s claim that talks with Cuba are under way.",
+          "adds": "Reports Trump’s remark that some of the alleged weapons technology might have come from Iran, which he said was being looked into."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 96,
-      "controversy": 95,
-      "scoreReason": "Very high prominence: AP and Reuters placed the event at the center of international coverage. Controversy is high because the US justification is disputed by Cuban and Chinese officials and US lawmakers publicly question authorization; scores reflect prominence and documented disagreement, not audience measurements or ideological ratings."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 97,
+      "controversy": 96,
+      "scoreReason": "The strikes and their fallout led international coverage for a second day. Controversy is very high: Cuba denies the weapons programs the US describes, the UN secretary-general and several governments call the strikes unlawful, and US lawmakers are split over the legal basis."
     },
     {
       "id": "bangladesh-hasina-return-2026-12-28",
-      "title": "Sheikh Hasina’s attempted return to Bangladesh is blocked amid deadly unrest",
-      "category": "Politics",
+      "title": "Death toll reaches 17 in Bangladesh unrest after Sheikh Hasina’s blocked return",
+      "category": "World",
       "articleUrls": [
-        "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/bangladeshs-ousted/4YWTSBHX3432ZF6AVU3NNCO4CM/"
+        "https://www.yahoo.com/news/articles/deaths-bangladesh-unrest-over-hasina-124858813.html",
+        "https://www.dhakatribune.com/bangladesh/428929/hasina%E2%80%99s-failed-return-bid-17-killed-in"
       ],
       "analysis": {
-        "summary": "Sheikh Hasina attempted to return to Bangladesh from exile in India but was prevented from crossing the border, according to AP. The attempt became a flashpoint for unrest: AP reported at least seven deaths and dozens taken to hospitals, mostly with gunshot wounds, citing reports available at publication. Hasina faces a death sentence over her role in a deadly crackdown during the uprising that toppled her government. This is a fast-moving security story; the immediate circumstances and responsibility for the violence require further independent confirmation.",
-        "sharedFacts": "The single AP report says Hasina arrived at the border but was not permitted to enter Bangladesh and reports deaths and hospitalizations amid related violence.",
-        "differences": "No second independent account is included. AP is the sole published source represented here; the precise sequence, responsibility for individual incidents and official positions from both governments are not independently compared.",
+        "summary": "At least 17 people have been killed in violence across Bangladesh after ousted prime minister Sheikh Hasina was stopped from re-entering the country from India on Monday. Clashes involved her Awami League supporters, rival party activists and security forces. Police arrested scores of people, including former national cricket captain and ex-lawmaker Mashrafe Bin Mortaza, over an alleged crude bomb attack on police. Hasina’s party called the arrests political persecution.",
+        "sharedFacts": "Both reports give a toll of at least 17 dead and roughly 100 or more injured, place the worst violence near Hasina’s home region of Gopalganj, and say she failed to cross at the Petrapole-Benapole border.",
+        "differences": "Reuters reports nine deaths near Gopalganj and highlights the arrest of the former cricket captain. The Dhaka Tribune counts eight deaths at Kalna Bridge, lists the dead district by district, including activists from parties opposed to Hasina, and reports the prime minister’s all-party meeting on security.",
         "unresolved": [
-          "The number and circumstances of people killed or injured need confirmation from hospitals and independent monitors.",
-          "Which authorities made the decision to prevent Hasina’s entry, and on what legal basis?",
-          "Will India and Bangladesh issue matching accounts of the border events?",
-          "How will the unrest affect Bangladesh’s political transition?"
+          "Who was responsible for the individual deaths?",
+          "Where is Hasina now, and will she try to return again?",
+          "Will the arrested Awami League figures be formally charged?"
         ],
-        "contextToWatch": "Watch for statements from Bangladesh’s interim authorities, India’s central government and West Bengal officials, hospital and police records, independent monitors, and confirmation of Hasina’s location and legal status.",
+        "contextToWatch": "Watch for official casualty figures, court proceedings after the six-day remand, and any statement from Hasina or the Indian government.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Associated Press (via WSOC TV)",
-          "articleUrl": "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/bangladeshs-ousted/4YWTSBHX3432ZF6AVU3NNCO4CM/",
-          "emphasis": "Reports the attempted border return, decision preventing entry and immediate unrest.",
-          "adds": "Provides the reported toll and legal-political background; no independent second outlet is included."
+          "source": "Reuters (via Yahoo News)",
+          "articleUrl": "https://www.yahoo.com/news/articles/deaths-bangladesh-unrest-over-hasina-124858813.html",
+          "emphasis": "Leads with the rising toll and the arrest of a nationally known sports figure.",
+          "adds": "Says more than 200 people were arrested in Dhaka alone and notes fears of wider reprisals against Hasina supporters."
+        },
+        {
+          "source": "Dhaka Tribune",
+          "articleUrl": "https://www.dhakatribune.com/bangladesh/428929/hasina%E2%80%99s-failed-return-bid-17-killed-in",
+          "emphasis": "Gives a district-by-district account of where and how people died.",
+          "adds": "Reports two inmate deaths during disorder at Kushtia jail and added patrols on highways and in border districts."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 83,
-      "controversy": 88,
-      "scoreReason": "High prominence: AP carried a substantial same-day report on a former head of government and deadly unrest. Controversy is high because legal status, political legitimacy and responsibility for violence are contested, but this edition has one independent report and does not invent a counter-perspective."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 82,
+      "controversy": 84,
+      "scoreReason": "Covered by Reuters and Bangladeshi outlets as the unrest spread to many districts. Controversy is high: the arrests are described by the Awami League as political persecution, and responsibility for the deaths is contested."
     },
     {
-      "id": "serbia-presidential-election-2026-12-27",
-      "title": "Serbia’s student-backed candidate wins presidency by a landslide amid low turnout",
-      "category": "Politics",
+      "id": "ukraine-russia-new-year-swap-truce-2026-12-29",
+      "title": "Russia and Ukraine set 1,400-prisoner swap as Zelenskyy warns of a mass strike before New Year truce",
+      "category": "World",
       "articleUrls": [
-        "https://www.audacy.com/upstatered/news/world/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
-        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy"
+        "https://pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+        "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+        "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
       ],
       "analysis": {
-        "summary": "Early official results confirmed a decisive presidential victory for Radomir Saicic, backed by Serbia’s student-led movement. AP reported a near-complete tally of roughly 84.7%, while Reuters reported 84.75% after 98% of polling stations had declared. Both connect the result to the movement’s earlier parliamentary breakthrough. Reuters stresses turnout of only about one-third amid a boycott by the main opposition party, so the scale of victory should not be confused with broad participation.",
-        "sharedFacts": "Both AP and Reuters report Saicic’s overwhelming lead in the official count and identify him as the candidate of the student-backed movement.",
-        "differences": "Reuters gives a more complete count and explicitly emphasizes low turnout and the opposition boycott. AP focuses on confirmation of the result and the shift in political power.",
+        "summary": "Russia and Ukraine confirmed they will each release 700 prisoners of war on Wednesday and Thursday, completing what would be the largest exchange of the war. President Trump said the handover will take place in Belarus. At the same time, President Volodymyr Zelenskyy warned that Russia is preparing a large missile attack before a US-brokered 48-hour New Year ceasefire begins. Russian strikes on Zaporizhzhia killed three people on Tuesday.",
+        "sharedFacts": "All three reports say negotiators on both sides confirmed a 700-for-700 exchange, that a 48-hour New Year truce is planned, and that Zelenskyy warned of a major Russian attack based on Ukrainian intelligence.",
+        "differences": "AP adds battlefield detail and Ukraine’s claim of thousands of Russian violations of the Christmas truce. ABC News centers on Trump’s announcement and the US role. Al Jazeera, drawing on AFP, reports Zelenskyy’s figure of about 70 missiles readied and the Russian foreign minister’s response. The reports give slightly different start and end days for the coming truces.",
         "unresolved": [
-          "Final certified results and any remaining recount or complaint process.",
-          "How will the new president and student-backed parliamentary majority divide authority?",
-          "Will low turnout affect the perceived mandate for reforms and EU accession?"
+          "Will the exchange be completed as announced?",
+          "Will Russia launch the attack Zelenskyy warned about, and will the New Year truce hold?",
+          "How will alleged violations of the earlier truce be verified?"
         ],
-        "contextToWatch": "Watch the State Election Commission’s final certification, incoming administration appointments and policy announcements, opposition responses and any legal challenges. The presidency has fewer executive powers than the government and prime minister.",
-        "confidence": "High"
+        "contextToWatch": "Watch for confirmation that the prisoners have crossed, reports of strikes before the truce starts, and whether the planned pause for Orthodox Christmas goes ahead.",
+        "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Associated Press (via Audacy)",
-          "articleUrl": "https://www.audacy.com/upstatered/news/world/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
-          "emphasis": "Confirms the early official tally and explains the student movement’s rise to national power.",
-          "adds": "Provides the candidate’s background and the transition after the former ruling party’s defeat."
+          "source": "Associated Press (via PBS News)",
+          "articleUrl": "https://pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+          "emphasis": "Combines the swap announcement with the state of the truces and the fighting.",
+          "adds": "Reports three deaths in Russian attacks on Zaporizhzhia on Tuesday and Ukraine’s shortage of air-defense missiles."
         },
         {
-          "source": "Reuters (via Internazionale)",
-          "articleUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy",
-          "emphasis": "Focuses on the scale of the win alongside low turnout and the opposition boycott.",
-          "adds": "Reports the near-complete election commission count and cautions that political division remains."
+          "source": "ABC News",
+          "articleUrl": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+          "emphasis": "Frames the swap through the White House announcement and US diplomacy.",
+          "adds": "Names the US envoys who oversaw the earlier exchange and notes that the claim of the largest swap of the war depends on its completion."
+        },
+        {
+          "source": "Al Jazeera",
+          "articleUrl": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+          "emphasis": "Leads with the warning of an imminent attack rather than the prisoner exchange.",
+          "adds": "Describes power cuts of up to 21 hours a day in Kyiv and advice to residents to store water."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 86,
-      "controversy": 58,
-      "scoreReason": "Two independent international news organizations reported the official result. Controversy is moderate because the result is clear in the reported count, while boycott and low turnout create a documented dispute about representativeness."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 90,
+      "controversy": 78,
+      "scoreReason": "Widely covered by wire services and broadcasters. Controversy is fairly high because each side accuses the other of breaking the Christmas truce and the warning of a coming strike rests on intelligence that has not been published."
     },
     {
-      "id": "cameroon-tiakola-concert-crush-2026-12-26",
-      "title": "Cameroon detains concert organizers after deadly crowd crush in Yaounde",
+      "id": "finland-russian-missile-incursion-2026-12-23",
+      "title": "Putin tells Finland a Russian cruise missile crossed its border because of a malfunction",
       "category": "World",
       "articleUrls": [
-        "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-        "https://www.reuters.com/world/africa/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21-2026-12-28/"
+        "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+        "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says",
+        "https://yle.fi/a/74-20264274"
       ],
       "analysis": {
-        "summary": "A crowd crush before a Tiakola concert at Yaounde’s Ngoa-Ekelle Military Stadium killed at least 21 people and injured 31, according to the provisional official toll reported by AP and Reuters. Thousands of fans were trying to enter. Reuters’ follow-up says authorities detained organizers and that the government cited tension between security personnel and ticket holders, alongside an exceptionally large crowd. Detentions do not establish criminal responsibility; the investigation is continuing.",
-        "sharedFacts": "Both reports cite an official provisional toll of 21 dead and 31 injured and describe a crush as thousands tried to enter the stadium.",
-        "differences": "AP emphasizes the initial incident, young victims and witness accounts. Reuters adds the subsequent detentions and the government’s preliminary explanation, while noting that the number detained and any charges remain unknown.",
+        "summary": "Russian President Vladimir Putin confirmed that a Russian Kh-101 cruise missile entered Finnish airspace on Dec. 23, where Finnish fighter jets shot it down, and called it an unintended technical malfunction. He spoke after a phone call with Finnish President Alexander Stubb, who said Russia bears responsibility and that such an incident must not be repeated. Finland is continuing its own investigation and says it will decide on further steps with EU and NATO partners.",
+        "sharedFacts": "The reports agree that the missile was a Russian Kh-101, that it was shot down over central Finland on Dec. 23, that Putin initiated Monday’s call, and that he blamed a technical fault.",
+        "differences": "AP adds Putin’s statement that a shoot-down order came too late and includes an analyst’s view of Moscow’s motives. Euronews relies on the Finnish president’s office and investigators. Yle reports the next practical steps, including a meeting of border authorities and a police investigation. AP says Stubb named the missile type on Friday, while Euronews says the Border Guard identified it on Sunday.",
         "unresolved": [
-          "How many people were detained, and have formal charges been filed?",
-          "What venue-capacity, ticketing, security and crowd-management decisions contributed?",
-          "Will investigators publish a transparent account of responsibility and safety failures?"
+          "What caused the missile to leave its intended path, and what was its target?",
+          "What further measures will Finland and its allies take?",
+          "Will Russia share technical findings with Finnish investigators?"
         ],
-        "contextToWatch": "Watch for investigation findings, court filings, statements from organizers and the artist’s team, and any changes to event-safety rules. The government’s preliminary explanation is not a final determination of cause.",
-        "confidence": "High"
+        "contextToWatch": "Watch for results of the Finnish technical examination, the outcome of the border authorities’ meeting, and any NATO decision on air surveillance in the region.",
+        "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
           "source": "Associated Press (via ABC News)",
-          "articleUrl": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-          "emphasis": "Documents the provisional toll and circumstances reported by authorities and witnesses.",
-          "adds": "Provides the first detailed account of the crush and impact on concertgoers."
+          "articleUrl": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+          "emphasis": "Presents Putin’s public explanation alongside Stubb’s response.",
+          "adds": "Notes a Finnish commander’s view that this was likely the first time since World War II that Finland fired on a hostile target inside its borders."
         },
         {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/africa/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21-2026-12-28/",
-          "emphasis": "Tracks the government investigation and detention of event organizers.",
-          "adds": "Reports the ministry’s preliminary explanation and notes that the number detained and any charges remain undisclosed."
+          "source": "Euronews",
+          "articleUrl": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says",
+          "emphasis": "Relies on the Finnish account of the call and on investigators.",
+          "adds": "Explains what the Kh-101 is and that its intended destination is still being analysed."
+        },
+        {
+          "source": "Yle News",
+          "articleUrl": "https://yle.fi/a/74-20264274",
+          "emphasis": "Focuses on what Finland does next.",
+          "adds": "Reports the planned border-authority meeting and that the technical examination is expected to take a long time."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 82,
-      "controversy": 35,
-      "scoreReason": "AP and Reuters both covered the fatal event, and Reuters added a next-day investigation update. Controversy is limited so far; the score reflects scrutiny of event management, not an established dispute over the basic facts."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 80,
+      "controversy": 62,
+      "scoreReason": "A rare direct incident between Russia and a NATO member drew steady wire coverage. Controversy is moderate: Russia’s explanation of a malfunction has not been independently verified and Finland’s investigation is still open."
     },
     {
-      "id": "ukraine-russia-holiday-truce-strikes-2026-12-25",
-      "title": "Russia and Ukraine resume attacks after holiday pause as civilian harm and power disruption mount",
+      "id": "hormuz-sea-drone-tanker-mines-2026-12-28",
+      "title": "US says it destroyed an Iranian mine-laying sea drone as Iran claims tankers hit mines in the Strait of Hormuz",
       "category": "World",
       "articleUrls": [
-        "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
-        "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-        "https://www.investing.com/news/world-news/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say-5104251"
+        "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
+        "https://www.iranintl.com/en/202612299619"
       ],
       "analysis": {
-        "summary": "The short Christmas ceasefire did not become a sustained pause. The Guardian described mutual accusations of violations during the 48-hour truce; AP reporting on Dec. 28 said Russian strikes killed four people in Ukraine and caused fresh blackouts around Kyiv. Reuters separately reported Ukrainian drone attacks that injured people in southern Russia, while noting it could not independently confirm the local officials’ claims. The reports show the conflict continuing on both sides after the temporary pause, but claims about individual strikes remain subject to verification.",
-        "sharedFacts": "The reports describe a temporary holiday ceasefire, mutual accusations of violations and renewed attacks after the pause. AP documents deaths and power outages in Ukraine; Reuters reports injuries in Russia based on local officials.",
-        "differences": "The Guardian focuses on the truce and competing allegations. AP provides a later account of Russian attacks and blackouts. Reuters adds Russian-side impacts of Ukrainian drone attacks and explicitly qualifies local officials’ claims as not independently verified.",
+        "summary": "US Central Command said its forces destroyed an Iranian sea drone on Monday that it suspected of trying to lay mines in the Strait of Hormuz. Separately, the navy of Iran’s Revolutionary Guard said three oil tankers exploded and caught fire after striking mines near the strait. Neither claim was independently confirmed, and the reports do not establish any connection between the two.",
+        "sharedFacts": "Both reports describe military statements about mines in the Strait of Hormuz on Dec. 28 and place them in the context of a US naval blockade and months of incidents involving commercial ships.",
+        "differences": "The Fox News report relays the US military’s statement and video and includes no Iranian response. Iran International reports the Revolutionary Guard’s claim, notes that it is unverified, and adds shipping data from monitoring groups. Each article covers only one side’s assertion.",
         "unresolved": [
-          "Which individual strike claims can be independently verified?",
-          "Will either side accept a longer ceasefire or additional monitored pauses?",
-          "How will attacks on power and transport infrastructure affect civilians during winter?"
+          "Did the drone lay any mines before it was destroyed?",
+          "Were three tankers actually damaged, and which ships were they?",
+          "Who laid the mines the Revolutionary Guard refers to?"
         ],
-        "contextToWatch": "Watch for independent verification by UN and other monitors, updated hospital and local-authority information, power-restoration data and the next round of diplomacy. Do not treat either side’s military claims as independently established solely because officials announced them.",
-        "confidence": "Moderate"
+        "contextToWatch": "Watch for confirmation from the International Maritime Organization, ship owners or insurers, and for any further statements from Central Command about the tanker claim.",
+        "confidence": "Low"
       },
       "sourcePerspectives": [
         {
-          "source": "Associated Press",
-          "articleUrl": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
-          "emphasis": "Reports the latest civilian deaths and renewed power outages in Kyiv and nearby areas.",
-          "adds": "Connects the latest strikes with infrastructure pressure and diplomatic efforts."
+          "source": "Fox News (via Yahoo News)",
+          "articleUrl": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
+          "emphasis": "Relays the US military’s account of the strike.",
+          "adds": "Lists earlier US operations against suspected Iranian mine-laying in the strait since August."
         },
         {
-          "source": "The Guardian",
-          "articleUrl": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-          "emphasis": "Examines the short ceasefire and competing claims of violations by both sides.",
-          "adds": "Explains why the temporary pause did not translate into a sustained halt in fighting."
-        },
-        {
-          "source": "Reuters (via Investing.com)",
-          "articleUrl": "https://www.investing.com/news/world-news/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say-5104251",
-          "emphasis": "Reports Ukrainian drone attacks in southern Russia using local officials’ statements.",
-          "adds": "Explicitly flags that Reuters could not immediately independently verify the regional claims."
+          "source": "Iran International",
+          "articleUrl": "https://www.iranintl.com/en/202612299619",
+          "emphasis": "Reports the Iranian claim while marking it as unverified.",
+          "adds": "Provides maritime-agency counts of incidents and seafarer deaths since the conflict began."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 94,
-      "controversy": 89,
-      "scoreReason": "AP, Reuters and The Guardian covered the war and the failure of a holiday pause across several days. Controversy is high because both governments accuse the other of violations and some battlefield claims remain unverified."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 76,
+      "controversy": 80,
+      "scoreReason": "Reported by US and Persian-language outlets amid continuing confrontation over shipping. Controversy is high because each side offers its own account and neither the mine-laying claim nor the tanker explosions were independently verified."
     },
     {
-      "id": "sudan-ethiopia-border-escalation-2026-12-27",
-      "title": "Sudan recalls ambassador to Ethiopia as border tensions intensify",
+      "id": "gaza-death-toll-75000-2026-12-28",
+      "title": "Gaza’s Health Ministry says the war’s death toll has reached 75,000",
       "category": "World",
       "articleUrls": [
-        "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
-        "https://www.suna.sd/posts/foreign-minister-announces-recall-of-sudanese-ambassador-from-ethiopia-for-consultations-and-closure-of-al-gallabat-metemma-border-crossing"
+        "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+        "https://citizen.digital/article/gaza-war-death-toll-reaches-75000-health-ministry-n396276"
       ],
       "analysis": {
-        "summary": "Sudan recalled its ambassador to Ethiopia and announced closure of a key border crossing after alleging attacks from Ethiopian territory. Reuters reported the diplomatic move and Sudan’s accusation that the RSF were gathering across the border. Sudan’s state news agency gives the government’s more detailed account, including allegations involving aircraft and drones. These reports establish Sudan’s actions and accusations, not independent proof of Ethiopian involvement; an Ethiopian response is not included here.",
-        "sharedFacts": "Both reports say Sudan recalled its ambassador for consultations. Sudan’s state news agency also reports closure of the Al-Gallabat–Metemma crossing and attributes the move to alleged attacks from Ethiopian territory.",
-        "differences": "Reuters situates the recall within Sudan’s civil war and allegations about RSF movements. Sudan News Agency gives the government’s accusation in stronger terms and reports the border closure; it is an official outlet representing one party, not neutral confirmation.",
+        "summary": "Gaza’s Health Ministry said the number of Palestinians killed since the war began in October 2023 has reached 75,000. The ministry operates under the Hamas-run government; both wire services note that UN agencies regard its records as generally reliable, and that the figure does not distinguish civilians from fighters. More than 1,800 of the deaths have been recorded since a ceasefire took effect in October 2025. The 75,000th death recorded was a nurse shot in northern Gaza; Israel’s military said troops fired at a suspect who crossed a ceasefire boundary and that the incident is under review.",
+        "sharedFacts": "Both reports give the 75,000 figure, attribute it to the Health Ministry, describe the ceasefire as still in place but fragile, and identify the latest recorded death as a health worker shot on Monday.",
+        "differences": "AP adds the new Israeli government’s position on disarming Hamas and conditions for displaced people. AFP stresses that it cannot verify the figures and that the toll leaves out deaths from cold, disease and bodies still under rubble. The two differ slightly on deaths since the ceasefire and on how many Israeli soldiers have been killed in that time.",
         "unresolved": [
-          "Has Ethiopia responded formally to the allegations and border closure?",
-          "What independent evidence exists about the location and identity of forces involved?",
-          "Will the closure affect humanitarian access, trade or refugee movements?"
+          "How many of the dead were civilians?",
+          "How many bodies remain unrecovered under rubble?",
+          "What will the military’s review of Monday’s shooting conclude?"
         ],
-        "contextToWatch": "Watch for Ethiopia’s official response, African Union mediation, independent border reporting and verified changes in cross-border security or humanitarian access.",
+        "contextToWatch": "Watch for the outcome of the Israeli military review, any independent assessment of the toll, and progress on the stalled ceasefire plan.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
-          "emphasis": "Reports the ambassador recall and situates it within Sudan’s civil war and border tensions.",
-          "adds": "Notes that allegations about RSF forces inside Ethiopia are claims by Sudan’s military-led government."
+          "source": "Associated Press (via PBS News)",
+          "articleUrl": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+          "emphasis": "Sets the milestone against the stalled ceasefire plan and the new Israeli government’s stance.",
+          "adds": "Describes living conditions for about 2 million people and reports cold-related deaths."
         },
         {
-          "source": "Sudan News Agency",
-          "articleUrl": "https://www.suna.sd/posts/foreign-minister-announces-recall-of-sudanese-ambassador-from-ethiopia-for-consultations-and-closure-of-al-gallabat-metemma-border-crossing",
-          "emphasis": "Presents the Sudanese foreign minister’s official account and border-crossing closure.",
-          "adds": "Details the government’s allegation of attacks from Ethiopia; it does not provide an independent or Ethiopian counter-account."
+          "source": "Agence France-Presse (via Citizen Digital)",
+          "articleUrl": "https://citizen.digital/article/gaza-war-death-toll-reaches-75000-health-ministry-n396276",
+          "emphasis": "Emphasises the limits of the data and what the count leaves out.",
+          "adds": "Reports the Israeli military’s responses to Monday’s individual shootings, including one it said it was not aware of."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 73,
-      "controversy": 83,
-      "scoreReason": "Reuters and Sudan’s state news agency report the diplomatic escalation. Controversy is elevated because Sudan’s allegation of foreign involvement is not independently verified and the second source is the government’s own outlet."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 84,
+      "controversy": 82,
+      "scoreReason": "A milestone figure carried by both major wire services. Controversy is high because the count cannot be independently verified, does not separate civilians from fighters, and the circumstances of recent shootings are disputed."
     },
     {
-      "id": "drc-ebola-outbreak-update-2026-12-27",
-      "title": "DR Congo’s reported Ebola cases pass 14,000",
-      "category": "Health",
+      "id": "leverkusen-building-collapse-2026-12-28",
+      "title": "Two dead and several missing after apartment building collapses in Leverkusen, Germany",
+      "category": "World",
       "articleUrls": [
-        "https://theprint.in/world/congo-ebola-cases-top-14000-government-data-show/3137493/"
+        "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+        "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
+        "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses"
       ],
       "analysis": {
-        "summary": "Government data reported by Reuters put the Democratic Republic of Congo’s cumulative Ebola case count at 14,001 across eight provinces, with 7,066 deaths. This is a public-health update, but the single Reuters item is a short data report rather than a field assessment. The figures should be understood as government-reported totals; the article does not reconcile them with a separate surveillance dataset.",
-        "sharedFacts": "The single report attributes the 14,001 cases and 7,066 deaths to Congolese government data and says the figures span eight provinces.",
-        "differences": "No second independent report is included. Reuters relays government figures; the item does not explain case definitions, reporting delays, geographic distribution or independent verification.",
+        "summary": "A four-storey apartment building in the Alkenrath district of Leverkusen, western Germany, collapsed at about 3:30 a.m. on Monday. At least two people were found dead and three were pulled alive from the rubble, with a fourth freeing themselves. Around 300 emergency workers searched for the missing, whom the German news agency DPA put at 10. The cause has not been established.",
+        "sharedFacts": "The reports agree on the time and place, at least two deaths, four survivors, a response of about 300 emergency workers and that officials said it was too early to name a cause.",
+        "differences": "DPA gives a figure of 10 missing, while Euronews says only that several people are unaccounted for. Al Jazeera reports a regional minister’s remark that an explosion seemed to come from an upper floor, and notes a local newspaper’s claim that a technical defect was ruled out, which conflicts with DPA’s account that investigators were still examining that possibility.",
         "unresolved": [
-          "How many cases are active, recovered or still under investigation?",
-          "What is the current geographic distribution and which provinces have new transmission?",
-          "How do the totals compare with WHO surveillance and laboratory-confirmed data?"
+          "What caused the collapse, and was there an explosion?",
+          "How many people were inside the building?",
+          "Have the missing been found?"
         ],
-        "contextToWatch": "Look for WHO situation reports, national surveillance, vaccination and treatment information, and independent field reporting. Cumulative totals alone do not show the current rate or location of transmission.",
+        "contextToWatch": "Watch for the police update on the investigation and a confirmed count of victims and survivors.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Reuters (via ThePrint)",
-          "articleUrl": "https://theprint.in/world/congo-ebola-cases-top-14000-government-data-show/3137493/",
-          "emphasis": "Reports the latest national case and death totals attributed to government data.",
-          "adds": "Provides the cumulative count and provinces but no independent surveillance comparison."
+          "source": "Al Jazeera",
+          "articleUrl": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+          "emphasis": "Brings together several agency accounts, including the conflicting early reports on the cause.",
+          "adds": "Reports the fire department’s belief that 16 people were inside and a witness who heard a loud bang."
+        },
+        {
+          "source": "Euronews",
+          "articleUrl": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
+          "emphasis": "Follows the rescue effort and official statements at the scene.",
+          "adds": "Notes a tabloid report that neighbours heard explosions, which the article does not confirm."
+        },
+        {
+          "source": "Deutsche Presse-Agentur (via The Korea Times)",
+          "articleUrl": "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses",
+          "emphasis": "Gives the most specific count of the missing.",
+          "adds": "Describes firefighters forming a human chain in heavy rain and names the housing company that owns the building."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 75,
-      "controversy": 22,
-      "scoreReason": "Reuters carried a concise update on a large outbreak using official national data. Controversy is low in the report; uncertainty comes from the single-source, government-data basis rather than a documented dispute."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 68,
+      "controversy": 30,
+      "scoreReason": "Covered across European and wire outlets as rescue work continued. Controversy is low; the main uncertainty is the cause, on which early accounts differ."
     },
     {
-      "id": "china-payment-firms-ai-cyberattack-2026-12-27",
-      "title": "Report says AI-assisted attackers breached accounts at more than 50 Chinese payment firms",
+      "id": "house-ai-ceo-hearing-2026-12-29",
+      "title": "Incoming House committee chair says five AI company chiefs will testify on Feb. 9",
       "category": "Technology",
       "articleUrls": [
-        "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+        "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+        "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+        "https://www.yahoo.com/news/politics/articles/musk-zuckerberg-altman-face-us-161122295.html"
       ],
       "analysis": {
-        "summary": "Reuters relayed Caixin’s report that attackers using AI compromised settlement accounts at more than 50 third-party payment firms in China, with one firm reportedly losing millions of yuan. The account describes abuse of weaknesses in internal management systems and fraudulent transfer instructions. Because the central claims come from Caixin’s unnamed industry sources and Reuters could not reach relevant providers for comment, the scale and technical details remain unconfirmed by a second independent investigation in this edition.",
-        "sharedFacts": "The single Reuters report, citing Caixin, says more than 50 payment firms were affected and one company lost millions of yuan.",
-        "differences": "No independent second report is included. Details originate in Caixin’s industry sources as relayed by Reuters; the report does not name affected firms or provide public incident reports from the companies involved.",
+        "summary": "Rep. Frank Pallone, the Democrat set to chair the House Energy and Commerce Committee, announced a Feb. 9 hearing on artificial intelligence with the chief executives of OpenAI, Meta, Google, Anthropic and Elon Musk of SpaceX and xAI. Pallone said the public wants Congress to set rules for the technology. The reports rely on his announcement; none quotes the companies confirming that their executives will attend.",
+        "sharedFacts": "All three reports name the same five executives, the same date and Pallone as the source, and note that Democrats take control of both chambers of Congress on Jan. 3.",
+        "differences": "Axios treats the announcement partly as a win for Pallone in a dispute among Democrats over which panel should handle AI. Engadget focuses on likely questions about safety and security incidents and on public opinion. AFP sets the hearing against the Trump administration’s preference for lighter regulation.",
         "unresolved": [
-          "Which firms were affected, and how many accounts or transfers were compromised?",
-          "Have regulators or banks independently confirmed the incidents and losses?",
-          "What role did AI play compared with conventional credential theft or automation?"
+          "Have all five executives formally agreed to appear?",
+          "Which specific bills will the committee take up?",
+          "Will the hearing lead to legislation that can pass both chambers and be signed?"
         ],
-        "contextToWatch": "Watch for statements from regulators, payment firms and software providers, plus technical analysis from independent cybersecurity researchers. The AI framing is not proof that AI was the decisive cause.",
+        "contextToWatch": "Watch for the committee’s formal hearing notice, statements from the companies, and draft bills on safety testing for advanced models.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Reuters (via Investing.com)",
-          "articleUrl": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-          "emphasis": "Summarizes Caixin’s reporting on alleged breaches of payment settlement accounts.",
-          "adds": "Identifies the source limitations, unnamed industry sources and lack of comment from relevant providers."
+          "source": "Axios",
+          "articleUrl": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "emphasis": "Places the hearing within House Democrats’ internal debate over who oversees AI.",
+          "adds": "Says the announcement strengthens Pallone against colleagues who want a separate AI committee."
+        },
+        {
+          "source": "Engadget",
+          "articleUrl": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "emphasis": "Looks ahead to the questions the executives may face.",
+          "adds": "Cites polling that shows a more negative public view of AI and says data centers were an issue in November’s election."
+        },
+        {
+          "source": "Agence France-Presse (via Yahoo News)",
+          "articleUrl": "https://www.yahoo.com/news/politics/articles/musk-zuckerberg-altman-face-us-161122295.html",
+          "emphasis": "Frames the hearing as part of a broader push for regulation.",
+          "adds": "Contrasts the plan with the administration’s emphasis on innovation and notes some bipartisan interest in national rules."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 82,
+      "controversy": 52,
+      "scoreReason": "Carried by political, technology and wire outlets on the day of the announcement. Controversy is moderate: the hearing itself is not disputed, but federal AI rules are, and the companies have not publicly confirmed the appearances."
+    },
+    {
+      "id": "claude-desktop-device-scanner-2026-12-28",
+      "title": "Anthropic removes undisclosed device-checking tool from its Claude desktop app after developers expose it",
+      "category": "Technology",
+      "articleUrls": [
+        "https://www.investing.com/news/stock-market-news/anthropic-pulls-hidden-scanner-from-claude-desktop-after-critics-call-it-spyware-5105064",
+        "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/"
+      ],
+      "analysis": {
+        "summary": "Developers found that Anthropic’s Claude desktop app contained a hidden, encrypted tool, called Umber Finch, that could gather details about a user’s computer after sign-in. An Anthropic engineer said the company had tested it on some accounts to catch account farms and people reselling access, that it did not read chats, and that the test was switched off. The latest Windows and Mac versions no longer include it. The company has not said how many accounts were tested or what happens to data already collected.",
+        "sharedFacts": "Both reports say the tool was discovered by the developers of a third-party plugin loader, that an offline test produced a report with 136 fields, that it could count keyboard and mouse actions over five seconds, and that Anthropic confirmed and removed it.",
+        "differences": "Investing.com describes how the tool was triggered and quotes a prominent critic who called it spyware. Android Authority lists the kinds of device details involved and the questions users have put to the company. Investing.com notes the developers found no evidence that typed text was recorded.",
+        "unresolved": [
+          "How many users were included in the test, and how were they chosen?",
+          "What data did the company actually receive and keep?",
+          "Were the reports used in decisions to ban accounts?"
+        ],
+        "contextToWatch": "Watch for a fuller statement from the company on data retention and disclosure, and any response from privacy regulators.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Investing.com",
+          "articleUrl": "https://www.investing.com/news/stock-market-news/anthropic-pulls-hidden-scanner-from-claude-desktop-after-critics-call-it-spyware-5105064",
+          "emphasis": "Explains how the tool worked and how it was found.",
+          "adds": "Notes the company’s earlier statement about a network of more than 20,000 fraudulent accounts and that its privacy policy does not specifically mention these checks."
+        },
+        {
+          "source": "Android Authority",
+          "articleUrl": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+          "emphasis": "Details the categories of device information the tool could gather.",
+          "adds": "Lists users’ open questions about targeting, retention and future disclosure, and argues undisclosed collection is a problem regardless of intent."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 70,
+      "controversy": 66,
+      "scoreReason": "Reported by technology and financial outlets after developers published their findings. Controversy is fairly high: the company says the tool targeted account fraud and did not read chats, while critics object that it ran without disclosure, and key questions about the data remain unanswered."
+    },
+    {
+      "id": "east-coast-bomb-cyclone-2026-12-28",
+      "title": "Deaths and widespread power cuts after rapidly strengthening storm hits the US East Coast",
+      "category": "U.S.",
+      "articleUrls": [
+        "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html",
+        "https://www.aol.com/articles/super-el-ni-o-fueled-161155000.html",
+        "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/"
+      ],
+      "analysis": {
+        "summary": "A coastal storm that strengthened quickly enough to be classed as a bomb cyclone brought heavy snow, rain, flooding and damaging winds from the central Appalachians to New England on Sunday and Monday. Reports put the death toll at between three and five, most of the victims struck by falling trees in Virginia and New York. Hundreds of thousands of customers lost power, and more than 1,750 US flights were cancelled on Monday. The storm weakened as it moved toward Canada on Tuesday.",
+        "sharedFacts": "The reports agree that falling trees killed two people in Rockbridge County, Virginia, and a driver in southern New York, that Virginia and West Virginia were among the hardest hit, and that several states declared emergencies.",
+        "differences": "Death counts range from three (Yahoo News) to four (The Watchers) to five (Fox Weather), as later reports add road deaths in Virginia. Outage figures also vary, from more than 650,000 to more than 700,000 customers. The Watchers supplies the meteorological measurements; Yahoo News adds flight cancellations.",
+        "unresolved": [
+          "What is the final death toll?",
+          "How long will it take to restore power as temperatures fall?",
+          "Will river flooding in New Jersey worsen?"
+        ],
+        "contextToWatch": "Watch for utility restoration updates, river forecasts for northern New Jersey and official state casualty counts.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Yahoo News",
+          "articleUrl": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html",
+          "emphasis": "Gives a national overview of deaths, outages and travel disruption.",
+          "adds": "Adds the forecast for a separate series of storms on the West Coast."
+        },
+        {
+          "source": "FOX Weather (via AOL)",
+          "articleUrl": "https://www.aol.com/articles/super-el-ni-o-fueled-161155000.html",
+          "emphasis": "Reports the highest death count and the remaining forecast.",
+          "adds": "Links the run of coastal storms to a strong El Niño pattern that forecasters expect to continue."
+        },
+        {
+          "source": "The Watchers",
+          "articleUrl": "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/",
+          "emphasis": "Concentrates on measurements from weather and river agencies.",
+          "adds": "Names the victims in Rockbridge County and reports drivers stranded for hours on Interstate 81."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 86,
+      "controversy": 18,
+      "scoreReason": "A major weather event covered nationally during holiday travel. Controversy is low; reports differ only on the running totals of deaths and outages."
+    },
+    {
+      "id": "california-atmospheric-river-2026-12-29",
+      "title": "California braces for days of heavy rain, mountain snow and possible evacuations into New Year’s Day",
+      "category": "Environment",
+      "articleUrls": [
+        "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow",
+        "https://www.latintimes.com/california-atmospheric-river-snow-flooding-travel-603657"
+      ],
+      "analysis": {
+        "summary": "A strong atmospheric river began moving into California on Tuesday, with forecasters warning of flash flooding in the Bay Area and Southern California and up to 12 feet of snow in the Sierra Nevada by the weekend. The National Weather Service issued a blizzard warning for the Sierra. Los Angeles fire officials told residents near recent wildfire burn areas to prepare to evacuate because of possible debris flows, and some New Year’s Eve events were cancelled.",
+        "sharedFacts": "Both reports cite up to 12 feet of Sierra snow, ridge-top gusts above 100 mph, a peak threat for Southern California from Thursday evening through Friday, and evacuation warnings for the Pacific Palisades burn area.",
+        "differences": "FOX Weather lays out the storm in stages with flood-risk levels by day and region. The Latin Times adds travel conditions on mountain highways, the status of Pasadena’s Rose Parade and cancelled public events. Rainfall forecasts differ somewhat between the two.",
+        "unresolved": [
+          "How much rain will fall on burn-scarred hillsides?",
+          "Will evacuation warnings become orders across wider areas?",
+          "Will New Year’s Day events in Pasadena go ahead on schedule?"
+        ],
+        "contextToWatch": "Watch for National Weather Service updates, evacuation orders from Los Angeles officials and highway closures in the Sierra.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "FOX Weather",
+          "articleUrl": "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow",
+          "emphasis": "Breaks the forecast down by day and region.",
+          "adds": "Explains the flood-risk levels and warns of avalanche danger and coastal flooding."
+        },
+        {
+          "source": "Latin Times",
+          "articleUrl": "https://www.latintimes.com/california-atmospheric-river-snow-flooding-travel-603657",
+          "emphasis": "Focuses on travel, evacuations and public events.",
+          "adds": "Reports that Pasadena officials said on Tuesday the Rose Parade and Rose Bowl remained on schedule."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 74,
+      "controversy": 12,
+      "scoreReason": "Prominent regional and national weather coverage ahead of the holiday. Controversy is low; the story is a forecast and totals may change."
+    },
+    {
+      "id": "french-camp-sikh-temple-shooting-2026-12-27",
+      "title": "One man killed and five wounded in shooting at a Sikh temple near Stockton, California; no arrests",
+      "category": "U.S.",
+      "articleUrls": [
+        "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
+        "https://www.kcra.com/article/sikh-temple-shooting-san-joaquin-county/74799950",
+        "https://www.yahoo.com/news/us/articles/man-killed-sikh-temple-shooting-170421965.html"
+      ],
+      "analysis": {
+        "summary": "Six men were shot on Sunday, Dec. 27, at a Sikh temple in French Camp, near Stockton, California, during a large gathering. One of them, identified on Tuesday as 35-year-old Navdeep Randhava of Tracy, has died. A person detained at the scene was released and no arrests have been made. The San Joaquin County Sheriff’s Office says the shooting appears to be an isolated incident and that nothing so far indicates it was motivated by bias.",
+        "sharedFacts": "The reports agree on the location, the time shortly after 5 p.m., six victims, a large crowd at the temple and that investigators regard it as an isolated or targeted incident rather than a random attack.",
+        "differences": "AP’s early report said six people were hospitalised and one suspect was arrested. Later local reports say one victim died and the detained person was released. KCRA includes statements from Sikh advocacy groups raising concerns about hate violence; the Stockton Record names the victim and repeats the sheriff’s statement that no bias motive has been found.",
+        "unresolved": [
+          "Who fired, and how many shooters were there?",
+          "Was the shooting connected to an earlier fight at the temple that was not reported to police?",
+          "What is the condition of the five wounded men?"
+        ],
+        "contextToWatch": "Watch for arrests, a stated motive and updates on the wounded from the sheriff’s office.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press (via PBS News)",
+          "articleUrl": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
+          "emphasis": "Gives the first national account, before a death was confirmed.",
+          "adds": "Includes the governor-elect’s statement that no one should fear for their safety in a place of worship."
+        },
+        {
+          "source": "KCRA 3",
+          "articleUrl": "https://www.kcra.com/article/sikh-temple-shooting-san-joaquin-county/74799950",
+          "emphasis": "Updates the early account with the death and the release of the detained person.",
+          "adds": "Carries statements from Sikh community organisations and state and local officials."
+        },
+        {
+          "source": "The Stockton Record (via Yahoo News)",
+          "articleUrl": "https://www.yahoo.com/news/us/articles/man-killed-sikh-temple-shooting-170421965.html",
+          "emphasis": "Reports the victim’s identity and the state of the investigation on Tuesday.",
+          "adds": "Says 200 to 300 people had gathered to mark the end of a week of religious remembrance."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 78,
+      "controversy": 40,
+      "scoreReason": "Covered nationally by AP and closely by local outlets. Controversy is moderate: the sheriff’s office says nothing points to bias, while Sikh community groups have voiced wider concerns, and early accounts of a suspect in custody were later revised."
+    },
+    {
+      "id": "oregon-burns-police-shooting-timmerman-2026-12-15",
+      "title": "Oregon State Police say woman killed by Burns officer on Dec. 15 was unarmed",
+      "category": "U.S.",
+      "articleUrls": [
+        "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+        "https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757"
+      ],
+      "analysis": {
+        "summary": "Oregon State Police said Katie Timmerman, 26, had no weapon when a Burns police officer shot and killed her on Dec. 15 in a store parking lot in eastern Oregon. According to the police account, she asked the officer twice whether he had a gun, searched through a bag, and then moved quickly toward him after two verbal warnings; he fired three times. The officer, Dustin Beers, is on administrative leave. Body-camera and surveillance video have gone to prosecutors and have not been released.",
+        "sharedFacts": "Both reports rely on the Oregon State Police account, name the officer, say no weapon was found and say the Harney County District Attorney’s Office will review the case.",
+        "differences": "CBS News, with AP, says the family could not be reached and cites a fundraiser saying relatives were given few details. ABC News quotes Timmerman’s sister, who said the family has hired an attorney and is speaking with witnesses, and reports that police expect to finish their investigation within about a week.",
+        "unresolved": [
+          "What does the video show?",
+          "Who flagged the officer down, and what did Timmerman say to him?",
+          "Will prosecutors bring charges?"
+        ],
+        "contextToWatch": "Watch for the district attorney’s decision, the release of video and any account from witnesses.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "CBS News",
+          "articleUrl": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+          "emphasis": "Sets out the police timeline of the encounter.",
+          "adds": "Notes that police did not clarify who flagged the officer down or what Timmerman said."
+        },
+        {
+          "source": "ABC News",
+          "articleUrl": "https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757",
+          "emphasis": "Adds the family’s response to the police account.",
+          "adds": "Quotes her sister and says the family has hired an attorney."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
       "popularity": 72,
-      "controversy": 55,
-      "scoreReason": "Reuters carried a same-day cybersecurity report about more than 50 firms. Controversy is moderate because scale and attribution rely on unnamed sources and AI’s role is not independently established."
+      "controversy": 70,
+      "scoreReason": "The case drew national attention once investigators said no weapon was found. Controversy is fairly high: only the police account of the encounter is public, video has not been released, and the family has hired a lawyer."
+    },
+    {
+      "id": "medicaid-work-rule-frailty-ruling-2026-12-28",
+      "title": "Federal judge in Maryland strikes four limits on Medicaid work-requirement exemptions days before they take effect",
+      "category": "Health",
+      "articleUrls": [
+        "https://www.beckershospitalreview.com/legal-regulatory-issues/federal-judge-strikes-down-4-parts-of-cms-medicaid-work-rule-6-things-to-know/"
+      ],
+      "analysis": {
+        "summary": "A federal judge in Maryland on Dec. 28 struck down four provisions of a federal rule that narrowed who counts as medically frail and therefore exempt from new Medicaid work requirements. The judge found the agency went beyond what Congress allowed. The work requirements themselves still begin on Jan. 1. Only one report is included here, so no second independent account of the ruling is available in this edition.",
+        "sharedFacts": "The single report says the ruling removes a requirement to show that a condition significantly impairs the ability to work, the exclusion of people in long-term recovery from substance use disorders, a 12-month limit on medical data used for verification, and a limit on self-attestation.",
+        "differences": "No second independent report is included. The article summarises the ruling and the agency’s arguments but does not name the judge or say whether the government will appeal.",
+        "unresolved": [
+          "Will the government appeal, as it did after a related Massachusetts ruling?",
+          "How quickly can states change their exemption procedures?",
+          "How many people will the ruling keep covered?"
+        ],
+        "contextToWatch": "Watch for an appeal notice, guidance to state Medicaid agencies and coverage from general news outlets that would allow comparison.",
+        "confidence": "Moderate"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Becker’s Hospital Review",
+          "articleUrl": "https://www.beckershospitalreview.com/legal-regulatory-issues/federal-judge-strikes-down-4-parts-of-cms-medicaid-work-rule-6-things-to-know/",
+          "emphasis": "Summarises the ruling for a health-industry readership.",
+          "adds": "Notes an optional period through June 30, 2027, in which states that pause disenrollments will not face federal enforcement."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 66,
+      "controversy": 68,
+      "scoreReason": "A consequential ruling just before the Jan. 1 start date, so far covered mainly by health-policy outlets. Controversy is fairly high because the work requirements are contested and the government argued the late change would be disruptive."
+    },
+    {
+      "id": "us-measles-23rd-death-2026-12-29",
+      "title": "CDC counts a 23rd measles death this year as US cases near 10,000",
+      "category": "Health",
+      "articleUrls": [
+        "https://hi99.com/2026/12/29/us-cdc-reports-23-measles-related-deaths-in-2026",
+        "https://www.contagionlive.com/view/measles-update-december-29-2026"
+      ],
+      "analysis": {
+        "summary": "The Centers for Disease Control and Prevention raised its count of measles-related deaths in 2026 to 23 and reported 9,934 confirmed cases and 1,025 hospitalisations as of Dec. 28. It is the country’s largest outbreak in roughly three and a half decades. An infectious-disease specialist told Reuters the true number of infections is probably well above the official figure.",
+        "sharedFacts": "Both reports give 23 deaths, 9,934 confirmed cases and 1,025 hospitalisations, and both note that the United States lost its measles elimination status this year.",
+        "differences": "Reuters gives a state-by-state breakdown of deaths and an outside expert’s warning that the outbreak has not peaked. Contagion Live analyses the weekly figures, noting that the latest increase covers 11 days and is smaller than the previous three updates, and that 97% of cases were in people who were unvaccinated or whose status was unknown.",
+        "unresolved": [
+          "Is the slower rise in cases real or an effect of holiday reporting?",
+          "Where did the latest death occur?",
+          "What specific actions will the federal elimination plan include?"
+        ],
+        "contextToWatch": "Watch for the CDC’s next weekly update on Jan. 8 and the detailed elimination plan expected in early 2027.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Reuters (via Hi99.com)",
+          "articleUrl": "https://hi99.com/2026/12/29/us-cdc-reports-23-measles-related-deaths-in-2026",
+          "emphasis": "Leads with the new death and the difference between federal and state counts.",
+          "adds": "Quotes a Johns Hopkins specialist who expects the outbreak to worsen in 2027."
+        },
+        {
+          "source": "Contagion Live",
+          "articleUrl": "https://www.contagionlive.com/view/measles-update-december-29-2026",
+          "emphasis": "Breaks down the CDC data by age group, outbreak and vaccination status.",
+          "adds": "Points out that the reporting gap was longer than usual, so the latest increase is not a true weekly comparison."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 74,
+      "controversy": 48,
+      "scoreReason": "Reported by Reuters and specialist health media. Controversy is moderate: the figures are official, but the report notes earlier disputes over the death count and an expert’s view that cases are undercounted."
+    },
+    {
+      "id": "wall-street-tech-selloff-2026-12-29",
+      "title": "Wall Street slips as chip stocks fall and the 10-year Treasury yield rises to 5.06%",
+      "category": "Business",
+      "articleUrls": [
+        "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+      ],
+      "analysis": {
+        "summary": "US stocks closed lower on Tuesday. The S&P 500 fell about 0.3% to 7,393, the Nasdaq composite lost 0.6% and the Dow Jones Industrial Average was nearly flat. Semiconductor shares led the decline, with Micron down 4.5%, while the yield on the 10-year Treasury rose to about 5.06%. Moderna was the biggest gainer in the S&P 500.",
+        "sharedFacts": "Both reports give the same closing levels, the fall in Micron, Moderna’s gain of about 6.9% and the rise in the 10-year yield, and both note that the Federal Reserve releases minutes from its December meeting on Wednesday.",
+        "differences": "AP links the weakness in chipmakers to a US law limiting China’s access to advanced chips that takes effect on Friday, and weaker travel stocks to the strikes on Cuba. The Motley Fool points to concerns about slowing growth in memory-chip prices and credits Moderna’s rise to a court ruling on a patent settlement.",
+        "unresolved": [
+          "Will the Fed minutes signal further rate increases?",
+          "How will chip stocks react when the export law takes effect?"
+        ],
+        "contextToWatch": "Watch for the Fed minutes on Wednesday and weekly jobless claims on Thursday.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Associated Press (via Pittsburgh Post-Gazette)",
+          "articleUrl": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+          "emphasis": "Ties the day’s moves to chip export limits, geopolitics and interest rates.",
+          "adds": "Notes the Fed raised rates in early December and that November’s jobs report showed a loss of 6,000 jobs."
+        },
+        {
+          "source": "The Motley Fool",
+          "articleUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+          "emphasis": "Focuses on individual stock moves and sectors.",
+          "adds": "Reports that Cisco hit a record high and Xerox fell more than 13%."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 72,
+      "controversy": 14,
+      "scoreReason": "Routine but widely carried market coverage on a thin holiday trading day. Controversy is low; the accounts differ only in which causes they stress."
+    },
+    {
+      "id": "giants-mccarthy-thumb-fracture-2026-12-28",
+      "title": "Giants quarterback J.J. McCarthy fractures thumb in loss to Lions with division title at stake",
+      "category": "Sports",
+      "articleUrls": [
+        "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+        "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-injury-giants-164833618.html"
+      ],
+      "analysis": {
+        "summary": "New York Giants quarterback J.J. McCarthy injured his throwing thumb late in Monday night’s 17-10 loss to the Detroit Lions, and reports on Tuesday said the thumb is fractured. Head coach John Harbaugh said it appears McCarthy will not need surgery and suggested he could return for the playoffs if the Giants qualify. Jameis Winston is expected to start on Sunday at Dallas. The Giants are 8-6-1 and lead their division by one game.",
+        "sharedFacts": "Both reports say McCarthy struck his right hand on a Lions defender’s helmet late in the game, finished 16 of 29 for 182 yards and a touchdown, and that Winston replaced him.",
+        "differences": "ESPN’s report, written right after the game, says an X-ray at the stadium had not settled whether the thumb was broken and quotes McCarthy playing down the injury. The later Sports Illustrated report confirms the fracture and adds Harbaugh’s comments on surgery and a possible return.",
+        "unresolved": [
+          "How many games will McCarthy miss?",
+          "Can the Giants hold their division lead with Winston starting?"
+        ],
+        "contextToWatch": "Watch for the team’s injury designation this week and the result of Sunday’s game at Dallas.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "ESPN",
+          "articleUrl": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+          "emphasis": "Describes the injury and the end of the game from the locker room.",
+          "adds": "Notes a division title would be the Giants’ first since 2011 and that the team is 5-4 in McCarthy’s starts."
+        },
+        {
+          "source": "Sports Illustrated (via Yahoo Sports)",
+          "articleUrl": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-injury-giants-164833618.html",
+          "emphasis": "Reports the confirmed diagnosis and the team’s plan at quarterback.",
+          "adds": "Includes the coach’s cautious remarks about whether the injured original starter could return for the playoffs."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 70,
+      "controversy": 10,
+      "scoreReason": "A leading NFL story going into the final weeks of the regular season. Controversy is low; the only variation is in how the injury was described as the diagnosis became clear."
+    },
+    {
+      "id": "christmas-weekend-box-office-2026-12-27",
+      "title": "‘Avengers: Doomsday’ leads the Christmas box office with $118 million as ‘Jumanji: Open World’ opens second",
+      "category": "Entertainment",
+      "articleUrls": [
+        "https://qz.com/avengers-doomsday-christmas-box-office-forecasts-122826",
+        "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jumanji-angry-birds-cant-dethrone-170626008.html"
+      ],
+      "analysis": {
+        "summary": "Disney and Marvel’s ‘Avengers: Doomsday’ stayed at the top of the US and Canadian box office in its second weekend, taking an estimated $118 million over the Christmas holiday. ‘Jumanji: Open World’ opened in second place with $56 million. The figures are studio estimates reported through the weekend.",
+        "sharedFacts": "Both reports give $118 million for ‘Avengers: Doomsday’ and $56 million for ‘Jumanji: Open World’ and say the Marvel film led for a second straight weekend.",
+        "differences": "Quartz stresses that the leader came in below an industry forecast of at least $140 million. Polygon stresses the strength of the overall weekend, which it says totalled $237 million across all films, and lists the rest of the top 10.",
+        "unresolved": [
+          "What are the final, confirmed weekend figures?",
+          "How will the films hold through New Year’s weekend?"
+        ],
+        "contextToWatch": "Watch for final studio figures and next weekend’s results.",
+        "confidence": "High"
+      },
+      "sourcePerspectives": [
+        {
+          "source": "Quartz",
+          "articleUrl": "https://qz.com/avengers-doomsday-christmas-box-office-forecasts-122826",
+          "emphasis": "Measures the result against expectations.",
+          "adds": "Supplies the forecast figure used for comparison."
+        },
+        {
+          "source": "Polygon (via Yahoo Entertainment)",
+          "articleUrl": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jumanji-angry-birds-cant-dethrone-170626008.html",
+          "emphasis": "Looks at the whole chart rather than only the leader.",
+          "adds": "Argues that several strong openings are healthier for cinemas than a single dominant film."
+        }
+      ],
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 66,
+      "controversy": 8,
+      "scoreReason": "Standard, widely reported holiday box-office results. Controversy is low; outlets differ only on whether to stress the strong overall weekend or the leader’s shortfall against one forecast."
     },
     {
       "id": "iss-cooling-loop-pump-repair-2026-12-24",
-      "title": "ISS astronauts carry out successive spacewalks to restore cooling-loop redundancy",
+      "title": "Third spacewalk restores the International Space Station’s second cooling loop",
       "category": "Science",
       "articleUrls": [
-        "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-        "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-        "https://www.afp.com/en/astronauts-take-christmas-eve-spacewalk-replace-iss-cooling-pump"
+        "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+        "https://globalnews.ca/news/12209139/astronauts-complete-spacewalk-iss-anil-menon-joshua-kutryk/"
       ],
       "analysis": {
-        "summary": "NASA astronauts Anil Menon and Joshua Kutryk began work to replace a failed pump on one of the ISS external cooling loops. NASA said the Dec. 24 spacewalk made partial progress but encountered a stuck connection; on Dec. 27 the astronauts began a second excursion. NASA and AFP said the crew remained safe and the station was stable because the other loop continued operating. The repair restores redundancy rather than responding to a reported immediate emergency.",
-        "sharedFacts": "NASA and AFP agree that the failed pump affected one external loop, the crew was safe and the second loop remained operational. NASA’s later update confirms a second spacewalk was needed.",
-        "differences": "NASA provides the technical sequence and current status, including the difficulty encountered during the first excursion. AFP gives a concise independent account of the Christmas Eve work and attributes the safety assessment to NASA.",
+        "summary": "NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk completed a spacewalk of 6 hours 27 minutes on Tuesday to finish replacing a failed coolant pump outside the International Space Station. Flight controllers started the replacement pump and said the station again has two working cooling loops. It was the third spacewalk of the repair, which began after one loop shut down the week before Christmas.",
+        "sharedFacts": "Both reports name the two astronauts, give the same duration, say the new pump was connected and started successfully, and note it was the 289th spacewalk in the station’s history.",
+        "differences": "Spaceflight Now gives a technical account of each step and the risk the station faced while running on one loop. Global News focuses on the Canadian astronaut and what happens next aboard the station. The two give slightly different dates for the second spacewalk.",
         "unresolved": [
-          "Was the spare pump fully installed and tested after the second spacewalk?",
-          "Will a third spacewalk be needed, and what is the revised schedule?",
-          "When will both cooling loops be restored to full redundancy?"
+          "Why did the original pump fail?",
+          "How long will it take to restore all the systems that were powered down?"
         ],
-        "contextToWatch": "Watch NASA mission updates for completion, functional testing and any additional spacewalk schedule. Distinguish a stable one-loop configuration from restoration of full redundancy.",
+        "contextToWatch": "Watch for NASA updates on the pump’s performance and the return of paused research equipment to service.",
         "confidence": "High"
       },
       "sourcePerspectives": [
         {
-          "source": "NASA",
-          "articleUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-          "emphasis": "Details the first spacewalk’s progress and the stuck connection that prevented full completion.",
-          "adds": "Provides the agency’s assessment that the station remained stable on its second cooling loop."
+          "source": "Spaceflight Now",
+          "articleUrl": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+          "emphasis": "Explains the repair step by step and why a single loop left the station exposed.",
+          "adds": "Notes that Kutryk is now the most experienced Canadian spacewalker."
         },
         {
-          "source": "NASA",
-          "articleUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-          "emphasis": "Reports the second spacewalk and plan to remove the failed pump and install a spare.",
-          "adds": "Clarifies that the remaining loop continued operating and the goal is to restore redundancy."
-        },
-        {
-          "source": "Agence France-Presse",
-          "articleUrl": "https://www.afp.com/en/astronauts-take-christmas-eve-spacewalk-replace-iss-cooling-pump",
-          "emphasis": "Provides independent wire-service coverage of the Christmas Eve spacewalk.",
-          "adds": "Confirms duration and broad purpose while attributing the safety status to NASA."
+          "source": "Global News",
+          "articleUrl": "https://globalnews.ca/news/12209139/astronauts-complete-spacewalk-iss-anil-menon-joshua-kutryk/",
+          "emphasis": "Centers on the Canadian astronaut’s role.",
+          "adds": "Says paused non-essential systems and experiments will be brought back gradually."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 62,
-      "controversy": 12,
-      "scoreReason": "NASA issued successive operational updates and AFP independently reported the first spacewalk. Controversy is low; this is a technical repair with clear official updates and no documented competing account."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 64,
+      "controversy": 6,
+      "scoreReason": "Covered by specialist space media and national outlets, especially in Canada. Controversy is negligible; the reports differ only slightly on dates of the earlier work."
     },
     {
-      "id": "south-korea-jindo-tanker-oil-spill-2026-12-25",
-      "title": "South Korea investigates tanker collision and oil spill off Jindo",
-      "category": "Environment",
+      "id": "new-years-eve-quirky-drops-idaho-potato-2026-12-29",
+      "title": "Idaho’s giant potato drop moves to a new city as towns across the US prepare unusual New Year’s Eve countdowns",
+      "category": "Curious",
       "articleUrls": [
-        "https://en.yna.co.kr/topics/summit/view/AEN20261225001200315",
-        "https://en.yna.co.kr/k-biz/view/AEN20261226000800315?section=national%2Fnational"
+        "https://www.yahoo.com/news/article/forget-the-times-square-ball-americans-are-ringing-in-new-years-eve-with-a-3200-pound-potato-a-giant-high-heel-and-other-wonderfully-weird-things-212839874.html",
+        "https://www.ksl.com/article/news/idaho/a-giant-potato-a-wall-of-flame-and-a-new-year-idahos-annual-tradition-looks-for-a-fresh-start/51655195"
       ],
       "analysis": {
-        "summary": "Two tankers collided off Jindo on Dec. 25, rupturing a fuel tank and releasing heavy bunker oil. Yonhap’s initial report said 35 crew members were uninjured and rough weather hampered containment. Its Dec. 26 follow-up cited a coast guard estimate that about 422 kiloliters had leaked, said the tank had been temporarily sealed and reported no further leakage at that time. Both reports come from the same news agency and rely on South Korean authorities.",
-        "sharedFacts": "Both reports describe the collision off Jindo, no crew injuries and a coast guard response. The follow-up adds an estimated leaked volume, a temporary seal and no further leakage at that point.",
-        "differences": "The first report focuses on the collision and initial response under rough conditions. The follow-up adds the estimated 422-kiloliter spill and investigation into the chemical tanker’s course change. These are sequential updates from one publisher, not independent confirmation.",
+        "summary": "Communities across the United States will mark midnight on Dec. 31 by lowering local symbols instead of a ball, among them a pierogi in Indiana, a pickle in North Carolina, a walleye in Ohio and a giant illuminated potato in Idaho. The Idaho Potato Drop is moving from Boise to the smaller city of Caldwell this year. The move follows a fireworks display at last year’s event that broke windows at the state Capitol and injured a child, according to the Deseret News.",
+        "sharedFacts": "Both reports say the Idaho Potato Drop has moved from Boise to Caldwell and will take place at Indian Creek on New Year’s Eve.",
+        "differences": "Yahoo News presents the potato as one of more than a dozen light-hearted traditions and mentions only disputes between organisers and the city. The Deseret News investigates the reasons for the move, including injuries, a legal claim and a sheriff’s request to call the event off. They give different weights for the potato, 3,200 and 3,800 pounds.",
         "unresolved": [
-          "What final volume of oil escaped, and how much was recovered?",
-          "Did the spill reach sensitive habitats, fisheries or aquaculture areas?",
-          "What caused the chemical tanker to change course, and will investigators identify rule violations?"
+          "Will the scaled-back Caldwell event run safely?",
+          "What will come of the $10 million claim filed over last year’s injuries?"
         ],
-        "contextToWatch": "Watch coast guard sampling, shoreline and fisheries assessments, cleanup totals and the collision investigation. The 422-kiloliter figure is an authority estimate, not a final environmental impact measurement.",
+        "contextToWatch": "Watch for local reports on how the Caldwell event goes and any ruling on the injury claim.",
         "confidence": "Moderate"
       },
       "sourcePerspectives": [
         {
-          "source": "Yonhap News Agency",
-          "articleUrl": "https://en.yna.co.kr/topics/summit/view/AEN20261225001200315",
-          "emphasis": "Reports the collision, initial spill response and difficult sea conditions.",
-          "adds": "Provides initial crew-safety information and the amount of fuel believed to be in the damaged tank."
+          "source": "Yahoo News",
+          "articleUrl": "https://www.yahoo.com/news/article/forget-the-times-square-ball-americans-are-ringing-in-new-years-eve-with-a-3200-pound-potato-a-giant-high-heel-and-other-wonderfully-weird-things-212839874.html",
+          "emphasis": "Offers a cheerful tour of local traditions.",
+          "adds": "Lists more than a dozen events with their sizes, times and locations."
         },
         {
-          "source": "Yonhap News Agency",
-          "articleUrl": "https://en.yna.co.kr/k-biz/view/AEN20261226000800315?section=national%2Fnational",
-          "emphasis": "Updates the estimated leaked volume and coast guard investigation.",
-          "adds": "Reports the temporary seal, response deployment and absence of further leakage at publication."
+          "source": "Deseret News (via KSL.com)",
+          "articleUrl": "https://www.ksl.com/article/news/idaho/a-giant-potato-a-wall-of-flame-and-a-new-year-idahos-annual-tradition-looks-for-a-fresh-start/51655195",
+          "emphasis": "Examines why the event left Boise and the concerns about its new home.",
+          "adds": "Reports expected police and fire overtime costs of about $35,000 for Caldwell."
         }
       ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 68,
-      "controversy": 28,
-      "scoreReason": "Two consecutive Yonhap reports track the incident and response. Controversy is low; uncertainty concerns the evolving spill estimate and environmental impact, and the reports are not separate independent confirmations."
-    },
-    {
-      "id": "japan-akishima-data-center-lawsuit-2026-12-25",
-      "title": "Tokyo-area residents sue to stop a major data-centre and logistics development",
-      "category": "Business",
-      "articleUrls": [
-        "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/"
-      ],
-      "analysis": {
-        "summary": "Eight residents of Akishima near Tokyo filed suit seeking to halt a proposed complex containing three logistics centres and eight data centres. Reuters reported plaintiffs cite fire risk, round-the-clock noise and heat, truck traffic and high projected electricity use. Construction had begun on logistics facilities, but the data centres had not yet received building permits. The case tests how local residents and courts weigh infrastructure investment against neighborhood and environmental concerns.",
-        "sharedFacts": "The single Reuters report says eight residents sued GLP Japan and related companies, seeking an injunction against the planned complex.",
-        "differences": "No second independent report is included. Reuters reports the plaintiffs’ claims and project status; GLP declined to comment, and the article does not establish that the alleged impacts have occurred.",
-        "unresolved": [
-          "Will the Tokyo District Court grant an injunction or allow construction to proceed?",
-          "How will the court assess projected electricity demand, emissions, fire safety and neighborhood impacts?",
-          "Will Japan’s planned community-coexistence guidelines change project approvals?"
-        ],
-        "contextToWatch": "Watch court filings, GLP’s response, local environmental and energy assessments, and Japan’s planned data-centre guidelines. Distinguish plaintiffs’ projected impacts from measured effects of an operating facility.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
-          "emphasis": "Explains the lawsuit, project scope and residents’ stated health, safety and environmental concerns.",
-          "adds": "Reports permitting status and notes the developer declined to comment; allegations are not court findings."
-        }
-      ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 59,
-      "controversy": 43,
-      "scoreReason": "Reuters covered a potentially precedent-setting local lawsuit tied to data-centre expansion. Controversy is moderate because residents’ concerns and developer interests conflict, but impacts remain allegations rather than court findings."
-    },
-    {
-      "id": "google-gemini-cryptography-safeguards-2026-12-27",
-      "title": "Google adds safeguards against using Gemini to attack cryptography",
-      "category": "Technology",
-      "articleUrls": [
-        "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      ],
-      "analysis": {
-        "summary": "Google DeepMind said it is adding safeguards to Gemini to reduce the risk of misuse against widely deployed cryptographic systems. Reuters reported the rollout for Carbon and Neon and a planned clarification of prohibited-use rules. Google’s post frames the move as part of a wider transition toward post-quantum encryption while preserving defensive security work. Neither report says a practical break of widely deployed cryptography has occurred because of Gemini.",
-        "sharedFacts": "Both reports say Google DeepMind is introducing safeguards intended to prevent misuse of Gemini for cryptanalysis and that defensive security work remains allowed.",
-        "differences": "Reuters focuses on model rollout and policy changes. Google explains its rationale, the post-quantum transition and defensive uses it intends to support. The company’s own explanation is not an independent evaluation of safeguard effectiveness.",
-        "unresolved": [
-          "How will safeguards be tested and independently evaluated?",
-          "How will legitimate security research be distinguished from misuse?",
-          "How quickly will organizations migrate to post-quantum cryptography?"
-        ],
-        "contextToWatch": "Watch for technical evaluations, implementation details, independent security research and guidance from standards bodies and cyber agencies. Treat this as a preventive safeguard, not proof that cryptographic systems have already been broken.",
-        "confidence": "Moderate"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters (via Investing.com)",
-          "articleUrl": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
-          "emphasis": "Reports the product rollout and planned prohibited-use policy change.",
-          "adds": "Distinguishes defensive cryptography work from attempts to weaken widely used encryption."
-        },
-        {
-          "source": "Google DeepMind",
-          "articleUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "emphasis": "Explains the company’s stated threat model and rationale for dedicated safeguards.",
-          "adds": "Describes post-quantum migration and defensive uses the company says will remain supported; this is the developer’s own account."
-        }
-      ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 70,
-      "controversy": 47,
-      "scoreReason": "Reuters and Google DeepMind published same-day accounts. Controversy is moderate because the company’s policy and risk framing matter but the reports document no public dispute; independent evaluation remains limited."
-    },
-    {
-      "id": "us-china-ai-chip-export-controls-2026-12-27",
-      "title": "Trump declines to sign bipartisan China chip-control bill but allows it to become law",
-      "category": "Technology",
-      "articleUrls": [
-        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-        "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html"
-      ],
-      "analysis": {
-        "summary": "President Trump said he would not sign or veto legislation tightening controls on exports of advanced AI chips and chipmaking equipment to China, allowing it to become law. Reuters and AP report that the measure passed Congress without opposition and includes tracking requirements to deter diversion. Trump argues the law could damage relations with Beijing and US commercial interests; congressional supporters frame it as a national-security measure. Implementation and any Chinese countermeasures remain to be seen.",
-        "sharedFacts": "Both reports say the bill passed Congress without opposition, tightens controls on advanced chip and chipmaking-equipment exports, and will take effect without Trump’s signature.",
-        "differences": "Reuters emphasizes Trump’s reversal and possible effects on US-China relations. AP gives more detail on bipartisan support, tracking requirements and the political dispute over national-security and trade effects.",
-        "unresolved": [
-          "Will the administration implement the law on the expected timetable, and what guidance will exporters receive?",
-          "Will China impose retaliatory trade measures, including restrictions affecting critical minerals or agricultural imports?",
-          "How will the law affect allied suppliers and semiconductor supply chains?"
-        ],
-        "contextToWatch": "Watch the effective date, Commerce Department rules, export-license decisions, China’s response and allied-country controls. Separate the law’s stated requirements from forecasts about its trade and security consequences.",
-        "confidence": "High"
-      },
-      "sourcePerspectives": [
-        {
-          "source": "Reuters",
-          "articleUrl": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-          "emphasis": "Reports the president’s reversal and expected effect on US-China relations.",
-          "adds": "Explains the bill’s tracking provisions and the administration’s stated concerns about commercial and diplomatic costs."
-        },
-        {
-          "source": "Associated Press (via The Washington Post)",
-          "articleUrl": "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html",
-          "emphasis": "Explains bipartisan passage, implementation mechanics and disagreement over the bill.",
-          "adds": "Adds congressional context and the significance of allowing legislation to become law without a signature."
-        }
-      ],
-      "analysisUpdatedAt": "2026-12-28T12:11:27.000Z",
-      "popularity": 88,
-      "controversy": 79,
-      "scoreReason": "Reuters and AP covered a bipartisan national-security law and a presidential reversal. Controversy is high because White House trade concerns conflict with congressional security arguments and Beijing has threatened countermeasures."
+      "analysisUpdatedAt": "2026-12-30T05:26:44.000Z",
+      "popularity": 48,
+      "controversy": 24,
+      "scoreReason": "A light seasonal feature with some regional coverage. Controversy is low overall, though the Idaho event’s move follows injuries at earlier editions and objections from a local sheriff."
     }
   ]
 }

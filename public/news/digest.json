@@ -1,206 +1,382 @@
 {
-  "updatedAt": "2026-12-28T12:11:27.000Z",
-  "editionDate": "2026-12-28",
+  "updatedAt": "2026-12-30T05:26:44.000Z",
+  "editionDate": "2026-12-30",
   "articles": [
     {
-      "title": "Trump says US has launched strikes on Cuba in a major escalation",
+      "title": "The latest on U.S. strikes on Cuba",
+      "source": "Associated Press (via PBS News)",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+      "summary": "AP’s running account says the US hit military facilities in Havana, including a naval shipyard, and that Trump justified the strikes as stopping a Cuban drone and missile threat without offering evidence. Cuba denies having such weapons and has cut its remaining diplomatic ties. The UN Security Council met in emergency session on Tuesday and took no action, while the secretary-general said the strikes violated international law."
+    },
+    {
+      "title": "Cuba to expel US diplomats, halt repatriation flights following military strike",
+      "source": "Associated Press (via Scripps News)",
+      "category": "World",
+      "published": "2026-12-28",
+      "url": "https://www.scrippsnews.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike",
+      "summary": "Cuba’s foreign minister announced that the country is severing its remaining diplomatic ties with the United States, ordering all American diplomats to leave and suspending flights that return Cuban migrants. President Miguel Díaz-Canel denied that Cuba has offensive weapons and said one person was wounded. The report gives no deadline for the diplomats’ departure."
+    },
+    {
+      "title": "Cuba Live Updates: U.N. Security Council holds emergency meeting today after Trump strikes",
+      "source": "CBS News",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "summary": "CBS News reports that Senate Democrats wrote to Trump urging him to halt further action and asking for written answers by Jan. 4 on the legal basis and the intelligence behind the strikes. Sen. Mark Kelly said he had seen no evidence of an imminent threat from Cuba. Most Republicans backed the president, and a few pushed back."
+    },
+    {
+      "title": "Trump says Rubio has been dispatched to deliver US terms to Cuba after strikes",
+      "source": "Just The News",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://justthenews.com/government/diplomacy/trump-says-rubio-has-been-dispatched-deliver-us-terms-cuba-after-strikes",
+      "summary": "Trump told visiting Latin American leaders on Tuesday night that he had sent Secretary of State Marco Rubio to deliver US terms to Cuba and described talks with Cuban leaders as going well. The terms were not disclosed, and Rubio declined to say whom he was speaking with. The account of talks rests on Trump’s statement."
+    },
+    {
+      "title": "Deaths in Bangladesh from unrest over Hasina rise to 17, ex-cricket captain held",
+      "source": "Reuters (via Yahoo News)",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/articles/deaths-bangladesh-unrest-over-hasina-124858813.html",
+      "summary": "Reuters reports, citing police and doctors, that at least 17 people died in violence around Sheikh Hasina’s failed attempt to return from India, nine of them near Gopalganj. Unrest reached about a quarter of the country’s 64 districts. Former cricket captain Mashrafe Bin Mortaza was arrested over an alleged bomb attack on police and placed on six-day remand; the Awami League called the arrests persecution."
+    },
+    {
+      "title": "Hasina’s failed return bid: 17 killed in nationwide violence",
+      "source": "Dhaka Tribune",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.dhakatribune.com/bangladesh/428929/hasina%E2%80%99s-failed-return-bid-17-killed-in",
+      "summary": "The Dhaka Tribune reports at least 17 deaths and more than 100 injuries across Dhaka and at least 15 districts on Monday. Eight people died at Kalna Bridge when security forces stopped Awami League activists heading for the border, and the dead elsewhere include activists of rival parties. Prime Minister Tarique Rahman held an all-party meeting on law and order."
+    },
+    {
+      "title": "Russia and Ukraine set to swap 700 more POWs this week",
+      "source": "Associated Press (via PBS News)",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+      "summary": "AP reports that Ukrainian and Russian negotiators confirmed an exchange of 700 prisoners each, which would bring the number swapped this month to just over 3,400. Further 48-hour ceasefires are planned around New Year and Orthodox Christmas. Ukraine says it recorded more than 7,000 Russian violations of the Christmas truce, a count that comes from one side only."
+    },
+    {
+      "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire",
+      "source": "ABC News",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+      "summary": "ABC News reports Trump’s announcement that the final phase of a US-brokered exchange, covering 1,400 prisoners, will take place in Belarus on Wednesday and Thursday. The deal was negotiated in Abu Dhabi earlier in December. Trump said he expects both sides to honor their commitments."
+    },
+    {
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+      "summary": "Al Jazeera, citing AFP, reports Zelenskyy’s warning that Russia is readying a massive strike on Ukrainian cities, based on intelligence that about 70 missiles are prepared. He gave no further detail. Russia’s foreign minister accused Zelenskyy of trying to draw others into the conflict."
+    },
+    {
+      "title": "Putin confirms Russian missile crossed into Finland, calls it ‘unintentional’",
       "source": "Associated Press (via ABC News)",
       "category": "World",
       "published": "2026-12-28",
-      "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-      "summary": "AP reported President Trump’s announcement that US forces struck targets in Havana, describing a major escalation after months of threats and economic pressure. Trump said the operation targeted an alleged Cuban drone and missile program; AP noted that the public evidence for such a threat had not been established by US military officials in the reporting."
+      "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+      "summary": "AP reports that Putin acknowledged the missile was Russian, blamed a technical malfunction and said Moscow would investigate. He said an order to shoot it down was issued but the military did not have time to act. Stubb said there was so far no reason to think the incident was deliberate."
     },
     {
-      "title": "China strongly condemns US strike on Cuba and urges halt to military operations",
-      "source": "Reuters",
+      "title": "Putin blames Finland missile incursion on ‘technical malfunction,’ Finnish president says",
+      "source": "Euronews",
       "category": "World",
       "published": "2026-12-28",
-      "url": "https://www.reuters.com/world/china/china-strongly-condemns-us-strike-cuba-urges-immediate-stop-military-operations-2026-12-28/",
-      "summary": "China condemned the US strikes announced by Trump, calling them a violation of Cuban sovereignty and international law and urging Washington to stop military operations. Beijing said it had no reports of Chinese citizens killed or injured and advised nationals in Cuba to take precautions."
+      "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says",
+      "summary": "Euronews reports the Finnish president’s office saying Putin acknowledged a Russian missile entered Finnish airspace because of a malfunction, and that Stubb stressed Russia’s responsibility. Finnish investigators are examining the explosives and electronic components and say results will take time."
     },
     {
-      "title": "World reacts to US military strikes on Cuba announced by Trump",
-      "source": "Reuters (via Investing.com)",
+      "title": "Putin tells Stubb missile entered Finland due to technical fault",
+      "source": "Yle News",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://yle.fi/a/74-20264274",
+      "summary": "Finland’s public broadcaster reports that Stubb demanded a full explanation and cooperation between the two countries’ authorities, and that Finland informed allies about the call in advance. Finnish and Russian border authorities were due to meet on Tuesday. Police are investigating the breach as aggravated endangerment of public safety."
+    },
+    {
+      "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+      "source": "Fox News (via Yahoo News)",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/us/articles/us-forces-iranian-sea-drone-011545312.html",
+      "summary": "Fox News reports Central Command’s statement that a US aircraft destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz on Dec. 28, and that the command released a short video. The military did not say whether any mines had been deployed. The article includes no Iranian response."
+    },
+    {
+      "title": "IRGC claims three tankers struck naval mines near Strait of Hormuz",
+      "source": "Iran International",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.iranintl.com/en/202612299619",
+      "summary": "Iran International reports a Revolutionary Guard navy statement, carried by Iranian state media, that three oil tankers exploded after hitting mines while trying to pass through the strait. The outlet notes there is no independent verification of the claim. It adds monitoring-group figures on tankers held off Iran’s coast under the US blockade."
+    },
+    {
+      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+      "source": "Associated Press (via PBS News)",
       "category": "World",
       "published": "2026-12-28",
-      "url": "https://www.investing.com/news/world-news/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump-5104294",
-      "summary": "Reuters compiled reactions to Trump’s announcement, including White House arguments that alleged weapons posed a threat and a Republican senator’s request for a briefing on rationale, duration and legal authorization."
+      "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+      "summary": "AP reports the ministry’s figure of 75,000 dead and says women and children make up about half, according to the ministry. It notes 1,850 deaths since the ceasefire began. Israel says it targets militants and responds to ceasefire violations."
     },
     {
-      "title": "Bangladesh bars Sheikh Hasina’s return as deadly violence erupts",
-      "source": "Associated Press (via WSOC TV)",
-      "category": "Politics",
-      "published": "2026-12-28",
-      "url": "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/bangladeshs-ousted/4YWTSBHX3432ZF6AVU3NNCO4CM/",
-      "summary": "AP reported that ousted former prime minister Sheikh Hasina attempted to return from exile in India but was prevented from entering Bangladesh. It reported at least seven deaths and dozens taken to hospitals amid related unrest, citing reports available at publication. Hasina faces a death sentence over her government’s crackdown during the uprising that removed her from power."
-    },
-    {
-      "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
-      "source": "Associated Press (via Audacy)",
-      "category": "Politics",
-      "published": "2026-12-28",
-      "url": "https://www.audacy.com/upstatered/news/world/serbia-election-president-students-vucic-99d4d34c95b6f22140acd264265b77ca",
-      "summary": "AP reported early official results confirming a sweeping victory for chemistry professor Radomir Saicic. A near-complete tally gave him about 84.7%; the main former ruling party boycotted the contest and turnout was low."
-    },
-    {
-      "title": "Landslide win in Serbia’s presidential vote underlines student movement’s ascendancy",
-      "source": "Reuters (via Internazionale)",
-      "category": "Politics",
-      "published": "2026-12-28",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy",
-      "summary": "Reuters reported Saicic’s landslide victory and said election commission data showed 84.75% after 98% of polling stations reported. It highlighted turnout of about 33% amid an opposition boycott, underscoring that the large margin does not mean the political divide has disappeared."
-    },
-    {
-      "title": "Several killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
-      "source": "Associated Press (via ABC News)",
+      "title": "Gaza war death toll reaches 75,000: health ministry",
+      "source": "Agence France-Presse (via Citizen Digital)",
       "category": "World",
+      "published": "2026-12-29",
+      "url": "https://citizen.digital/article/gaza-war-death-toll-reaches-75000-health-ministry-n396276",
+      "summary": "AFP reports the same figure and says it cannot independently verify it because media access to Gaza is restricted. A ministry spokesman said the toll covers deaths directly linked to military operations and excludes those from cold, malnutrition or disease. Three people were reported killed on Monday."
+    },
+    {
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "source": "Al Jazeera",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+      "summary": "Al Jazeera, using agency reports, says the building of eight flats collapsed at 3:33 a.m. and that rescuers made voice contact with some trapped people. The regional interior minister said an explosion appeared to have come from above rather than below. Accounts of whether a technical defect has been ruled out differ."
+    },
+    {
+      "title": "Search continues for missing after building collapse in Germany leaves two dead",
+      "source": "Euronews",
+      "category": "World",
+      "published": "2026-12-28",
+      "url": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
+      "summary": "Euronews reports that rescuers first dug by hand and were hampered by flames from the rubble before heavy equipment, dogs and a drone were brought in. Officials declined to speculate on the cause. It was unclear how many people were in the building."
+    },
+    {
+      "title": "Two dead and 10 missing in Germany after apartment building collapses",
+      "source": "Deutsche Presse-Agentur (via The Korea Times)",
+      "category": "World",
+      "published": "2026-12-29",
+      "url": "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses",
+      "summary": "DPA reports two bodies recovered and 10 people still missing, with two neighbouring buildings evacuated as a precaution. Investigators are examining whether an outside factor or a technical defect was responsible. Police said the investigation was at a very early stage."
+    },
+    {
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress",
+      "source": "Axios",
+      "category": "Technology",
+      "published": "2026-12-29",
+      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "summary": "Axios reports that Pallone announced the Feb. 9 hearing in a statement and that lawmakers are expected to ask about how advanced systems are developed, their safeguards and their effects on workers and consumers. The article does not quote any executive accepting the invitation."
+    },
+    {
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "source": "Engadget",
+      "category": "Technology",
+      "published": "2026-12-29",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "summary": "Engadget reports the announcement and says members are likely to press the executives on safety, on cybersecurity incidents involving their models and on whether they will back specific bills. It presents those topics as expectations rather than a confirmed agenda."
+    },
+    {
+      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "source": "Agence France-Presse (via Yahoo News)",
+      "category": "Technology",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/politics/articles/musk-zuckerberg-altman-face-us-161122295.html",
+      "summary": "AFP reports that Democrats said the five executives will testify as lawmakers prepare tougher AI regulation covering consumer protection, jobs, privacy and national security. Pallone promised strong and enforceable guardrails. The report rests on the Democrats’ announcement."
+    },
+    {
+      "title": "Anthropic pulls hidden scanner from Claude Desktop after critics call it ‘spyware’",
+      "source": "Investing.com",
+      "category": "Technology",
+      "published": "2026-12-28",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-pulls-hidden-scanner-from-claude-desktop-after-critics-call-it-spyware-5105064",
+      "summary": "Investing.com reports that developers saw the app run a server-directed set of checks shortly after sign-in and return an encrypted report. The tool could check security settings and count input activity; the developers found no evidence it recorded what people typed. Anthropic removed it from the latest versions."
+    },
+    {
+      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+      "source": "Android Authority",
+      "category": "Technology",
+      "published": "2026-12-28",
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "summary": "Android Authority reports that the tool shipped as an encrypted file unlocked by the company’s servers and that offline testing showed it could collect hardware details, usernames and security software information. An Anthropic staff member said it was part of a test against account abuse and has been disabled."
+    },
+    {
+      "title": "Bomb cyclone slams East Coast, leaving at least 3 dead and 700,000 without power",
+      "source": "Yahoo News",
+      "category": "U.S.",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-leaving-at-least-3-dead-and-700000-without-power-104220702.html",
+      "summary": "Yahoo News reports at least three deaths from falling trees, more than 700,000 customers without power and more than 1,750 flight cancellations on Monday, with major disruption in Boston and New York. Wind gusts reached 75 mph in Atlantic City and more than two feet of snow fell in parts of the Appalachians."
+    },
+    {
+      "title": "Major nor’easter officially ‘bombs out,’ killing at least 5 after slamming East Coast with flooding rain, snow",
+      "source": "FOX Weather (via AOL)",
+      "category": "U.S.",
+      "published": "2026-12-29",
+      "url": "https://www.aol.com/articles/super-el-ni-o-fueled-161155000.html",
+      "summary": "FOX Weather lists five deaths, including two people in separate Virginia car crashes, and says more than 650,000 customers were without power on Tuesday. West Virginia, Virginia and New Jersey declared states of emergency. Flood watches stretched from North Carolina to Maine."
+    },
+    {
+      "title": "U.S. East Coast nor’easter becomes a bomb cyclone, leaving at least 4 dead",
+      "source": "The Watchers",
+      "category": "U.S.",
+      "published": "2026-12-29",
+      "url": "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/",
+      "summary": "The Watchers reports four deaths and says the storm’s central pressure fell 26 hectopascals in 24 hours. It records 27 inches of snow in part of western Virginia and a 76 mph gust on the New Jersey coast. The Passaic River at Little Falls briefly passed major flood stage."
+    },
+    {
+      "title": "Intense atmospheric river to hammer California with relentless downpours, feet of snow and dangerous travel",
+      "source": "FOX Weather",
+      "category": "Environment",
       "published": "2026-12-27",
-      "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-      "summary": "AP reported at least 21 deaths and 31 injuries in a crowd crush outside Yaounde’s Ngoa-Ekelle Military Stadium before a Tiakola concert. Authorities said the provisional toll involved mostly young people; witnesses described pressure at entry points as thousands tried to enter."
+      "url": "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow",
+      "summary": "In a forecast first published Dec. 27 and updated Dec. 29, FOX Weather reports several days of elevated flash-flood risk, with 5 to 8 inches of rain possible in major cities and more in coastal mountains. It notes the first blizzard warning for the Sierra since February 2024. Mountain communities could be cut off for days."
     },
     {
-      "title": "Cameroon detains rap concert organizers after crowd crush kills 21",
-      "source": "Reuters",
-      "category": "World",
+      "title": "Atmospheric River Hits California With Up to 12 Feet of Sierra Snow, Flood Warnings and Travel Chaos",
+      "source": "Latin Times",
+      "category": "Environment",
+      "published": "2026-12-29",
+      "url": "https://www.latintimes.com/california-atmospheric-river-snow-flooding-travel-603657",
+      "summary": "The Latin Times reports chain controls already in place on highways to Lake Tahoe and flood watches for Sacramento, the Bay Area and Southern California. Los Angeles’ mayor said residents of about 200 especially vulnerable properties would be ordered to leave. A downtown Los Angeles New Year’s Eve event was cancelled."
+    },
+    {
+      "title": "6 people are hospitalized after a shooting at a Northern California Sikh temple",
+      "source": "Associated Press (via PBS News)",
+      "category": "U.S.",
       "published": "2026-12-28",
-      "url": "https://www.reuters.com/world/africa/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21-2026-12-28/",
-      "summary": "Reuters reported that authorities detained concert organizers after the crush killed at least 21 and injured 31. The communications ministry cited tension between security personnel and ticket-holding spectators and an exceptionally large crowd at the entrances. The number detained and any formal charges were not disclosed; Reuters could not reach organizers for comment."
+      "url": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
+      "summary": "AP’s initial report says six people were taken to hospital after the shooting and that police arrested one suspect whose role they were still determining. Investigators believed it was a targeted incident. Hundreds of people were at the temple at the time."
     },
     {
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
-      "source": "Associated Press",
-      "category": "World",
+      "title": "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
+      "source": "KCRA 3",
+      "category": "U.S.",
       "published": "2026-12-28",
-      "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01",
-      "summary": "AP reported that Russian strikes killed four people in Ukraine and caused power outages in Kyiv and surrounding areas. Attacks damaged transport infrastructure amid US-led efforts to negotiate an end to the war; AP also reported Russian claims of downed Ukrainian drones and Ukrainian drone attacks in Russia."
+      "url": "https://www.kcra.com/article/sikh-temple-shooting-san-joaquin-county/74799950",
+      "summary": "KCRA reports that one man died and five were injured, that the person first detained was released, and that officials said there may be more than one suspect. Detectives learned of an earlier fight at the temple but had no information linking it to the shooting."
     },
     {
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "source": "The Guardian",
-      "category": "World",
-      "published": "2026-12-25",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "summary": "The Guardian reported that a 48-hour Christmas pause ended with both sides accusing each other of violations. It described attacks near the front and civilian harm during the truce, while noting there were no major long-range strikes during the pause."
+      "title": "Man killed in Sikh temple shooting identified; no arrests made",
+      "source": "The Stockton Record (via Yahoo News)",
+      "category": "U.S.",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/us/articles/man-killed-sikh-temple-shooting-170421965.html",
+      "summary": "The Stockton Record reports that the medical examiner identified the man killed as Navdeep Randhava, 35, of Tracy. No arrests had been made as of Tuesday and no motive was released. The sheriff’s office said the preliminary investigation showed no sign of bias or that the Sikh community was deliberately targeted."
     },
     {
-      "title": "Ukrainian drone strikes injure 9 in southern Russia, officials say",
-      "source": "Reuters (via Investing.com)",
-      "category": "World",
+      "title": "New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas",
+      "source": "CBS News",
+      "category": "U.S.",
+      "published": "2026-12-29",
+      "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+      "summary": "CBS News, with AP reporting, says state police confirmed Timmerman was unarmed and set out the officer’s account of the encounter. Other officers arrived about two minutes later and gave aid. The officer was hired in October 2022 and is on leave during the criminal investigation."
+    },
+    {
+      "title": "Woman fatally shot by Oregon officer did not have a weapon on her: Police",
+      "source": "ABC News",
+      "category": "U.S.",
       "published": "2026-12-28",
-      "url": "https://www.investing.com/news/world-news/ukrainian-drone-strikes-injure-9-in-southern-russia-officials-say-5104251",
-      "summary": "Reuters reported Ukrainian drone attacks injured nine people in southern Russia, according to local officials, as both sides resumed strikes after the first winter holiday ceasefire. Reuters said it could not immediately independently confirm the Russian regional officials’ claims."
+      "url": "https://abcnews.com/US/woman-fatally-shot-oregon-officer-weapon-police/story?id=139223757",
+      "summary": "ABC News reports that investigators found no weapon on Timmerman or in her belongings and that the district attorney has not authorised release of the video. She was driving from her mother’s home in Washington state to spend Christmas with family in Utah. The local police chief asked the public for patience."
     },
     {
-      "title": "Sudan says it recalled ambassador in Ethiopia’s Addis Ababa after border conflict",
-      "source": "Reuters",
-      "category": "World",
-      "published": "2026-12-27",
-      "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
-      "summary": "Reuters reported Sudan recalled its ambassador to Ethiopia after escalating fighting near the border. Sudan’s military-led government has accused the Rapid Support Forces of assembling forces inside Ethiopia to support a new eastern front; the report did not independently establish cross-border support."
-    },
-    {
-      "title": "Sudan recalls ambassador and closes border crossing after alleged Ethiopian aggression",
-      "source": "Sudan News Agency",
-      "category": "World",
-      "published": "2026-12-27",
-      "url": "https://www.suna.sd/posts/foreign-minister-announces-recall-of-sudanese-ambassador-from-ethiopia-for-consultations-and-closure-of-al-gallabat-metemma-border-crossing",
-      "summary": "Sudan’s state news agency reported the foreign minister’s announcement that Sudan recalled its ambassador and closed the Al-Gallabat–Metemma crossing. The government alleged attacks were launched from Ethiopian territory using weapons, aircraft and drones; this is an official Sudanese account, not an independent investigation or Ethiopian response."
-    },
-    {
-      "title": "Congo Ebola cases top 14,000, government data show",
-      "source": "Reuters (via ThePrint)",
+      "title": "Federal judge strikes down 4 parts of CMS’ Medicaid work rule: 6 things to know",
+      "source": "Becker’s Hospital Review",
       "category": "Health",
-      "published": "2026-12-27",
-      "url": "https://theprint.in/world/congo-ebola-cases-top-14000-government-data-show/3137493/",
-      "summary": "Reuters reported that Democratic Republic of Congo government data showed 14,001 confirmed Ebola cases across eight provinces and 7,066 deaths. The short report attributes the figures to government data and does not provide a separate breakdown or independent surveillance comparison."
+      "published": "2026-12-29",
+      "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/federal-judge-strikes-down-4-parts-of-cms-medicaid-work-rule-6-things-to-know/",
+      "summary": "Becker’s reports that the judge vacated four provisions governing the medically frail exemption in a case brought by five beneficiaries, six medical organisations and the city of Columbus, Ohio. The court found the agency exceeded its authority and that some verification limits were arbitrary. The agency’s own estimate is that the work requirements will end coverage for 2.3 million people in 2027."
     },
     {
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "source": "Reuters (via Investing.com)",
-      "category": "Technology",
-      "published": "2026-12-27",
-      "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "summary": "Reuters relayed Caixin’s report that attackers using AI breached settlement accounts at more than 50 third-party payment firms in China. Caixin, citing industry sources, said one company lost millions of yuan and described abuse of weaknesses in internal management systems. Reuters could not reach relevant software providers for comment outside business hours."
+      "title": "US CDC reports 23rd measles-related death in 2026",
+      "source": "Reuters (via Hi99.com)",
+      "category": "Health",
+      "published": "2026-12-29",
+      "url": "https://hi99.com/2026/12/29/us-cdc-reports-23-measles-related-deaths-in-2026",
+      "summary": "Reuters reports the CDC’s updated count of 23 deaths, up from 22 on Dec. 18, and notes that state tallies add up to 22, a gap an expert attributed to reporting lag. Pennsylvania accounts for 11 of the deaths. The health department gave no further details about the latest death."
     },
     {
-      "title": "Astronauts complete first spacewalk for thermal repairs",
-      "source": "NASA",
-      "category": "Science",
-      "published": "2026-12-24",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-      "summary": "NASA said astronauts Anil Menon and Joshua Kutryk completed a 6-hour, 20-minute spacewalk to begin work on a failed external cooling-loop pump. They removed some fluid connections and electrical connectors, but a stuck component prevented completion; the station remained stable with its second loop operating."
+      "title": "Measles Update: December 29, 2026",
+      "source": "Contagion Live",
+      "category": "Health",
+      "published": "2026-12-29",
+      "url": "https://www.contagionlive.com/view/measles-update-december-29-2026",
+      "summary": "Contagion Live reports that cases rose by 724 since Dec. 17 and that 96% are linked to outbreaks. Children under five were hospitalised at the highest rate. It notes that kindergarten vaccination coverage has fallen to 92.4%, below the level that supports community immunity."
     },
     {
-      "title": "Second spacewalk begins to replace failed pump module",
-      "source": "NASA",
-      "category": "Science",
-      "published": "2026-12-27",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-      "summary": "NASA reported Menon and Kutryk began a second spacewalk to continue removing the failed pump and, if time allowed, install the spare. The station remained stable because its other external cooling loop was operating normally."
-    },
-    {
-      "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-      "source": "Agence France-Presse",
-      "category": "Science",
-      "published": "2026-12-24",
-      "url": "https://www.afp.com/en/astronauts-take-christmas-eve-spacewalk-replace-iss-cooling-pump",
-      "summary": "AFP reported that Menon and Kutryk spent more than six hours outside the ISS beginning work to replace a failed cooling pump. AFP cited NASA’s assurance that the crew was safe and the second external cooling loop remained operational."
-    },
-    {
-      "title": "Two tankers collide off South Korea’s southwestern coast, causing oil spill",
-      "source": "Yonhap News Agency",
-      "category": "Environment",
-      "published": "2026-12-25",
-      "url": "https://en.yna.co.kr/topics/summit/view/AEN20261225001200315",
-      "summary": "Yonhap reported two tankers collided off Jindo, rupturing a fuel tank and spilling heavy bunker oil. The 35 crew members were not injured; authorities deployed response vessels while strong winds and high waves complicated containment."
-    },
-    {
-      "title": "Coast Guard investigates cause of tanker collision off southwestern coast",
-      "source": "Yonhap News Agency",
-      "category": "Environment",
-      "published": "2026-12-26",
-      "url": "https://en.yna.co.kr/k-biz/view/AEN20261226000800315?section=national%2Fnational",
-      "summary": "Yonhap reported the coast guard estimated about 422 kiloliters of fuel oil had leaked. Authorities temporarily sealed the hole, deployed vessels and aircraft, and investigated why the chemical tanker changed course; no further leakage had been detected at the time."
-    },
-    {
-      "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
-      "source": "Reuters",
+      "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "source": "Associated Press (via Pittsburgh Post-Gazette)",
       "category": "Business",
-      "published": "2026-12-25",
-      "url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
-      "summary": "Reuters reported eight Akishima residents sued GLP Japan and related project companies to stop a complex planned to include three logistics centres and eight data centres. Plaintiffs cited fire risks, noise, heat, truck traffic and projected electricity use. The data centres had not yet received building permits, and the developer declined to comment."
+      "published": "2026-12-29",
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+      "summary": "AP reports the S&P 500 fell 0.3%, leaving it up 8% for the year, with about 58% of its stocks lower. Chipmakers and large technology companies led the decline, and travel stocks also weakened. Brent crude fell 0.9% to $89.37 a barrel."
     },
     {
-      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-      "source": "Reuters (via Investing.com)",
-      "category": "Technology",
-      "published": "2026-12-27",
-      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
-      "summary": "Reuters reported Google DeepMind began rolling out safeguards on Gemini Carbon and Neon to prevent use in breaking widely used cryptographic schemes. Google also said it would clarify prohibited-use rules while allowing defensive cybersecurity work, including post-quantum migration."
+      "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+      "source": "The Motley Fool",
+      "category": "Business",
+      "published": "2026-12-29",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+      "summary": "The Motley Fool reports the Nasdaq fell 0.61% to 24,936 as higher bond yields put pressure on highly valued technology shares. Utilities and industrial companies did better than the market. Gold fell 1.38%."
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "Google DeepMind",
-      "category": "Technology",
-      "published": "2026-12-27",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "Google DeepMind said it is introducing safeguards intended to prevent misuse of Gemini for breaking widely used cryptographic schemes. The company linked the move to accelerating AI-assisted cryptanalysis risks and called for post-quantum migration while describing defensive uses it intends to support."
+      "title": "Giants’ J.J. McCarthy injures right thumb in loss to Lions, will know more Tue.",
+      "source": "ESPN",
+      "category": "Sports",
+      "published": "2026-12-29",
+      "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+      "summary": "ESPN reports that McCarthy hurt his thumb with less than a minute left, stayed in for one more pass and was then replaced by Winston. The thumb was swollen and an initial X-ray was inconclusive. McCarthy said he was not worried and expected to know more on Tuesday."
     },
     {
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "source": "Reuters",
-      "category": "Technology",
-      "published": "2026-12-27",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "summary": "Reuters reported Trump would allow a bill tightening controls on advanced AI chips and chipmaking-equipment exports to China to become law without his signature. He reversed an earlier pledge to sign it and argued the measure could damage US-China relations. The legislation passed Congress without opposition and includes tracking requirements to prevent diversion."
+      "title": "J.J. McCarthy Injury: Giants Turn to Jameis Winston With NFC East on the Line",
+      "source": "Sports Illustrated (via Yahoo Sports)",
+      "category": "Sports",
+      "published": "2026-12-29",
+      "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-injury-giants-164833618.html",
+      "summary": "Sports Illustrated’s Giants site reports that McCarthy’s thumb is fractured and that Harbaugh said on Tuesday surgery does not look necessary. Winston, who is 2-1-1 as a starter this season, is expected to start against the Cowboys. A practice-squad quarterback may be promoted as cover."
     },
     {
-      "title": "Trump says he won’t sign chips export control bill but it will become law without him",
-      "source": "Associated Press (via The Washington Post)",
-      "category": "Technology",
+      "title": "Avengers: Doomsday leads the Christmas box office again with $118 million, below forecasts",
+      "source": "Quartz",
+      "category": "Entertainment",
+      "published": "2026-12-28",
+      "url": "https://qz.com/avengers-doomsday-christmas-box-office-forecasts-122826",
+      "summary": "Quartz reports, citing the Associated Press, that ‘Avengers: Doomsday’ led the holiday weekend with an estimated $118 million and that ‘Jumanji: Open World’ opened with $56 million. It notes the leader fell short of a trade forecast of at least $140 million."
+    },
+    {
+      "title": "Jumanji And Angry Birds Can’t Dethrone Avengers: Doomsday At The Christmas Weekend Box Office",
+      "source": "Polygon (via Yahoo Entertainment)",
+      "category": "Entertainment",
       "published": "2026-12-27",
-      "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-china-chips-nvidia-controls/357a5556-0240-11f2-8f0a-79edf4db0f21_story.html",
-      "summary": "AP reported Trump would neither sign nor veto the chip-export controls bill, allowing it to become law. The report describes tracking requirements and bipartisan support, as well as the president’s warning that restrictions could harm relations with China and US agricultural exports."
+      "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jumanji-angry-birds-cant-dethrone-170626008.html",
+      "summary": "Polygon reports the weekend rankings using trade-press figures, with ‘Dune: Part Three’ third at $40 million. It says Disney has passed $6 billion in box-office revenue this year and that the combined weekend total was among the largest for a Christmas weekend."
+    },
+    {
+      "title": "Successful spacewalk complete; replacement coolant pump up and running",
+      "source": "Spaceflight Now",
+      "category": "Science",
+      "published": "2026-12-29",
+      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+      "summary": "Spaceflight Now reports that the astronauts reconnected four ammonia lines to the spare pump and moved the old unit to storage, after which ground teams started the pump in stages without problems. Controllers declared the loop back in service while continuing to monitor it. A first attempt on Christmas Eve had failed to free the old pump."
+    },
+    {
+      "title": "Canadian and U.S. astronauts complete spacewalk to repair broken ISS module",
+      "source": "Global News",
+      "category": "Science",
+      "published": "2026-12-29",
+      "url": "https://globalnews.ca/news/12209139/astronauts-complete-spacewalk-iss-anil-menon-joshua-kutryk/",
+      "summary": "Global News reports that the cooling loop shut down on Dec. 21 after a circuit breaker tripped and that Tuesday’s work completed the pump replacement. Mission control said the station now has two healthy cooling systems. Power will be restored over the coming days to equipment that was switched off."
+    },
+    {
+      "title": "Forget the Times Square ball. Americans are ringing in New Year’s Eve with a 3,200-pound potato, a giant high heel and other wonderfully weird things.",
+      "source": "Yahoo News",
+      "category": "Curious",
+      "published": "2026-12-29",
+      "url": "https://www.yahoo.com/news/article/forget-the-times-square-ball-americans-are-ringing-in-new-years-eve-with-a-3200-pound-potato-a-giant-high-heel-and-other-wonderfully-weird-things-212839874.html",
+      "summary": "Yahoo News surveys New Year’s Eve drops around the country, from a 10-foot pierogi in Whiting, Indiana, to a 600-pound MoonPie in Mobile, Alabama, and a red high heel in Key West, Florida. Some are timed to midnight elsewhere, such as a pickle lowered in North Carolina at midnight in England."
+    },
+    {
+      "title": "A giant potato, a ‘wall of flame’ and a New Year: Idaho’s annual tradition looks for a fresh start",
+      "source": "Deseret News (via KSL.com)",
+      "category": "Curious",
+      "published": "2026-12-29",
+      "url": "https://www.ksl.com/article/news/idaho/a-giant-potato-a-wall-of-flame-and-a-new-year-idahos-annual-tradition-looks-for-a-fresh-start/51655195",
+      "summary": "The Deseret News reports that last year’s Boise event included fireballs that broke Capitol windows and that a girl cut by falling glass needed surgery; her guardians have filed a $10 million claim. The organiser did not seek a Boise permit this year. Caldwell’s mayor says the relocated event will have no fireworks, while the county sheriff urged that it be cancelled."
     }
   ]
 }
