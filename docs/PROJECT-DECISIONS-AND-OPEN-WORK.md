@@ -6,7 +6,9 @@
 ## Owner decisions — 2026-12-29
 - **CANCELED / SUPERSEDED: Candy Cart and all deal pages.** `/deals/`, `/deals/all/`, `/deals/community/`, `/deals/ad-scans/`, `/deals/add/`, `/deals/amazon-discount-finder/`, `/amazon-deal-hunter/`, their feeds, product photos, refresh scripts, build steps and the holiday deals Android app are removed. The old addresses forward home. Do not reintroduce them or commit deal refreshes.
 - **CANCELED / SUPERSEDED: Image Studio.** `/image-studio/`, its install entry, manifest and icon are removed. The old address forwards home.
+- **CANCELED / SUPERSEDED (2026-12-30): LM Pastel.** `/lm-pastel/` is removed because the app lives on Lucid Fluid. The old address forwards home and its old offline copy clears itself. Pocket Wave takes its place beside Liquid Wave on the homepage.
 - **KEPT: News in a Nutshell, unchanged.** One edition a day; routine in `docs/NEWS-EDITIONS.md`.
+- **KEPT: Things and Fun, unchanged.** Free things and free experiences are refreshed once a day at the same time as the news; routine in `docs/FREEBIES-UPDATES.md`, gate in `scripts/freebies-audit.mjs`.
 - **KEPT: Bonus & Rate Finder** (`/bonuses/`), now linked from Research & directories on the homepage because its old link sat in the Candy Cart section.
 - **Fixed:** the site had not published since 2026-12-28 because the copy check rejected a company name inside `public/news/perspectives.json`. That file is now exempt, the same as `digest.json`.
 

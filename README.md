@@ -49,11 +49,15 @@ To download a prebuilt, test-signed APK without a computer, open **GitHub Action
 
 ## Retired sections
 
-Candy Cart (`/deals/` and its sub-pages), the Amazon deal finder (`/amazon-deal-hunter/`), the holiday deals Android app and Image Studio (`/image-studio/`) were retired on 2026-12-29 at the owner's request. Their old addresses hold only a small page that forwards visitors home. Do not restore them, their feeds, their build steps or links to them, and do not commit deal refreshes to `public/deals/`. `scripts/check-public-pages.mjs` fails the build if they come back.
+Candy Cart (`/deals/` and its sub-pages), the Amazon deal finder (`/amazon-deal-hunter/`), the holiday deals Android app and Image Studio (`/image-studio/`) were retired on 2026-12-29 at the owner's request. LM Pastel (`/lm-pastel/`) was retired the next day because it lives on Lucid Fluid. Their old addresses hold only a small page that forwards visitors home. Do not restore them, their feeds, their build steps or links to them, and do not commit deal refreshes to `public/deals/`. `scripts/check-public-pages.mjs` fails the build if they come back.
 
 ## News in a Nutshell
 
 `public/news/digest.json` holds the rolling seven-day list of articles and `public/news/perspectives.json` holds the grouped coverage comparisons. Both carry the same `updatedAt` and `editionDate`. Every article needs a real source link that was opened and read; every group lists at least two of those articles from different outlets. See `docs/NEWS-EDITIONS.md` for the full update routine.
+
+## Things and Fun
+
+`public/freebies/offers.json` holds every free thing and experience shown at `/freebies/`. It is refreshed once a day, at the same time as the news. Every listing must be confirmed on its official page. See `docs/FREEBIES-UPDATES.md` for the routine and run `node scripts/freebies-audit.mjs` before publishing.
 
 ## Guardrails for another developer or model
 

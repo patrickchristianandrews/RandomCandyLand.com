@@ -26,7 +26,7 @@ for(const route of ['deals','deals/all','deals/community','deals/ad-scans','deal
   console.error('Retired page must be a plain forward to the homepage:',file);failures++;
  }
 }
-for(const path of ['dist/deals/live-feed.json','dist/deals/ad-scans.json','dist/deals/amazon-finder.js','dist/deals/product-images','dist/amazon-deal-hunter/grocery-catalog.js','dist/app-manifests/image-studio.webmanifest','dist/tool-icons/image-studio.svg']){
+for(const path of ['dist/deals/live-feed.json','dist/deals/ad-scans.json','dist/deals/amazon-finder.js','dist/deals/product-images','dist/amazon-deal-hunter/grocery-catalog.js','dist/app-manifests/image-studio.webmanifest','dist/tool-icons/image-studio.svg','dist/lm-pastel/app.js','dist/lm-pastel/manifest.webmanifest']){
  if(fs.existsSync(path)){console.error('Retired deal or image tool file must not be deployed:',path);failures++;}
 }
 
@@ -55,6 +55,7 @@ const retiredRedirectTargets=new Map([
  ['dist/deals/amazon-discount-finder/index.html','/'],
  ['dist/amazon-deal-hunter/index.html','/'],
  ['dist/image-studio/index.html','/'],
+ ['dist/lm-pastel/index.html','/'],
 ]);
 function isValidRetiredRedirect(full,markup){
  const target=retiredRedirectTargets.get(full);
@@ -66,8 +67,8 @@ function isValidRetiredRedirect(full,markup){
  if(!safe){console.error('Retired entry must remain a safe, valid redirect:',full);failures++;}
  return true; // Broken retired redirects are still failures above.
 }
-// Private input pages include LM Pastel and Liquid Cast, which import personal media files and accept private URLs or receiver pairing codes. Keep these free of analytics.
-const privateInputPages = new Set(['dist/404.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/lm-pastel/index.html','dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/after-dark/moved/index.html']);
+// Private input pages include Liquid Cast, which imports personal media files and accepts private URLs or receiver pairing codes. Keep these free of analytics.
+const privateInputPages = new Set(['dist/404.html','dist/studio/stack-lab/index.html','dist/executive-directory/index.html','dist/liquid-cast/index.html','dist/liquid-cast/receiver.html','dist/after-dark/moved/index.html']);
 const analyticsId = 'GTM-TQRDB5KL';
 function verifyAnalytics(dir) {
   if (!fs.existsSync(dir)) return;
@@ -377,7 +378,7 @@ for (const slug of retired) {
 for (const url of ['/liquid-wave/', '/liquid-wave/install/', '/liquid-wave/neon-tides-install/', '/freebies/?view=experiences', '/freebies/?view=things','/osint-academy/','/news/','/studio/']) {
   if (!homeBundle.includes(url)) { console.error('Directory link missing:',url); failures++; }
 }
-for (const url of ['/deals/','/amazon-deal-hunter/','/image-studio/']) {
+for (const url of ['/deals/','/amazon-deal-hunter/','/image-studio/','/lm-pastel/']) {
   if (directorySurfaces.some(source => source.includes(url))) { console.error('Retired page is still advertised:',url); failures++; }
 }
 const sequencer=fs.readFileSync('dist/liquid-wave/index.html','utf8');

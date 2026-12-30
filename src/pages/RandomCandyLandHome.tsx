@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Compass, GraduationCap, Headphones, ChevronLeft, ChevronRight, Pause, Play, PiggyBank, Sparkles, Ticket } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Compass, GraduationCap, Music, ChevronLeft, ChevronRight, Pause, Play, PiggyBank, Sparkles, Ticket } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { RandomNonsenseGenerator } from '../components/RandomNonsenseGenerator';
 import '../workshop.css';
@@ -11,7 +11,7 @@ const studios: Destination[] = [
 ];
 const music: Destination[] = [
   { name: 'Liquid Wave', href: '/liquid-wave/', description: 'Build a song on the eight-track music sequencer.', icon: AudioLines },
-  { name: 'LM Pastel', href: '/lm-pastel/', description: 'Open your local music library and visualizer.', icon: Headphones },
+  { name: 'Pocket Wave', href: '/pocket-wave/', description: 'Generate a short song and play it with an animated animal band.', icon: Music },
 ];
 const research: Destination[] = [
   { name: 'TRACE', href: '/osint-academy/', description: 'Find public records, explore camera directories, and keep research notes.', icon: Compass },
@@ -120,9 +120,9 @@ const features = [
   { label:'News & discovery', icon:BookOpen, title:'One story,', accent:'many angles.', color:'#e3eee6',
     copy:'Compare how news outlets cover the same event, or explore surprising connections in the Wonder Index.',
     links:[['Compare news','/news/'],['Wonder Index','/curiosity/']] },
-  { label:'Music & media', icon:AudioLines, title:'Make beats,', accent:'play music.', color:'#e5e7f9',
-    copy:'Layer eight tracks in Liquid Wave or bring your own music to life with the LM Pastel visualizer.',
-    links:[['Liquid Wave','/liquid-wave/'],['LM Pastel','/lm-pastel/']] },
+  { label:'Music & media', icon:AudioLines, title:'Make beats,', accent:'make songs.', color:'#e5e7f9',
+    copy:'Layer eight tracks in Liquid Wave, or let the Pocket Wave animal band write a song for you.',
+    links:[['Liquid Wave','/liquid-wave/'],['Pocket Wave','/pocket-wave/']] },
   { label:'Creative tools', icon:Sparkles, title:'Start a chat,', accent:'sharpen a prompt.', color:'#f4e3f5',
     copy:'Brainstorm with Random AI, then practice writing better prompts in AI Academy.',
     links:[['Chat with AI','/studio/'],['AI Academy','/ai-academy/']] },
@@ -193,7 +193,6 @@ export function RandomCandyLandHome() {
         <nav className="music-links" aria-label="Music sequencer and firmware">
           <a className="text-link" href="/liquid-wave/install/">FM-1 firmware &amp; installer <ArrowRight /></a>
           <a className="text-link" href="/liquid-wave/neon-tides-install/">Neon Tides firmware <ArrowRight /></a>
-          <a className="text-link" href="/pocket-wave/">Pocket Wave song generator <ArrowRight /></a>
         </nav>
       </section>
       <section className="home-section research" id="research" aria-labelledby="research-title"><div className="section-head"><h2 id="research-title">Research &amp; directories</h2></div><DestinationGrid items={research} /></section>

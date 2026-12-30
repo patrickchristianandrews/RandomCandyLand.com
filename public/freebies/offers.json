@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:58:51.000Z",
+  "updatedAt": "2026-12-30T05:09:52.000Z",
   "offers": [
     {
       "id": "norfolk-blyden-library-kwanzaa-celebration-20261230-31",
@@ -1513,22 +1513,6 @@
       "terms": "Create or sign in to a free Popeyes Rewards account and place your first order through the Popeyes app or Popeyes.com. Spend at least $10 before taxes and fees, then select the free 6-piece wings reward (or one of the other eligible free items shown in the offer). One offer per account. Participating U.S. restaurants only. Not valid with other offers, discounts or coupons; third-party delivery excluded. Delivery prices may be higher and delivery fees apply. Valid through December 31, 2026. Prices and availability vary by location. Not checkout-tested."
     },
     {
-      "id": "quickchek-free-flrt-20261229",
-      "title": "QuickChek — free 12 oz FLRT Energy Drink for QC Rewards members (Dec. 29 only)",
-      "category": "Food",
-      "brand": "QuickChek",
-      "description": "QC Rewards members can claim one free 12 oz FLRT Energy Drink on December 29, 2026 at participating QuickChek locations. Open the QuickChek app and activate the daily freebie.",
-      "url": "https://quickchek.com/31-days-31-freebies/",
-      "sourceUrl": "https://quickchek.com/31-days-31-freebies/",
-      "source": "QuickChek official 31 Days. 31 Freebies. promotion",
-      "costType": "Eligibility required",
-      "region": "Participating QuickChek locations; regional availability varies",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Active today — free 12 oz FLRT Energy Drink; QC Rewards membership required",
-      "terms": "Join QC Rewards at no charge, open the QuickChek app, find the December 29 daily freebie under Rewards & Offers, activate it, and redeem in store or on mobile. Offer is for one 12 oz FLRT Energy Drink, any variety; limit one per customer for the day. Cannot be combined with other offers; restrictions apply and supplies may be limited. Valid December 29, 2026 only. Not checkout-tested."
-    },
-    {
       "id": "quickchek-free-liquid-death-20261230",
       "title": "QuickChek — free 19.2 oz Liquid Death for QC Rewards members (Dec. 30 only)",
       "category": "Food",
@@ -2909,22 +2893,6 @@
         "2027-01-23",
         "2027-01-24"
       ]
-    },
-    {
-      "id": "habit-grilled-chicken-20261229",
-      "title": "Habit Burger — free grilled chicken sandwich with $8 purchase",
-      "category": "Food & drinks",
-      "brand": "Habit Burger & Grill",
-      "description": "December 23–29: sign in to MyHabit and select the sandwich reward in My Offers or the app wallet with a qualifying $8 subtotal.",
-      "url": "https://order.habitburger.com",
-      "sourceUrl": "https://www.habitburger.com/holiday-offer-terms/",
-      "source": "Habit Burger & Grill",
-      "costType": "Purchase required",
-      "region": "United States",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Active — final day; MyHabit account and qualifying $8+ subtotal required; participating locations",
-      "terms": "Official Habit Burger terms rechecked Dec. 29, 2026. Sign in or join MyHabit free and select the free Grilled Chicken Sandwich offer from My Offers or the app wallet. Add the sandwich and ensure qualifying purchase subtotal before taxes/fees is at least $8; Gotta Habit items do not count. Valid Dec. 23–29, 2026 at participating U.S. locations, one redemption per member, while supplies last. Redeem on Habit website, app, kiosk or in restaurant by scanning at register; not third-party delivery, catering or group orders. Airport, university, casino and stadium locations excluded. Taxes, fees, add-ons and substitutions extra; accepted payment method required. Not checkout-tested."
     },
     {
       "id": "dc-let-freedom-ring-20270118",
