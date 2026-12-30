@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T02:02:00.000Z",
+  "updatedAt": "2026-12-30T02:04:00.000Z",
   "offers": [
+    {
+      "id": "7now-newyear-15off30-20270101",
+      "title": "7NOW — $15 off $30 delivery with code NEWYEAR on Jan. 1 (50% off at minimum)",
+      "category": "Food delivery",
+      "brand": "7-Eleven / 7NOW",
+      "description": "On Friday, January 1, 2027, get $15 off a 7NOW delivery order of $30 or more with public promo code NEWYEAR. At the $30 qualifying subtotal, the discount is exactly 50% before taxes and delivery/service fees; the effective percentage is lower on larger baskets. Check 7NOW delivery availability and the offer terms for your address before ordering.",
+      "url": "https://www.7-eleven.com/",
+      "sourceUrl": "https://www.cspdailynews.com/beverages/7-eleven-rings-2027-deals-beverages-more",
+      "source": "CSP Daily News report quoting 7-Eleven's announced New Year's Day promotion; corroborated by The Krazy Coupon Lady and The Freebie Guy",
+      "costType": "Purchase required",
+      "region": "United States — 7NOW delivery markets; local availability and restrictions apply",
+      "expiration": "2027-01-01",
+      "checkedAt": "2026-12-29",
+      "status": "Upcoming — announced for Jan. 1, 2027; not checkout-tested",
+      "terms": "Valid Friday, January 1, 2027 only, through 7NOW delivery. Add at least $30 in qualifying products to the order and enter public promo code NEWYEAR at checkout. The announced discount is $15 off the qualifying basket: exactly 50% at the $30 minimum, less than 50% for baskets above $30. 7NOW delivery service must be available at the delivery address. Taxes, delivery charges, service fees, tips and other charges are not stated as discounted and may remain payable. Public reporting does not establish whether the offer is limited to new or existing customers, nor a per-account redemption cap; check the app's displayed terms and discount before paying. Not checkout-tested."
+    },
     {
       "id": "shake-shack-ourtreat-bogo-single-shackburger-20261231",
       "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Dec. 31)",
