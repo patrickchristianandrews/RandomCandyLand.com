@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T01:03:25.000Z",
+  "updatedAt": "2026-12-30T02:02:00.000Z",
   "offers": [
     {
       "id": "shake-shack-ourtreat-bogo-single-shackburger-20261231",
-      "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Jan. 4)",
+      "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Dec. 31)",
       "category": "BOGO",
       "brand": "Shake Shack",
-      "description": "Buy two qualifying Single ShackBurgers and get the second free with public promo code OURTREAT. Add two Single ShackBurgers and enter OURTREAT (all caps) at checkout on shakeshack.com, in the Shack app, or at an in-Shack kiosk; in-store guests may tell the team member. One free burger per order, maximum savings $9.99. Official terms currently state the promotion runs Dec. 15, 2026–Jan. 4, 2027 at participating locations in the contiguous U.S.; taxes and delivery/service fees remain payable.",
+      "description": "Buy two qualifying Single ShackBurgers and get the second free with public promo code OURTREAT. Add two Single ShackBurgers and enter OURTREAT (all caps) at checkout on shakeshack.com, in the Shack app, or at an in-Shack kiosk; in-store guests may tell the team member. One free burger per order, maximum savings $9.99. The current official terms specify fulfillment Dec. 15–31, 2026 at participating locations in the contiguous U.S.; taxes and delivery/service fees remain payable.",
       "url": "https://shakeshack.com/",
       "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
       "source": "Shake Shack official December 2026 promotion and terms",
       "costType": "Purchase required",
       "region": "United States — participating Shake Shack locations in the 48 contiguous states; exclusions apply",
-      "expiration": "2027-01-04",
+      "expiration": "2026-12-31",
       "checkedAt": "2026-12-29",
-      "status": "Active — current official terms state code OURTREAT is valid through Jan. 4, 2027; not checkout-tested",
-      "terms": "Valid for qualifying orders of two (2) Single ShackBurgers placed at an in-Shack kiosk, or for pickup/delivery via the Shake Shack app or shakeshack.com, and fulfilled December 15, 2026–January 4, 2027 at participating locations in the 48 contiguous United States. Excludes airports, stadiums, arenas, travel plazas, museums and casinos, except MGM NYNY in Las Vegas, Encore Boston Harbor and MGM National Harbor. Add at least two Single ShackBurgers and enter the case-sensitive code OURTREAT in all caps at checkout; in-store kiosk or team-member ordering is also permitted. Limit one free Single ShackBurger per order; maximum savings $9.99. Not valid for drive-thru or third-party delivery apps; excludes double/triple burgers and paid add-ons; cannot be combined with other offers. Taxes, delivery fees, service fees and other charges are not discounted. While supplies last. This catalog has not tested checkout. The current official promotion page's terms now specify fulfillment through January 4, 2027; this supersedes earlier Dec. 31 summaries. Checked against the current official terms on Dec. 29, 2026."
+      "status": "Active — official terms specify Dec. 15–31, 2026; not checkout-tested",
+      "terms": "Valid for qualifying orders of two (2) Single ShackBurgers placed at an in-Shack kiosk, or for delivery or pickup via the Shake Shack app or shakeshack.com, and fulfilled December 15–31, 2026 at participating Shake Shack locations in the 48 contiguous United States. Excludes airports, stadiums, arenas, travel plazas, museums and casinos, except MGM NYNY in Las Vegas, Encore Boston Harbor and MGM National Harbor. Add at least two Single ShackBurgers and enter the case-sensitive code OURTREAT in all caps at checkout; in-store kiosk or team-member ordering is also permitted. Limit one free Single ShackBurger per order; maximum savings $9.99. Not valid for drive-thru or third-party delivery apps; excludes double/triple burgers and paid add-ons; cannot be combined with other offers. Taxes, delivery fees, service fees and other charges are not discounted. While supplies last. This catalog has not tested checkout. The current official promotion page's terms specify fulfillment through December 31, 2026; this supersedes the earlier Jan. 4 date carried in this record."
     },
     {
       "id": "richmond-belmont-noon-years-eve-20261231",
