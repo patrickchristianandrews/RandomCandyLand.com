@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T23:57:00.000Z",
+  "updatedAt": "2026-12-30T01:03:25.000Z",
   "offers": [
     {
       "id": "shake-shack-ourtreat-bogo-single-shackburger-20261231",
-      "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Dec. 31)",
+      "title": "Shake Shack — buy one Single ShackBurger, get one free with code OURTREAT (through Jan. 4)",
       "category": "BOGO",
       "brand": "Shake Shack",
-      "description": "Buy two qualifying Single ShackBurgers and get the second free with public promo code OURTREAT. Add two Single ShackBurgers and enter OURTREAT (all caps) at checkout on shakeshack.com, in the Shack app, or at an in-Shack kiosk; in-store guests may tell the team member. One free burger per order, maximum savings $9.99. Valid Dec. 15–31, 2026 at participating locations in the contiguous U.S.; taxes and delivery/service fees remain payable.",
+      "description": "Buy two qualifying Single ShackBurgers and get the second free with public promo code OURTREAT. Add two Single ShackBurgers and enter OURTREAT (all caps) at checkout on shakeshack.com, in the Shack app, or at an in-Shack kiosk; in-store guests may tell the team member. One free burger per order, maximum savings $9.99. Official terms currently state the promotion runs Dec. 15, 2026–Jan. 4, 2027 at participating locations in the contiguous U.S.; taxes and delivery/service fees remain payable.",
       "url": "https://shakeshack.com/",
       "sourceUrl": "https://shakeshack.com/our-food/shake-shack-deals-in-december",
       "source": "Shake Shack official December 2026 promotion and terms",
       "costType": "Purchase required",
       "region": "United States — participating Shake Shack locations in the 48 contiguous states; exclusions apply",
-      "expiration": "2026-12-31",
+      "expiration": "2027-01-04",
       "checkedAt": "2026-12-29",
-      "status": "Active — official terms confirm code OURTREAT through Dec. 31; not checkout-tested",
-      "terms": "Valid for qualifying orders of two (2) Single ShackBurgers placed at an in-Shack kiosk, or for pickup/delivery via the Shake Shack app or shakeshack.com, and fulfilled December 15–31, 2026 at participating locations in the 48 contiguous United States. Excludes airports, stadiums, arenas, travel plazas, museums and casinos, except MGM NYNY in Las Vegas, Encore Boston Harbor and MGM National Harbor. Add at least two Single ShackBurgers and enter the case-sensitive code OURTREAT in all caps at checkout; in-store kiosk or team-member ordering is also permitted. Limit one free Single ShackBurger per order; maximum savings $9.99. Not valid for drive-thru or third-party delivery apps; excludes double/triple burgers and paid add-ons; cannot be combined with other offers. Taxes, delivery fees, service fees and other charges are not discounted. While supplies last. This catalog has not tested checkout."
+      "status": "Active — current official terms state code OURTREAT is valid through Jan. 4, 2027; not checkout-tested",
+      "terms": "Valid for qualifying orders of two (2) Single ShackBurgers placed at an in-Shack kiosk, or for pickup/delivery via the Shake Shack app or shakeshack.com, and fulfilled December 15, 2026–January 4, 2027 at participating locations in the 48 contiguous United States. Excludes airports, stadiums, arenas, travel plazas, museums and casinos, except MGM NYNY in Las Vegas, Encore Boston Harbor and MGM National Harbor. Add at least two Single ShackBurgers and enter the case-sensitive code OURTREAT in all caps at checkout; in-store kiosk or team-member ordering is also permitted. Limit one free Single ShackBurger per order; maximum savings $9.99. Not valid for drive-thru or third-party delivery apps; excludes double/triple burgers and paid add-ons; cannot be combined with other offers. Taxes, delivery fees, service fees and other charges are not discounted. While supplies last. This catalog has not tested checkout. The current official promotion page's terms now specify fulfillment through January 4, 2027; this supersedes earlier Dec. 31 summaries. Checked against the current official terms on Dec. 29, 2026."
     },
     {
       "id": "richmond-belmont-noon-years-eve-20261231",
@@ -1141,22 +1141,6 @@
       "checkedAt": "2026-12-28",
       "status": "Active — 100% off; claim before Dec. 31 at 10 p.m. UTC",
       "terms": "Sign in to a free Epic Games account, open the official product page and select Get while the price is shown as Free. Epic lists Bunnyhop at 100% off its regular $4.99 price; the sale ends December 31, 2026 at 10:00 p.m. UTC (5:00 p.m. Eastern). Windows and macOS. No purchase required; claim before the deadline to keep it in your Epic library. Regional availability may vary. Not checkout-tested."
-    },
-    {
-      "id": "epic-the-seven-enchantments-free-20261229",
-      "title": "Epic Games Store — The Seven Enchantments free to keep (normally $9.99; ends Dec. 29)",
-      "category": "Digital games",
-      "brand": "Epic Games Store / Revolt Entertainment",
-      "description": "Claim The Seven Enchantments for Windows at 100% off on the Epic Games Store. The normal $9.99 price is reduced to $0 through December 29, 2026 at 8:02 p.m. UTC (3:02 p.m. Eastern). Mature 17+ for intense violence, blood and gore.",
-      "url": "https://store.epicgames.com/p/the-seven-enchantments-374db8/",
-      "sourceUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8/",
-      "source": "Epic Games Store official product page",
-      "costType": "No purchase",
-      "region": "Epic Games Store — supported countries; Windows PC",
-      "expiration": "2026-12-29",
-      "checkedAt": "2026-12-29",
-      "status": "Active — Epic confirms 100% off ($9.99 to $0); claim by Dec. 29 at 8:02 p.m. UTC / 3:02 p.m. ET",
-      "terms": "Sign in to a free Epic Games account, open the official product page and select Get while the price is shown as Free. Epic lists the base game at 100% off from its regular $9.99 price, with the sale ending December 29, 2026 at 8:02 p.m. UTC (3:02 p.m. Eastern). Windows PC. ESRB/age guidance: Mature 17+, intense violence, blood and gore. No purchase required; claim before the sale deadline to keep it in your Epic library. Regional availability may vary. Not checkout-tested."
     },
     {
       "id": "rva-library-of-virginia-envisioning-revolution-20261231",
