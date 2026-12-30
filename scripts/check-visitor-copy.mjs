@@ -7,7 +7,7 @@ import path from 'node:path';
 const roots=['public','src','index.html'];
 const formats=/\.(html|js|jsx|ts|tsx|css|svg|json|webmanifest)$/i;
 const branded=/\b(?:OpenAI|ChatGPT|Claude|Gemini)\b|\bartificial[ -]+intelligence\b|\b(?:GPT-[0-9]|LLM)\b/g;
-const exceptions=['public/news/digest.json']; // News summaries may accurately name companies and products.
+const exceptions=['public/news/digest.json','public/news/perspectives.json']; // News summaries and coverage comparisons may accurately name companies and products.
 let files=0;const found=[];
 function scan(file){
  if(!formats.test(file))return;
@@ -16,14 +16,6 @@ function scan(file){
  files++;
  for(const match of matches){
   if(exceptions.includes(file))continue;
-  // Image Studio's explicitly selected provider option is legitimate UI copy.
-  // Allow only this exact option, not general provider branding elsewhere.
-  if(file.split(path.sep).join('/')==='public/image-studio/index.html' && match[0]==='OpenAI'){
-   const start=content.lastIndexOf('\n',match.index-1)+1;
-   const end=content.indexOf('\n',match.index);
-   const lineText=content.slice(start,end===-1?undefined:end);
-   if(/^\s*<option value="openai">OpenAI \(general\)<\/option>\s*$/.test(lineText))continue;
-  }
   const line=content.slice(0,match.index).split('\n').length;
   found.push(file+':'+line+' — '+match[0]);
  }

@@ -3,6 +3,13 @@
 **Repository:** `patrickchristianandrews/RandomCandyLand.com`  
 **Purpose:** The persistent handoff/checklist for implementation, deployment and real-device proof. Preserve established decisions across future changes. Do **not** mark a feature "live" based only on a GitHub commit or code-level test.
 
+## Owner decisions — 2026-12-29
+- **CANCELED / SUPERSEDED: Candy Cart and all deal pages.** `/deals/`, `/deals/all/`, `/deals/community/`, `/deals/ad-scans/`, `/deals/add/`, `/deals/amazon-discount-finder/`, `/amazon-deal-hunter/`, their feeds, product photos, refresh scripts, build steps and the holiday deals Android app are removed. The old addresses forward home. Do not reintroduce them or commit deal refreshes.
+- **CANCELED / SUPERSEDED: Image Studio.** `/image-studio/`, its install entry, manifest and icon are removed. The old address forwards home.
+- **KEPT: News in a Nutshell, unchanged.** One edition a day; routine in `docs/NEWS-EDITIONS.md`.
+- **KEPT: Bonus & Rate Finder** (`/bonuses/`), now linked from Research & directories on the homepage because its old link sat in the Candy Cart section.
+- **Fixed:** the site had not published since 2026-12-28 because the copy check rejected a company name inside `public/news/perspectives.json`. That file is now exempt, the same as `digest.json`.
+
 ## Status key
 - **REQUESTED / OPEN:** Explicit request that has not been demonstrated working in production.
 - **CODE PRESENT, UNVERIFIED:** A feature or scaffold is present/previously committed; its real behavior, completeness or deployment is not yet established.

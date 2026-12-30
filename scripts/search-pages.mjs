@@ -3,10 +3,10 @@ import path from 'node:path';
 export const pages = [
   [
     "/",
-    "Random Candy Land | Deals, Outings & Discovery",
-    "Find free local outings, Candy Cart deals, news, creative tools, and public research resources.",
-    "Deals, outings and discovery",
-    "Explore local experiences, shop recent offers, read the news or open a creative tool."
+    "Random Candy Land | News, Outings & Discovery",
+    "Find free local outings, news, creative tools, and public research resources.",
+    "News, outings and discovery",
+    "Explore local experiences, read the news or open a creative tool."
   ],
   [
     "/freebies/",
@@ -28,13 +28,6 @@ export const pages = [
     "Explore local AI models for compatible devices, start a browser chat and compare model options. Find writing, coding, image and voice tools in Random AI.",
     "Explore local AI models and start a chat",
     "Choose a model that fits your device, download it and try a writing, coding or brainstorming prompt. Local chat runs on compatible hardware; other tools may use external services."
-  ],
-  [
-    "/image-studio/",
-    "Image Studio | AI Image Generator & Art Maker",
-    "Create AI-generated images in Random Candy Land Image Studio. Describe your idea, choose an image model and aspect ratio, and download or save your artwork.",
-    "Create AI images in Image Studio",
-    "Turn a written idea into AI-made artwork. Pick an image shape, choose a model, and generate designs using supported third-party services. Download finished creations or save favorites in this browser."
   ],
   [
     "/ai-academy/",
@@ -84,34 +77,6 @@ export const pages = [
     "Find customer escalation teams, executive business contact details and support numbers. Search the directory to route unresolved service issues to the right team.",
     "Find a customer service escalation contact",
     "Search for a company and review its available support or executive customer service contacts. Choose the route that fits your unresolved issue and include a clear account of your previous support attempts."
-  ],
-  [
-    "/amazon-deal-hunter/",
-    "Amazon Discount Finder | Amazon Deal Hunter",
-    "Search Amazon by keyword, category, price and discount percentage. Open matching listings and compare the current price, seller and shipping before buying.",
-    "Search Amazon by discount percentage",
-    "Enter a product or brand, choose a department and set a price or discount range. Open the results on Amazon and verify the checkout price; Amazon may ignore its discount filter."
-  ],
-  [
-    "/deals/",
-    "Candy Cart | Hot Deal Picks",
-    "Browse recently reported Candy Cart deals. Compare featured offers, open the full deal catalog and find retailer ad previews.",
-    "Browse reported deal highlights",
-    "Start with featured offers, then open the full catalog for category filters and upcoming promotions. Check the retailer's current price, seller, delivery and promotion dates before purchasing."
-  ],
-  [
-    "/deals/all/",
-    "Candy Cart Deal Catalog | Search by Category",
-    "Search the Candy Cart deal catalog by product or category. Filter reported offers, save favorites and compare upcoming sales.",
-    "Search the complete deal catalog",
-    "Filter cataloged offers by product and category, save favorites and compare upcoming sale windows. Reported deal prices can change; follow the source and retailer links for current terms."
-  ],
-  [
-    "/deals/ad-scans/",
-    "Retailer Ads & Circulars",
-    "Find retailer ad previews, retailer circulars and official sale pages. Search by store and follow publisher links to check offers and dates.",
-    "Find a retailer's ad or sale preview",
-    "Search by store and distinguish published ad scans from weekly circulars and official sale pages. Open the original source to inspect offer dates, exclusions and availability."
   ],
   [
     "/liquid-wave/",
@@ -164,7 +129,7 @@ export function publishSearchPages(distDir) {
   if(!fs.existsSync(file)) throw new Error('Missing indexable page: '+file);
   fs.writeFileSync(file,pageHtml(fs.readFileSync(file,'utf8'),page));
  }
- const aliases={'studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/','deals/amazon-discount-finder/index.html':'/amazon-deal-hunter/'};
+ const aliases={'studio/stack-lab/index.html':'/studio/','studio/classic.html':'/studio/'};
  for(const [file,route] of Object.entries(aliases)){
   const target=path.join(distDir,file);
   let html=fs.readFileSync(target,'utf8').replace(/<link\b(?=[^>]*rel=["']canonical["'])[^>]*>/gi,'').replace(/<meta\b(?=[^>]*name=["']robots["'])[^>]*>/gi,'');

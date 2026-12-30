@@ -8,8 +8,7 @@
     {"id": "after-dark", "path": "/after-dark/", "title": "Unwrapped", "short": "Unwrapped"},
     {"id": "osint-academy", "path": "/osint-academy/", "title": "Trace Public Sources Dictionary", "short": "TRACE"},
     {"id": "ai-academy", "path": "/ai-academy/", "title": "AI Academy", "short": "AI Academy"},
-    {"id": "candy-studio", "path": "/studio/", "title": "Random AI Creative Studio", "short": "Random AI"},
-    {"id": "image-studio", "path": "/image-studio/", "title": "Image Studio", "short": "Image Studio"}
+    {"id": "candy-studio", "path": "/studio/", "title": "Random AI Creative Studio", "short": "Random AI"}
   ];
   // Clue Compass is a feature under After Dark; use After Dark's web-app manifest.
   const current = () => apps.slice().sort((a,b)=>b.path.length-a.path.length).find(app =>

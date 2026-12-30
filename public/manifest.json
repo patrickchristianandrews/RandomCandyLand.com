@@ -1,7 +1,7 @@
 {
   "name": "Random Candy Land",
   "short_name": "RandomCandyLand",
-  "description": "Find free outings, shop Candy Cart deals, catch up on the news, and explore creative and research tools.",
+  "description": "Find free outings, catch up on the news, and explore creative and research tools.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -31,10 +31,6 @@
     {
       "name": "Free & Cheap Things",
       "url": "/freebies/?view=things"
-    },
-    {
-      "name": "Candy Cart",
-      "url": "/deals/"
     },
     {
       "name": "News in a Nutshell",

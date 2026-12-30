@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Compass, GraduationCap, Headphones, Image, ChevronLeft, ChevronRight, Pause, Play, ShoppingBag, Sparkles, Ticket } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Compass, GraduationCap, Headphones, ChevronLeft, ChevronRight, Pause, Play, PiggyBank, Sparkles, Ticket } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { RandomNonsenseGenerator } from '../components/RandomNonsenseGenerator';
 import '../workshop.css';
@@ -7,7 +7,6 @@ import '../workshop.css';
 type Destination = { name: string; href: string; description: string; icon: LucideIcon };
 const studios: Destination[] = [
   { name: 'Random AI', href: '/studio/', description: 'Chat, explore models, and find one that fits your device.', icon: Sparkles },
-  { name: 'Image Studio', href: '/image-studio/', description: 'Turn a prompt into an image you can save.', icon: Image },
   { name: 'AI Academy', href: '/ai-academy/', description: 'Build better prompts with short, hands-on lessons.', icon: GraduationCap },
 ];
 const music: Destination[] = [
@@ -17,13 +16,10 @@ const music: Destination[] = [
 const research: Destination[] = [
   { name: 'TRACE', href: '/osint-academy/', description: 'Find public records, explore camera directories, and keep research notes.', icon: Compass },
   { name: 'Executive Directory', href: '/executive-directory/', description: 'Find the right contact to escalate a customer service issue.', icon: BookOpen },
+  { name: 'Bonus & Rate Finder', href: '/bonuses/', description: 'Compare card and bank sign-up bonuses and savings rates.', icon: PiggyBank },
 ];
-const shoppingLinks = [
-  ['All deals', '/deals/all/'], ['Fire Deals', '/deals/community/'], ['Retailer ads', '/deals/ad-scans/'],
-  ['Amazon Deal Hunter', '/amazon-deal-hunter/'], ['Bonuses & Savings', '/bonuses/'], ['Add a deal', '/deals/add/'],
-];
-const sections = [['Deals & outings', '#finds'], ['News & discovery', '#discovery'], ['Creative tools', '#tools'], ['Research', '#research']];
-const installs = [['Random AI', '/studio/'], ['Image Studio', '/image-studio/'], ['AI Academy', '/ai-academy/'], ['TRACE', '/osint-academy/']];
+const sections = [['Outings', '#finds'], ['News & discovery', '#discovery'], ['Creative tools', '#tools'], ['Research', '#research']];
+const installs = [['Random AI', '/studio/'], ['AI Academy', '/ai-academy/'], ['TRACE', '/osint-academy/']];
 
 function DestinationGrid({items}: {items: Destination[]}) {
   return <div className="directory-grid">{items.map(({name, href, description, icon: Icon}) =>
@@ -104,28 +100,6 @@ function NewsPreview() {
   </article>;
 }
 
-function DealPreview() {
-  const frame = useRef<HTMLIFrameElement>(null);
-  const setHeight = (height: number) => {
-    if (frame.current && Number.isFinite(height) && height >= 65 && height <= 1600) frame.current.style.height = Math.ceil(height) + 'px';
-  };
-  useEffect(() => {
-    const resize = (event: MessageEvent) => {
-      if (event.origin === location.origin && event.source === frame.current?.contentWindow && event.data?.type === 'rcl-holiday-embed-height') setHeight(event.data.height);
-    };
-    window.addEventListener('message',resize);
-    return () => window.removeEventListener('message',resize);
-  }, []);
-  return <section className="home-section" aria-labelledby="cart-title">
-    <div className="section-head"><h2 id="cart-title">Candy Cart</h2><a className="text-link" href="/deals/">Visit Candy Cart <ArrowRight /></a></div>
-    <nav className="category-links" aria-label="Candy Cart and savings">{shoppingLinks.map(([label,url]) => <a key={url} href={url}>{label}</a>)}</nav>
-    <iframe ref={frame} className="deal-preview" src="/deals/?embed=featured" title="Four featured Candy Cart deals" loading="lazy" onLoad={() => {
-      const section = frame.current?.contentDocument?.querySelector('.hot-section');
-      if (section) setHeight(section.getBoundingClientRect().bottom + 8);
-    }} />
-  </section>;
-}
-
 function InstallApps() {
   const [copied,setCopied] = useState('');
   async function copy(url: string) {
@@ -143,18 +117,15 @@ const features = [
   { label:'Things and Fun', icon:Ticket, title:'Free finds &', accent:'local outings.', color:'#f9e9da',
     copy:'Find a comedy night, a movie screening, or a new place to explore. Browse freebies to take home, too.',
     links:[['Experiences','/freebies/?view=experiences'],['Free things','/freebies/?view=things']] },
-  { label:'Candy Cart', icon:ShoppingBag, title:'Hot deals &', accent:'weekly ads.', color:'#fae1e3',
-    copy:'See which deals shoppers are excited about, then flip through the latest retailer ads.',
-    links:[['Fire Deals','/deals/community/'],['Browse ads','/deals/ad-scans/']] },
   { label:'News & discovery', icon:BookOpen, title:'One story,', accent:'many angles.', color:'#e3eee6',
     copy:'Compare how news outlets cover the same event, or explore surprising connections in the Wonder Index.',
     links:[['Compare news','/news/'],['Wonder Index','/curiosity/']] },
   { label:'Music & media', icon:AudioLines, title:'Make beats,', accent:'play music.', color:'#e5e7f9',
     copy:'Layer eight tracks in Liquid Wave or bring your own music to life with the LM Pastel visualizer.',
     links:[['Liquid Wave','/liquid-wave/'],['LM Pastel','/lm-pastel/']] },
-  { label:'Creative tools', icon:Sparkles, title:'Start a chat,', accent:'make art.', color:'#f4e3f5',
-    copy:'Brainstorm with Random AI, then turn your favorite idea into a picture in Image Studio.',
-    links:[['Chat with AI','/studio/'],['Image Studio','/image-studio/']] },
+  { label:'Creative tools', icon:Sparkles, title:'Start a chat,', accent:'sharpen a prompt.', color:'#f4e3f5',
+    copy:'Brainstorm with Random AI, then practice writing better prompts in AI Academy.',
+    links:[['Chat with AI','/studio/'],['AI Academy','/ai-academy/']] },
   { label:'Research', icon:Compass, title:'Find records', accent:'& contacts.', color:'#f6edce',
     copy:'Explore public records with TRACE or find someone who can help resolve a customer service issue.',
     links:[['Open TRACE','/osint-academy/'],['Find a contact','/executive-directory/']] },
@@ -209,7 +180,6 @@ export function RandomCandyLandHome() {
     </header>
     <main className="home-wrap">
       <FeaturedLinks />
-      <DealPreview />
       <section className="home-section" id="discovery" aria-labelledby="discovery-title">
         <div className="section-head"><h2 id="discovery-title">News &amp; discovery</h2></div>
         <div className="discovery-grid"><NewsPreview />

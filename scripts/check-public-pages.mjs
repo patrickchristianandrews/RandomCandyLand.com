@@ -2,11 +2,6 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const required = [
-  ['dist/deals/index.html', ['Candy Cart','id="hot-list"','/deals/all/?view=upcoming','id="ad-scans"','class="ad-scan-promo"','/deals/ad-scans/','deal-runner','Tidbit','Sugarfoot','id="runner-image"','@keyframes runner-bounce','scurryTo(runner,fromX,stopX']],
-  ['dist/deals/ad-scans/index.html', ['Ad Scan Library','id="scan-grid"','id="search"','id="kind"','id="sort"','/deals/ad-scans.json','GTM-TQRDB5KL']],
-  ['dist/deals/all/index.html', ['appendDeals()','data-feed="popular"','data-feed="upcoming"','id="catalog-list"']],
-  ['dist/amazon-deal-hunter/index.html', ['Amazon Deal Hunter','data-amazon-finder','data-mode="full"','GTM-TQRDB5KL']],
-  ['dist/deals/amazon-discount-finder/index.html', ['Amazon Deal Hunter 2026','data-amazon-finder','data-mode="full"','id="af-recent"','GTM-TQRDB5KL']],
   ['dist/index.html', ['id="root"', 'Random Candy Land']],
   ['dist/after-dark/index.html', ['id="ageGate"', 'id="enter"', 'letVisitorIn', 'id="toys"', 'id="toy-grid"', 'toy-library.js?v=']],
   ['dist/after-dark/report-samples/index.html', ['Create or upload a report', 'Selected report', 'private backup', 'id="methodology"', 'id="privacy"']],
@@ -20,56 +15,20 @@ const required = [
 
 let failures = 0;
 
-/* The 24 Hot Deals lead, then the All 2026 Deals tab, ad scans and categories.
-   The retired oversized intro banner must not be restored. */
-try {
- const landing=fs.readFileSync('dist/deals/index.html','utf8');
- const adPage=fs.readFileSync('dist/deals/ad-scans/index.html','utf8');
- const hot=landing.indexOf('<section class="hot-section"');
- const allDeals=landing.indexOf('id="all-deals-jump"');
- const promo=landing.indexOf('class="ad-scan-promo"');
- const categories=landing.indexOf('<section class="cat-panel"');
- if(hot<0||allDeals<hot||promo<allDeals||categories<promo||landing.includes('<section class="hero">')||landing.includes('class="scan-strip"')||landing.includes('id="scan-list"'))throw Error('24 hot deals must lead, followed by All 2026 Deals, ad scans and categories; no large banner');
- if(!landing.includes('href="/deals/ad-scans/"'))throw Error('Ad scan promotion missing dedicated library link');
- const inline=[...adPage.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)];
- for(let n=0;n<inline.length;n++)new vm.Script(inline[n][1],{filename:'ad scan library script '+(n+1)});
- if(!adPage.includes("addEventListener('click'")||!adPage.includes('refresh();')||!adPage.includes('id="clear"'))throw Error('Search/filter controls are missing');
- console.log('✓ Ad-scan library search code parses; the ad promotion follows the 24 picks and All 2026 Deals tab.');
-} catch(e){console.error('Holiday ad scan layout regression:',e.message);failures++;}
-
-for(const path of ['dist/deals/index.html','dist/deals/all/index.html']){
-  if(fs.existsSync(path) && fs.readFileSync(path,'utf8').includes('data-amazon-finder')){
-    console.error('Amazon Deal Hunter must remain separate from the Black Friday deal pages:',path);
-    failures++;
-  }
-}
-
-
-/* Original Amazon Deal Hunter: validate safe URL construction, bounds and
-   fallback without depending on a live Amazon scraper. */
-try{
- const script=fs.readFileSync('dist/deals/amazon-finder.js','utf8');
- const context={window:{},document:{querySelectorAll:()=>[],querySelector:()=>null},URL,URLSearchParams};
- vm.runInNewContext(script,context,{filename:'Amazon Deal Hunter 2026'});
- const api=context.window.RandomCandyAmazonFinder;
- if(!api||typeof api.buildUrl!=='function'||typeof api.validate!=='function')throw Error('Search builder not available');
- const standard={term:'Sony headphones',country:'US',category:'electronics',min:'50',max:'90',low:'25',high:'250',sort:'price-asc-rank',prime:false};
- if(api.validate(standard))throw Error('Valid search was incorrectly rejected');
- const us=new URL(api.buildUrl(standard));
- for(const [key,value] of [['k','Sony headphones'],['i','electronics'],['pct-off','50-90'],['low-price','25'],['high-price','250'],['s','price-asc-rank']]){
-  if(us.searchParams.get(key)!==value)throw Error(key+' search filter was not preserved');
+/* Candy Cart, the Amazon deal finder and Image Studio are retired. Their old
+   addresses must only forward visitors home, and no deal or image tool files
+   may be published. */
+for(const route of ['deals','deals/all','deals/community','deals/ad-scans','deals/add','deals/amazon-discount-finder','amazon-deal-hunter','image-studio']){
+ const file='dist/'+route+'/index.html';
+ if(!fs.existsSync(file)){console.error('Retired page should forward visitors home:',file);failures++;continue;}
+ const page=fs.readFileSync(file,'utf8');
+ if(/id="hot-list"|data-amazon-finder|id="catalog-list"|id="scan-grid"|<canvas|<form/i.test(page)){
+  console.error('Retired page must be a plain forward to the homepage:',file);failures++;
  }
- if(us.hostname!=='www.amazon.com')throw Error('Incorrect Amazon marketplace');
- const uk=new URL(api.buildUrl({...standard,country:'UK',min:'70',max:'100',low:'',high:'',prime:true}));
- if(uk.hostname!=='www.amazon.co.uk'||uk.searchParams.get('pct-off')!=='70-'||uk.searchParams.has('rh'))throw Error('Marketplace or 70%+ international filters broken');
- const usPrime=new URL(api.buildUrl({...standard,prime:true}));
- if(usPrime.searchParams.get('rh')!=='p_85:2470955011')throw Error('US-only Prime filter missing');
- if(!api.validate({...standard,min:'90',max:'30'}))throw Error('Reversed discount range accepted');
- if(api.validate({...standard,term:''}))throw Error('Optional blank query should permit browsing reported deals');
- if(!api.validate({...standard,term:'x'}))throw Error('One-character query incorrectly accepted');
- if(!api.validate({...standard,low:'900',high:'50'}))throw Error('Inverted price range accepted');
- console.log('✓ Amazon Deal Hunter creates validated search URLs and preserves country, discount, price, sort and Prime options.');
-}catch(error){console.error('Amazon Deal Hunter regression:',error.message);failures++;}
+}
+for(const path of ['dist/deals/live-feed.json','dist/deals/ad-scans.json','dist/deals/amazon-finder.js','dist/deals/product-images','dist/amazon-deal-hunter/grocery-catalog.js','dist/app-manifests/image-studio.webmanifest','dist/tool-icons/image-studio.svg']){
+ if(fs.existsSync(path)){console.error('Retired deal or image tool file must not be deployed:',path);failures++;}
+}
 
 // A share action should never reserve a full-width strip at the top of a page.
 const shareScript=fs.readFileSync('dist/share-page.js','utf8');
@@ -88,7 +47,14 @@ if(!shareScript.includes('document.body.append(strip)') ||
 // crawlable-to-target, noindex redirect; do not require tracking on a redirect.
 const retiredRedirectTargets=new Map([
  ['dist/identity-lab/index.html','/osint-academy/'],
-
+ ['dist/deals/index.html','/'],
+ ['dist/deals/all/index.html','/'],
+ ['dist/deals/community/index.html','/'],
+ ['dist/deals/ad-scans/index.html','/'],
+ ['dist/deals/add/index.html','/'],
+ ['dist/deals/amazon-discount-finder/index.html','/'],
+ ['dist/amazon-deal-hunter/index.html','/'],
+ ['dist/image-studio/index.html','/'],
 ]);
 function isValidRetiredRedirect(full,markup){
  const target=retiredRedirectTargets.get(full);
@@ -408,8 +374,11 @@ for (const slug of retired) {
     console.error('Retired game is published or advertised:',slug); failures++;
   }
 }
-for (const url of ['/liquid-wave/', '/liquid-wave/install/', '/liquid-wave/neon-tides-install/', '/freebies/?view=experiences', '/freebies/?view=things','/osint-academy/','/deals/','/news/','/studio/']) {
+for (const url of ['/liquid-wave/', '/liquid-wave/install/', '/liquid-wave/neon-tides-install/', '/freebies/?view=experiences', '/freebies/?view=things','/osint-academy/','/news/','/studio/']) {
   if (!homeBundle.includes(url)) { console.error('Directory link missing:',url); failures++; }
+}
+for (const url of ['/deals/','/amazon-deal-hunter/','/image-studio/']) {
+  if (directorySurfaces.some(source => source.includes(url))) { console.error('Retired page is still advertised:',url); failures++; }
 }
 const sequencer=fs.readFileSync('dist/liquid-wave/index.html','utf8');
 if (!sequencer.includes('id="seq-grid"') || !sequencer.includes('/liquid-wave/install/firmware.fwsc')) {
@@ -617,8 +586,8 @@ const refreshWorkflow=fs.readFileSync('.github/workflows/deploy.yml','utf8');
 if(!refreshWorkflow.includes("cron: '17,47 * * * *'")||!refreshWorkflow.includes('node scripts/refresh-curiosity.mjs')){
  console.error('Wonder Index should refresh official research during the scheduled half-hourly source check.');failures++;
 }
-if(!refreshWorkflow.includes('node scripts/refresh-holiday-deals.mjs')){
- console.error('Holiday Deal Radar source feeds should refresh during the scheduled deployment checks.');failures++;
+if(refreshWorkflow.includes('holiday-deal')||refreshWorkflow.includes('amazon-grocery')){
+ console.error('The deployment must not rebuild the retired deal feeds.');failures++;
 }
 if(fs.existsSync('dist/curiosity/live-data.json')){
  try{
@@ -639,23 +608,6 @@ for(const name of ['sources.js','cameras.js','directory.js','directory.css']){
 }
 if(fs.readFileSync('dist/osint-academy/index.html','utf8').includes('game.js')){
  console.error('Trace must open the source dictionary.');failures++;
-}
-// Holiday Radar: published feeds must expose independently checked sources,
-// avoid duplicate source URLs, and keep 2026 ad previews separate from expired archives.
-for(const file of ['public/deals/live-feed.json','public/deals/ad-scans.json']){
- if(!fs.existsSync(file)){console.error('Holiday Radar source index absent:',file);failures++;continue;}
- try{
-  const payload=JSON.parse(fs.readFileSync(file,'utf8'));
-  if(!Number.isFinite(Date.parse(payload.generatedAt))){console.error('Missing feed timestamp:',file);failures++;}
-  if(file.endsWith('live-feed.json')){
-   if(!Array.isArray(payload.deals)||!Array.isArray(payload.sourceStatus)||payload.sourceStatus.length<10){console.error('Deal source coverage index incomplete');failures++;}
-   const ids=(payload.deals||[]).map(d=>d.id);
-   if(new Set(ids).size!==ids.length){console.error('Duplicated deal IDs in holiday feed');failures++;}
-   if(!Number.isInteger(payload.mergedDuplicates)||!Number.isInteger(payload.sourcesSucceeded)){console.error('Deal merge and source health counts missing');failures++;}
-  }else if(!Array.isArray(payload.ads)||(payload.ads||[]).some(a=>a.year!==2026)){
-   console.error('Expected 2026-only ad scan directory');failures++;
-  }
- }catch(e){console.error('Invalid holiday feed:',file,e.message);failures++;}
 }
 if (failures) process.exit(1);
 console.log('All standalone pages exist, and After Dark scripts parse.');

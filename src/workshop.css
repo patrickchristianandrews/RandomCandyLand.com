@@ -57,7 +57,6 @@
 .text-link:hover,.category-links a:hover { text-decoration:underline; text-underline-offset:3px; }
 .category-links { gap:7px; flex-wrap:wrap; margin:0 0 15px; }
 .category-links a { border:1px solid #d8c8bc; padding:7px 12px; border-radius:100px; background:#fffdf7; }
-.deal-preview { display:block; width:100%; height:250px; border:0; border-radius:15px; background:#fff4e3; }
 .discovery-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:18px; }
 .news-panel,.wonder-panel,.directory-card { border-radius:16px; border:1px solid var(--edge); }
 .news-panel { padding:clamp(19px,2.4vw,32px); background:#fffcf6; display:flex; flex-direction:column; align-items:flex-start; }

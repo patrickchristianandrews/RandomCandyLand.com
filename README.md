@@ -7,7 +7,7 @@ This is the **current source repository**, not a bundle of historic deployments.
 
 ## Site entry points
 
-The homepage lives in `src/pages/RandomCandyLandHome.tsx` with styles in `src/workshop.css`. Free & Cheap Things and Experiences share `public/freebies/index.html` and its offers catalog. Other sections include Candy Cart, News in a Nutshell, the Wonder Index, AI tools and public research directories.
+The homepage lives in `src/pages/RandomCandyLandHome.tsx` with styles in `src/workshop.css`. Free & Cheap Things and Experiences share `public/freebies/index.html` and its offers catalog. Other sections include News in a Nutshell, the Wonder Index, AI tools and public research directories.
 
 Liquid Wave at `/liquid-wave/` is the music sequencer. The build packages the FM-1 installers and firmware via `scripts/install-liquid-wave.py`. The native Pixel Watch project under `wear-os/` has its own build and license.
 
@@ -46,6 +46,14 @@ gradle :app:assembleDebug
 ```
 
 To download a prebuilt, test-signed APK without a computer, open **GitHub Actions → Build Trumpagotchi Pixel Watch APK → latest successful run → Artifacts → Trumpagotchi-PixelWatch-APK**. The artifact ZIP contains `app-debug.apk`. Sideload it using Wear Installer 2 or Android Debug Bridge over Wi-Fi. GitHub Actions artifacts are time-limited; **no permanent binary is committed to the source repository**.
+
+## Retired sections
+
+Candy Cart (`/deals/` and its sub-pages), the Amazon deal finder (`/amazon-deal-hunter/`), the holiday deals Android app and Image Studio (`/image-studio/`) were retired on 2026-12-29 at the owner's request. Their old addresses hold only a small page that forwards visitors home. Do not restore them, their feeds, their build steps or links to them, and do not commit deal refreshes to `public/deals/`. `scripts/check-public-pages.mjs` fails the build if they come back.
+
+## News in a Nutshell
+
+`public/news/digest.json` holds the rolling seven-day list of articles and `public/news/perspectives.json` holds the grouped coverage comparisons. Both carry the same `updatedAt` and `editionDate`. Every article needs a real source link that was opened and read; every group lists at least two of those articles from different outlets. See `docs/NEWS-EDITIONS.md` for the full update routine.
 
 ## Guardrails for another developer or model
 
