@@ -62,7 +62,8 @@ The town filter recognizes these places from the words in `region`: Richmond met
 7. **One listing per offer.** Search the file before adding. If the offer is already there, update it.
 8. **Keep it suitable for a general audience.** No gambling, tobacco or vaping, or adult content.
 9. **Write in your own words.** Do not copy the publisher's sentences.
-10. **Keep the file's shape.** Two-space indentation, real characters rather than escape codes, a final newline, and newest additions at the top of `offers`. Set `updatedAt` to the real time of the update.
+10. **Names are allowed.** Listings may name companies, products and people as their official pages do; the site-wide copy check skips this file.
+11. **Keep the file's shape.** Two-space indentation, real characters rather than escape codes, a final newline, and newest additions at the top of `offers`. Set `updatedAt` to the real time of the update.
 
 ## Check before publishing
 
